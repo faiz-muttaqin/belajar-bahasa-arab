@@ -55,13 +55,13 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 	{
 		id: 'istitsna-edge',
 		title: 'Istitsnā’: negatif dan tak lengkap',
-		arabicTerm: 'الِاسْتِثْنَاءُ الْمَنْفِيُّ وَالنَّاقِصُ',
+		arabicTerm: 'الِاسْتِثْنَاءُ التَّامُّ الْمَنْفِيُّ وَالنَّاقِصُ',
 		summary:
 			'Setelah kalimat negatif, kata sesudah إِلَّا tidak selalu manṣūb. Pada kalimat yang menyebut kelompoknya, i‘rab-nya boleh mengikuti kelompok itu; pada kalimat yang tidak menyebutnya, i‘rab-nya mengikuti perannya sendiri.',
 		keyRule:
-			'Pada kalimat negatif lengkap (tāmm manfī), mustatsnā minhu disebut dan mustatsnā boleh berupa badal, yaitu mengikuti i‘rab mustatsnā minhu, atau manṣūb. Qaṭr an-Nadā menyebut badal lebih kuat pada pengecualian dari bagian kelompok yang sama. Pada kalimat tak lengkap (nāqiṣ), mustatsnā minhu tidak disebut dan kata sesudah إِلَّا memperoleh i‘rab sesuai perannya dalam kalimat, misalnya fā‘il atau maf‘ūl bih; إِلَّا tidak mengubahnya.',
+			'Pada kalimat negatif lengkap (tāmm manfī), mustatsnā minhu disebut dan mustatsnā boleh berupa badal, yaitu mengikuti i‘rab mustatsnā minhu, atau manṣūb. Qaṭr an-Nadā menyebut badal lebih kuat pada istitsnā’ muttaṣil, yaitu bila yang dikecualikan termasuk jenis kelompoknya. Pada kalimat tak lengkap (nāqiṣ, disebut juga istitsnā’ mufarragh), mustatsnā minhu tidak disebut dan kata sesudah إِلَّا memperoleh i‘rab sesuai perannya dalam kalimat, misalnya fā‘il atau maf‘ūl bih; إِلَّا tidak mengubahnya.',
 		limitation:
-			'Hanya إِلَّا sesudah مَا. Tidak dibahas: istitsnā’ munqaṭi‘ (yang dikecualikan bukan bagian kelompok), غَيْر dan سِوَى (majrūr), خَلَا، عَدَا dan حَاشَا, pengecualian sesudah larangan atau pertanyaan, serta إِلَّا yang diulang. Kalimat positif lengkap ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”.',
+			'Hanya إِلَّا sesudah مَا. Tidak dibahas: istitsnā’ munqaṭi‘ (yang dikecualikan bukan bagian kelompok), غَيْر dan سِوَى (yang dikecualikan majrūr sebagai muḍāf ilaih), خَلَا، عَدَا dan حَاشَا, pengecualian sesudah larangan atau pertanyaan, serta إِلَّا yang diulang. Kalimat positif lengkap ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”.',
 		examples: [
 			{
 				id: 'negative-complete',
@@ -96,7 +96,12 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						word('مَا', 'tidak', 'Harf nafy'),
 						word('جَاءَ', 'telah datang', 'Fi‘il māḍī')
 					),
-					span('link', 'link', 'Partikel pengecualian', word('إِلَّا', 'kecuali', 'Adāt istitsnā’')),
+					span(
+						'link',
+						'link',
+						'Adāt istitsnā’ yang tidak memengaruhi i‘rab (adāt ḥaṣr)',
+						word('إِلَّا', 'kecuali', 'Adāt istitsnā’')
+					),
 					span(
 						'exception',
 						'exception',
@@ -118,7 +123,12 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						word('مَا', 'tidak', 'Harf nafy'),
 						word('قَرَأْتُ', 'saya membaca', 'Fi‘il māḍī + fā‘il تُ')
 					),
-					span('link', 'link', 'Partikel pengecualian', word('إِلَّا', 'kecuali', 'Adāt istitsnā’')),
+					span(
+						'link',
+						'link',
+						'Adāt istitsnā’ yang tidak memengaruhi i‘rab (adāt ḥaṣr)',
+						word('إِلَّا', 'kecuali', 'Adāt istitsnā’')
+					),
 					span(
 						'exception',
 						'exception',
@@ -171,11 +181,11 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						'contrast',
 						'contrast',
 						'Informasi pembanding',
-						word('الْكِتَابَ', 'bukunya', 'Ism lakinna', nasb('fatḥa')),
+						word('الْكِتَابَ', 'buku itu', 'Ism lakinna', nasb('fatḥa')),
 						word('طَوِيلٌ', 'panjang', 'Khabar lakinna', raf('tanwin ḍamm'))
 					)
 				],
-				translation: 'Pelajaran itu mudah, tetapi bukunya panjang.',
+				translation: 'Pelajaran itu mudah, tetapi buku itu panjang.',
 				explanation:
 					'لَكِنَّ bertasydid menaṣabkan الْكِتَابَ sebagai ism-nya, dan طَوِيلٌ menjadi khabar yang marfū‘.'
 			},
@@ -203,9 +213,9 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						word('الْمُعَلِّمُ', 'guru itu', 'Fā‘il', raf('ḍamma'))
 					)
 				],
-				translation: 'Para murid hadir, tetapi guru tidak hadir.',
+				translation: 'Para murid hadir, tetapi guru itu tidak hadir.',
 				explanation:
-					'لَكِنْ bersukun dan tidak menaṣabkan apa pun. الْمُعَلِّمُ marfū‘ karena fā‘il غَابَ; seandainya yang dipakai لَكِنَّ, isim itu menjadi manṣūb dan klausanya harus nominal.'
+					'لَكِنْ bersukun dan tidak menaṣabkan apa pun. الْمُعَلِّمُ marfū‘ karena fā‘il غَابَ; seandainya yang dipakai لَكِنَّ, isim itu menjadi manṣūb dan klausanya harus nominal, yaitu لَكِنَّ الْمُعَلِّمَ غَابَ.'
 			},
 			{
 				id: 'lakin-pronoun',
@@ -233,7 +243,7 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 				],
 				translation: 'Pelajaran itu panjang, tetapi ia bermanfaat.',
 				explanation:
-					'Bandingkan dengan الدَّرْسُ طَوِيلٌ لَكِنَّهُ مُفِيدٌ. Dengan لَكِنَّ, ḍamīr menempel sebagai ـهُ dan menjadi ism-nya. Dengan لَكِنْ, ḍamīr berdiri sendiri sebagai هُوَ, mubtada’ yang tidak menampakkan tanda i‘rab karena mabnī.'
+					'Bandingkan dengan الدَّرْسُ طَوِيلٌ لَكِنَّهُ مُفِيدٌ. Dengan لَكِنَّ, ḍamīr menempel sebagai ـهُ dan menjadi ism-nya. Dengan لَكِنْ, ḍamīr berdiri sendiri sebagai هُوَ, mubtada’ yang tidak menampakkan tanda i‘rab karena mabnī. Kedua bentuk benar; dalam tulisan MSA, لَكِنَّهُ jauh lebih lazim.'
 			}
 		],
 		exercise: {
@@ -250,13 +260,13 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 	},
 	{
 		id: 'tamyiz-numbers',
-		title: 'Tamyīz bilangan: 3–10, 11–99 dan 100 ke atas',
+		title: 'Tamyīz bilangan: 3–10, 11–99, مِائَة dan أَلْف',
 		arabicTerm: 'تَمْيِيزُ الْعَدَدِ',
 		summary: 'Isim yang dihitung punya kasus dan bentuk yang berbeda menurut rentang bilangannya.',
 		keyRule:
-			'Bilangan 3–10: isim yang dihitung berbentuk jamak dan majrūr sebagai muḍāf ilaih; kata bilangannya berlawanan jenis dengan yang dihitung. Bilangan 11–99: tamyīz berbentuk tunggal dan manṣūb. Bilangan 100 ke atas (مِائَةٌ، أَلْفٌ): isim yang dihitung tunggal dan majrūr sebagai muḍāf ilaih.',
+			'Bilangan 3–10: isim yang dihitung berbentuk jamak dan majrūr sebagai muḍāf ilaih; kata bilangannya berlawanan jenis dengan yang dihitung. Bilangan 11–99: tamyīz berbentuk tunggal dan manṣūb. Bilangan مِائَةٌ dan أَلْفٌ serta kelipatannya: isim yang dihitung tunggal dan majrūr sebagai muḍāf ilaih.',
 		limitation:
-			'Hanya yang dihitung maskulin. Tidak dibahas: pembalikan jenis untuk yang feminin, 13–19 yang berlawanan jenis, عَشَرَة yang berdiri sendiri, bilangan satuan plus puluhan seperti 21, كَمْ, dan keadaan ma‘rifah. Contoh 20 (عِشْرِينَ كِتَابًا) ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”.',
+			'Hanya yang dihitung maskulin. Tidak dibahas: pembalikan jenis untuk yang feminin, 13–19 yang bagian satuannya berlawanan jenis, bilangan 1 dan 2, bilangan gabungan di atas 100 (misalnya 125) yang mengikuti unsur terakhirnya, عَشَرَة yang berdiri sendiri, bilangan satuan plus puluhan seperti 21, كَمْ, dan keadaan ma‘rifah. Contoh 20 (عِشْرِينَ كِتَابًا) ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”.',
 		examples: [
 			{
 				id: 'range-three-ten',
@@ -272,12 +282,17 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						'spec',
 						'specification',
 						'Yang dihitung: jamak dan majrūr, bukan manṣūb',
-						word('كُتُبٍ', 'buku-buku', 'Mumayyaz jamak; muḍāf ilaih', jarr('tanwin kasr'))
+						word(
+							'كُتُبٍ',
+							'buku-buku',
+							'Ma‘dūd (tamyīz bilangan) jamak; muḍāf ilaih',
+							jarr('tanwin kasr')
+						)
 					)
 				],
 				translation: 'Saya membeli tiga buku.',
 				explanation:
-					'Setelah ثَلَاثَةَ, yang dihitung adalah jamak yang majrūr sebagai muḍāf ilaih. Kata bilangan berbentuk ة karena كِتَابٌ maskulin; untuk yang feminin, bentuknya berlawanan.'
+					'Setelah ثَلَاثَةَ, yang dihitung adalah jamak yang majrūr sebagai muḍāf ilaih. Kata bilangan memakai tā’ marbūṭah (ة) karena كِتَابٌ maskulin; untuk yang feminin, bentuknya berlawanan.'
 			},
 			{
 				id: 'range-eleven',
@@ -319,18 +334,23 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 						'spec',
 						'specification',
 						'Yang dihitung: tunggal dan majrūr',
-						word('كِتَابٍ', 'buku', 'Mumayyaz tunggal; muḍāf ilaih', jarr('tanwin kasr'))
+						word(
+							'كِتَابٍ',
+							'buku',
+							'Ma‘dūd (tamyīz bilangan) tunggal; muḍāf ilaih',
+							jarr('tanwin kasr')
+						)
 					)
 				],
 				translation: 'Saya membeli seratus buku.',
 				explanation:
-					'Mulai seratus, yang dihitung tunggal dan majrūr sebagai muḍāf ilaih, tidak manṣūb seperti setelah عِشْرِينَ.'
+					'Setelah مِائَة (dan أَلْف), yang dihitung tunggal dan majrūr sebagai muḍāf ilaih, tidak manṣūb seperti setelah عِشْرِينَ.'
 			}
 		],
 		exercise: {
 			question: 'Mengapa كِتَابًا manṣūb setelah عِشْرِينَ, tetapi كِتَابٍ majrūr setelah مِائَةَ?',
 			answer:
-				'Rentangnya berbeda: 11–99 memakai tamyīz tunggal manṣūb, sedangkan 100 ke atas memakai muḍāf ilaih tunggal majrūr.',
+				'Rentangnya berbeda: 11–99 memakai tamyīz tunggal manṣūb, sedangkan مِائَة dan أَلْف memakai muḍāf ilaih tunggal majrūr.',
 			reason:
 				'Kasus isim yang dihitung ditentukan oleh rentang bilangan, bukan oleh jenis kata yang dihitung.'
 		},
@@ -347,9 +367,9 @@ export const clauseEdgeRules: readonly ClauseRule[] = [
 		summary:
 			'Ḥāl menerangkan keadaan ṣāḥib al-ḥāl saat kejadian. Bentuknya bisa satu kata, jumlah ismiyyah atau jumlah fi‘liyyah.',
 		keyRule:
-			'Ḥāl mufrad berupa satu kata yang manṣūb. Pada jumlah ḥāliyyah, kata-katanya tidak diberi tanda naṣb; yang berstatus naṣb adalah seluruh klausa (di tempat naṣb), sedangkan tiap katanya tetap di-i‘rab menurut perannya sendiri. Jumlah ismiyyah biasanya memakai وَ ḥāl dan ḍamīr yang kembali ke ṣāḥib al-ḥāl. Jumlah fi‘liyyah muḍāri‘ positif biasanya tanpa وَ, dengan ḍamīr tersirat sebagai penghubung. Ṣāḥib al-ḥāl umumnya ma‘rifah.',
+			'Ḥāl mufrad berupa satu kata yang manṣūb. Pada jumlah ḥāliyyah, kata-katanya tidak diberi tanda naṣb; yang berstatus naṣb adalah seluruh klausa (di tempat naṣb), sedangkan tiap katanya tetap di-i‘rab menurut perannya sendiri. Jumlah ismiyyah biasanya memakai وَ ḥāl dan ḍamīr yang kembali ke ṣāḥib al-ḥāl. Jumlah fi‘liyyah yang diawali muḍāri‘ positif tidak memakai وَ; penghubungnya ḍamīr saja (pada contoh di bawah, ḍamīr tersirat). Ṣāḥib al-ḥāl umumnya ma‘rifah.',
 		limitation:
-			'Tidak dibahas: ḥāl berupa jār–majrūr atau ẓarf, jumlah māḍī (biasanya memakai قَدْ), jumlah negatif, ṣāḥib al-ḥāl nakirah, ḥāl mu’akkidah, urutan ḥāl dan beberapa ḥāl sekaligus. Contoh ḥāl mufrad lain ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”.',
+			'Tidak dibahas: ḥāl berupa jār–majrūr atau ẓarf, jumlah māḍī (biasanya memakai قَدْ), jumlah negatif, ṣāḥib al-ḥāl nakirah, ḥāl mu’akkidah, urutan ḥāl dan beberapa ḥāl sekaligus. Contoh ḥāl mufrad lain ada di kelompok “Ḥāl, istitsnā’, dan tamyīz”. Kaidah jumlah ḥāliyyah dan penghubungnya di sini bersumber dari artikel Wikipedia Arab; bab ḥāl Al-Ājurrūmiyyah dan Qaṭr an-Nadā tidak memuatnya. Perlu ditinjau pengajar.',
 		examples: [
 			{
 				id: 'hal-single',

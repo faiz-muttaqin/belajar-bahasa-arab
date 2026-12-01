@@ -163,6 +163,7 @@ function harf(
 }
 
 const conj = (text: string, note: string): TokenSegment => ({ text, kind: 'conjunction', note });
+const particle = (text: string, note: string): TokenSegment => ({ text, kind: 'particle', note });
 const wawAthaf = conj(
 	'وَ',
 	'Wāw ‘aṭf: huruf yang menyambung unsur ini ke unsur sebelumnya. Ia ditulis menempel, tetapi bukan bagian dari kata yang disambung.'
@@ -255,11 +256,13 @@ function annotate(input: {
 }
 
 const noteRelative =
-	' Al-Ājurrūmiyyah tidak memuat bab isim mawṣūl; rujukannya Qaṭr an-Nadā dan Sharḥ Ibn ‘Aqīl. Syarat ‘ā’id dan kedudukan klausa ṣilah dalam i‘rab tidak dirinci di sana.';
+	' Al-Ājurrūmiyyah tidak memuat bab isim mawṣūl. Syarat ‘ā’id diambil dari Qaṭr an-Nadā, dengan Sharḥ Ibn ‘Aqīl sebagai rujukan tambahan. Kedudukan isim mawṣūl sebagai na‘t bagi isim sebelumnya adalah analisis proyek dan perlu ditinjau ustadz.';
 const noteCondition =
 	' Al-Ājurrūmiyyah hanya mendaftar إِنْ sebagai salah satu jawāzim; bagian syarṭ dan jawāb dibahas Qaṭr an-Nadā. Contoh terbatas pada verba ṣaḥīḥ dengan jazm berupa sukūn.';
-const noteReason =
-	' Sumber yang dikutip tidak menyebut لِأَنَّ secara khusus; ia dibaca sebagai لِـ + أَنَّ, salah satu saudara إِنَّ, dan بِسَبَبِ sebagai frasa jarr biasa.';
+const noteReasonAnna =
+	' Sumber yang dikutip tidak menyebut لِأَنَّ secara khusus; ia dibaca sebagai لِـ + أَنَّ, dan أَنَّ adalah saudara إِنَّ.';
+const noteReasonBisabab =
+	' Sumber yang dikutip tidak menyebut بِسَبَبِ secara khusus; ia dibaca sebagai harf jarr بِـ + isim سَبَب yang menjadi muḍāf.';
 const noteAthaf =
 	' Klausa kedua yang menyembunyikan fā‘il tidak dibahas rinci oleh Al-Ājurrūmiyyah; ia memakai istilah ‘aṭf pada kata, sedangkan ‘aṭf antarklausa di sini diterapkan dengan analogi.';
 const noteContrast =
@@ -267,9 +270,11 @@ const noteContrast =
 const noteHal =
 	' Jumlah ḥāliyyah dan penghubungnya tidak dibahas Al-Ājurrūmiyyah maupun Qaṭr an-Nadā pada bab ḥāl; rujukannya artikel Wikipedia Arab (CC BY-SA 4.0), yang perlu ditinjau pengajar.';
 const noteNumber =
-	' Pembagian kasus menurut rentang bilangan berasal dari Qaṭr an-Nadā; untuk 3–10 satu-satunya rujukan adalah kalimat tentang tamyīz kam khabariyyah, sehingga perlu sumber tambahan.';
+	' Pembagian kasus menurut rentang bilangan berasal dari Qaṭr an-Nadā; Al-Ājurrūmiyyah hanya memuat tamyīz manṣūb.';
+const noteNumberRange =
+	' Untuk 3–10 dan مِائَة satu-satunya rujukan adalah kalimat Qaṭr an-Nadā tentang tamyīz kam khabariyyah, sehingga perlu sumber tambahan.';
 const noteIstitsna =
-	' Istilah tāmm manfī dan nāqiṣ dipakai di sini sebagai penamaan proyek; sumber yang dikutip menyebut badal dan naṣb setelah nafy, dan i‘rab menurut ‘āmil pada kalimat yang tak lengkap.';
+	' Istilah tāmm mūjab, tāmm manfī dan nāqiṣ berasal dari Al-Ājurrūmiyyah, bāb al-istitsnā’; kitab lain menyebut yang nāqiṣ sebagai istitsnā’ mufarragh.';
 
 const coordinationAnnotations: readonly AnnotatedSentence[] = [
 	annotate({
@@ -287,7 +292,8 @@ const coordinationAnnotations: readonly AnnotatedSentence[] = [
 			isim({
 				role: 'fail',
 				partOf: 'maathuf-alaih',
-				roleReason: 'Pelaku kedua tindakan: disebut sekali dan berlaku untuk dua klausa.',
+				roleReason:
+					'Fā‘il قَرَأَ. Pelaku كَتَبَ adalah ḍamīr tersirat (هُوَ) yang kembali kepadanya, sehingga ia tidak ditulis ulang.',
 				vowelReason: 'Fā‘il berstatus rafa‘.'
 			}),
 			isim({
@@ -361,7 +367,6 @@ const coordinationAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'coordination',
 		example: 'coordinated-subjects',
 		sources: [aj.athaf, aj.fail, aj.irab, ref('coordination', 0)],
-		notes: [noteAthaf],
 		links: [links.coordination],
 		tokens: [
 			fiil({ roleReason: 'Verba klausa verbal; dua pelaku disebut sesudahnya.' }),
@@ -378,6 +383,8 @@ const coordinationAnnotations: readonly AnnotatedSentence[] = [
 					'Disambungkan dengan وَ pada الْمُعَلِّمُ, sehingga ia juga pelaku. Wāw-nya ditulis menempel.',
 				vowelReason:
 					'Ma‘ṭūf mengikuti i‘rab ma‘ṭūf ‘alaih: الْمُعَلِّمُ marfū‘, maka ia pun marfū‘ (Al-Ājurrūmiyyah, bāb al-‘aṭf).',
+				wordClassReason:
+					'Menyebut benda dan diawali الْـ, salah satu tanda isim. Wāw di depannya adalah huruf ‘aṭf, bukan bagian isim.',
 				segments: (text) => {
 					const first = wawAthaf;
 					const rest = text.slice(first.text.length);
@@ -405,14 +412,15 @@ const relativeAnnotations: readonly AnnotatedSentence[] = [
 			{
 				wordClass: 'isim',
 				wordClassReason:
-					'Isim mawṣūl: salah satu isim mabnī yang disebut Qaṭr an-Nadā. Ia tidak menerima tanda i‘rab.',
+					'Isim mawṣūl, salah satu ma‘rifah yang disebut Qaṭr an-Nadā. Bentuk tunggalnya mabnī: tidak menerima tanda i‘rab.',
 				role: 'ism-mawshul',
 				roleReason:
-					'Isim mawṣūl maskulin tunggal: menghubungkan الطَّالِبُ dengan klausa ṣilah sesudahnya.'
+					'Isim mawṣūl maskulin tunggal: menghubungkan الطَّالِبُ dengan klausa ṣilah sesudahnya. Bersama ṣilah-nya ia menjadi na‘t bagi isim sebelumnya.'
 			},
 			fiil({
 				partOf: 'shilah',
-				roleReason: 'Fi‘il di dalam ṣilah. Fā‘il-nya tersirat (هُوَ) dan kembali ke الطَّالِبُ.',
+				roleReason:
+					'Fi‘il di dalam ṣilah. Fā‘il-nya tersirat (هُوَ); ḍamīr ini ‘ā’id yang kembali ke الَّذِي, yang merujuk الطَّالِبُ.',
 				wordClassReason: tandaMudhari
 			}),
 			isim({
@@ -441,14 +449,15 @@ const relativeAnnotations: readonly AnnotatedSentence[] = [
 			{
 				wordClass: 'isim',
 				wordClassReason:
-					'Isim mawṣūl: salah satu isim mabnī yang disebut Qaṭr an-Nadā. Ia tidak menerima tanda i‘rab.',
+					'Isim mawṣūl, salah satu ma‘rifah yang disebut Qaṭr an-Nadā. Bentuk tunggalnya mabnī: tidak menerima tanda i‘rab.',
 				role: 'ism-mawshul',
-				roleReason: 'Isim mawṣūl feminin tunggal: mengikuti jenis الطَّالِبَةُ dan membuka klausa ṣilah.'
+				roleReason:
+					'Isim mawṣūl feminin tunggal: mengikuti jenis الطَّالِبَةُ dan membuka klausa ṣilah. Bersama ṣilah-nya ia menjadi na‘t bagi isim sebelumnya.'
 			},
 			fiil({
 				partOf: 'shilah',
 				roleReason:
-					'Fi‘il di dalam ṣilah. Fā‘il-nya tersirat (هِيَ) dan kembali ke الطَّالِبَةُ; awalan تَـ menandai feminin.',
+					'Fi‘il di dalam ṣilah. Fā‘il-nya tersirat (هِيَ); ḍamīr ini ‘ā’id yang kembali ke الَّتِي, yang merujuk الطَّالِبَةُ. Awalan تَـ menandai feminin.',
 				wordClassReason: tandaMudhari
 			}),
 			isim({
@@ -470,24 +479,22 @@ const relativeAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'relative-clauses',
 		example: 'relative-object-return',
 		sources: [ref('relative-clauses', 0), ref('relative-clauses', 1), aj.mubtada],
-		notes: [
-			noteRelative,
-			' Penjelasan ‘ā’id (ḍamīr yang kembali ke antecedent) ditulis proyek dari pola umum; syaratnya perlu sumber tambahan.'
-		],
+		notes: [noteRelative],
 		links: [links.relative],
 		tokens: [
 			mubtada('Topik kalimat: kalimat memberi kabar tentang buku.'),
 			{
 				wordClass: 'isim',
 				wordClassReason:
-					'Isim mawṣūl: salah satu isim mabnī yang disebut Qaṭr an-Nadā. Ia tidak menerima tanda i‘rab.',
+					'Isim mawṣūl, salah satu ma‘rifah yang disebut Qaṭr an-Nadā. Bentuk tunggalnya mabnī: tidak menerima tanda i‘rab.',
 				role: 'ism-mawshul',
-				roleReason: 'Isim mawṣūl maskulin tunggal: membuka klausa ṣilah.'
+				roleReason:
+					'Isim mawṣūl maskulin tunggal: membuka klausa ṣilah. Bersama ṣilah-nya ia menjadi na‘t bagi isim sebelumnya.'
 			},
 			fiil({
 				partOf: 'shilah',
 				roleReason:
-					'Fi‘il di dalam ṣilah, lengkap dengan pelakunya (تُ, “saya”) dan objeknya (هُ, “nya”). Sufiks هُ kembali ke الْكِتَابُ dan menjadi ‘ā’id.',
+					'Fi‘il di dalam ṣilah, lengkap dengan pelakunya (تُ, “saya”) dan objeknya (هُ, “nya”). Sufiks هُ adalah ‘ā’id: kembali ke الَّذِي, yang merujuk الْكِتَابُ.',
 				segments: (text) => [
 					{
 						text: text.slice(0, -4),
@@ -510,7 +517,12 @@ const relativeAnnotations: readonly AnnotatedSentence[] = [
 		],
 		relations: [
 			rel('mawshul-shilah', [2], [3], 'Isim mawṣūl belum lengkap maknanya sebelum ṣilah.'),
-			rel('dhamir-marji', [3], [1], 'Sufiks هُ pada قَرَأْتُهُ kembali ke الْكِتَابُ.'),
+			rel(
+				'dhamir-marji',
+				[3],
+				[2],
+				'Sufiks هُ pada قَرَأْتُهُ adalah ‘ā’id: ia kembali ke الَّذِي, yang merujuk الْكِتَابُ.'
+			),
 			rel('mubtada-khabar', [1], [4], 'Khabar utama tentang buku: bermanfaat.')
 		]
 	})
@@ -573,10 +585,17 @@ const conditionAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'conditions',
 		example: 'if-nominal-result',
 		sources: [ref('conditions', 0), aj.af, aj.mubtada],
-		notes: [noteCondition],
+		notes: [
+			noteCondition,
+			' Keterangan bahwa jawāb ber-فَـ menempati posisi jazm adalah analisis proyek.'
+		],
 		links: [links.conditions],
 		tokens: [
-			harfSyarth,
+			{
+				...harfSyarth,
+				roleReason:
+					'Partikel syarat jazm: ia menjazmkan fi‘l asy-syarṭ تَدْرُسْ. Jawāb-nya di sini jumlah ismiyyah ber-فَـ, yang menempati posisi jazm tanpa tanda jazm pada katanya.'
+			},
 			syarthVerb('Fi‘l asy-syarṭ'),
 			{
 				wordClass: 'isim',
@@ -586,7 +605,7 @@ const conditionAnnotations: readonly AnnotatedSentence[] = [
 				roleReason:
 					'Mubtada’ pada jawāb berupa jumlah ismiyyah. Fā’ di depannya menghubungkan jawāb itu dengan syarat.',
 				segments: [
-					conj(
+					particle(
 						'فَ',
 						'Fā’ yang menghubungkan jawāb dengan syarat, karena jawāb berupa jumlah ismiyyah.'
 					),
@@ -632,18 +651,36 @@ const reasonAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'reasons',
 		example: 'because-sentence',
 		sources: [ref('reasons', 0), aj.awamil, aj.mubtada],
-		notes: [noteReason],
+		notes: [noteReasonAnna],
 		links: [links.reasons],
 		tokens: [
 			mubtada('Topik kalimat utama.'),
 			khabar('Khabar kalimat utama: keadaan murid.'),
-			harf('harf-nasikh', 'Harf nāsikh', nasikhNote('لِأَنَّ (لِـ + أَنَّ)')),
-			ismNasikh('لِأَنَّ'),
+			(text) => ({
+				...harf(
+					'harf-nasikh',
+					'Harf nāsikh',
+					'لِأَنَّ terdiri atas لِـ (harf jarr bermakna sebab) dan أَنَّ. أَنَّ adalah saudara إِنَّ: menaṣabkan ism-nya dan merafa‘kan khabar-nya.'
+				),
+				segments: [
+					{
+						text: text.slice(0, 2),
+						kind: 'preposition',
+						note: 'Harf jarr لِـ (lām ta‘līl): “untuk”, “karena”.'
+					},
+					{
+						text: text.slice(2),
+						kind: 'stem',
+						note: 'أَنَّ, saudara إِنَّ: harf nāsikh bertasydid.'
+					}
+				]
+			}),
+			ismNasikh('أَنَّ'),
 			khabarNasikh
 		],
 		relations: [
 			rel('mubtada-khabar', [1], [2], 'Murid itu senang.'),
-			rel('nasikh-ism', [3], [4], 'لِأَنَّ menaṣabkan الدَّرْسَ.'),
+			rel('nasikh-ism', [3], [4], 'أَنَّ (dalam لِأَنَّ) menaṣabkan الدَّرْسَ.'),
 			rel('nasikh-khabar', [4], [5], 'سَهْلٌ adalah kabar tentang الدَّرْسَ dan marfū‘.')
 		]
 	}),
@@ -651,8 +688,8 @@ const reasonAnnotations: readonly AnnotatedSentence[] = [
 		id: 'cl-ghaba-bi-sabab-maradh',
 		rule: 'reasons',
 		example: 'because-of-noun',
-		sources: [ref('reasons', 1), aj.fail, aj.majrurat],
-		notes: [noteReason],
+		sources: [ref('reasons', 2), aj.fail, aj.majrurat],
+		notes: [noteReasonBisabab],
 		links: [links.reasons],
 		tokens: [
 			madhiDoer,
@@ -867,8 +904,9 @@ const istitsnaAnnotations: readonly AnnotatedSentence[] = [
 			harf('adat-istitsna', 'Adāt istitsnā’', 'Harf istitsnā’ (إِلَّا).'),
 			isim({
 				role: 'mustatsna',
+				alsoRoles: ['badal'],
 				roleReason:
-					'Yang dikecualikan. Pada kalimat negatif lengkap ia boleh menjadi badal dari mustatsnā minhu atau manṣūb.',
+					'Yang dikecualikan. Pada kalimat negatif lengkap ia boleh menjadi badal dari mustatsnā minhu atau manṣūb. Di sini ia badal (ba‘ḍ min kull) dari الطُّلَّابُ.',
 				vowelReason:
 					'Di sini ia badal dari الطُّلَّابُ yang marfū‘, maka marfū‘. Bentuk manṣūb طَالِبًا juga dibolehkan.',
 				note: 'Bentuk manṣūb طَالِبًا juga benar pada kalimat yang sama.'
@@ -893,7 +931,7 @@ const istitsnaAnnotations: readonly AnnotatedSentence[] = [
 			harf(
 				'adat-istitsna',
 				'Adāt istitsnā’',
-				'Harf istitsnā’ (إِلَّا); tanpa mustatsnā minhu ia tidak mengubah i‘rab.'
+				'Harf istitsnā’ (إِلَّا), di sini adāt ḥaṣr; tanpa mustatsnā minhu ia tidak mengubah i‘rab.'
 			),
 			isim({
 				role: 'fail',
@@ -921,7 +959,7 @@ const istitsnaAnnotations: readonly AnnotatedSentence[] = [
 			harf(
 				'adat-istitsna',
 				'Adāt istitsnā’',
-				'Harf istitsnā’ (إِلَّا); tanpa mustatsnā minhu ia tidak mengubah i‘rab.'
+				'Harf istitsnā’ (إِلَّا), di sini adāt ḥaṣr; tanpa mustatsnā minhu ia tidak mengubah i‘rab.'
 			),
 			isim({
 				role: 'maful-bih',
@@ -968,7 +1006,7 @@ const lakinAnnotations: readonly AnnotatedSentence[] = [
 		id: 'cl-hadara-tullab-lakin-ghaba-muallim',
 		rule: 'lakin-lakinna',
 		example: 'lakin-verbal',
-		sources: [ref('lakin-lakinna', 0), aj.fail, aj.athaf],
+		sources: [ref('lakin-lakinna', 0), aj.fail],
 		notes: [noteContrast],
 		links: [links.lakin],
 		tokens: [
@@ -1012,37 +1050,36 @@ const lakinAnnotations: readonly AnnotatedSentence[] = [
 	})
 ];
 
-const bilanganNote = (range: string) =>
-	`Bilangan ${range}: yang dihitung berbeda kasus dan bentuk menurut rentangnya.`;
-
 const tamyizAnnotations: readonly AnnotatedSentence[] = [
 	annotate({
 		id: 'cl-ishtaraytu-thalatha-kutub',
 		rule: 'tamyiz-numbers',
 		example: 'range-three-ten',
-		sources: [ref('tamyiz-numbers', 0), aj.tamyiz, aj.majrurat],
-		notes: [noteNumber],
+		sources: [ref('tamyiz-numbers', 0), ref('tamyiz-numbers', 1), aj.tamyiz, aj.majrurat],
+		notes: [noteNumber, noteNumberRange],
 		links: [links.tamyiz],
 		tokens: [
 			madhiSubject('اشْتَرَى', 'Verba klausa verbal. Pelakunya, “saya”, melekat sebagai تُ.'),
 			isim({
 				role: 'maful-bih',
-				alsoRoles: ['mudhaf'],
-				wordClassReason: 'Isim bilangan “tiga”; berakhiran ة ta’ marbūṭah, ciri isim.',
-				roleReason: `Objek langsung, sekaligus muḍāf bagi yang dihitung. ${bilanganNote('3–10')}`,
+				alsoRoles: ['mudhaf', 'mumayyaz'],
+				wordClassReason: 'Isim bilangan “tiga”; berakhiran tā’ marbūṭah (ة), ciri isim.',
+				roleReason:
+					'Objek langsung, sekaligus muḍāf bagi yang dihitung dan bilangan yang dijelaskan (mumayyaz). Bilangan 3–10: yang dihitung jamak dan majrūr.',
 				vowelReason: 'Naṣb sebagai maf‘ūl bih.'
 			}),
 			isim({
 				role: 'mudhaf-ilaih',
-				alsoRoles: ['mumayyaz'],
+				alsoRoles: ['tamyiz'],
 				wordClassReason: 'Isim jamak, bertanwin: ciri isim.',
 				roleReason:
-					'Kata kedua iḍāfah: yang dihitung berbentuk jamak dan majrūr sebagai muḍāf ilaih, bukan manṣūb.',
+					'Kata kedua iḍāfah: yang dihitung (ma‘dūd, tamyīz bilangan) berbentuk jamak dan majrūr sebagai muḍāf ilaih, bukan manṣūb.',
 				vowelReason: 'Muḍāf ilaih berstatus jarr.'
 			})
 		],
 		relations: [
-			rel('fiil-maful-bih', [1], [2], 'Yang dibeli: tiga (dari buku).'),
+			rel('fiil-maful-bih', [1], [2], 'Yang dibeli: tiga (buku).'),
+			rel('tamyiz-mumayyaz', [3], [2], 'Tiga apa? Buku.'),
 			rel('mudhaf-mudhaf-ilaih', [2], [3], 'Tiga apa? Tiga buku: iḍāfah.')
 		]
 	}),
@@ -1050,7 +1087,7 @@ const tamyizAnnotations: readonly AnnotatedSentence[] = [
 		id: 'cl-hadara-ahada-ashara-taliban',
 		rule: 'tamyiz-numbers',
 		example: 'range-eleven',
-		sources: [ref('tamyiz-numbers', 0), aj.tamyiz, aj.fail],
+		sources: [ref('tamyiz-numbers', 0), ref('tamyiz-numbers', 2), aj.tamyiz, aj.fail],
 		notes: [noteNumber],
 		links: [links.tamyiz],
 		tokens: [
@@ -1060,8 +1097,9 @@ const tamyizAnnotations: readonly AnnotatedSentence[] = [
 				wordClassReason: 'Bagian bilangan majemuk “sebelas”; ia isim bilangan.',
 				role: 'fail',
 				alsoRoles: ['mumayyaz'],
-				roleReason: `Bagian pertama bilangan 11, yang bersama عَشَرَ menjadi fā‘il. ${bilanganNote('11–99')}`,
-				note: 'Mabnī ‘alā al-fatḥ: harakat tetap berfatḥah dan tidak menunjukkan kasus; kasusnya rafa‘ menurut perannya.'
+				roleReason:
+					'Bagian pertama bilangan 11, yang bersama عَشَرَ menjadi fā‘il. Bilangan 11–99: yang dihitung tunggal dan manṣūb.',
+				note: 'Mabnī ‘alā al-fatḥ: harakat tetap berfatḥah dan tidak menunjukkan kasus; ia berada di tempat rafa‘ (fī maḥall raf‘) sebagai fā‘il.'
 			},
 			{
 				wordClass: 'isim',
@@ -1084,28 +1122,30 @@ const tamyizAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'tamyiz-numbers',
 		example: 'range-hundred',
 		sources: [ref('tamyiz-numbers', 0), aj.tamyiz, aj.majrurat],
-		notes: [noteNumber],
+		notes: [noteNumber, noteNumberRange],
 		links: [links.tamyiz],
 		tokens: [
 			madhiSubject('اشْتَرَى', 'Verba klausa verbal. Pelakunya, “saya”, melekat sebagai تُ.'),
 			isim({
 				role: 'maful-bih',
-				alsoRoles: ['mudhaf'],
-				wordClassReason: 'Isim bilangan “seratus”; berakhiran ة ta’ marbūṭah, ciri isim.',
-				roleReason: `Objek langsung, sekaligus muḍāf bagi yang dihitung. ${bilanganNote('100 ke atas')}`,
+				alsoRoles: ['mudhaf', 'mumayyaz'],
+				wordClassReason: 'Isim bilangan “seratus”; berakhiran tā’ marbūṭah (ة), ciri isim.',
+				roleReason:
+					'Objek langsung, sekaligus muḍāf bagi yang dihitung dan bilangan yang dijelaskan (mumayyaz). مِائَة: yang dihitung tunggal dan majrūr.',
 				vowelReason: 'Naṣb sebagai maf‘ūl bih.'
 			}),
 			isim({
 				role: 'mudhaf-ilaih',
-				alsoRoles: ['mumayyaz'],
+				alsoRoles: ['tamyiz'],
 				wordClassReason: 'Isim bertanwin: ciri isim.',
 				roleReason:
-					'Kata kedua iḍāfah: yang dihitung berbentuk tunggal dan majrūr sebagai muḍāf ilaih.',
+					'Kata kedua iḍāfah: yang dihitung (ma‘dūd, tamyīz bilangan) berbentuk tunggal dan majrūr sebagai muḍāf ilaih.',
 				vowelReason: 'Muḍāf ilaih berstatus jarr.'
 			})
 		],
 		relations: [
-			rel('fiil-maful-bih', [1], [2], 'Yang dibeli: seratus (dari buku).'),
+			rel('fiil-maful-bih', [1], [2], 'Yang dibeli: seratus (buku).'),
+			rel('tamyiz-mumayyaz', [3], [2], 'Seratus apa? Buku.'),
 			rel('mudhaf-mudhaf-ilaih', [2], [3], 'Seratus apa? Seratus buku: iḍāfah.')
 		]
 	})
@@ -1117,7 +1157,6 @@ const halAnnotations: readonly AnnotatedSentence[] = [
 		rule: 'hal-types',
 		example: 'hal-single',
 		sources: [aj.hal, aj.fail, ref('hal-types', 0)],
-		notes: [noteHal],
 		links: [links.hal],
 		tokens: [
 			madhiDoer,
@@ -1163,7 +1202,7 @@ const halAnnotations: readonly AnnotatedSentence[] = [
 				roleReason:
 					'Mubtada’ di dalam jumlah ḥāl. Wāw ḥāl dan ḍamīr yang kembali ke الطَّالِبُ menghubungkan klausa ini dengan ṣāḥib al-ḥāl.',
 				segments: [
-					conj(
+					particle(
 						'وَ',
 						'Wāw ḥāl: huruf yang membuka jumlah ḥāl. Ia bukan wāw ‘aṭf, tetapi ditulis menempel.'
 					),

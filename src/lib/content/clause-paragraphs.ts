@@ -66,7 +66,7 @@ export const clauseParagraph: ClauseParagraph = {
 	id: 'murid-rajin',
 	title: 'Dari dua klausa ke paragraf pendek',
 	intro:
-		'Satu kalimat yang berisi dua klausa dapat tumbuh menjadi paragraf. Pada tiap tahap, satu kalimat ditambahkan dan satu hubungan klausa baru muncul: ‘aṭf, ṣilah, sebab, lalu kontras. Perhatikan bagaimana tiap klausa melayani paragraf, bukan hanya kalimatnya sendiri.',
+		'Satu kalimat yang berisi dua klausa dapat tumbuh menjadi paragraf. Pada tiap tahap, satu kalimat ditambahkan dan satu hubungan klausa baru muncul: ‘aṭf, ṣilah, sebab, lalu kontras. Perhatikan bagaimana tiap klausa berperan dalam paragraf, bukan hanya dalam kalimatnya sendiri.',
 	sentences: [
 		{
 			id: 'p1',
@@ -81,11 +81,11 @@ export const clauseParagraph: ClauseParagraph = {
 		{
 			id: 'p2',
 			ref: { ruleId: 'relative-clauses', exampleId: 'relative-male' },
-			role: 'Memberi penilaian: murid yang tadi membaca buku itu rajin.',
+			role: 'Memberi penilaian: murid yang membaca buku itu rajin.',
 			spanRoles: {
 				topic: 'Menyebut kembali murid yang sama, kini sebagai mubtada’.',
 				relative: 'الَّذِي mengikat klausa sesudahnya pada murid itu.',
-				sila: 'Ṣilah mengulang tindakan dari kalimat pertama sebagai ciri murid.',
+				sila: 'Ṣilah menyebut lagi perbuatan membaca, kini dengan fi‘il muḍāri‘ يَقْرَأُ, sebagai ciri murid.',
 				predicate: 'Khabar utama: penilaian yang menjadi inti kalimat.'
 			}
 		},
@@ -115,15 +115,15 @@ export const clauseParagraph: ClauseParagraph = {
 			id: 'tahap-1',
 			title: 'Tahap 1. Dua klausa dalam satu kalimat',
 			intro:
-				'Mulailah dari satu kalimat yang berisi dua klausa tindakan, disambung dengan وَ. Pelaku disebut sekali dan berlaku untuk keduanya.',
+				'Mulailah dari satu kalimat yang berisi dua klausa tindakan, disambung dengan وَ. Pelaku disebut sekali; pada klausa kedua ia diwakili ḍamīr tersirat.',
 			sentenceIds: ['p1'],
 			adds: 'link'
 		},
 		{
 			id: 'tahap-2',
-			title: 'Tahap 2. Kalimat kedua memberi penilaian lewat ṣilah',
+			title: 'Tahap 2. Kalimat kedua memakai ṣilah, lalu memberi penilaian',
 			intro:
-				'Kalimat kedua mengambil murid yang sama dan menempelkan tindakan tadi sebagai ṣilah. Klausa yang tadinya berdiri sendiri kini menerangkan siapa muridnya.',
+				'Kalimat kedua mengambil murid yang sama dan memakai perbuatan membaca sebagai ṣilah. Perbuatan yang tadi diceritakan dengan قَرَأَ kini, dengan يَقْرَأُ, menerangkan siapa muridnya.',
 			sentenceIds: ['p1', 'p2'],
 			adds: 'relative'
 		},
@@ -160,8 +160,8 @@ export const clauseParagraph: ClauseParagraph = {
 			to: 'p1',
 			fromWord: 'يَقْرَأُ',
 			toWord: 'قَرَأَ',
-			label: 'Ṣilah mengulang tindakan',
-			note: 'Ṣilah يَقْرَأُ الْكِتَابَ menyebut ulang tindakan membaca dari kalimat pertama sebagai ciri murid yang dinilai.'
+			label: 'Ṣilah menyebut lagi perbuatan membaca',
+			note: 'Ṣilah يَقْرَأُ الْكِتَابَ memakai fi‘il dan objek yang sama dengan قَرَأَ … الْكِتَابَ pada kalimat pertama; bentuk fi‘ilnya berganti dari māḍī ke muḍāri‘.'
 		},
 		{
 			kind: 'reason',

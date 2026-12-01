@@ -95,7 +95,8 @@ describe('VP-01 annotations for G-05', () => {
 			(r) => r.type === 'dhamir-marji'
 		)!;
 		expect(aid.from).toEqual(['cl-kitab-alladhi-qaraatuhu.t3']);
-		expect(aid.to).toEqual(['cl-kitab-alladhi-qaraatuhu.t1']);
+		expect(aid.to).toEqual(['cl-kitab-alladhi-qaraatuhu.t2']);
+		expect(aid.reason).toContain('الَّذِي');
 		const lakinnahu = find('cl-dars-tawil-lakinnahu-mufid').relations.find(
 			(r) => r.type === 'dhamir-marji'
 		)!;
@@ -131,6 +132,35 @@ describe('VP-01 annotations for G-05', () => {
 		expect(item.tokens[3]!.finalVowel!.case).toBe('raf');
 		expect(item.tokens[3]!.finalVowel!.reason).toContain('klausa');
 		expect(item.analysis.limits).toContain('Wikipedia');
+	});
+
+	it('labels the counted noun after 3–10 and مِائَة as tamyīz, and the number as the mumayyaz', () => {
+		for (const id of ['cl-ishtaraytu-thalatha-kutub', 'cl-ishtaraytu-mi-a-kitab']) {
+			const item = find(id);
+			expect(item.tokens[1]!.alsoRoles, id).toContain('mumayyaz');
+			expect(item.tokens[2]!.alsoRoles, id).toEqual(['tamyiz']);
+			expect(
+				item.relations.some((r) => r.type === 'tamyiz-mumayyaz'),
+				id
+			).toBe(true);
+		}
+	});
+
+	it('parses لِأَنَّ as a preposition plus أَنَّ and marks fā’ and wāw ḥāl as particles, not ‘aṭf', () => {
+		const anna = find('cl-talib-farih-li-anna-dars-sahl').tokens[2]!;
+		expect(anna.segments!.map((segment) => segment.kind)).toEqual(['preposition', 'stem']);
+		const fa = find('cl-in-tadrus-fa-anta-najih').tokens[2]!;
+		expect(fa.segments![0]!.kind).toBe('particle');
+		const waw = find('cl-jaa-talib-wa-huwa-farih').tokens[2]!;
+		expect(waw.segments![0]!.kind).toBe('particle');
+		expect(waw.segments![0]!.note).toContain('bukan wāw ‘aṭf');
+	});
+
+	it('records طَالِبٌ after nafy as a badal, and the wāw-attached noun with the right word class reason', () => {
+		expect(find('cl-ma-hadara-tullab-illa-talib').tokens[4]!.alsoRoles).toContain('badal');
+		const subject = find('cl-jaa-muallim-wa-talib').tokens[2]!;
+		expect(subject.wordClassReason).toContain('الْـ');
+		expect(subject.wordClassReason).not.toContain('tanwin adalah');
 	});
 
 	it('limits Al-Ājurrūmiyyah where it does not cover the rule', () => {

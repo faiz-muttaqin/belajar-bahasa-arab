@@ -228,13 +228,13 @@ describe('G-05 analysis exercises', () => {
 		);
 		// Stems of attached words are fine: وَالطَّالِبُ and الطَّالِبُ both count.
 		const stems = new Set(
-			[...known].flatMap((word) => [word, word.replace(/^[وفب]/u, '').replace(/^ال/u, '')])
+			[...known].flatMap((word) => [word, word.replace(/^[وفبل]/u, '').replace(/^ال/u, '')])
 		);
 		for (const exercise of clauseExercises)
 			for (const word of arabicWords(bare(exercise.question + ' ' + exercise.answer)).filter(
 				(item) => item.length > 1
 			)) {
-				const stem = word.replace(/^[وفب]/u, '').replace(/^ال/u, '');
+				const stem = word.replace(/^[وفبل]/u, '').replace(/^ال/u, '');
 				expect(
 					known.has(word) || stems.has(word) || stems.has(stem),
 					`${exercise.id}: ${word}`

@@ -92,7 +92,7 @@ const lakinnaToLakin: ChangeSequence = {
 			dependents: [],
 			stays: [],
 			reason:
-				'Tulisan dan harakat مُفِيدٌ sama pada kedua kalimat, dan ia tetap marfū‘. Yang berganti adalah kepada siapa ia berkabar: kepada ism لَكِنَّ pada kalimat pertama, kepada mubtada’ هُوَ pada kalimat kedua.',
+				'Tulisan dan harakat مُفِيدٌ sama pada kedua kalimat, dan ia tetap marfū‘. Yang berganti adalah tentang apa ia memberi kabar: tentang ism لَكِنَّ pada kalimat pertama, tentang mubtada’ هُوَ pada kalimat kedua.',
 			sources: [ref('lakin-lakinna', 0), ajurrumiyyah('Bāb al-mubtada’ wa-l-khabar')]
 		}
 	]
@@ -103,7 +103,7 @@ const istitsnaPositiveToNegative: ChangeSequence = {
 	id: 'cs-istitsna-positif-negatif',
 	title: 'Istitsnā’ positif menjadi negatif',
 	intro:
-		'Bandingkan “para murid hadir, kecuali seorang murid” dengan bentuk negatifnya. Satu kata ditambahkan, dan akhir kata mustatsnā berubah.',
+		'Bandingkan “para murid hadir, kecuali seorang murid” dengan bentuk negatifnya. Satu kata ditambahkan, makna berbalik (kini hanya satu murid yang hadir), dan akhir kata mustatsnā boleh berubah.',
 	placement: { kind: 'clause-rule', ruleId: 'istitsna-edge' },
 	before: 'cl-hadara-tullab-illa-taliban',
 	after: 'cl-ma-hadara-tullab-illa-talib',
@@ -147,7 +147,7 @@ const istitsnaPositiveToNegative: ChangeSequence = {
 		},
 		{
 			id: 'cs-istitsna-positif-negatif.s2',
-			title: 'Mustatsnā berpindah dari naṣb ke badal',
+			title: 'Mustatsnā boleh berpindah dari naṣb ke rafa‘ sebagai badal',
 			changes: [
 				{
 					before: 'cl-hadara-tullab-illa-taliban.t4',
@@ -160,7 +160,7 @@ const istitsnaPositiveToNegative: ChangeSequence = {
 			dependents: [],
 			stays: [],
 			reason:
-				'Pada kalimat positif lengkap, mustatsnā wajib manṣūb. Setelah nafy, Al-Ājurrūmiyyah membolehkan badal atau naṣb. Sebagai badal, طَالِبٌ mengikuti i‘rab الطُّلَّابُ yang marfū‘, sehingga berḍamma.',
+				'Pada kalimat positif lengkap, mustatsnā wajib manṣūb. Setelah nafy, Al-Ājurrūmiyyah membolehkan badal atau naṣb. Sebagai badal, طَالِبٌ mengikuti i‘rab الطُّلَّابُ yang marfū‘, sehingga bertanwin ḍamm.',
 			sources: [ajIstitsna, ref('istitsna-edge', 0)]
 		}
 	]
@@ -179,7 +179,7 @@ const halWordToClause: ChangeSequence = {
 	status: 'draft',
 	limits:
 		ownedLimits +
-		' Perpaduan وَ ḥāl dan ḍamīr serta syarat jumlah ḥāliyyah berasal dari artikel Wikipedia Arab (CC BY-SA 4.0) dan perlu sumber klasik tambahan.',
+		' Perpaduan وَ ḥāl dan ḍamīr serta syarat jumlah ḥāliyyah berasal dari artikel Wikipedia Arab (CC BY-SA 4.0); bab ḥāl Al-Ājurrūmiyyah dan Qaṭr an-Nadā tidak memuatnya, sehingga perlu sumber klasik tambahan.',
 	steps: [
 		{
 			id: 'cs-hal-kata-ke-klausa.s1',

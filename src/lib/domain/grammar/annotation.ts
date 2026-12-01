@@ -83,7 +83,8 @@ export type RoleId =
 	| 'mustatsna'
 	| 'mustatsna-minhu'
 	| 'tamyiz'
-	| 'mumayyaz';
+	| 'mumayyaz'
+	| 'badal';
 
 export const ROLE_LABELS: Record<RoleId, string> = {
 	mubtada: 'Mubtada’',
@@ -118,7 +119,8 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	mustatsna: 'Mustatsnā',
 	'mustatsna-minhu': 'Mustatsnā minhu',
 	tamyiz: 'Tamyīz',
-	mumayyaz: 'Mumayyaz'
+	mumayyaz: 'Mumayyaz',
+	badal: 'Badal'
 };
 
 /** Short Indonesian gloss of the role itself, shown with the legend. */
@@ -155,7 +157,8 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	mustatsna: 'yang dikecualikan',
 	'mustatsna-minhu': 'kelompok tempat pengecualian dibuat',
 	tamyiz: 'isim nakirah yang menjelaskan jumlah atau ukuran',
-	mumayyaz: 'bilangan atau ukuran yang dijelaskan tamyīz'
+	mumayyaz: 'bilangan atau ukuran yang dijelaskan tamyīz',
+	badal: 'kata pengganti yang mengikuti i‘rab kata sebelumnya'
 };
 
 export type RelationType =
@@ -255,7 +258,7 @@ export type FinalVowel = {
 };
 
 export type TokenSegmentKind =
-	'definite-article' | 'stem' | 'attached-pronoun' | 'conjunction' | 'preposition';
+	'definite-article' | 'stem' | 'attached-pronoun' | 'conjunction' | 'preposition' | 'particle';
 
 /** A part of one word. Segments are explanation only and never become separate words. */
 export type TokenSegment = {

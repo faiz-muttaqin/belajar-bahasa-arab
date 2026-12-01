@@ -32,7 +32,17 @@ const halWikipedia: ClauseReference = {
 };
 
 const qatrNawasikh = qatr(
-	'Bāb an-nawāsikh li-ḥukm al-mubtada’ wa-l-khabar: “wa-lakinna li-l-istidrāk” dan “fa-ammā lakin mukhaffafatan fa-tuhmal”'
+	'Bāb an-nawāsikh li-ḥukm al-mubtada’ wa-l-khabar: “wa-lākinna li-l-istidrāk” dan “fa-ammā lākin mukhaffafatan fa-tuhmal”'
+);
+const qatrInna = qatr(
+	'Bāb an-nawāsikh li-ḥukm al-mubtada’ wa-l-khabar: “ath-thānī inna wa-anna li-t-ta’kīd”'
+);
+const qatrJarr = qatr('Bāb “yakhfiḍu al-ism immā bi-ḥarfin …”: khafḍ dengan harf jarr dan iḍāfah');
+const qatrMabni = qatr(
+	'Pembuka “al-kalimah qawl mufrad”: pembagian isim mu‘rab dan mabnī, termasuk “ka-aḥada ‘ashara wa-akhawātihi fī luzūm al-fatḥ”'
+);
+const qatrAdad = qatr(
+	'Bāb al-‘adad: “min thalāthah ilā tis‘ah yu’annath ma‘a l-mudhakkar wa-yudhakkar ma‘a l-mu’annath”'
 );
 const qatrHal = qatr('Bāb al-ḥāl: “wa-huwa waṣf faḍlah fī jawāb kayfa”');
 const qatrTamyiz = qatr(
@@ -50,17 +60,20 @@ export const clauseReferences: Record<string, readonly ClauseReference[]> = {
 		ajurrumiyyah('Bāb al-‘aṭf')
 	],
 	'relative-clauses': [
-		qatr('Bagian al-ism ḍarbān: “thumma l-mawṣūl wa-huwa alladhī wa-allatī …”'),
+		qatr(
+			'Bagian al-ism ḍarbān: “thumma l-mawṣūl wa-huwa alladhī wa-allatī …”, dengan syarat ṣilah: “jumlah khabariyyah dhāt ḍamīr ṭibq li-l-mawṣūl yusammā ‘ā’idan”'
+		),
 		ibnAqil
 	],
 	conditions: [
 		qatr(
-			'Bagian jazm fi‘il muḍāri‘: “wa-yajzimu fi‘layni in wa-idh-mā …”, “wa-yusammā al-awwal sharṭan wa-th-thānī jawāban wa-jazā’an”'
+			'Bagian jazm fi‘il muḍāri‘: “wa-yajzimu fi‘layni in wa-idh-mā …”, “wa-yusammā al-awwal sharṭan wa-th-thānī jawāban wa-jazā’an”, serta penghubung فَـ bila jawāb tidak layak langsung mengikuti partikel'
 		)
 	],
 	reasons: [
-		qatrNawasikh,
-		ajurrumiyyah('Bāb al-‘awāmil ad-dākhilah ‘alā al-mubtada’ wa-l-khabar (inna wa-akhawātuhā)')
+		qatrInna,
+		ajurrumiyyah('Bāb al-‘awāmil ad-dākhilah ‘alā al-mubtada’ wa-l-khabar (inna wa-akhawātuhā)'),
+		qatrJarr
 	],
 	contrast: [
 		qatrNawasikh,
@@ -80,6 +93,11 @@ export const clauseReferences: Record<string, readonly ClauseReference[]> = {
 		qatrNawasikh,
 		ajurrumiyyah('Bāb al-‘awāmil ad-dākhilah ‘alā al-mubtada’ wa-l-khabar (inna wa-akhawātuhā)')
 	],
-	'tamyiz-numbers': [qatrTamyiz, ajurrumiyyah('Bāb at-tamyīz: “ishtaraytu ‘ishrīna ghulāman”')],
+	'tamyiz-numbers': [
+		qatrTamyiz,
+		qatrAdad,
+		qatrMabni,
+		ajurrumiyyah('Bāb at-tamyīz: “ishtaraytu ‘ishrīna ghulāman”')
+	],
 	'hal-types': [qatrHal, ajurrumiyyah('Bāb al-ḥāl'), halWikipedia]
 };

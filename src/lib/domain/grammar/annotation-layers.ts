@@ -96,7 +96,8 @@ const ROLE_SWATCH: Record<RoleId, Swatch> = {
 	mustatsna: 'amber',
 	'mustatsna-minhu': 'blue',
 	tamyiz: 'amber',
-	mumayyaz: 'blue'
+	mumayyaz: 'blue',
+	badal: 'teal'
 };
 
 const SHARAF_SWATCH: Record<SharafKind, Swatch> = {

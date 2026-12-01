@@ -57,7 +57,8 @@ export const clauseExercises: readonly ClauseExercise[] = [
 		id: 'conditions-read',
 		ruleId: 'conditions',
 		exampleId: 'if-read',
-		question: 'Sebutkan fi‘l asy-syarṭ dan jawāb asy-syarṭ pada إِنْ تَقْرَأْ تَفْهَمْ, serta mood keduanya.',
+		question:
+			'Sebutkan fi‘l asy-syarṭ dan jawāb asy-syarṭ pada إِنْ تَقْرَأْ تَفْهَمْ, serta i‘rab keduanya.',
 		answer: 'Fi‘l asy-syarṭ-nya تَقْرَأْ dan jawāb-nya تَفْهَمْ. Keduanya majzūm dengan sukūn.',
 		reason: 'إِنْ menjazmkan dua fi‘il muḍāri‘ sekaligus.'
 	},
@@ -75,7 +76,7 @@ export const clauseExercises: readonly ClauseExercise[] = [
 		id: 'reasons-khabar',
 		ruleId: 'reasons',
 		exampleId: 'because-sentence',
-		question: 'Pada الطَّالِبُ فَرِحٌ لِأَنَّ الدَّرْسَ سَهْلٌ, apa khabar لِأَنَّ dan apa i‘rab-nya?',
+		question: 'Pada الطَّالِبُ فَرِحٌ لِأَنَّ الدَّرْسَ سَهْلٌ, apa khabar أَنَّ (dalam لِأَنَّ) dan apa i‘rab-nya?',
 		answer: 'Khabar-nya سَهْلٌ, marfū‘ dengan tanwin ḍamm.',
 		reason: 'Ism أَنَّ manṣūb (الدَّرْسَ), khabar-nya marfū‘.'
 	},
@@ -101,7 +102,7 @@ export const clauseExercises: readonly ClauseExercise[] = [
 		ruleId: 'contrast',
 		exampleId: 'but-font',
 		question: 'Mengapa الْخَطَّ berfatḥah pada الْكِتَابُ صَغِيرٌ لَكِنَّ الْخَطَّ كَبِيرٌ?',
-		answer: 'Karena sesudah لَكِنَّ bertasydid, isimnya manṣūb sebagai ism-nya.',
+		answer: 'Karena sesudah لَكِنَّ bertasydid, isim sesudahnya manṣūb sebagai ism-nya.',
 		reason:
 			'Bandingkan dengan لَكِنْ tanpa tasydid yang tidak menaṣabkan; lihat kelompok “Lākin dan lākinna”.'
 	},
@@ -110,7 +111,8 @@ export const clauseExercises: readonly ClauseExercise[] = [
 		ruleId: 'adjuncts',
 		exampleId: 'circumstance',
 		question: 'Mengapa مُبْتَسِمًا pada جَاءَ الطَّالِبُ مُبْتَسِمًا bukan maf‘ūl bih?',
-		answer: 'جَاءَ tidak meminta objek. مُبْتَسِمًا menerangkan keadaan الطَّالِبُ saat datang, jadi ḥāl.',
+		answer:
+			'مُبْتَسِمًا bukan sesuatu yang dikenai perbuatan datang. Ia sifat nakirah yang menerangkan keadaan الطَّالِبُ saat datang, jadi ḥāl.',
 		reason: 'Ḥāl menjawab pertanyaan “bagaimana keadaannya?”, bukan “apa yang dikenai perbuatan?”.'
 	},
 	{
