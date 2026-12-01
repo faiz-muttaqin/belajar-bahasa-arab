@@ -5,7 +5,7 @@
  * `data/third-party/wiktionary-roots/`. This parser only structures it. It does not translate,
  * and it never decides the kind of a word: every draft carries the classifier's candidates.
  */
-import { classifyLemma, type PatternClass } from './classify.js';
+import { classifyLemma, type LemmaClass, type PatternClass } from './classify.js';
 
 export type DraftVerbForm = {
 	/** 'I', 'I2', 'II' … as written in the template (a digit suffix marks a second sense). */
@@ -326,12 +326,13 @@ export function draftBranches(root: string, page: ParsedRootPage): DraftBranch[]
 	const branches: DraftBranch[] = [];
 	const sound = root.length === 3 && !WEAK.test(root);
 	const push = (branch: Omit<DraftBranch, 'classification' | 'needsReview' | 'pattern'>) => {
-		const cls = sound
+		const cls: Pick<LemmaClass, 'status' | 'kinds' | 'verbForm' | 'needsReview'> &
+			Partial<Pick<LemmaClass, 'normalized'>> = sound
 			? classifyLemma(branch.lemma, root)
-			: ({ status: 'tidak-dikenal', kinds: [], needsReview: true } as const);
+			: { status: 'tidak-dikenal', kinds: [], needsReview: true };
 		branches.push({
 			...branch,
-			pattern: 'normalized' in cls && cls.normalized ? cls.normalized : undefined,
+			pattern: cls.normalized || undefined,
 			classification: { status: cls.status, kinds: cls.kinds, verbForm: cls.verbForm },
 			needsReview: cls.needsReview,
 			note: sound ? branch.note : 'akar lemah: pola dan jenis diisi manual'
