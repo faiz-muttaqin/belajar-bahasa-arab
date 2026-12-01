@@ -32,6 +32,14 @@ const WEAK = new Set(['و', 'ي']);
 /** Letters a weak radical can surface as. */
 const WEAK_SURFACE = new Set(['و', 'ي', 'ا', 'ى', 'ء', 'أ', 'إ', 'ؤ', 'ئ']);
 
+/**
+ * A hamza radical (written ء in a root, as Wiktionary does) surfaces as ء أ إ ؤ ئ, as the seat
+ * alef, or disappears (خُذْ, مُرْ). Like a weak radical it is matched loosely, and a lemma of a
+ * hamza root gets no pattern reading: its wazan must be given explicitly.
+ */
+const HAMZA_RADICAL = new Set(['ء', 'أ', 'إ', 'ؤ', 'ئ']);
+const HAMZA_SURFACE = new Set(['ء', 'ا', 'ؤ', 'ئ']);
+
 const alefForm = (char: string) => ('أإآٱ'.includes(char) ? 'ا' : char);
 
 /** Base letter plus marks in a fixed order, tanwin and tatweel dropped, alef forms unified. */
@@ -258,13 +266,18 @@ function embeddings(units: readonly Unit[], root: string): (number | null)[][] {
 			return;
 		}
 		const radical = radicals[radicalIndex] as string;
+		const hamza = HAMZA_RADICAL.has(radical);
 		const weak = WEAK.has(radical);
 		for (let i = from; i < units.length; i++) {
 			const base = alefForm((units[i] as Unit).base);
-			const match = weak ? WEAK_SURFACE.has(base) : base === alefForm(radical);
+			const match = weak
+				? WEAK_SURFACE.has(base)
+				: hamza
+					? HAMZA_SURFACE.has(base)
+					: base === alefForm(radical);
 			if (match) walk(radicalIndex + 1, i + 1, [...chosen, i]);
 		}
-		if (weak) walk(radicalIndex + 1, from, [...chosen, null]);
+		if (weak || hamza) walk(radicalIndex + 1, from, [...chosen, null]);
 	};
 	walk(0, 0, []);
 	return found;
@@ -296,7 +309,11 @@ function affixLetter(base: string, index: number, positions: (number | null)[], 
  * Weak roots are not handled: their patterns must be given explicitly.
  */
 export function patternsOf(lemma: string, root: string): string[] {
-	if ([...root].some((radical) => WEAK.has(radical)) || [...root].length !== 3) return [];
+	if (
+		[...root].some((radical) => WEAK.has(radical) || HAMZA_RADICAL.has(radical)) ||
+		[...root].length !== 3
+	)
+		return [];
 	const units = splitUnits(lemma);
 	const patterns = new Set<string>();
 	for (const positions of embeddings(units, root)) {

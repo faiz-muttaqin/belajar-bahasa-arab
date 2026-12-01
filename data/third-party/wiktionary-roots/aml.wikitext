@@ -1,0 +1,39 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[doing]]
+# Related to [[working]]
+
+====Derived terms====
+'''Verbs:'''
+{{ar-verb forms|i|I-gloss=to [[work]], [[do]]
+|II-gloss=to [[pay]] [[wages]], [[make]] an [[administrator]]
+|III-gloss=to [[treat]]
+|IV-gloss=to [[cause]] to [[work]]
+|V-gloss=to [[strive]], [[toil]]
+|VI-gloss=to [[treat]] each other
+|VII-gloss=to be in the [[process]] of being [[done]]
+|VIII-gloss=to do the [[work]] oneself
+|X-gloss=to [[use]], [[ask]] to [[work]]
+}}
+
+'''Adjectives:'''
+* {{l|ar|عَامِل}}
+* {{l|ar|عَمَلِيّ}}
+* {{l|ar|مُسْتَعْمَل|gloss=[[used]]}}
+
+'''Nouns:'''
+* {{l|ar|عَامِل}}
+* {{l|ar|عُمْلَة}}
+* {{l|ar|عَمْلَة}}
+* {{l|ar|عَمَلِيَّة}}
+* {{l|ar|عَمَل}}
+* {{l|ar|مُعَامَلَة}}
+* {{l|ar|اِسْتِعْمَال}}
+* {{l|ar|تَعَامُل}}
+* {{l|ar|مَعْمَل}}
+* {{l|ar|عَمِيل}}
+* {{l|ar|عُمُولَة}}

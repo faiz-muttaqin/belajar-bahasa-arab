@@ -1,0 +1,47 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to entering
+
+====Derived terms====
+; Verbs and verb forms
+{{ar-verb forms
+|i|I=+|I-vn-head=دُخول
+|II=+
+|III=+
+|IV=+
+|V=+
+|VI=+
+}}
+
+; Nouns
+* {{l|ar|دَخْل|t=income, revenues, receipts, returns, takings; interference, intervention; doubt, misgiving|g=m-s}}
+* {{l|ar|دَخَل|t=disturbance, disorder, imbalance; defect, infirmity|g=m-s}}
+* {{l|ar|دِخْلة|t=intrinsic nature, essence; inner self; secret, intention|g=f-s}}
+* {{l|ar|دُخَّلة|t=a variety of warbler|g=f-s}}
+* {{l|ar|دَخِيلَة|t=inner self, essence; heart, soul|g=f-s}}
+* {{l|ar|دُخُول|t=entry, entrance, admission; ingress; beginning; penetration; intrusion, invasion|g=m-s}}
+* {{l|ar|دُخُولِيَّة|t=[[octroi]], city toll|g=f-s}}
+* {{l|ar|مَدْخَل|t=entrance; hallway, vestibule, anteroom; entrance hall, lobby, foyer; mouth (of a port, canal)|g=m-s}}
+* {{l|ar|مُداخَلة|t=interference, intervention; participation, interest|g=f-s}}
+* {{l|ar|إِدْخال|t=leading in, showing in, bringing in, taking in, hauling in; involvement, implication; insertion, interpolation, inclusion; introduction|g=m-s}}
+* {{l|ar|تَدُخُّل|t=entry, entrance; invasion; interference, intervention; intrusion, obtrusion|g=m-s}}
+* {{l|ar|تَداخُل|t=interference, intervention; interlock, meshing, gearing; superimposition; permeation, pervasion|g=m-s}}
+* {{l|ar|داخِلة|t=interior|g=f-s}}
+* {{l|ar|داخِلِيَّة|t=interior|g=f-s}}
+* {{l|ar|دَخْمَسة|t=deception, fooling, trickery; cunning|g=f-s}}
+
+; Adjectives
+* {{l|ar|دَخيل|t=inner, inward, internal; foreign, alien; exotic; false, spurious||id=|pos=|tr=|g=m-s}}
+* {{l|ar|داخِل|t=belonging, pertaining, included; inner, inward, internal, interior||id=|pos=|tr=|g=m-s}}
+* {{l|ar|داخِلي|t=inner, inward; internal; domestic (as opposed to foreign); indigenous, native; private||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مَدْخول|t=sickly, diseased, abnormal; deranged; spineless||id=|pos=|tr=|g=m-s}}
+
+; Verbs
+* {{l|ar|دَخْمَسَ|t=fool, cheat||id=|pos=|tr=|g=}}
+
+===References===
+* {{R:ar:Wehr-3|دخل}}

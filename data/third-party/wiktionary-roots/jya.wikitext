@@ -1,0 +1,11 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[coming]]}}
+
+====Derived terms====
+'''Verbs:'''
+{{ar-verb forms|ج|ي|ء|a|I=+|I-vn-head=مَجِيء,جَيْء،جَيْئَة،جِيئَة|II=+|II-vn-head=تَجْيِيء,تَجْيِئَة|III=+|IV=+}}

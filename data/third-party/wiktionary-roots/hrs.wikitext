@@ -1,0 +1,25 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[guard]]ing
+
+====Derived terms====
+{{ar-verb forms|I=+|I2=+|I-vn-head=حِرَاسَة,حَرْس|I2-vn-head=حَرْس|I3=+|I3-vn-head=حَرَس|I3-pp=-|I-pv=a|I2-pv=a|I3-pv=i|II=+|IV=+|V=+|V-pp=-|VI=+|VI-pp=-|VIII=+|X=+}}
+
+; Nouns and adjectives
+* {{l|ar|حَرِيسَة|t=what is guarded or kept; wall for cattle}}
+* {{l|ar|حَرْس|t=age, time}}
+* {{l|ar|حَرَس|t=guard}}
+* {{l|ar|أَحْرَس|t=very old}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=269–270}}
+* {{R:ar:Freytag|volume=1|page=365}}
+* {{R:ar:Kazimirski|volume=1|page=407}}
+* {{R:ar:Lane|page=546}}
+* {{R:ar:Steingass|page=271}}
+* {{R:ar:Wehr-4|pages=196–197}}
+* {{R:ar:Wehr-5-de|pages=244–245}}

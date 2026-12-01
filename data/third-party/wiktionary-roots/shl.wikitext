@@ -1,0 +1,25 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[easy|easiness]].
+
+====Antonyms====
+* {{l|ar|ص ع ب|pos=root}}
+
+====Derived terms====
+{{ar-verb forms|س|ه|ل|u|I=+
+|I-ap=-
+|I-vn-head=سُهُولَة
+|I-pp=-
+|II=+
+|II-vn=+
+|II-ap=+
+|II-pp=+
+|IV=+
+|VI=+}}
+** {{l|ar|سَهْل}}
+** {{l|ar|سُهُولَة}}
+** {{l|ar|سُهَيْل}}

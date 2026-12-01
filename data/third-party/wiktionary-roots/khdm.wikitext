@@ -1,0 +1,16 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[serving]]
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[serve]]|I-vn-head=خِدْمَة|II=to make someone [[work]]|VI=+|X=to [[use]]}}
+
+* {{l|ar|خَدَّام|t=servant}}
+* {{l|ar|خَدَّامَة|t=maid}}
+* {{l|ar|خَدُوم|t=}}
+* {{l|ar|خَدِيم|t=}}
+* {{l|ar|خِدْمِيَّة|t=}}

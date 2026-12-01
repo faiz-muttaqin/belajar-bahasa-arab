@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · Belum diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04 dan KA-05 gelombang 1 diimplementasikan**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
@@ -102,3 +102,11 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - Jenis tampil dengan warna dan label teks, legenda, dan sakelar “Tanpa warna jenis kata”. Diagram SVG opsional belum dibuat.
 - Kutipan Maqāyīs diperiksa terhadap salinan OpenITI yang tidak disimpan di repositori; sumber `maqayis` terdaftar sebagai domain publik, hanya kutipan.
 - Audit dan hasil dua putaran Fable: [audit pilot](../research/2026-12-01-keluarga-akar-pilot-audit.md).
+
+## 8. Catatan KA-05 gelombang 1 (1 Desember 2026)
+
+- 30 akar baru dari verba dan kosakata pelajaran (474 cabang), sehingga ada 42 akar dan 637 cabang. Pemilihan memakai `scripts/rank-lesson-roots.ts` (hasil di `data/roots/ka05-candidates.json`) dengan syarat ada halaman `Appendix:Arabic roots/<akar>` di Wiktionary dan artikel akar di Lane. Daftar akar dan slug: `KA05_WAVE1_ROOTS` di `src/lib/domain/roots/pilot-roots.ts`.
+- Akar berhamzah (قرء، جيء، سءل) ditulis dengan ء seperti Wiktionary; Lane memakai ا atau أ, dan `extract_lane_roots.py` menerima pasangan `قرء=قرأ`. Validator membaca radikal hamza secara longgar dan tidak menurunkan wazannya otomatis (seperti akar lemah).
+- Diagram SVG desktop dibangun saat build dari `layoutRootDiagram` (`src/lib/domain/roots/diagram.ts`) dan `RootFamilyDiagram.svelte`; tampil mulai breakpoint `lg`, tersembunyi dari pembaca layar karena memuat ulang isi daftar.
+- Audit dan hasil dua putaran Fable: [audit KA-05](../research/2026-12-01-keluarga-akar-ka05-audit.md).
+- Gelombang berikutnya menunggu akar nomina, akar yang belum punya halaman Appendix atau artikel Lane, dan keputusan untuk artikel Lane ganda (قدم، ذكر).

@@ -1,0 +1,7 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|Related to [[look|looking]], [[seek|seeking]], [[search|searching]] out, [[obtain|obtaining]]}}

@@ -4,12 +4,14 @@
 	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
 	import { rootFamilies } from '#lib/content/root-families/index.js';
+
+	const branchTotal = rootFamilies.reduce((sum, family) => sum + family.branches.length, 0);
 </script>
 
 <PageIntro
 	title="Keluarga akar"
 	section="rujukan"
-	description="Makna inti dua belas akar kata Arab dan cabang kata turunannya, lengkap dengan jenis kata, arti Indonesia, dan sumber."
+	description={`Makna inti ${rootFamilies.length} akar kata Arab dan ${branchTotal} cabang kata turunannya, lengkap dengan jenis kata, arti Indonesia, dan sumber.`}
 >
 	{#snippet lead()}
 		<p>
@@ -21,9 +23,10 @@
 
 <div class="mt-8 space-y-8">
 	<p class="max-w-[70ch] rounded-xl bg-accent p-4 text-accent-foreground">
-		<span class="font-semibold">Perhatikan.</span> Ini draf pilot dengan dua belas akar. Makna inti dan
-		cabangnya adalah asosiasi makna menurut kitab yang dikutip, bukan klaim tentang sejarah bahasa. Setiap
-		cabang menyebut sumbernya, dan seluruhnya menunggu tinjauan ustadz.
+		<span class="font-semibold">Perhatikan.</span> Ini draf dengan {rootFamilies.length} akar: dua belas
+		akar pilot dan akar verba serta kosakata yang dipakai di pelajaran. Makna inti dan cabangnya adalah
+		asosiasi makna menurut kitab yang dikutip, bukan klaim tentang sejarah bahasa. Setiap cabang menyebut
+		sumbernya, dan seluruhnya menunggu tinjauan ustadz.
 	</p>
 
 	<ul class="grid gap-4 sm:grid-cols-2 xl:grid-cols-3" data-root-index>

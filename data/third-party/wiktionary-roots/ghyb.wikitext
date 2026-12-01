@@ -1,0 +1,16 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[absence]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|غ|ي|ب|a|I=+|II=+|V=+|VIII=+|X=+}}
+
+; Nouns
+* {{l|ar|غَابَة}}
+* {{l|ar|غَائِب}}
+* {{l|ar|غَيْب}}

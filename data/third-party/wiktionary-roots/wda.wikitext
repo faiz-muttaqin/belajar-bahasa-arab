@@ -1,0 +1,40 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[putting]].
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to [[put]]; to [[invent]], to [[establish]], to [[fabricate]]|I-ap=|I-pp=[[put]] (adj); [[fabricated]], [[subject]]; [[topic]]
+|I-vn-head=وَضْع
+|I2=+
+|I2-pv=a
+|I2-vn-head=وَضْع،وُضُوع،ضَعَة،ضِعَة
+|I3=+
+|I3-pv=a
+|I3-vn-head=وَضِيعَة
+|I3-ap=+
+|I4-pv=u
+|I4=+
+|I4-vn-head=وَضَاعَة،ضَعَة،ضِعَة
+|I4-ap=-
+|II=+
+|III=+
+|IV=+
+|VIII=+
+|VI=to be [[humble]], to be [[content]]
+|VI-vn=[[humility]], [[modesty]]
+|VI-pp=+
+|X=+
+}}{{ar-verb forms|م و ض ع|
+Iq=+
+|IIq=+}}
+
+; Nouns and adjectives
+* {{l|ar|وَضْع|g=m|t=[[situation]], [[status]]}}; plural {{l|ar|أَوْضَاع}}
+* {{l|ar|وَضِيع|t=[[lowly]]}}
+* {{l|ar|مَوْضِع|t=[[location]], [[place]], [[situation]], [[status]]}}
+* {{l|ar|وَضَّاع|t=[[fabricator]]}}

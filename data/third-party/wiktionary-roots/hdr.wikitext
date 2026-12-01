@@ -1,0 +1,17 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|related to being [[present]]}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms
+|I=+
+|II=to prepare, to make ready
+|III=+|IV=to bring, to summon, to prepare, to run|V=+|VIII=+|VIII2=+|VIII2-head=اُحْتُضِرَ|VIII2-ap=-|X=+}}
+
+; Nouns
+* {{l|ar|حُضُور}}

@@ -1,0 +1,47 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[link]]ing things together
+
+====Antonyms====
+* {{l|ar|ف ص ل|pos=root}}, {{l|ar|ق ط ع|pos=root}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms<!-- Derived nouns mentioned by Wehr are marked. -->
+|I=to [[arrive]]|I-pv=a
+|I-vn-head=وُصُول|I-vn=[[arrival]]
+|I2=to [[connect]]|I2-pv=a
+|I2-vn-head=صِلَة,وَصْل|I2-vn=[[link]], [[connection]]
+|I2-pp=+
+|II=to [[connect]], to [[bring]]
+|II-vn=+|II-ap=+
+|III=to [[continue]] doing [[uninterruptedly]], to be [[united]] in [[friendship]] or [[love]]
+|III-vn=+
+|IV=to [[connect]], to [[bring]]
+|IV-vn=+
+|V=to [[obtain]] [[access]] to
+|V-vn=+
+|VI=to be [[interconnected]]
+|VI-vn=+|VI-ap=+
+|VIII=to be in [[contact]] with
+|VIII-vn=+|VIII-ap=+
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|صِلَة|t=connection, relationship}}
+* {{l|ar|وُصْل}}, {{l|ar|وِصْل|t=limb, part of the body}}
+* {{l|ar|وُصْلَة|t=junction, attachment, tie, joint}}<!-- Could be derived by the suffix ـَة from the above, but doesn't have a clearly singulative meaning. -->
+** {{l|ar|وُصْلِيَّة|t=connecting road}}
+* {{l|ar|وَصِيل|t=inseparable friend}}
+* {{l|ar|وُصُولِيّ|t=[[careerist]]}}
+** {{l|ar|وُصُولِيَّة|t=careerism}}
+* {{l|ar|الْمَوْصِل|t=[[Mosul]]}}
+* {{l|ar|تَوْصِيلَة|t=connection}}
+** {{l|ar|تَوْصِيلِيَّة|t=conductivity}}
+
+===References===
+{{R:ar:Wehr-4|وصل}}

@@ -1,0 +1,980 @@
+{
+	"schema": 1,
+	"note": "Ranking aid for KA-05 (scripts/rank-lesson-roots.ts). Sorted by the number of content files that use a form of a verb of the root, then by occurrences. Not curated: forms are matched to verbs mechanically and ambiguous tokens count for every root they fit.",
+	"excludesCurated": [
+		"غفر",
+		"كتب",
+		"علم",
+		"رحم",
+		"قول",
+		"سلم",
+		"فتح",
+		"نصر",
+		"جلس",
+		"صبر",
+		"شكر",
+		"حمد"
+	],
+	"candidates": [
+		{
+			"rank": 1,
+			"root": "طالب",
+			"files": 46,
+			"occurrences": 368,
+			"ambiguousOccurrences": 298,
+			"topForms": ["الطَّالِبُ ×100", "الطَّالِبُ ×62", "طَالِبٌ ×51", "الطَّالِبِ ×36", "الطُّلَّابُ ×25"]
+		},
+		{
+			"rank": 2,
+			"root": "طلب",
+			"files": 46,
+			"occurrences": 315,
+			"ambiguousOccurrences": 302,
+			"topForms": ["الطَّالِبُ ×100", "الطَّالِبُ ×62", "طَالِبٌ ×51", "الطَّالِبِ ×36", "الطَّالِبِ ×20"]
+		},
+		{
+			"rank": 3,
+			"root": "درس",
+			"files": 38,
+			"occurrences": 215,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الدَّرْسَ ×64", "الدَّرْسَ ×28", "دَرْسٌ ×20", "الْمُدَرِّسُ ×19", "الدَّرْسُ ×16"]
+		},
+		{
+			"rank": 4,
+			"root": "بوب",
+			"files": 37,
+			"occurrences": 153,
+			"ambiguousOccurrences": 153,
+			"topForms": ["الْبَابُ ×51", "الْبَابَ ×48", "بَابٌ ×24", "بَابُ ×15", "الْبَابِ ×14"]
+		},
+		{
+			"rank": 5,
+			"root": "بيب",
+			"files": 37,
+			"occurrences": 153,
+			"ambiguousOccurrences": 153,
+			"topForms": ["الْبَابُ ×51", "الْبَابَ ×48", "بَابٌ ×24", "بَابُ ×15", "الْبَابِ ×14"]
+		},
+		{
+			"rank": 6,
+			"root": "أكتب",
+			"files": 33,
+			"occurrences": 135,
+			"ambiguousOccurrences": 126,
+			"topForms": ["يَكْتُبُ ×40", "الْمَكْتَبِ ×39", "يَكْتُبْ ×9", "يَكْتُبَ ×8", "مكتب ×7"]
+		},
+		{
+			"rank": 7,
+			"root": "قرء",
+			"files": 26,
+			"occurrences": 118,
+			"ambiguousOccurrences": 118,
+			"topForms": ["قَرَأَ ×35", "يَقْرَأُ ×33", "قَارِئٌ ×10", "قرأ ×6", "الْقِرَاءَةِ ×6"]
+		},
+		{
+			"rank": 8,
+			"root": "قرو",
+			"files": 26,
+			"occurrences": 118,
+			"ambiguousOccurrences": 118,
+			"topForms": ["قَرَأَ ×35", "يَقْرَأُ ×33", "قَارِئٌ ×10", "قرأ ×6", "الْقِرَاءَةِ ×6"]
+		},
+		{
+			"rank": 9,
+			"root": "أعلم",
+			"files": 21,
+			"occurrences": 65,
+			"ambiguousOccurrences": 62,
+			"topForms": ["الْمُعَلِّمُ ×24", "مُعَلِّمٌ ×11", "الْمُعَلِّمُ ×9", "الْمُعَلِّمِ ×4", "الْمُعَلِّمَ ×3"]
+		},
+		{
+			"rank": 10,
+			"root": "جيء",
+			"files": 15,
+			"occurrences": 48,
+			"ambiguousOccurrences": 0,
+			"topForms": ["جَاءَ ×42", "جاء ×3", "جَآءَ ×1", "وَجَاءَ ×1", "يَجِيءُ ×1"]
+		},
+		{
+			"rank": 11,
+			"root": "صغر",
+			"files": 15,
+			"occurrences": 33,
+			"ambiguousOccurrences": 0,
+			"topForms": ["صَغِيرٌ ×21", "صغير ×7", "الصَّغِيرُ ×2", "صَغِير ×1", "صغر ×1"]
+		},
+		{
+			"rank": 12,
+			"root": "بيت",
+			"files": 14,
+			"occurrences": 48,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْبَيْتِ ×32", "بَيْتٌ ×9", "الْبَيْتُ ×7"]
+		},
+		{
+			"rank": 13,
+			"root": "دخل",
+			"files": 14,
+			"occurrences": 37,
+			"ambiguousOccurrences": 11,
+			"topForms": ["دَخَلَ ×17", "مَدْخَلٌ ×4", "وَدَخَلَ ×2", "بِالدُّخُولِ ×2", "يَدْخُلَ ×2"]
+		},
+		{
+			"rank": 14,
+			"root": "سهل",
+			"files": 14,
+			"occurrences": 26,
+			"ambiguousOccurrences": 0,
+			"topForms": ["سَهْلٌ ×22", "بِسُهُولَةٍ ×4"]
+		},
+		{
+			"rank": 15,
+			"root": "مءي",
+			"files": 13,
+			"occurrences": 37,
+			"ambiguousOccurrences": 37,
+			"topForms": ["الْمَاءِ ×10", "الْمَاءُ ×10", "مَاءٌ ×5", "الْمَاءَ ×5", "بِالْمَاءِ ×2"]
+		},
+		{
+			"rank": 16,
+			"root": "موء",
+			"files": 13,
+			"occurrences": 37,
+			"ambiguousOccurrences": 37,
+			"topForms": ["الْمَاءِ ×10", "الْمَاءُ ×10", "مَاءٌ ×5", "الْمَاءَ ×5", "بِالْمَاءِ ×2"]
+		},
+		{
+			"rank": 17,
+			"root": "حضر",
+			"files": 13,
+			"occurrences": 30,
+			"ambiguousOccurrences": 13,
+			"topForms": ["حَضَرَ ×11", "حَاضِرٌ ×11", "الْحُضُورُ ×3", "يَحْضُرُ ×2", "حضر ×2"]
+		},
+		{
+			"rank": 18,
+			"root": "حرس",
+			"files": 12,
+			"occurrences": 40,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْحَارِسُ ×31", "حَارِسٌ ×6", "حَرَسَ ×3"]
+		},
+		{
+			"rank": 19,
+			"root": "فاعل",
+			"files": 12,
+			"occurrences": 35,
+			"ambiguousOccurrences": 29,
+			"topForms": ["فَاعِلٌ ×10", "فَاعِل ×5", "فاعل ×4", "مُفَاعَلَةٌ ×3", "مَفَاعِلُ ×3"]
+		},
+		{
+			"rank": 20,
+			"root": "قلل",
+			"files": 12,
+			"occurrences": 19,
+			"ambiguousOccurrences": 17,
+			"topForms": ["قَالَ ×16", "تَقْلِيلِ ×1", "قال ×1", "تَقْلِيلَ ×1"]
+		},
+		{
+			"rank": 21,
+			"root": "فعل",
+			"files": 11,
+			"occurrences": 78,
+			"ambiguousOccurrences": 29,
+			"topForms": ["مَفْعُولٌ ×13", "فَاعِلٌ ×10", "يَفْعُلُ ×9", "فَاعِل ×5", "مَفْعُول ×5"]
+		},
+		{
+			"rank": 22,
+			"root": "كاتب",
+			"files": 11,
+			"occurrences": 38,
+			"ambiguousOccurrences": 35,
+			"topForms": ["كَاتِبٌ ×26", "كَاتِبُ ×6", "مَكَاتِب ×2", "الْكَاتِبُ ×2", "مَكَاتِبُ ×1"]
+		},
+		{
+			"rank": 23,
+			"root": "قيل",
+			"files": 11,
+			"occurrences": 21,
+			"ambiguousOccurrences": 21,
+			"topForms": ["قَالَ ×16", "يَقُولُ ×3", "قال ×1", "قول ×1"]
+		},
+		{
+			"rank": 24,
+			"root": "كبر",
+			"files": 11,
+			"occurrences": 20,
+			"ambiguousOccurrences": 0,
+			"topForms": ["كَبِيرٌ ×18", "الْكَبِيرِ ×1", "الْكَبِيرُ ×1"]
+		},
+		{
+			"rank": 25,
+			"root": "قلو",
+			"files": 11,
+			"occurrences": 17,
+			"ambiguousOccurrences": 17,
+			"topForms": ["قَالَ ×16", "قال ×1"]
+		},
+		{
+			"rank": 26,
+			"root": "قلي",
+			"files": 11,
+			"occurrences": 17,
+			"ambiguousOccurrences": 17,
+			"topForms": ["قَالَ ×16", "قال ×1"]
+		},
+		{
+			"rank": 27,
+			"root": "وصل",
+			"files": 11,
+			"occurrences": 17,
+			"ambiguousOccurrences": 4,
+			"topForms": ["وَصَلَ ×9", "يَصِلُ ×3", "يَصِلْ ×1", "فَوَصَلَ ×1", "وَصُولِ ×1"]
+		},
+		{
+			"rank": 28,
+			"root": "فصل",
+			"files": 11,
+			"occurrences": 14,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْفَصْلِ ×9", "الْفَصْلَ ×4", "الْفَصْلُ ×1"]
+		},
+		{
+			"rank": 29,
+			"root": "غيب",
+			"files": 10,
+			"occurrences": 32,
+			"ambiguousOccurrences": 22,
+			"topForms": ["غَابَ ×18", "يَغِيبُ ×4", "غاب ×4", "الْغَيْبِ ×3", "غَائِبٌ ×2"]
+		},
+		{
+			"rank": 30,
+			"root": "سوق",
+			"files": 10,
+			"occurrences": 25,
+			"ambiguousOccurrences": 2,
+			"topForms": ["السُّوقِ ×11", "السَّائِقَ ×3", "سُوقٌ ×2", "سَاقَ ×2", "السَّائِقُ ×2"]
+		},
+		{
+			"rank": 31,
+			"root": "لين",
+			"files": 10,
+			"occurrences": 25,
+			"ambiguousOccurrences": 0,
+			"topForms": ["لِأَنَّ ×15", "لِأَنَّ ×10"]
+		},
+		{
+			"rank": 32,
+			"root": "أفاد",
+			"files": 9,
+			"occurrences": 26,
+			"ambiguousOccurrences": 0,
+			"topForms": ["مُفِيدٌ ×26"]
+		},
+		{
+			"rank": 33,
+			"root": "ولد",
+			"files": 9,
+			"occurrences": 21,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْوَلَدُ ×17", "وَلَدٌ ×4"]
+		},
+		{
+			"rank": 34,
+			"root": "تقرأ",
+			"files": 9,
+			"occurrences": 20,
+			"ambiguousOccurrences": 0,
+			"topForms": ["تَقْرَأُ ×16", "تَقْرَأْ ×4"]
+		},
+		{
+			"rank": 35,
+			"root": "وعد",
+			"files": 9,
+			"occurrences": 17,
+			"ambiguousOccurrences": 15,
+			"topForms": ["مَوْعِدٌ ×5", "الْمَوْعِدُ ×3", "يَعِدُ ×2", "وَعَدَ ×1", "وَعْدٌ ×1"]
+		},
+		{
+			"rank": 36,
+			"root": "أوعد",
+			"files": 9,
+			"occurrences": 13,
+			"ambiguousOccurrences": 13,
+			"topForms": ["مَوْعِدٌ ×5", "الْمَوْعِدُ ×3", "مَوْعِدُ ×1", "بِالْمَوْعِدِ ×1", "موعد ×1"]
+		},
+		{
+			"rank": 37,
+			"root": "سءل",
+			"files": 8,
+			"occurrences": 40,
+			"ambiguousOccurrences": 40,
+			"topForms": ["سَأَلَ ×9", "مَسْؤُولٌ ×7", "سَائِلٌ ×6", "سأل ×3", "السَّائِلُ ×3"]
+		},
+		{
+			"rank": 38,
+			"root": "سيل",
+			"files": 8,
+			"occurrences": 40,
+			"ambiguousOccurrences": 40,
+			"topForms": ["سَأَلَ ×9", "مَسْؤُولٌ ×7", "سَائِلٌ ×6", "سأل ×3", "السَّائِلُ ×3"]
+		},
+		{
+			"rank": 39,
+			"root": "أدار",
+			"files": 8,
+			"occurrences": 25,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْمُدِيرُ ×9", "الْمُدِيرِ ×7", "إِدَارَةُ ×4", "أَدَارَ ×2", "الْإِدَارَةِ ×2"]
+		},
+		{
+			"rank": 40,
+			"root": "قلم",
+			"files": 8,
+			"occurrences": 22,
+			"ambiguousOccurrences": 0,
+			"topForms": ["قَلَمٌ ×9", "الْقَلَمُ ×7", "الْقَلَمِ ×2", "قَلَمٍ ×2", "وَالْقَلَمِ ×1"]
+		},
+		{
+			"rank": 41,
+			"root": "سامى",
+			"files": 8,
+			"occurrences": 21,
+			"ambiguousOccurrences": 0,
+			"topForms": ["سَامِي ×21"]
+		},
+		{
+			"rank": 42,
+			"root": "عمل",
+			"files": 8,
+			"occurrences": 21,
+			"ambiguousOccurrences": 4,
+			"topForms": ["الْعَمَلِ ×5", "عَمِلَ ×4", "عَمَلِ ×3", "لِلْعَمَلِ ×2", "الْعَامِلُ ×1"]
+		},
+		{
+			"rank": 43,
+			"root": "وظف",
+			"files": 8,
+			"occurrences": 21,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْمُوَظَّفُ ×7", "الْمُوَظَّفُ ×6", "مُوَظَّفٌ ×2", "لِلْمُوَظَّفِ ×2", "الْمَوْظَّفُ ×1"]
+		},
+		{
+			"rank": 44,
+			"root": "رجل",
+			"files": 8,
+			"occurrences": 20,
+			"ambiguousOccurrences": 0,
+			"topForms": ["رَجُلَ ×8", "رَجُلٌ ×7", "الرَّجُلُ ×4", "لِرَجُلٍ ×1"]
+		},
+		{
+			"rank": 45,
+			"root": "كنه",
+			"files": 8,
+			"occurrences": 20,
+			"ambiguousOccurrences": 0,
+			"topForms": ["لَكِنَّهُ ×13", "لَكِنَّهُ ×7"]
+		},
+		{
+			"rank": 46,
+			"root": "نظف",
+			"files": 8,
+			"occurrences": 13,
+			"ambiguousOccurrences": 0,
+			"topForms": ["النَّظَافَةِ ×5", "نَظِيفٌ ×4", "لِتَنْظِيفِ ×2", "تَنْظِيفِ ×2"]
+		},
+		{
+			"rank": 47,
+			"root": "سبب",
+			"files": 7,
+			"occurrences": 24,
+			"ambiguousOccurrences": 0,
+			"topForms": ["بِسَبَبِ ×15", "سَبَبِ ×4", "سَبَبٌ ×2", "سَبَب ×1", "سَبَبَ ×1"]
+		},
+		{
+			"rank": 48,
+			"root": "غبب",
+			"files": 7,
+			"occurrences": 22,
+			"ambiguousOccurrences": 22,
+			"topForms": ["غَابَ ×18", "غاب ×4"]
+		},
+		{
+			"rank": 49,
+			"root": "مرض",
+			"files": 7,
+			"occurrences": 21,
+			"ambiguousOccurrences": 14,
+			"topForms": ["الْمَرَضِ ×10", "الْمَرِيضِ ×3", "الْمَرِيضَ ×2", "مُمَرِّضٌ ×2", "مَرَضٌ ×1"]
+		},
+		{
+			"rank": 50,
+			"root": "أرضى",
+			"files": 7,
+			"occurrences": 16,
+			"ambiguousOccurrences": 12,
+			"topForms": ["الْمَرَضِ ×10", "الْمَرْضَى ×3", "مَرَضٌ ×1", "مرض ×1", "مَرْضَى ×1"]
+		},
+		{
+			"rank": 51,
+			"root": "سالم",
+			"files": 7,
+			"occurrences": 15,
+			"ambiguousOccurrences": 15,
+			"topForms": ["السَّلَامُ ×14", "السَّالِمُ ×1"]
+		},
+		{
+			"rank": 52,
+			"root": "ظهر",
+			"files": 7,
+			"occurrences": 13,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الظُّهْرِ ×10", "الظُّهْرِ ×3"]
+		},
+		{
+			"rank": 53,
+			"root": "أراد",
+			"files": 7,
+			"occurrences": 12,
+			"ambiguousOccurrences": 0,
+			"topForms": ["أَرَادَ ×8", "يُرِيدُ ×3", "أراد ×1"]
+		},
+		{
+			"rank": 54,
+			"root": "أغلق",
+			"files": 7,
+			"occurrences": 12,
+			"ambiguousOccurrences": 4,
+			"topForms": ["مُغْلَقٌ ×4", "أَغْلَقَ ×3", "أُغْلِقَ ×3", "الْإِغْلَاقِ ×1", "فَأَغْلَقَ ×1"]
+		},
+		{
+			"rank": 55,
+			"root": "وضع",
+			"files": 7,
+			"occurrences": 12,
+			"ambiguousOccurrences": 0,
+			"topForms": ["وَضَعَ ×5", "الْمَوْضُوعِ ×2", "فَوَضَعَ ×2", "وَوُضِعَ ×1", "مَوْضُوعٌ ×1"]
+		},
+		{
+			"rank": 56,
+			"root": "قدم",
+			"files": 7,
+			"occurrences": 11,
+			"ambiguousOccurrences": 2,
+			"topForms": ["قَدِيمٌ ×8", "الْمُقَدِّمُ ×2", "قَدَّمَ ×1"]
+		},
+		{
+			"rank": 57,
+			"root": "قرب",
+			"files": 7,
+			"occurrences": 10,
+			"ambiguousOccurrences": 0,
+			"topForms": ["قُرْبَ ×6", "قَرِيبٌ ×3", "قَرِيبٍ ×1"]
+		},
+		{
+			"rank": 58,
+			"root": "جمع",
+			"files": 7,
+			"occurrences": 9,
+			"ambiguousOccurrences": 0,
+			"topForms": ["جَمَعَ ×3", "وَجَمْعُ ×1", "جَمْعُ ×1", "الْجَمْعِ ×1", "جَمْعَ ×1"]
+		},
+		{
+			"rank": 59,
+			"root": "عدد",
+			"files": 7,
+			"occurrences": 9,
+			"ambiguousOccurrences": 2,
+			"topForms": ["عَدَدَ ×3", "يَعِدُ ×2", "عَدَدُ ×2", "الْعَدَدِ ×1", "الْعَدَدَ ×1"]
+		},
+		{
+			"rank": 60,
+			"root": "أحضر",
+			"files": 7,
+			"occurrences": 8,
+			"ambiguousOccurrences": 2,
+			"topForms": ["أَحْضَرَ ×3", "يَحْضُرُ ×2", "فَأَحْضَرَ ×1", "إِحْضَارُ ×1", "إِحْضَارَ ×1"]
+		},
+		{
+			"rank": 61,
+			"root": "خبر",
+			"files": 7,
+			"occurrences": 8,
+			"ambiguousOccurrences": 1,
+			"topForms": ["الْخَبَرَ ×3", "وَالْخَبَرُ ×2", "الْخَبَرِ ×1", "يُخْبِرَ ×1", "خَبَرٌ ×1"]
+		},
+		{
+			"rank": 62,
+			"root": "تعلم",
+			"files": 6,
+			"occurrences": 43,
+			"ambiguousOccurrences": 0,
+			"topForms": ["تَعَلَّمَ ×8", "تَعَلُّمٌ ×5", "تعلم ×4", "يَتَعَلَّمُ ×3", "مُتَعَلِّمٌ ×3"]
+		},
+		{
+			"rank": 63,
+			"root": "أرسل",
+			"files": 6,
+			"occurrences": 42,
+			"ambiguousOccurrences": 0,
+			"topForms": ["أَرْسَلَ ×8", "إِرْسَالٌ ×5", "مُرْسِلٌ ×5", "أرسل ×5", "يُرْسِلُ ×4"]
+		},
+		{
+			"rank": 64,
+			"root": "دارس",
+			"files": 6,
+			"occurrences": 22,
+			"ambiguousOccurrences": 0,
+			"topForms": ["مَدَارِسَ ×8", "الْمَدَارِسِ ×8", "مَدَارِسُ ×3", "مَدَارِسِ ×3"]
+		},
+		{
+			"rank": 65,
+			"root": "فرح",
+			"files": 6,
+			"occurrences": 21,
+			"ambiguousOccurrences": 0,
+			"topForms": ["فَرِحٌ ×21"]
+		},
+		{
+			"rank": 66,
+			"root": "سجل",
+			"files": 6,
+			"occurrences": 19,
+			"ambiguousOccurrences": 0,
+			"topForms": ["سِجِلِّ ×4", "سَجَّلَ ×3", "وَسُجِّلَ ×3", "تَسْجِيلُ ×2", "سُجِّلَ ×2"]
+		},
+		{
+			"rank": 67,
+			"root": "حاضر",
+			"files": 6,
+			"occurrences": 15,
+			"ambiguousOccurrences": 11,
+			"topForms": ["حَاضِرٌ ×11", "الْمُحَاضَرَةُ ×2", "مُحَاضَرَةٌ ×1", "محاضرة ×1"]
+		},
+		{
+			"rank": 68,
+			"root": "نادى",
+			"files": 6,
+			"occurrences": 14,
+			"ambiguousOccurrences": 0,
+			"topForms": ["النَّادِي ×8", "نَادِي ×6"]
+		},
+		{
+			"rank": 69,
+			"root": "برد",
+			"files": 6,
+			"occurrences": 13,
+			"ambiguousOccurrences": 0,
+			"topForms": ["بَارِدٌ ×6", "وَالْبَرَدِ ×4", "الْبَرَد ×1", "الْبَارِدِ ×1", "بَرْدَ ×1"]
+		},
+		{
+			"rank": 70,
+			"root": "قصر",
+			"files": 6,
+			"occurrences": 11,
+			"ambiguousOccurrences": 0,
+			"topForms": ["قَصِيرٌ ×10", "الْمَقْصُورُ ×1"]
+		},
+		{
+			"rank": 71,
+			"root": "أكبر",
+			"files": 6,
+			"occurrences": 10,
+			"ambiguousOccurrences": 0,
+			"topForms": ["أَكْبَرُ ×10"]
+		},
+		{
+			"rank": 72,
+			"root": "ءحد",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["أَحَدَ ×4", "الْأَحَدِ ×2", "وَاحِدٌ ×2", "أَحَدٍ ×1"]
+		},
+		{
+			"rank": 73,
+			"root": "أحد",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["أَحَدَ ×4", "الْأَحَدِ ×2", "وَاحِدٌ ×2", "أَحَدٍ ×1"]
+		},
+		{
+			"rank": 74,
+			"root": "أسمى",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْأَسْمَاءِ ×3", "أَسْمَاءَ ×2", "الْأَسْمَاءُ ×1", "أَسْمَاءُ ×1", "الْأَسْمَاءَ ×1"]
+		},
+		{
+			"rank": 75,
+			"root": "بدء",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["بَدَأَ ×4", "بَدَايَةً ×2", "بِدَايَةٌ ×1", "وَبَدَأَ ×1", "يَبْدَأُ ×1"]
+		},
+		{
+			"rank": 76,
+			"root": "بدو",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["بَدَأَ ×4", "بَدَايَةً ×2", "بِدَايَةٌ ×1", "وَبَدَأَ ×1", "يَبْدَأُ ×1"]
+		},
+		{
+			"rank": 77,
+			"root": "لعب",
+			"files": 6,
+			"occurrences": 9,
+			"ambiguousOccurrences": 7,
+			"topForms": ["الْمَلْعَبِ ×4", "مَلْعَبٌ ×3", "اللَّعِبَ ×1", "اللَّعِبِ ×1"]
+		},
+		{
+			"rank": 78,
+			"root": "ألعب",
+			"files": 6,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["الْمَلْعَبِ ×4", "مَلْعَبٌ ×3"]
+		},
+		{
+			"rank": 79,
+			"root": "احمر",
+			"files": 5,
+			"occurrences": 42,
+			"ambiguousOccurrences": 12,
+			"topForms": ["اِحْمَرَّ ×11", "مُحْمَرٌّ ×8", "اِحْمِرَارٌ ×6", "احمر ×4", "أَحْمَرُ ×4"]
+		},
+		{
+			"rank": 80,
+			"root": "ساعد",
+			"files": 5,
+			"occurrences": 37,
+			"ambiguousOccurrences": 0,
+			"topForms": ["سَاعَدَ ×7", "يُسَاعِدُ ×4", "ساعد ×4", "الْمُسَاعَدَةِ ×4", "مُسَاعَدَةٌ ×3"]
+		},
+		{
+			"rank": 81,
+			"root": "عرض",
+			"files": 5,
+			"occurrences": 17,
+			"ambiguousOccurrences": 0,
+			"topForms": ["مَعْرِضٍ ×4", "عَرَضَ ×3", "عَرْضِ ×3", "الْمَعْرِضِ ×3", "لِلْمَعْرِضِ ×3"]
+		},
+		{
+			"rank": 82,
+			"root": "تبوأ",
+			"files": 5,
+			"occurrences": 15,
+			"ambiguousOccurrences": 0,
+			"topForms": ["كَتَبُوا ×15"]
+		},
+		{
+			"rank": 83,
+			"root": "أعلن",
+			"files": 5,
+			"occurrences": 13,
+			"ambiguousOccurrences": 1,
+			"topForms": ["أَعْلَنَ ×6", "الْإِعْلَانُ ×4", "الْإِعْلَانِ ×1", "إِعْلَانٌ ×1", "يُعْلِنُ ×1"]
+		},
+		{
+			"rank": 84,
+			"root": "سلء",
+			"files": 5,
+			"occurrences": 12,
+			"ambiguousOccurrences": 12,
+			"topForms": ["سَأَلَ ×9", "سأل ×3"]
+		},
+		{
+			"rank": 85,
+			"root": "سلل",
+			"files": 5,
+			"occurrences": 12,
+			"ambiguousOccurrences": 12,
+			"topForms": ["سَأَلَ ×9", "سأل ×3"]
+		},
+		{
+			"rank": 86,
+			"root": "سلو",
+			"files": 5,
+			"occurrences": 12,
+			"ambiguousOccurrences": 12,
+			"topForms": ["سَأَلَ ×9", "سأل ×3"]
+		},
+		{
+			"rank": 87,
+			"root": "كسر",
+			"files": 5,
+			"occurrences": 11,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْمَكْسُورَ ×3", "كُسِرَ ×3", "مَكْسُورٌ ×2", "التَّكْسِيرِ ×1", "كسر ×1"]
+		},
+		{
+			"rank": 88,
+			"root": "أدخل",
+			"files": 5,
+			"occurrences": 10,
+			"ambiguousOccurrences": 10,
+			"topForms": ["مَدْخَلٌ ×4", "يَدْخُلَ ×2", "يَدْخُلُ ×2", "يَدْخُلْ ×1", "الْمَدْخَلِ ×1"]
+		},
+		{
+			"rank": 89,
+			"root": "أعطى",
+			"files": 5,
+			"occurrences": 10,
+			"ambiguousOccurrences": 0,
+			"topForms": ["أَعْطَى ×8", "مُعْطِيَ ×2"]
+		},
+		{
+			"rank": 90,
+			"root": "دلو",
+			"files": 5,
+			"occurrences": 9,
+			"ambiguousOccurrences": 0,
+			"topForms": ["بَدَلًا ×9"]
+		},
+		{
+			"rank": 91,
+			"root": "عظم",
+			"files": 5,
+			"occurrences": 9,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْعَظِيمِ ×8", "مُعْظَمٌ ×1"]
+		},
+		{
+			"rank": 92,
+			"root": "أخر",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 0,
+			"topForms": ["آخَرَ ×3", "الْمُؤَخِّرُ ×2", "آخَرُ ×2"]
+		},
+		{
+			"rank": 93,
+			"root": "أطرى",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["الْمَطَرُ ×3", "الْمَطَرِ ×2", "مَطَرٌ ×1", "الْمَطَرَ ×1"]
+		},
+		{
+			"rank": 94,
+			"root": "حيي",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْمَحْيَا ×3", "حَيَاةِ ×3", "الْحَيَاةَ ×1"]
+		},
+		{
+			"rank": 95,
+			"root": "لاقى",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["اللِّقَاءِ ×4", "اللِّقَاءُ ×1", "لِقَاءَ ×1", "لِقَاءُ ×1"]
+		},
+		{
+			"rank": 96,
+			"root": "لقي",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["اللِّقَاءِ ×4", "اللِّقَاءُ ×1", "لِقَاءَ ×1", "لِقَاءُ ×1"]
+		},
+		{
+			"rank": 97,
+			"root": "مطر",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["الْمَطَرُ ×3", "الْمَطَرِ ×2", "مَطَرٌ ×1", "الْمَطَرَ ×1"]
+		},
+		{
+			"rank": 98,
+			"root": "وني",
+			"files": 5,
+			"occurrences": 7,
+			"ambiguousOccurrences": 0,
+			"topForms": ["وَأَنْ ×3", "وَأَنَّ ×1", "بَيْنِي ×1", "وَإِنْ ×1", "وَإِنَّ ×1"]
+		},
+		{
+			"rank": 99,
+			"root": "سرر",
+			"files": 5,
+			"occurrences": 6,
+			"ambiguousOccurrences": 6,
+			"topForms": ["الْأُسَرِ ×3", "لِلْأُسَرِ ×2", "سَارَ ×1"]
+		},
+		{
+			"rank": 100,
+			"root": "عود",
+			"files": 5,
+			"occurrences": 6,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْعِيَادَةُ ×2", "عِيَادَةٌ ×1", "عيادة ×1", "الْعِيَادَةِ ×1", "يَعُودُ ×1"]
+		},
+		{
+			"rank": 101,
+			"root": "دعو",
+			"files": 4,
+			"occurrences": 38,
+			"ambiguousOccurrences": 5,
+			"topForms": ["دَعَا ×11", "يَدْعُو ×6", "دَاعٍ ×5", "مَدْعُوٌّ ×5", "دعا ×3"]
+		},
+		{
+			"rank": 102,
+			"root": "نظم",
+			"files": 4,
+			"occurrences": 35,
+			"ambiguousOccurrences": 0,
+			"topForms": ["نَظَّمَ ×5", "تَنْظِيمٌ ×5", "نظم ×5", "مُنَظَّمٌ ×4", "الْمُنَظِّمُ ×3"]
+		},
+		{
+			"rank": 103,
+			"root": "ءرض",
+			"files": 4,
+			"occurrences": 14,
+			"ambiguousOccurrences": 14,
+			"topForms": ["الْأَرْضِ ×5", "وَالْأَرْضِ ×5", "أَرْضٌ ×2", "وَالْأَرْضَ ×1", "ٱلْأَرْضِ ×1"]
+		},
+		{
+			"rank": 104,
+			"root": "أرض",
+			"files": 4,
+			"occurrences": 14,
+			"ambiguousOccurrences": 14,
+			"topForms": ["الْأَرْضِ ×5", "وَالْأَرْضِ ×5", "أَرْضٌ ×2", "وَالْأَرْضَ ×1", "ٱلْأَرْضِ ×1"]
+		},
+		{
+			"rank": 105,
+			"root": "دور",
+			"files": 4,
+			"occurrences": 13,
+			"ambiguousOccurrences": 12,
+			"topForms": ["الدَّارِ ×10", "دَارٌ ×2", "التَّدْوِيرِ ×1"]
+		},
+		{
+			"rank": 106,
+			"root": "حسن",
+			"files": 4,
+			"occurrences": 12,
+			"ambiguousOccurrences": 4,
+			"topForms": ["مَحْسَنٌ ×3", "حَسُنَ ×2", "حَسَنٌ ×2", "يَحْسُنُ ×1", "حُسْنٌ ×1"]
+		},
+		{
+			"rank": 107,
+			"root": "ربو",
+			"files": 4,
+			"occurrences": 11,
+			"ambiguousOccurrences": 11,
+			"topForms": ["رَبِّيَ ×7", "رَبِّي ×4"]
+		},
+		{
+			"rank": 108,
+			"root": "ربى",
+			"files": 4,
+			"occurrences": 11,
+			"ambiguousOccurrences": 11,
+			"topForms": ["رَبِّيَ ×7", "رَبِّي ×4"]
+		},
+		{
+			"rank": 109,
+			"root": "ركز",
+			"files": 4,
+			"occurrences": 10,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الْمَرْكَزُ ×6", "الْمَرْكَزِ ×3", "مَرْكَزِ ×1"]
+		},
+		{
+			"rank": 110,
+			"root": "شرك",
+			"files": 4,
+			"occurrences": 10,
+			"ambiguousOccurrences": 0,
+			"topForms": ["شَرِيكَ ×4", "الشَّرِكَةُ ×3", "شَرِكَةٌ ×1", "شركة ×1", "الشَّرِكَةُ ×1"]
+		},
+		{
+			"rank": 111,
+			"root": "هاتف",
+			"files": 4,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["هَاتِفٌ ×5", "الْهَاتِفُ ×2", "هاتف ×1", "بِالْهَاتِفِ ×1"]
+		},
+		{
+			"rank": 112,
+			"root": "هتف",
+			"files": 4,
+			"occurrences": 9,
+			"ambiguousOccurrences": 9,
+			"topForms": ["هَاتِفٌ ×5", "الْهَاتِفُ ×2", "هاتف ×1", "بِالْهَاتِفِ ×1"]
+		},
+		{
+			"rank": 113,
+			"root": "وجب",
+			"files": 4,
+			"occurrences": 9,
+			"ambiguousOccurrences": 7,
+			"topForms": ["وَيَجِبُ ×5", "يَجِبُ ×2", "وَاجِبٌ ×1", "واجب ×1"]
+		},
+		{
+			"rank": 114,
+			"root": "خدم",
+			"files": 4,
+			"occurrences": 8,
+			"ambiguousOccurrences": 0,
+			"topForms": ["خِدْمَةٌ ×3", "الْخِدْمَةُ ×2", "خِدْمَةَ ×1", "الْخِدْمَةِ ×1", "خدمة ×1"]
+		},
+		{
+			"rank": 115,
+			"root": "ذكر",
+			"files": 4,
+			"occurrences": 8,
+			"ambiguousOccurrences": 5,
+			"topForms": ["يَذْكُرِ ×2", "يَذْكُرْ ×2", "تَذْكِرَةٌ ×1", "تذكرة ×1", "وَذَكَرَ ×1"]
+		},
+		{
+			"rank": 116,
+			"root": "قرر",
+			"files": 4,
+			"occurrences": 8,
+			"ambiguousOccurrences": 0,
+			"topForms": ["التَّقْرِيرُ ×2", "التَّقْرِيرِ ×2", "تَقْرِيرٌ ×1", "قُرَّةَ ×1", "التَّقْرِيرَ ×1"]
+		},
+		{
+			"rank": 117,
+			"root": "صور",
+			"files": 4,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["لِلصُّوَرِ ×3", "الصُّوَرُ ×2", "صُوَر ×2"]
+		},
+		{
+			"rank": 118,
+			"root": "صير",
+			"files": 4,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["لِلصُّوَرِ ×3", "الصُّوَرُ ×2", "صُوَر ×2"]
+		},
+		{
+			"rank": 119,
+			"root": "طفل",
+			"files": 4,
+			"occurrences": 7,
+			"ambiguousOccurrences": 0,
+			"topForms": ["الطِّفْلِ ×2", "الطِّفْلِ ×2", "الطِّفْلُ ×2", "طِفْلٌ ×1"]
+		},
+		{
+			"rank": 120,
+			"root": "نسي",
+			"files": 4,
+			"occurrences": 7,
+			"ambiguousOccurrences": 7,
+			"topForms": ["النَّاسَ ×2", "نَسِيَ ×2", "نَاسٌ ×1", "ٱلنَّاسُ ×1", "النَّاسِ ×1"]
+		}
+	]
+}

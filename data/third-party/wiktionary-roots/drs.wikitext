@@ -1,0 +1,44 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+May be related to {{ar-root|د و س|nocat=1}} of {{l|ar|دَاسَ|t=to [[crush]], to [[trample]]}}, compare {{l|ar|سَابَ|t=to [[flow]]}} and {{l|ar|سَرَبَ|t=to [[leak]]}} for derivation pattern. According to Geiger, the meaning “to interpret; to explain away”, specifically in Qurʔān 6:105 and Qurʔān 6:156, is a {{sl|nocap=1|ar|he|דָּרַשׁ|tr=dāráś}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|forms words related to [[obliteration]]}}
+# {{non-gloss|forms words related to [[thresh]]ing}}
+# {{non-gloss|forms words related to [[study]]}}
+
+====Derived terms====
+; Verb derivatives
+{{ar-verb forms
+|a|I=+
+|I2-pv=a|I2-vn-head=دُرُوس|I2=+|I2-pp=-
+|I-vn-head=دَرْس،دِرَاس,دِرَاسَة
+|I-pp=+
+|II=+
+|II-pp=+
+|III=+
+|IV=+
+|V=+|V-pp=-|
+|VI=+
+|VII=+}}
+
+; Other parts of speech
+* {{l|ar|دَرْس}}
+* {{l|ar|دِرْس}}
+* {{l|ar|دِرَاسِيّ}}
+* {{l|ar|دَرَّاس}}
+* {{l|ar|مِدْرَس}}
+* {{l|ar|مِدْرَاس}}
+* {{l|ar|مِدْرَسَة}}
+* {{l|ar|مَدْرَسَة}}
+** {{l|ar|مَدْرَسِيّ}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=433–434}}
+* {{R:ar:Geiger|pages=50–51}}
+* {{R:ar:Lane|pages=870–871}}
+* {{R:ar:Wehr-4|page=321}}

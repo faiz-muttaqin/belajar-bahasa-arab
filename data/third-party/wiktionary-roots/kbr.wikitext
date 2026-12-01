@@ -1,0 +1,52 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|related to being [[big]], [[large]], [[old]], [[great]]}}.
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|a|I=to be older than
+|I-vn-head=كَبْر
+|I2-pv=u|I2=to be or become big, important, proud, difficult
+|I2-vn-head=كِبَر،كُبْر،كَبَارَة،كُبَارَة|I2-ap=-
+|II=to make bigger, exaggerate, praise
+|II-vn=increase, exaggeration, praise
+|II-ap=amplifier
+|II-pp=magnified
+|III=to treat with disdain, contend with, oppose, renounce
+|III-vn=haughtiness, stubbornness
+|III-ap=haughty, quarrelsome, stubborn
+|IV=to consider great or important, praise
+|IV-vn=admiration, deference
+|V=to be haughty
+|V-ap=haughty
+|V-pp=-<!-- Forms V and VI of the verb do not take a direct object, but can take a prepositional phrase with على. -->
+|VI=to be haughty
+|VI-pp=
+|X=to deem great or important, to be haughty}}
+
+; Nouns and other parts of speech
+* {{l|ar|كَبِير|t=great}}
+** {{l|ar|كَبِيرَة|t=great sin}}
+** {{l|ar|أَكْبَر|t=greater}}
+* {{l|ar|كَبْرَة}}, {{l|ar|كِبْرَة|t=old age}}
+* {{l|ar|كُبَار}}, {{l|ar|كُبَّار|t=very great}}, {{l|ar|كُبَّر}}
+* {{l|ar|مُكَبِّرَة|t=magnifying glass}}
+
+; Proper nouns
+* {{l|ar|كُبَّر}} — {{w|Kubbar}}, an Island in Kuwait
+
+; Nouns borrowed from other Semitic languages
+* {{l|ar|كِبْر|t=glory, majesty, highness; pride, greed for glory; greatest share in anything}}
+* {{l|ar|كِبْرِيَاء|t=grandeur, pride; lion's share}}
+
+===References===
+* {{R:xaa:ELA|II|pages=1087–1088}}
+* {{R:ar:Freytag|volume=4|pages=3–4}}
+* {{R:ar:Kazimirski|volume=2|page=853}}
+* {{R:ar:Wehr-5-de|pages=1081–1083}}
+* {{R:ar:Wehr-6-de|page=781}}

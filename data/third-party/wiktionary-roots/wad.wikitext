@@ -1,0 +1,22 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare with {{cog|he|-}} {{he-rootbox|י־ע־ד|nocat=1|plain=1}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[designation]]s, [[appointments]]
+# related to giving [[prospect]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to [[promise]]|I-vn-head=وَعْد,عِدَة,مَوْعِد,مَوْعِدَة}}
+{{ar-verb forms|a|I=to [[threaten]] with|I-vn-head=وَعِيد|III=to agree on a meeting with, to date|IV=to promise, to threaten with|V=to threaten|VI=to come to terms|VIII=to agree upon}}
+
+; Nouns
+* {{l|ar|مِيعَاد|t=[[appointment]]}}; pl. {{l|ar|مَوَاعِيد}}
+
+===References===
+* {{R:ar:Kazimirski|volume=2|pages=1565–1566}}

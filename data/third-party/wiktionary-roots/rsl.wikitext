@@ -1,0 +1,30 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[send]]ing
+
+====Derived terms====
+; Verbs and verbal derivatives:
+{{ar-verb forms|i|I=+|I-vn-head=رَسَل
+|III=+
+|IV=+
+|V=+
+|VI=+
+|X=+}}
+
+; Nouns:
+* {{l|ar|رَسْل}}
+* {{l|ar|رِسْل}}
+* {{l|ar|رَسِيل}}
+* {{l|ar|رَسُول}}
+** {{l|ar|رَسُولِيّ}}
+* {{l|ar|رِسَالَة}}
+* {{l|ar|رُسَيْلَات}}
+* {{l|ar|اِرْسَالِيَّة}}
+* {{l|ar|مُرْسِلَة}}
+
+===References===
+{{R:ar:Wehr-4|رسل}}

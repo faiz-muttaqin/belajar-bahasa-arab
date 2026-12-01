@@ -1,0 +1,70 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[gathering]] or [[collecting]]}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms
+|a|I=to gather, unite, compile, collect, summarize, rally, accumulate, convene, add up, make plural, combine, contain
+|I-vn-head=جَمْع
+|I-ap=+
+|I-pp=united, reconciled, collected, compiled
+|II=to accumulate, rally, collect, combine, consolidate
+|II-ap=collector (in technology)|II-pp=consolidated, combined
+|III=to have sexual intercourse
+|III-vn=sexual intercourse
+|IV=to agree, decide unanimously, resolve
+|IV-vn=agreement, unanimity, resolution (to do something), consensus
+|V=to gather, congregate, accumulate, be combined, coagulate (intrans.)
+|V-vn=+
+|V-pp=-<!-- because it's intransitive -->
+|VI=-
+|VII=-
+|VIII=to be close together, meet, unite, assemble, agree
+|VIII-vn=
+|VIII-ap=participants of a meeting
+|VIII-pp=
+|X=to gather, summarize, possess
+}}
+
+; Nouns and adjectives
+* {{l|ar|الْجُمُعَة}}, {{l|ar|اَلْجُمْعَة}}, and {{l|ar|اَلْجُمَعَة|t=[[Friday]]}}
+* {{l|ar|جَمْع|t=gathering, collection, combination, connection, accumulation, integration, addition, plural}}
+** {{l|ar|جَمْعِيّ|t=collective, social, common, joint, mutual}}
+** {{l|ar|جَمْعِيَّة|t=club, association, society, corporation, organization, assembly}}
+* {{l|ar|إِجْمَاع}}
+** {{l|ar|إِجْمَاعِيَّة}}
+* {{l|ar|جَمِيع|t=whole, total, entire, all}}
+* {{l|ar|أَجْمَع|t=whole, entire, all}}
+* {{l|ar|جَمَّاع|t=typesetter}}
+* {{l|ar|جُمَّاع|t=aggregate, total}}
+* {{l|ar|جَمَاعَة|t=group of people}}
+** {{l|ar|جَمَاعِيّ|t=social, common, joint, mutual, collective}}
+** {{l|ar|جَمَاعِيَّة}}
+* {{l|ar|مَجمَع|t=meeting, assembly, convention}}
+** {{l|ar|مَجمَعِيّ|t=academy member}}
+* {{l|ar|مُجَمَّع}}
+* {{l|ar|اِجْتِمَاع|t=meeting, assembly, convention, constellation, confluence, community life, human society}}
+** {{l|ar|اِجْتِمَاعِيّ|t=of a community, group, society, or corporation; social|pos=adjective}}
+** {{l|ar|اِجْتِمَاعِيَّة|t=socialism}}
+* {{l|ar|مُجْتَمَع|t=gathering or meeting place}}
+* {{l|ar|تَجَمُّعٌ|t=meeting, gathering, assembly, congregation, crowd, aggregate}}
+** {{l|ar|تَجَمُّعِيّ}}
+* {{l|ar|جَامِعَة|t=league, community, federation, communion, university}}
+** {{l|ar|جَامِعِيّ|t=academic, collegiate; university (in compounds)}}
+* {{l|ar|جَامِع|t=comprehensive, extensive, broad, general, universal; compiler, collector, typesetter, large mosque}}
+* {{l|ar|عِلْمُ ٱلِٱجْتِمَاعِ|t=sociology}}
+* {{l|ar|مَجْمُوعَة|t=group}}
+* {{l|ar|جُمْع}}, {{l|ar|جِمْع}}
+* {{l|ar|مُجَمِّع|t=(computing) [[assembler]]}}
+* {{l|ar|مَجْمُوع|t=(mathematics) [[sum]]}}
+
+; Adverbs
+* {{l|ar|جَمِيعًا|t=all together}}
+
+====References====
+* {{R:ar:Wehr-4}}

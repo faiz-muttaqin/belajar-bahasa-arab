@@ -1,0 +1,57 @@
+==Arabic==
+
+===Etymology 1===
+From {{inh|ar|sem-wes-pro|-}} in these three consonants.
+
+====Root====
+{{ar-root-head}}
+
+# related to [[coldness]]
+
+=====Derived terms=====
+{{ar-verb forms|a|I-vn-head=بَرْد,بُرُود|I=to be cold; to cool off; to rest; to soothe; to become permanent, to become fixed; settled, established|I2-pv=u|I2=to be or become cold|I2-vn-head=بُرُودَة|II=to cool; to soothe; to weaken, to make languid; to make obligatory|V=to be cooled, to cool down; to be soothed; to cause an unwell appearance of|VIII=to cool off; to wash oneself with cold water}}
+
+* {{l|ar|بَرَد|t=hail}}
+* {{l|ar|بَرُود|t=(anything) having a cooling effect}}
+* {{l|ar|بَرِد|t=cold; hailing}}
+* {{l|ar|بَارِد|t=cold; disagreeable}}
+** {{l|ar|أَبْرَد|pos=elative}}
+* {{l|ar|بَارِدَة|t=unpleasant matter; spoil acquired without fatigue, gain made by trade}}
+* {{l|ar|بَرْدَان|t=cold}}
+* {{l|ar|بُرَاد|t=weakness of the legs from hunger or fatigue}}
+* {{l|ar|بَرَّاد|t=refrigeration machine; tea-pot}}
+* {{l|ar|بَرَّادَة|t=jar (for cold water)}}
+* {{l|ar|بُرَادَاء|t=ague, shivering fever from cold}}
+* {{l|ar|إِبْرِدَة|t=a kind of coldness disease in the belly}}
+* {{l|ar|مَبْرَدَة|t=a cause of coldness}}
+* {{l|ar|مِبْرَدَانَة|t=cold foodstuff}}
+* {{l|ar|بِرْدِس|t=full of spite, disagreeable, sinister}}
+
+===Etymology 2===
+Apparently an {{bor|ar|ira|-}} borrowing, regard {{cog|fa-cls|بریدن|tr=burīdan}}.
+
+====Root====
+{{ar-root-head}}
+
+# related to [[pare|paring]] off
+
+=====Derived terms=====
+{{ar-verb forms|a|I-vn-head=بَرْد|I=to file, to pare off|X=to use like a file}}
+
+* {{l|ar|بَرَّاد|t=cutter}}
+* {{l|ar|بُرَادَة|t=parings}}
+* {{l|ar|بَرِيد|t=crumbs eaten for stew}}
+* {{l|ar|مِبْرَد|t=file}}
+
+===See also===
+; immediately borrowed terms having the present root formula
+* {{l|ar|بَرِيد|t=post}}
+* {{l|ar|بَارُود|t=powder}}
+* {{l|ar|بُرْد|t=a kind of striped upper garment; a kind of striped coat}}
+* {{l|ar|بَرْدِيّ|t=cattail; paper-reed}}
+
+===References===
+* {{R:xaa:ELA|II|page=121}}
+* {{R:ar:Freytag|volume=1|page=105}}
+* {{R:ar:Kazimirski|page=107}}
+* {{R:ar:Lane|page=183}}

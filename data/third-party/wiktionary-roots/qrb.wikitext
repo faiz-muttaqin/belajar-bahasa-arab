@@ -1,0 +1,36 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[nearness]]
+
+====Antonyms====
+* {{ar-root|غ ر ب|nocat=1}}
+* {{ar-root|ب ع د|nocat=1}}
+
+====Derived terms====
+'''Verbs'''
+{{ar-verb forms|ق|ر|ب|u|I=+|I-vn-head=قُرْب,مَقْرَبَة،قَرَابَة،مَقْرُبَة|I-ap=-|I2-pv=i|I2-vn-head=قِرْبَان,قُرْبَان|I2-ap=-|I2=+|II=+|II-vn=+|II-ap=+|II-pp=+|III=+|IV=+|V=+|VI=+|VII=+|VIII=+|VIII-vn=+|VIII-ap=+|X=+}}
+
+'''Nouns'''
+* {{l|ar|قُرْب|t=vicinity}}
+* {{l|ar|مِقْرَاب|t=vat or pond almost full of water; telescope}}
+
+'''Preposition'''
+* {{l|ar|قُرْبَ}}
+
+'''Adjectives'''
+* {{l|ar|قَرِيب|t=near}}; elative {{l|ar|أَقْرَب}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=321–323}}
+* {{R:ar:Freytag|volume=3|pages=418–420}}
+* {{R:ar:Kazimirski|volume=2|pages=703–706}}
+
+===Anagrams===
+* {{l|ar|ق ب ر|pos=root}}
+* {{l|ar|ب ق ر|pos=root}}
+* {{l|ar|ر ق ب|pos=root}}
+* {{l|ar|ب ر ق|pos=root}}
