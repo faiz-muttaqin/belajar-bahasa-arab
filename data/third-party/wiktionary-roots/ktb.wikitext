@@ -1,0 +1,51 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|syc|ܟ ܬ ܒ|pos=root}}, {{cog|gez|ከ-ተ-በ|tr=k-t-b|pos=root}}, and {{cog|he|כ־ת־ב|pos=root}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to putting into [[row]]s, creating [[line]]s
+## {{lb|ar|by extension}} related to [[write|writing]]
+
+====Derived terms====
+{{rootsee|ar}}
+
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to [[write]]|I-ap=[[writing]], [[writer]], [[scribe]]|I-pp=[[written]], [[letter]], [[recorded]], [[destined]]
+|I-vn-head=كَتْب, كِتَاب, كِتَابَة|I-vn=[[writing]], [[script]]
+|II=to [[make]] [[write]]
+|III=to [[correspond]] with|III-vn=[[correspondence]], [[note]]
+|III-vn-head=مُكَاتَبَة
+|III-ap=[[correspondent]], [[reporter]]
+|IV=to [[dictate]] to
+|VI=to [[correspond]] with each other
+|VII=to [[subscribe]]|VII-pp=+
+|VIII=to [[copy]], to [[subscribe]] {{qualifier|money}}
+|VIII-ap=[[subscriber]]
+|X=to [[dictate]] to|X-vn=[[dictation]]}}
+
+; Nouns and adjectives
+* {{l|ar|كِتَاب|g=m|t=[[book]]}}; plural {{l|ar|كُتُب}}
+** {{l|ar|كِتَابِيّ|t=[[written]], [[literary]]}}
+** {{l|ar|كُتَيِّب|g=m|t=[[booklet]]}}
+** {{l|ar|كِتَابْخَانَة|g=f}}, {{l|ar|كُتُبْخَانَة|g=f|t=[[library]], [[bookstore]]}}
+** {{l|ar|كُتُبِيّ|g=m|t=[[bookseller]]}}
+* {{l|ar|مَكْتَب|g=m|t=[[desk]], [[office]]}}
+** {{l|ar|مَكْتَبِيّ|t=office (in compounds)}}
+* {{l|ar|مَكْتَبَة|g=f||t=[[library]]}}
+* {{l|ar|مِكْتَاب|g=m|t=[[typewriter]]}}
+* {{l|ar|كَتِيبَة|g=m|t=battalion}}
+* {{l|ar|كُتَّاب|g=m|t=Qur'an school}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=441–442}}
+* {{R:ar:Fraenkel|page=249}}
+* {{R:ar:Freytag|volume=4|pages=7-8}}
+* {{R:ar:Kazimirski|volume=2|pages=858–860}}
+* {{R:ar:Lane|pages=2589–2591}}
+* {{R:ar:Steingass|page=873}}
+* {{R:ar:Wahrmund|volume=2|pages=554–555}}
+* {{R:ar:Wehr-4|كتب|pages=951-952}}

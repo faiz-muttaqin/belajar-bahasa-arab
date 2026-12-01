@@ -1,0 +1,44 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|*š-l-m}}. Cognate with {{cog|he|ש־ל־ם}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[safety]], [[security]]; [[peace]]; [[submission]]; [[surrender]]
+
+====Derived terms====
+* {{ar-verb forms
+|i|I=to be safe and sound, be blameless, be clearly proven, be free, escape|I-vn-head=سَلَامَة،سَلَام|I-ap=+|I-pp=+
+|II=to preserve, hand over intact, surrender, submit, greet, grant salvation, admit, consent|II-vn=+|II-ap=+|II-pp=+
+|III=to keep or make peace|III-vn=+|III-vn-head=مُسَالَمَة،سِلَام|III-ap=+|III-pp=+
+|IV=to desert, let fall, hand over, abandon, surrender, resign oneself, become Muslim|IV-vn=+|IV-ap=+
+|V=to get, to have handed over, to take over
+|VI=to make peace with each other
+|VIII=to touch, receive, take possession of|VIII-vn=+
+|X=to surrender, submit, succumb|X-vn=+|X-ap=+}}
+{{ar-verb forms|ء س ل م|IIq=+}}
+* {{l|ar|سَلْم|t=peace}}
+* {{l|ar|سِلْم|t=peace}}
+** {{l|ar|سِلْمِيّ|t=peaceful}}
+* {{l|ar|سَلَام|t=peace}}
+* {{l|ar|سَلِيم|t=safe}}, {{l|ar|سُلَمَاء}}
+* {{l|ar|أَسْلَم|t=safer}}
+* {{l|ar|الْإِسْلَام|t=Islam}}
+* {{l|ar|مُسْلِم|t=Muslim}}
+* {{l|ar|سَلِم}} and {{l|ar|سِلَام|t=stones}}
+* {{l|ar|سَلَم|t={{taxlink|Acacia ehrenbergiana|species}}}}
+* {{l|ar|سَلَم|t=captives}}
+* {{l|ar|سَلَم|t=futures contract}}
+
+===See also===
+* {{pedia|Š-L-M}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=677–679}}
+* {{R:ar:Freytag|volume=2|pages=346–348}}
+* {{R:ar:Kazimirski|volume=1|pages=1129–1132}}
+* {{R:ar:Lane|pages=1412–1417}}
+* {{R:ar:Wehr-4|pages=495-497}}

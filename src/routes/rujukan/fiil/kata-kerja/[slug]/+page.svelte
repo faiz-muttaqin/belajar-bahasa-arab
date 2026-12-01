@@ -118,6 +118,7 @@
 			linkKey="page"
 			linkLabel="Lihat di Wiktionary"
 			groupIdPrefix="huruf-"
+			rootOf={(row) => row.id.split('-')[0]}
 		/>
 	{/if}
 
@@ -146,6 +147,7 @@
 						groups={recallGroups}
 						details={recallDetails}
 						chipKey="badge"
+						rootOf={(row) => row.cells.root}
 					/>
 				</div>
 			</details>

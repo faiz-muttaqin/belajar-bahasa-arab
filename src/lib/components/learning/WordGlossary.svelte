@@ -5,6 +5,7 @@
 	import type { ReferenceTableData } from '#lib/domain/reference/table.js';
 	import ArabicText from './ArabicText.svelte';
 	import AudioPlayButton from './AudioPlayButton.svelte';
+	import RootFamilyCard from './RootFamilyCard.svelte';
 
 	/**
 	 * Word grid: each word is a tile with the Arabic and its meaning right below, like the
@@ -25,7 +26,8 @@
 		exampleKey = 'example',
 		linkKey,
 		linkLabel = 'Sumber',
-		groupIdPrefix
+		groupIdPrefix,
+		rootOf
 	}: {
 		table: ReferenceTableData;
 		groups?: readonly Group[];
@@ -41,6 +43,8 @@
 		linkLabel?: string;
 		/** Adds an anchor id (prefix + group title) to each group, for sub tabs. */
 		groupIdPrefix?: string;
+		/** Root letters of a row, for the “Keluarga kata” section (curated roots only). */
+		rootOf?: (row: ReferenceTableData['rows'][number]) => string | undefined;
 	} = $props();
 
 	const uid = $props.id();
@@ -210,6 +214,10 @@
 					class="inline-flex min-h-11 items-center text-primary underline">{linkLabel}</a
 				>
 				<!-- eslint-enable svelte/no-navigation-without-resolve -->
+			{/if}
+
+			{#if rootOf}
+				<RootFamilyCard root={rootOf(selected)} lemma={selected.cells[arabicKey]} />
 			{/if}
 
 			{#if selected.cells[exampleKey]}

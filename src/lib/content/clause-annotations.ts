@@ -75,7 +75,8 @@ const tandaDhamir =
 
 const link = (ruleId: ClauseRuleKey, label: string): RuleLink => ({
 	label,
-	path: `kaidah/klausa/#${ruleId}` as RuleLink['path']
+	path: 'kaidah/klausa/',
+	hash: ruleId
 });
 const links = {
 	coordination: link('coordination', 'Kaidah ‘aṭf'),

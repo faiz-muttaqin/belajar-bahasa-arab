@@ -86,6 +86,10 @@ Riset yang tetap di sesi utama: audit klaim 152 lema (#13), crosswalk OER-01 dan
 
 Saat sebuah PR menyelesaikan bagian dari tabel ini, perbarui baris issue-nya di sini dan tulis komentar singkat di issue GitHub. Tutup issue hanya bila semua kriterianya terpenuhi, termasuk bagian [manusia].
 
+### Plan tambahan — 1 Desember 2026
+
+- [keluarga-akar.md](./keluarga-akar.md) — **planned** — makna inti akar dan cabang kata turunan (contoh غ ف ر), dengan jenis isim di kartu detail kata dan halaman `/akar/`. Sumber utama Wiktionary (CC BY-SA) dan Lane (CC BY-SA 3.0 US); Maqāyīs dan Lisān dikutip pendek. Pilot KA-01–KA-04 berikutnya.
+
 ## Aturan merge dan pengisian status
 
 1. Setiap PR dengan scope plan wajib menyebut **sub-deliverable** (mis. LM-01, bukan LM-01–05), bukti implementasi yang benar-benar ada, serta acceptance criteria yang masih tertunda. `Merged` tidak boleh disamakan dengan `done`.

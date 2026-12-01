@@ -19,7 +19,9 @@ describe('VP-01 annotations for G-05', () => {
 
 	it('also pass together with the G-01 and G-03 annotations, with no id collision', () => {
 		expect(validateAnnotatedSentences([...grammarAnnotations, ...clauseAnnotations])).toEqual([]);
-		expect(grammarAnnotations).toHaveLength(52);
+		// The clause annotations are kept out of `grammarAnnotations`, so its coverage counts do not move.
+		const ids = new Set(grammarAnnotations.map((item) => item.id));
+		for (const item of clauseAnnotations) expect(ids.has(item.id), item.id).toBe(false);
 	});
 
 	it('cover all 28 examples of the ten groups, once each', () => {
@@ -173,7 +175,10 @@ describe('VP-01 annotations for G-05', () => {
 	it('links every annotation back to its group on /kaidah/klausa/', () => {
 		for (const item of clauseAnnotations) {
 			expect(item.ruleLinks.length).toBeGreaterThan(0);
-			for (const link of item.ruleLinks) expect(link.path).toMatch(/^kaidah\/klausa\/#/);
+			for (const link of item.ruleLinks) {
+				expect(link.path).toBe('kaidah/klausa/');
+				expect(link.hash).toMatch(/^[a-z-]+$/);
+			}
 		}
 	});
 });

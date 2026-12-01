@@ -49,6 +49,12 @@
 	</section>
 
 	<a
+		href={resolve('akar/')}
+		class="inline-flex min-h-11 items-center font-semibold text-primary underline"
+		>Keluarga akar: makna inti dan cabang katanya</a
+	>
+
+	<a
 		href={resolve('rujukan/fiil/kata-kerja/')}
 		class="block rounded-2xl border border-t-4 border-t-chart-1 bg-card p-5 transition-colors hover:bg-secondary"
 	>

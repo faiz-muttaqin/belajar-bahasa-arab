@@ -1,0 +1,41 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare {{cog|aii|-}} {{aii-root|ܢ ܨ ܪ|nocat=1}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[aiding]] (to victory)
+# related to [[Christianity]]
+
+====Derived terms====
+
+=====Verbs=====
+{{ar-verb forms|a
+|I=to help, aid, assist; to render victorious, let triumph|I-vn-head=نَصْر,نُصُور
+|I-pp=supported (by God); victorious|I-ap=helper, protecter, granting victory
+|II=to Christianize, convert to Christianity
+|II-vn=Christianization; baptism
+|III=to help, aid, assist, protect, support, defend|III-vn=help, aid, support, backing
+|V=to try to help, seek to support, to become Christian|V-ap=a convert to Christianity|V-pp=-
+|VI=to render mutual assistance, to help each other|VI-pp=-
+|VIII=to come to someone's aid|VIII-vn=victory, triumph|VIII-ap=victorious, triumphant
+|X=to ask for assistance
+}}
+
+=====Other parts of speech=====
+*{{l|ar|النَّاصِرَة|t=[[Nazareth]] (a city in Palestine)|g=f|pos=pn}}
+** {{l|ar|نَاصِرِيّ|t=[[Nazarene]], of Nazareth|g=m|pos=a}}
+*{{l|ar|مَنْصَر|t=band of robbers|g=m|pos=n}} pl. {{l|ar|مَنَاصِر|g=m-p}}
+*{{l|ar|نَاصِرِيّة|t=[[Nasserism]]|g=f|pos=n}}
+** {{l|ar|نَاصِرِيّ|t=[[Nasserist]]|g=m|pos=a}}
+*{{l|ar|نُصْرة|t=help, aid, assistance|g=f|pos=n}}
+*{{l|ar|نَصْرَانِيّ|t=[[Christian]]|g=m|pos=a}} pl. {{l|ar|نَصَارَى|g=m-p}}
+** {{l|ar|نَصْرَانِيَّة|t=[[Christianity]]|g=f|pos=n}}
+*{{l|ar|نَصِير|t=supporter, defender, helper|pos=n}} pl. {{l|ar|أَنْصَار}}, {{l|ar|نُصَرَاء}}
+** {{l|ar|نُصَيْرِيّ|t=(Obsolete) [[Alawite]]|g=m|pos=a}}
+
+===References===
+* {{R:ar:Wehr-4}}

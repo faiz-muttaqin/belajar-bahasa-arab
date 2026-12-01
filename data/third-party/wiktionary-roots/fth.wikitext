@@ -1,0 +1,28 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with Hebrew root {{l|he|פ-ת-ח}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|related to [[open]]ing}}
+
+====Derived terms====
+{{ar-verb forms
+|I=+
+|I-vn-head=فَتْح|I-vn=|I-pp=+
+|II=+
+|III=+
+|V=+
+|VI=+
+|VII=+
+|VIII=+
+|X=+}}
+* {{l|ar|فَاتِحَة}}
+* {{l|ar|مِفْتَاح}}
+* {{l|ar|فَتَّاح}}
+* {{l|ar|مَفْتَح}}
+* {{l|ar|مِفْتَح}}
+* {{l|ar|مَفَاتِحُ الْغَيْب}}

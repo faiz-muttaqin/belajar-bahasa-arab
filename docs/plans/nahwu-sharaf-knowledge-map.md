@@ -97,6 +97,12 @@ Pemetaan kontrak dan lanjutan D-02–D-06 ada dalam [rencana Dynamic Examples](.
 - Semua contoh baru beranotasi (peran baru: ẓarf) dan tiga urutan perubahan bertahap ditambahkan. Rujukan sampai tingkat bab (Al-Ājurrūmiyyah dan Qaṭr an-Nadā di Wikisource) atau pelajaran dan bagian (Madinah Arabic). Dua putaran pemeriksaan kebahasaan Fable: [audit](../data/nahwu-phrase-irab-audit.md).
 - Masih terbuka: tinjauan pengajar atau ustadz, uji peramban ponsel nyata, sembilan sebab mamnū‘ min aṣ-ṣarf selain pola مَفَاعِلُ, ḍamīr dan isim isyārah lain, syarat lengkap al-asmā’ al-khamsa, serta kasus nakirah isim manqūṣ. [#16](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/16) tetap terbuka.
 
+### G-04 · Pembaruan kalimat lengkap (1 Desember 2026)
+
+- `/kaidah/kalimat/` kini memuat 16 kaidah dan 56 contoh. Sepuluh kaidah baru: saudara kāna (لَيْسَ، صَارَ، أَصْبَحَ، ظَلَّ), saudara inna (لَكِنَّ، لَعَلَّ، كَأَنَّ، لَيْتَ), negasi nominal (لَيْسَ dan مَا), لَا li-l-jins, لَا larangan, hamzah istifhām, delapan kata tanya berupa isim, bentuk khabar (jumlah ismiyyah, khabar muqaddam), fi‘il berobjek dua, dan kesesuaian fi‘il dengan pelaku jamak (VSO/SVO).
+- Seluruh 56 kartu beranotasi VP-01 (14 peran baru: nāsikh, ism/khabar kāna, inna dan lā, harf nafi/nahi/istifhām, ism istifhām, maf‘ūl bih kedua, tamyīz), empat urutan perubahan VP-03 dan 13 latihan ketuk-kata. Dua putaran pemeriksaan Fable dicatat di [audit per kalimat](../data/g04-sentence-audit.md).
+- Masih terbuka: tinjauan pengajar atau ustadz, cek ponsel nyata, uji pembelajar, أَمْسَى/أَضْحَى/بَاتَ dan مَا زَالَ, أَنَّ, لَا yang bekerja seperti لَيْسَ, jamak dan dual pada ism lā, fi‘il berobjek tiga, kesesuaian jamak feminin dan benda tak berakal, serta jamak mu‘tal. [#17](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/17) tetap terbuka.
+
 ### G-05 · Paragraf dan kasus tepi (1 Desember 2026)
 
 - `/kaidah/klausa/` kini memuat 10 kelompok dan 28 contoh. Empat kelompok baru: istitsnā’ negatif dan tak lengkap, lākin dan lākinna, tamyīz bilangan (3–10, 11–99, 100 ke atas) dan tiga jenis ḥāl (kata tunggal, klausa nominal, klausa verbal).

@@ -125,7 +125,12 @@
 			{#if sentence.ruleLinks.length}
 				<ul class="list-disc space-y-1 ps-5">
 					{#each sentence.ruleLinks as link (link.path + link.label)}
-						<li><a href={resolve(link.path)} class="underline">{link.label}</a></li>
+						<li>
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() gives the page; the fragment is the rule section -->
+							<a href={resolve(link.path) + (link.hash ? '#' + link.hash : '')} class="underline"
+								>{link.label}</a
+							>
+						</li>
 					{/each}
 				</ul>
 			{/if}

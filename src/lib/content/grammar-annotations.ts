@@ -34,6 +34,10 @@ import {
 	withSubjectPronoun
 } from './annotation-builders.js';
 import { phraseEdgeAnnotations } from './phrase-edge-annotations.js';
+import { allSentenceRules } from './sentence-rules-extended.js';
+import { sentenceOriginalAnnotations } from './sentence-annotations.js';
+import { sentenceExtraAnnotations } from './sentence-annotations-extra.js';
+import type { SentenceRuleId } from './sentence-rules.js';
 import { phraseRules, type PhraseRuleId } from './phrase-rules.js';
 
 export { aj, madinah };
@@ -1007,7 +1011,9 @@ export const grammarAnnotations: readonly AnnotatedSentence[] = [
 	...wordClassAnnotations,
 	...phraseAnnotations,
 	...phraseEdgeAnnotations,
-	...grammarOnlyAnnotations
+	...grammarOnlyAnnotations,
+	...sentenceOriginalAnnotations,
+	...sentenceExtraAnnotations
 ];
 
 /** G-03 rules whose examples have word-role annotations (the basic three plus the edge cases). */
@@ -1052,6 +1058,20 @@ export function annotationsForGrammarRule(ruleId: AnnotatedGrammarRuleId): Annot
 			hasOrigin(
 				item,
 				(o) => o.kind === 'grammar-rule' && o.ruleId === ruleId && o.exampleId === example.id
+			)
+		);
+		return found ? [found] : [];
+	});
+}
+
+/** Annotated G-04 examples (/kaidah/kalimat/) for one rule, in the order of the rule's examples. */
+export function annotationsForSentenceRule(ruleId: SentenceRuleId): AnnotatedSentence[] {
+	const rule = allSentenceRules.find((item) => item.id === ruleId);
+	return (rule?.examples ?? []).flatMap((example) => {
+		const found = grammarAnnotations.find((item) =>
+			hasOrigin(
+				item,
+				(o) => o.kind === 'sentence-rule' && o.ruleId === ruleId && o.exampleId === example.id
 			)
 		);
 		return found ? [found] : [];

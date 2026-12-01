@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[bind]]ing
+# Related to [[patience]]
+# Related to [[perseverance]], [[endurance]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|ص|ب|ر|a|I=+|I-vn-head=صَبْر|II=+|III=+|IV=+|V=+|VI=+|VIII=+|X=+}}
+
+; Adjectives
+* {{l|ar|صَبَّار}}<sup>1</sup>
+* {{l|ar|صَبْر}}
+* {{l|ar|صَبُور}}
+
+; Nouns
+* {{l|ar|تَصْبِيرَة}}
+* {{l|ar|صَبَّار}}<sup>2</sup>
+** {{l|ar|صَبَّارِيَّات}}
+* {{l|ar|مُصَبَّرَات|t=canned food}}

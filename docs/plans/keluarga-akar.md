@@ -1,0 +1,104 @@
+# Keluarga akar: makna inti dan cabang kata
+
+**1 Desember 2026 · Rencana atas arahan pemilik · Belum diimplementasikan**
+
+Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
+
+- Makna inti: menutup dan menyelubungi (السَّتْر, التَّغْطِيَة).
+- مِغْفَر: penutup kepala di bawah atau sebagai helm perang.
+- غِفَارَة: kain penutup kepala. غُفَّارَة: jubah atau mantel.
+- مَغْفِرَة, غُفْرَان: ampunan, yaitu dosa yang ditutup.
+- اِسْتِغْفَار: memohon ampunan (pola اِسْتِفْعَال, meminta).
+- غَفَّار, غَفُور: sangat pengampun (pola mubālaghah). غَافِر: pengampun (isim fā‘il). مَغْفُور: yang diampuni (isim maf‘ūl).
+
+Jadi satu kata bisa menjelaskan satu bahasan, dan hubungan antarkata serta jenis isimnya bisa ditampilkan di kartu detail kata.
+
+## 1. Prinsip
+
+- **Asosiasi makna, bukan etimologi pasti.** Makna inti dan cabangnya disajikan sebagai penjelasan menurut kitab tertentu ("menurut Maqāyīs al-Lugha …"), bukan klaim sejarah bahasa. Tanpa sumber, tidak ada cabang yang ditampilkan.
+- **Bentuk dan jenis kata dipisah dari makna.** Jenis isim (maṣdar, isim fā‘il, isim āla, dan seterusnya) ditentukan dari pola dan sumber. Pola yang ambigu (misalnya فَعِيل atau فَعُول) diberi label "pola X, jenis perlu ditinjau", tidak ditebak.
+- **Register dicatat.** Arti Qur'ani atau klasik dibedakan dari arti MSA. Kata yang muncul sebagai Asmaul Husna atau dalam bacaan shalat tetap ditampilkan sebagai kosakata, dengan catatan bahwa penjelasan keagamaannya menunggu tinjauan ustadz (AGENTS.md: Qur'an dan shalat tetap di gerbang spesialis).
+- **Bahasa Indonesia diutamakan.** Penjelasan makna inti dan cabang ditulis dalam bahasa Indonesia oleh proyek. Glos Inggris dari sumber boleh ditampilkan dengan label "belum diterjemahkan" bila menerjemahkannya butuh usaha besar; terjemahannya masuk tahap KA-06.
+- **Sumber per butir** (ADR-004 D-9) dan **aturan hak cipta** (ADR-004 D-10, [kebijakan](../data/copyright-policy.md)). Semua tetap `draft` sampai tinjauan ustadz menyeluruh.
+- **Pemeriksaan bahasa oleh Fable** untuk setiap arti, terjemahan, dan penjelasan sebelum PR dibuka, dua putaran bila ada perubahan.
+
+## 2. Sumber
+
+| Sumber                                                                                        | Status                                                                      | Dipakai untuk                                                                                                                                                                                                                              |
+| --------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Wiktionary, halaman `Appendix:Arabic roots/<akar>` dan kategori "terms belonging to the root" | CC BY-SA 4.0, terbuka                                                       | Makna inti versi Wiktionary, turunan per bentuk verba (maṣdar, isim fā‘il, isim maf‘ūl), daftar nomina dengan glos Inggris, nomor halaman Lane dan Wehr. Wikitext mentah disimpan dengan atribusi di `data/third-party/wiktionary-roots/`. |
+| Lane's Lexicon (Perseus/Alpheios)                                                             | CC BY-SA 3.0 US, sudah di `data/third-party/lane/`                          | Artikel akar lengkap, termasuk semua turunannya dan kutipan dari Ṣiḥāḥ, Qāmūs, Tāj al-‘Arūs. Perlu perluasan dari entri Form I ke seluruh artikel akar.                                                                                    |
+| Maqāyīs al-Lugha (Ibnu Fāris, w. 395 H)                                                       | Teks asli domain publik; salinan digital OpenITI berlisensi CC BY-NC-SA 4.0 | Kalimat makna inti akar, dikutip pendek dengan rujukan. Teks lengkap tidak diimpor sampai syarat NonCommercial dicocokkan dengan lisensi proyek.                                                                                           |
+| Lisān al-‘Arab, Al-Mufradāt (al-Rāghib)                                                       | Teks asli domain publik                                                     | Kutipan pendek untuk cabang makna yang dibahas di kitab.                                                                                                                                                                                   |
+| Kamus modern (Al-Wasīṭ, Al-Mu‘āṣira, Hans Wehr)                                               | Dilindungi atau belum jelas                                                 | Rujukan dan kutipan pendek saja.                                                                                                                                                                                                           |
+
+Basis data lokal `lex.zip` tidak dipakai sebagai sumber yang dikutip.
+
+## 3. Kontrak data (usulan)
+
+```ts
+type RootFamily = {
+	root: string; // 'غفر', huruf tanpa spasi
+	core: {
+		id: string; // penjelasan makna inti dalam bahasa Indonesia
+		quotes: { text: string; lang: 'ar' | 'en'; sourceId: string; locator: string }[];
+	};
+	branches: RootBranch[];
+	sources: string[]; // ID di data/sources/registry.json
+	reviewStatus: 'draft';
+};
+
+type RootBranch = {
+	id: string; // stabil, misalnya 'ghfr-mighfar'
+	lemma: string; // berharakat
+	kind: WordKind; // lihat taksonomi di bawah
+	pattern?: string; // wazan, misalnya 'مِفْعَل'
+	verbForm?: number; // I–X untuk fi‘il dan turunannya
+	glossId?: string; // arti Indonesia
+	glossEn?: string; // glos sumber bila belum diterjemahkan
+	link: string; // penjelasan Indonesia: bagaimana makna ini bercabang dari makna inti
+	register?: 'msa' | 'klasik' | 'qurani';
+	sources: { sourceId: string; locator: string }[];
+	confidence: 'high' | 'medium' | 'low';
+};
+```
+
+**Taksonomi `WordKind`** dengan label Indonesia: fi‘il (dengan nomor bentuk), maṣdar, isim fā‘il, isim maf‘ūl, ṣifah musyabbahah, ṣīghat mubālaghah, isim āla, isim makān/zamān, isim tafḍīl, isim manṣūb (nisbah), taṣghīr, isim jamid/benda, dan `belum-ditentukan`. Pengklasifikasi pola bekerja gagal-tertutup: pola yang cocok dengan lebih dari satu jenis diberi semua kandidat dan status perlu ditinjau.
+
+## 4. Tampilan
+
+- **Kartu detail kata** (modal glosarium kata kerja di `/rujukan/fiil/`, detail kamus sharaf, kartu kosakata): bagian ringkas "Keluarga kata" berisi makna inti, sampai enam cabang terdekat dengan jenis dan arti, serta tautan "Lihat keluarga akar".
+- **Halaman `/akar/<akar>/`** (diprerender untuk akar yang sudah dikurasi): kotak makna inti dengan kutipan sumber, lalu cabang dikelompokkan per jenis (fi‘il, maṣdar, pelaku, objek, alat, tempat, sifat dan seterusnya). Setiap cabang memuat kata, pola, arti, dan kalimat "dari makna inti …". Di ponsel tampil sebagai pohon daftar vertikal. Di desktop boleh ditambah diagram SVG sederhana yang dibangun saat build, tanpa library graf.
+- Warna jenis kata selalu disertai label teks dan legenda; mode tanpa warna mengikuti VP-02. Semua isi tersedia tanpa JavaScript. Teks Arab `lang="ar" dir="rtl"`.
+- `/akar/` berisi indeks akar yang sudah dikurasi, dan pencarian `/cari/` mendapat jenis hasil `akar`.
+
+## 5. Tahapan
+
+| ID    | Isi                                                                                                           | Selesai ketika                                                                                                                                                                                                                                                                                                                                                |
+| ----- | ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| KA-01 | Kontrak data, validator, dan pengklasifikasi pola jenis kata                                                  | Validator menolak cabang tanpa sumber, akar yang tidak cocok dengan huruf kata, dan jenis yang ditebak dari pola ambigu. Uji unit untuk setiap pola di taksonomi.                                                                                                                                                                                             |
+| KA-02 | Pembangun data dari Wiktionary dan Lane                                                                       | Skrip mengambil halaman akar Wiktionary untuk daftar akar yang diminta (dengan jeda sopan, User-Agent umum), menyimpan wikitext mentah beserta atribusi, dan mengurai `ar-verb forms` serta daftar nomina menjadi draf cabang. Lane diperluas ke artikel akar lengkap untuk akar yang sama. Terdaftar di `data/sources/registry.json`; `check-sources` lulus. |
+| KA-03 | Pilot 12 akar yang dipakai di pelajaran                                                                       | Misalnya غ ف ر، ك ت ب، ع ل م، ر ح م، ق و ل، س ل م، ف ت ح، ن ص ر، ج ل س، ص ب ر، ش ك ر، ح م د. Makna inti, cabang, arti Indonesia, dan kalimat percabangan ditulis proyek dari sumber; dua putaran pemeriksaan Fable dicatat di dokumen audit.                                                                                                                  |
+| KA-04 | Tampilan: halaman `/akar/`, `/akar/<akar>/`, bagian "Keluarga kata" di kartu detail, hasil `akar` di `/cari/` | Tes e2e untuk navigasi, tanpa JS, RTL, mode tanpa warna, dan lebar 320/390/768/1440 px.                                                                                                                                                                                                                                                                       |
+| KA-05 | Perluasan ke akar semua verba di pelajaran dan kosakata                                                       | Cabang yang hanya punya glos Inggris tampil dengan label "belum diterjemahkan". Akar tanpa sumber tidak ditampilkan.                                                                                                                                                                                                                                          |
+| KA-06 | Terjemahan glos dan kutipan Inggris ke bahasa Indonesia                                                       | Terjemahan diperiksa Fable dan ditandai draf. Tinjauan ustadz menyeluruh di akhir jalur.                                                                                                                                                                                                                                                                      |
+
+KA-01 sampai KA-04 bisa dikerjakan sebagai satu PR pilot. KA-05 dan KA-06 menyusul setelah pilot dicoba pemilik.
+
+## 6. Hubungan dengan rencana lain
+
+- [Sharaf G-02](./nahwu-sharaf-knowledge-map.md): halaman isim fā‘il, maf‘ūl, dan maṣdar menautkan contohnya ke halaman akar.
+- [Visual pembelajaran](./visual-pembelajaran.md): label jenis kata dan mode tanpa warna memakai pola VP-02.
+- [Kamus P7](./p7-dictionary-expansion.md): data keluarga akar tidak menggantikan tinjauan makna P7; keduanya merujuk akar yang sama.
+- [Audit arti](../data/audit-arti-arab-indonesia.md): arti verba di keluarga akar memakai arti yang sudah diaudit bila ada.
+
+## 7. Catatan implementasi (1 Desember 2026)
+
+KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di atas:
+
+- Kontrak data bertambah dua bidang wajib/opsional: `core.short` (satu kalimat untuk kartu dan hasil pencarian), `slug` (URL Latin, mis. `/akar/ghfr/`), serta bidang opsional `core.senses` dan `senseIndex` untuk akar yang menurut sumber punya beberapa asal terpisah (ص ب ر، ش ك ر), `kindEvidence` (sumber yang memilih satu jenis dari pola ambigu), `awaitsUstadz`, dan `note`.
+- Pengklasifikasi pola gagal-tertutup: pola yang cocok dengan beberapa jenis tampil sebagai ambigu, dan validator hanya menerima jenis yang dipilih dengan `kindEvidence`. Pola yang tidak dikenal harus bernilai `belum-ditentukan` atau punya `kindEvidence`.
+- Pembangun ditulis sebagai `scripts/build-root-families.ts` (Bun) dengan pengurai di `src/lib/domain/roots/wiktionary.ts`, sehingga bisa diuji dengan Vitest. Ekstraksi Lane untuk artikel akar lengkap ada di `scripts/lane/extract_lane_roots.py`.
+- Jenis tampil dengan warna dan label teks, legenda, dan sakelar “Tanpa warna jenis kata”. Diagram SVG opsional belum dibuat.
+- Kutipan Maqāyīs diperiksa terhadap salinan OpenITI yang tidak disimpan di repositori; sumber `maqayis` terdaftar sebagai domain publik, hanya kutipan.
+- Audit dan hasil dua putaran Fable: [audit pilot](../research/2026-12-01-keluarga-akar-pilot-audit.md).

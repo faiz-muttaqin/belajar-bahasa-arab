@@ -2,14 +2,23 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import FormChangeSteps from '#lib/components/learning/FormChangeSteps.svelte';
+	import SentenceDissection from '#lib/components/learning/SentenceDissection.svelte';
 	import SentenceGloss from '#lib/components/learning/SentenceGloss.svelte';
-	import { sentenceRules } from '#lib/content/sentence-rules.js';
+	import WordRoleExplorer from '#lib/components/learning/WordRoleExplorer.svelte';
+	import { changeSequencesForSentenceRule } from '#lib/content/change-sequences.js';
+	import { annotationsForSentenceRule } from '#lib/content/grammar-annotations.js';
+	import { dissectionsForSentenceRule } from '#lib/content/sentence-dissection.js';
+	import { allSentenceRules as sentenceRules } from '#lib/content/sentence-rules-extended.js';
+
+	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17. */
+	const basicCount = 6;
 </script>
 
 <PageIntro
 	title="Susunan kalimat bahasa Arab"
 	section="kaidah"
-	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi lam dan lan, kana dan inna, serta pertanyaan."
+	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, dan kesesuaian fi'il."
 >
 	{#snippet lead()}
 		<p>
@@ -32,6 +41,14 @@
 		Contoh dan terjemahan ditulis untuk situs ini, berstatus draft dan disertai sumber kaidah.
 		Kalimat Arab dibaca dari kanan ke kiri; urutan glos mengikuti kata masing-masing.
 	</p>
+	<p class="text-sm text-muted-foreground" data-scope-note>
+		<strong>Cakupan.</strong> Bagian 1–6 memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan
+		inna, serta هَلْ. Bagian 7–16 menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins
+		dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian
+		fi‘il dengan pelaku jamak. Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan
+		perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat; contoh, penjelasan dan jawaban
+		latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.
+	</p>
 	<nav aria-label="Pilih kaidah kalimat" class="flex flex-wrap gap-2">
 		{#each sentenceRules as rule (rule.id)}
 			<a
@@ -49,7 +66,7 @@
 		<section id={rule.id} class="scroll-mt-24 space-y-5" aria-labelledby="{rule.id}-title">
 			<div class="flex flex-wrap items-center gap-3">
 				<span class="rounded-full bg-secondary px-3 py-1 text-xs font-semibold">
-					{i + 1} · Kalimat · draft
+					{i + 1} · Kalimat · {i < basicCount ? 'dasar' : 'lanjutan'} · draft
 				</span>
 				<ArabicText text={rule.arabicTerm} />
 			</div>
@@ -83,7 +100,7 @@
 					Sumber kaidah
 				</summary>
 				<ul class="list-disc space-y-2 ps-5 text-sm">
-					{#each rule.sources as source (source.url)}
+					{#each rule.sources as source (source.url + source.name)}
 						<li>
 							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external references -->
 							<a href={source.url} class="break-words underline">{source.name}</a>
@@ -91,6 +108,26 @@
 					{/each}
 				</ul>
 			</details>
+
+			<div class="max-w-3xl">
+				<WordRoleExplorer
+					sentences={annotationsForSentenceRule(rule.id)}
+					initialLayer="role"
+					heading="Jelajahi peran tiap kata pada contoh {rule.title}"
+				/>
+			</div>
+
+			{#each changeSequencesForSentenceRule(rule.id) as sequence (sequence.id)}
+				<div class="max-w-3xl">
+					<FormChangeSteps {sequence} />
+				</div>
+			{/each}
+
+			{#each dissectionsForSentenceRule(rule.id) as exercise (exercise.id)}
+				<div class="max-w-3xl">
+					<SentenceDissection {exercise} />
+				</div>
+			{/each}
 		</section>
 	{/each}
 </div>

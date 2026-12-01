@@ -8,6 +8,7 @@
  */
 import { qatr } from './annotation-builders.js';
 import { aj, grammarAnnotations, madinah } from './grammar-annotations.js';
+import { sentenceChangeSequences } from './change-sequences-sentence.js';
 import {
 	resolveChangeSequence,
 	type ChangeSequence,
@@ -424,7 +425,8 @@ export const changeSequences: readonly ChangeSequence[] = [
 	activeToPassive,
 	idafahAsObject,
 	fatherFromSubjectToObject,
-	feminineSoundPluralToObject
+	feminineSoundPluralToObject,
+	...sentenceChangeSequences
 ];
 
 function placed(test: (sequence: ChangeSequence) => boolean): ResolvedSequence[] {
@@ -441,6 +443,11 @@ export function changeSequencesForGrammarRule(ruleId: string): ResolvedSequence[
 /** Sequences for one G-03 rule on /kaidah/frasa/. */
 export function changeSequencesForPhraseRule(ruleId: string): ResolvedSequence[] {
 	return placed((s) => s.placement.kind === 'phrase-rule' && s.placement.ruleId === ruleId);
+}
+
+/** Sequences for one G-04 rule on /kaidah/kalimat/. */
+export function changeSequencesForSentenceRule(ruleId: string): ResolvedSequence[] {
+	return placed((s) => s.placement.kind === 'sentence-rule' && s.placement.ruleId === ruleId);
 }
 
 /** Sequences for one lesson page. */

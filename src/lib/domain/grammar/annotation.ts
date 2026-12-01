@@ -84,7 +84,20 @@ export type RoleId =
 	| 'mustatsna-minhu'
 	| 'tamyiz'
 	| 'mumayyaz'
-	| 'badal';
+	| 'badal'
+	// G-04 (issue #17): operators that enter a sentence, and the words they act on.
+	| 'fiil-nasikh'
+	| 'ism-kana'
+	| 'khabar-kana'
+	| 'ism-inna'
+	| 'khabar-inna'
+	| 'ism-la'
+	| 'khabar-la'
+	| 'harf-nafi'
+	| 'harf-nahi'
+	| 'harf-istifham'
+	| 'ism-istifham'
+	| 'maful-bih-kedua';
 
 export const ROLE_LABELS: Record<RoleId, string> = {
 	mubtada: 'Mubtada’',
@@ -100,6 +113,20 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'harf-jar': 'Harf jarr',
 	majrur: 'Majrūr',
 	zharf: 'Ẓarf',
+	'fiil-nasikh': 'Fi‘il nāsikh',
+	'harf-nasikh': 'Harf nāsikh',
+	'ism-kana': 'Ism kāna dan saudara-saudaranya',
+	'khabar-kana': 'Khabar kāna dan saudara-saudaranya',
+	'ism-inna': 'Ism inna dan saudara-saudaranya',
+	'khabar-inna': 'Khabar inna dan saudara-saudaranya',
+	'ism-la': 'Ism lā',
+	'khabar-la': 'Khabar lā',
+	'harf-nafi': 'Harf nafi',
+	'harf-nahi': 'Harf nahi',
+	'harf-istifham': 'Harf istifhām',
+	'ism-istifham': 'Ism istifhām',
+	'maful-bih-kedua': 'Maf‘ūl bih kedua',
+	tamyiz: 'Tamyīz',
 	'harf-athaf': 'Harf ‘aṭf',
 	maathuf: 'Ma‘ṭūf',
 	'maathuf-alaih': 'Ma‘ṭūf ‘alaih',
@@ -109,7 +136,6 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'fiil-syarth': 'Fi‘l asy-syarṭ',
 	'jawab-syarth': 'Jawāb asy-syarṭ',
 	'harf-nafy': 'Harf nafy',
-	'harf-nasikh': 'Harf nāsikh',
 	'ism-nasikh': 'Ism harf nāsikh',
 	'khabar-nasikh': 'Khabar harf nāsikh',
 	'harf-istidrak': 'Harf istidrāk',
@@ -118,7 +144,6 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'adat-istitsna': 'Adāt istitsnā’',
 	mustatsna: 'Mustatsnā',
 	'mustatsna-minhu': 'Mustatsnā minhu',
-	tamyiz: 'Tamyīz',
 	mumayyaz: 'Mumayyaz',
 	badal: 'Badal'
 };
@@ -138,6 +163,20 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'harf-jar': 'huruf yang menjarrkan isim sesudahnya',
 	majrur: 'isim yang dijarrkan',
 	zharf: 'keterangan tempat atau waktu (maf‘ūl fīh)',
+	'fiil-nasikh': 'kata kerja yang masuk ke kalimat nominal dan mengubah kasus khabar',
+	'harf-nasikh': 'huruf yang masuk ke kalimat nominal dan mengubah kasus ism-nya',
+	'ism-kana': 'mubtada’ lama yang tetap marfū‘ setelah kāna dan saudaranya',
+	'khabar-kana': 'khabar lama yang menjadi manṣūb setelah kāna dan saudaranya',
+	'ism-inna': 'mubtada’ lama yang menjadi manṣūb setelah inna dan saudaranya',
+	'ism-la': 'isim nakirah yang dinaṣabkan lā tanpa tanwin',
+	'khabar-inna': 'khabar lama yang tetap marfū‘ setelah inna dan saudaranya',
+	'khabar-la': 'khabar yang menyertai ism lā; tetap marfū‘',
+	'harf-nafi': 'huruf penolak (negasi)',
+	'harf-nahi': 'huruf larangan; ia menjazmkan muḍāri‘',
+	'harf-istifham': 'huruf yang membuat kalimat tanya ya atau tidak',
+	'ism-istifham': 'kata tanya berupa isim; tugasnya di kalimat dicatat sebagai peran lain',
+	'maful-bih-kedua': 'objek kedua dari fi‘il yang berobjek dua',
+	tamyiz: 'penjelas jumlah atau jenis (di sini sesudah كَمْ)',
 	'harf-athaf': 'huruf yang menyambung dua kata atau dua klausa',
 	maathuf: 'unsur yang disambungkan ke unsur sebelumnya',
 	'maathuf-alaih': 'unsur awal tempat unsur berikutnya disambungkan',
@@ -147,7 +186,6 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'fiil-syarth': 'klausa syarat',
 	'jawab-syarth': 'akibat dari syarat',
 	'harf-nafy': 'partikel negasi',
-	'harf-nasikh': 'inna dan saudaranya: menaṣabkan isim dan merafa‘kan khabar',
 	'ism-nasikh': 'isim yang dinaṣabkan oleh harf nāsikh',
 	'khabar-nasikh': 'khabar yang dirafa‘kan harf nāsikh',
 	'harf-istidrak': 'partikel yang meluruskan atau menyanggah, tanpa menaṣabkan',
@@ -156,7 +194,6 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'adat-istitsna': 'partikel pengecualian',
 	mustatsna: 'yang dikecualikan',
 	'mustatsna-minhu': 'kelompok tempat pengecualian dibuat',
-	tamyiz: 'isim nakirah yang menjelaskan jumlah atau ukuran',
 	mumayyaz: 'bilangan atau ukuran yang dijelaskan tamyīz',
 	badal: 'kata pengganti yang mengikuti i‘rab kata sebelumnya'
 };
@@ -169,11 +206,15 @@ export type RelationType =
 	| 'fiil-fail'
 	| 'fiil-naib-fail'
 	| 'fiil-maful-bih'
+	| 'nasikh-ism'
+	| 'ism-khabar-nasikh'
+	| 'fiil-maful-bih-kedua'
+	| 'fiil-zharf'
+	| 'mumayyaz-tamyiz'
 	| 'dhamir-marji'
 	| 'athaf'
 	| 'mawshul-shilah'
 	| 'syarth-jawab'
-	| 'nasikh-ism'
 	| 'nasikh-khabar'
 	| 'hal-shahib'
 	| 'adat-mustatsna'
@@ -188,11 +229,15 @@ export const RELATION_LABELS: Record<RelationType, string> = {
 	'fiil-fail': 'Fi‘il–fā‘il',
 	'fiil-naib-fail': 'Fi‘il–nā’ib al-fā‘il',
 	'fiil-maful-bih': 'Fi‘il–maf‘ūl bih',
+	'nasikh-ism': 'Nāsikh–ism',
+	'ism-khabar-nasikh': 'Ism–khabar setelah nāsikh',
+	'fiil-maful-bih-kedua': 'Fi‘il–maf‘ūl bih kedua',
+	'fiil-zharf': 'Fi‘il–ẓarf',
+	'mumayyaz-tamyiz': 'Kata yang dihitung–tamyīz',
 	'dhamir-marji': 'Kata ganti–rujukan',
 	athaf: 'Ma‘ṭūf–ma‘ṭūf ‘alaih',
 	'mawshul-shilah': 'Isim mawṣūl–ṣilah',
 	'syarth-jawab': 'Syarṭ–jawāb',
-	'nasikh-ism': 'Harf nāsikh–ism',
 	'nasikh-khabar': 'Ism–khabar harf nāsikh',
 	'hal-shahib': 'Ḥāl–ṣāḥib al-ḥāl',
 	'adat-mustatsna': 'Adāt istitsnā’–mustatsnā',
@@ -216,11 +261,21 @@ export const RELATION_ROLES: Record<
 	'fiil-fail': { from: ['fiil'], to: ['fail'] },
 	'fiil-naib-fail': { from: ['fiil'], to: ['naib-fail'] },
 	'fiil-maful-bih': { from: ['fiil'], to: ['maful-bih'] },
+	'nasikh-ism': {
+		from: ['fiil-nasikh', 'harf-nasikh'],
+		to: ['ism-kana', 'ism-inna', 'ism-la', 'ism-nasikh']
+	},
+	'ism-khabar-nasikh': {
+		from: ['ism-kana', 'ism-inna', 'ism-la'],
+		to: ['khabar-kana', 'khabar-inna', 'khabar-la']
+	},
+	'fiil-maful-bih-kedua': { from: ['fiil'], to: ['maful-bih-kedua'] },
+	'fiil-zharf': { from: ['fiil'], to: ['zharf'] },
+	'mumayyaz-tamyiz': { from: ['ism-istifham'], to: ['tamyiz'] },
 	'dhamir-marji': null,
 	athaf: { from: ['maathuf'], to: ['maathuf-alaih'] },
 	'mawshul-shilah': { from: ['ism-mawshul'], to: ['shilah'] },
 	'syarth-jawab': { from: ['fiil-syarth'], to: ['jawab-syarth'] },
-	'nasikh-ism': { from: ['harf-nasikh'], to: ['ism-nasikh'] },
 	'nasikh-khabar': { from: ['ism-nasikh'], to: ['khabar-nasikh'] },
 	'hal-shahib': { from: ['hal'], to: ['shahib-hal'] },
 	'adat-mustatsna': { from: ['adat-istitsna'], to: ['mustatsna'] },
@@ -258,7 +313,13 @@ export type FinalVowel = {
 };
 
 export type TokenSegmentKind =
-	'definite-article' | 'stem' | 'attached-pronoun' | 'conjunction' | 'preposition' | 'particle';
+	| 'definite-article'
+	| 'stem'
+	| 'attached-pronoun'
+	| 'attached-particle'
+	| 'conjunction'
+	| 'preposition'
+	| 'particle';
 
 /** A part of one word. Segments are explanation only and never become separate words. */
 export type TokenSegment = {
@@ -302,11 +363,14 @@ export type AnnotationOrigin =
 	| { kind: 'lesson'; lessonSlug: string; group: number; sentence: number }
 	| { kind: 'grammar-rule'; ruleId: string; exampleId: string }
 	| { kind: 'phrase-rule'; ruleId: string; exampleId: string }
-	| { kind: 'clause-rule'; ruleId: string; exampleId: string };
+	| { kind: 'clause-rule'; ruleId: string; exampleId: string }
+	| { kind: 'sentence-rule'; ruleId: string; exampleId: string };
 
 export type RuleLink = {
 	label: string;
 	path: RuleLinkPath;
+	/** Fragment on that page, without `#`. Kept apart from `path`: `resolve()` stops type-checking once its pathname union grows past about 25 members. */
+	hash?: string;
 };
 
 /** Pages an annotation may link to. Narrow on purpose: see `SectionPath` in navigation.ts. */
@@ -324,18 +388,10 @@ export type RuleLinkPath =
 	| 'kaidah/frasa/#maqshur-manqush'
 	| 'kaidah/frasa/#kata-mabni'
 	| 'kaidah/frasa/#idafah-nasb-marifah'
-	| 'kaidah/klausa/#coordination'
-	| 'kaidah/klausa/#relative-clauses'
-	| 'kaidah/klausa/#conditions'
-	| 'kaidah/klausa/#reasons'
-	| 'kaidah/klausa/#contrast'
-	| 'kaidah/klausa/#adjuncts'
-	| 'kaidah/klausa/#istitsna-edge'
-	| 'kaidah/klausa/#lakin-lakinna'
-	| 'kaidah/klausa/#tamyiz-numbers'
-	| 'kaidah/klausa/#hal-types'
 	| 'belajar/isim-fiil-harf/#bedah-kalimat'
-	| 'kaidah/kalimat/';
+	| 'kaidah/kalimat/'
+	| 'kaidah/klausa/'
+	| 'kaidah/kalimat/#agreement-plural';
 
 export type AnnotatedSentence = {
 	id: string;

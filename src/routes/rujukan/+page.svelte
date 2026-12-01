@@ -56,6 +56,12 @@
 </ul>
 
 <a
+	href={resolve('akar/')}
+	class="mt-8 inline-flex min-h-11 items-center font-semibold text-primary underline"
+	>Keluarga akar: makna inti dan cabang katanya</a
+>
+<br />
+<a
 	href={resolve('rujukan/bacaan-shalat/')}
 	class="mt-8 inline-flex min-h-11 items-center font-semibold text-primary underline"
 	>Bacaan shalat dari hadis dan arti per kata</a

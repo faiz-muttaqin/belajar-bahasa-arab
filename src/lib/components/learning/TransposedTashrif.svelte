@@ -8,6 +8,7 @@
 	import Check from '@lucide/svelte/icons/check';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
 	import AudioPlayButton from '#lib/components/learning/AudioPlayButton.svelte';
+	import RootFamilyCard from '#lib/components/learning/RootFamilyCard.svelte';
 	import SpeechSettings from '#lib/components/learning/SpeechSettings.svelte';
 	import {
 		catalogState,
@@ -554,6 +555,7 @@
 				>
 			</div>
 			<p class="rounded-lg bg-secondary p-4 text-sm leading-relaxed">{inspected.explanation}</p>
+			<RootFamilyCard root={inspected.root} lemma={inspected.lemma} level={4} />
 			<div>
 				<h4 class="font-semibold">Bentuk kata yang tercatat</h4>
 				<dl class="mt-2 grid gap-2 sm:grid-cols-2">
