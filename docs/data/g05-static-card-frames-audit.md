@@ -25,14 +25,15 @@ Penghalangnya teknis: `ClauseTemplate` hanya mengenal lima templat. Perubahan:
 | `istitsna-positive`               | `exception`                    | fi‘il lazim; fā‘il jamak; إِلَّا tercatat; mustatsnā nakirah manṣūb tunggal dan anggota kelompok yang sama (`unlisted-collocation`); hanya pernyataan positif lengkap                                                                                                                                                                        |
 | `number-tamyiz`                   | `number-tamyiz`                | dua bentuk: fi‘il orang pertama + bilangan + tamyīz, atau fi‘il + fā‘il + bilangan + tamyīz; fi‘il muta‘addi dan benda yang dihitung terdaftar (`valency`, `unlisted-collocation`); bilangan hanya عِشْرِينَ, manṣūb dengan yā’ (`unrecorded-form`); tamyīz nakirah tunggal manṣūb bertanda tanwin fatḥ                                       |
 
-Bentuk yang belum tercatat tetap tidak dibuat. Opsi nonaktif dengan alasan muncul untuk: ḍamīr ـهَا dan ـهُمْ pada لَكِنَّ, bilangan 3–10, مِائَة dan puluhan lain, istitsnā’ sesudah مَا atau pada kalimat tak lengkap, serta ḥāl berupa klausa. Aturan untuk kasus itu ada di kelompok kasus tepi halaman, bukan di kartu yang bisa diganti.
+Bentuk yang belum tercatat tetap tidak dibuat. Opsi nonaktif dengan alasan muncul untuk: ḍamīr ـهَا dan ـهُمْ pada لَكِنَّ, bilangan 3–10, مِائَة dan أَلْف, puluhan lain, istitsnā’ dalam kalimat negatif (misalnya sesudah مَا) atau pada kalimat tak lengkap, serta ḥāl berupa klausa. Aturan untuk kasus itu ada di kelompok kasus tepi halaman, bukan di kartu yang bisa diganti.
 
 ## Batas validator
 
 Aturan yang dicek validator dan yang bukan aturan bahasa Arab, melainkan batas templat:
 
-- **Kesesuaian fi‘il dan fā‘il** (jenis, tunggal di depan fā‘il) diperiksa pada `reason-prepositional`, `hal-mufrad`, `istitsna-positive` dan `number-tamyiz` bentuk ber-fā‘il. Mubtada’ harus ma‘rifah dan khabar sifat sesuai jenis dan jumlahnya pada `reason-anna` dan `contrast-*`; uji unit menolak كَتَبَ الطَّالِبَةُ ... dan ism لِأَنَّ yang nakirah.
-- **Batas templat, bukan kaidah:** fi‘il pada `hal-mufrad`, `istitsna-positive` dan `reason-prepositional` harus lazim menurut valensi yang dikurasi per bingkai; ḥāl dan istitsnā’ juga muncul dengan fi‘il muta‘addi, dan جَاءَ serta دَخَلَ dapat memakai objek (misalnya دَخَلَ الْبَيْتَ). Mustatsnā pada `istitsna-positive` dibatasi nakirah, tunggal dan manṣūb padahal إِلَّا زَيْدًا atau إِلَّا طَالِبَيْنِ juga benar.
+- **Kesesuaian fi‘il dan fā‘il** (sesuai jenis; fi‘il tetap tunggal bila mendahului fā‘il) diperiksa pada `reason-prepositional`, `hal-mufrad`, `istitsna-positive` dan `number-tamyiz` bentuk ber-fā‘il. Mubtada’ dan ism لِأَنَّ / لَكِنَّ harus ma‘rifah; khabar berupa sifat nakirah yang sesuai jenis dan jumlahnya pada `reason-anna` dan `contrast-*`. Uji unit menolak كَتَبَ الطَّالِبَةُ ..., ism أَنَّ dan ism لَكِنَّ yang nakirah.
+- **Batas templat, bukan kaidah:** fi‘il pada `hal-mufrad`, `istitsna-positive` dan `reason-prepositional` harus lazim menurut valensi yang dikurasi per bingkai; ḥāl dan istitsnā’ juga muncul dengan fi‘il muta‘addi, dan جَاءَ serta دَخَلَ dapat memakai objek (misalnya دَخَلَ الْبَيْتَ). Mustatsnā pada `istitsna-positive` dibatasi nakirah dan tunggal, padahal إِلَّا زَيْدًا atau إِلَّا طَالِبَيْنِ juga benar. Manṣūb-nya bukan batas templat: itu kaidah pada pernyataan positif lengkap.
+- **Batas templat lain:** pada `istitsna-positive` fā‘il harus jamak, mustatsnā dari kelompok yang sama dan fi‘il maskulin di depan jamak taksīr (bentuk feminin juga dibolehkan); pada `reason-prepositional` muḍāf ilaih harus ma‘rifah (بِسَبَبِ مَرَضٍ juga benar).
 - **Kasra penghubung** pada fi‘il feminin hanya diterima sebelum kata berawalan ال-. Penyebab sebenarnya adalah pertemuan dua huruf mati sebelum hamzah waṣl mana pun (misalnya قَالَتِ امْرَأَةٌ), sehingga validator akan menolak kalimat yang benar bila kelak ada kata seperti ابْن sesudah fi‘il feminin.
 - **Orang fi‘il pada `condition-nominal`:** تَدْرُسْ, تَفْهَمْ dan تَقْرَأْ ditulis sama dengan orang ketiga feminin tunggal, jadi pemeriksaan orang kedua bersandar pada metadata, bukan pada ejaan.
 - **Tidak ada validator makna.** Kewajaran pasangan syarat–jawāb atau dua sifat yang dikontraskan (misalnya rumah kecil dengan pintu besar) tidak dicek mesin; glos, terjemahan dan penjelasan juga tidak divalidasi. Semuanya dinilai Fable, belum oleh penutur asli.
@@ -82,3 +83,39 @@ Aturan yang dicek validator dan yang bukan aturan bahasa Arab, melainkan batas t
 - **Terjemahan kartu asli `if-nominal-result`** diubah dari "Jika kamu belajar, maka kamu akan berhasil." menjadi "Jika kamu belajar, kamu berhasil." agar sejajar dengan bingkai baru dan karena نَاجِحٌ bukan bentuk mendatang (catatan Fable pada audit G-05).
 
 ## Pemeriksaan bahasa oleh Fable
+
+Dua putaran. Paket berisi setiap bingkai (token, glos, label, i‘rab, terjemahan, penjelasan, asal bentuk), teks opsi nonaktif dan aturan serta batas validator. Fable bekerja dari ingatan terhadap matan, bukan dari halaman sumber, dan hasilnya bukan tinjauan ustadz. Laporan mentah ada di folder catatan sesi.
+
+### Putaran 1: 13 temuan; tidak ada bingkai dengan Arab yang salah
+
+| ID         | Jenis         | Temuan                                                                                                                               | Tindakan                                                                                                                                                                                          |
+| ---------- | ------------- | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H1         | error         | Teks opsi bilangan menyebut “100 ke atas”: yang benar hanya مِائَة, أَلْف dan kelipatannya; 11–99 tidak disebut mengikuti pola yang sama | Label dan alasan opsi diperbaiki                                                                                                                                                                  |
+| H2         | peringatan    | `cn-read-diligent` (إِنْ تَقْرَأْ فَأَنْتَ مُجْتَهِدٌ): syarat tidak mengantar ke jawāb                                                             | Diganti `cn-study-diligent` (إِنْ تَدْرُسْ فَأَنْتَ مُجْتَهِدٌ)                                                                                                                                                  |
+| H3, H4     | peringatan    | Penyebab kasra pada غَابَتِ dan جَاءَتِ salah ditulis; label “Fi‘il māḍī” menyembunyikan tā’ ta’nīts                                       | Penjelasan, batas dan label diperbaiki; kasra bukan tanda i‘rab                                                                                                                                   |
+| H5–H7, H11 | peringatan    | Penjelasan bilangan ambigu; teks opsi ḥāl dan istitsnā’ terlalu sempit; dua kata Arab dipisah koma dalam satu kalimat Indonesia      | Diperbaiki                                                                                                                                                                                        |
+| H8         | peringatan    | Apakah تَدْرُسْ, تَفْهَمْ, تَقْرَأْ tercatat dengan ejaan itu?                                                                                   | **Dibuktikan:** ketiganya adalah token kartu `if-study` dan `if-read` (orang kedua maskulin tunggal majzūm); uji registri membuktikan bentuk `project-surface` ada pada data. Tidak ada perubahan |
+| H9         | peringatan    | Aturan kesesuaian dan batas templat belum tertulis                                                                                   | Bagian “Batas validator” ditambahkan; tiga uji kesesuaian ditambahkan                                                                                                                             |
+| H10        | peringatan    | الْبَابَ vs بَابَهُ, “rumah kecil, pintu besar”                                                                                            | Tidak diubah; ustadz diminta menilai                                                                                                                                                              |
+| H12, H13   | catatan kecil | Glos dan terjemahan, label dan ejaan istilah                                                                                         | Diterapkan: “kamu paham”, “pelajaran itu”, “tetapi ia”, tanpa “telah” pada terjemahan bilangan. **Ditunda:** penyeragaman ejaan transliterasi seluruh situs dan label lain pada kartu lama        |
+
+### Putaran 2: semua H1–H13 terverifikasi, 8 temuan kecil
+
+Tidak ada error. Putusan Fable: seluruh 27 bingkai (8 asli, 19 baru) layak dirilis sebagai draf menunggu ustadz.
+
+| ID        | Jenis         | Temuan                                                                                              | Tindakan                                                                     |
+| --------- | ------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| J1        | peringatan    | “Batas templat” salah menggolongkan manṣūb pada mustatsnā sebagai batas templat; itu kaidah         | Diperbaiki                                                                   |
+| J2        | catatan kecil | “ta’nīth” tidak sejalan dengan “ts” pada istilah lain                                               | Diganti “ta’nīts”                                                            |
+| J3–J5, J8 | catatan kecil | Paragraf opsi belum selaras; redaksi bullet; batas templat lain tidak tercantum; letak tanda kurung | Diterapkan                                                                   |
+| J6        | catatan kecil | Label kartu asli berbeda dari bingkai baru                                                          | Diseragamkan pada dua kartu yang disentuh (`if-nominal-result`, `exception`) |
+| J7        | catatan kecil | Glos memakai “telah”, terjemahan tidak                                                              | Tidak diubah: konvensi yang tercatat                                         |
+
+### Yang harus dicek ustadz
+
+1. Kewajaran إِنْ تَدْرُسْ فَأَنْتَ مُجْتَهِدٌ dan إِنْ تَفْهَمْ فَأَنْتَ نَاجِحٌ sebagai syarat dan jawāb.
+2. الْبَابَ lawan بَابَهُ pada `cf-house-small` dan `cf-house-large`, dan kewajaran “rumah kecil, pintu besar”.
+3. Satu konvensi untuk fi‘il feminin sebelum ال- (غَابَتِ dan جَاءَتِ dengan kasra atau bentuk bersukun) dan istilah iltiqā’ as-sākinain pada penjelasan.
+4. Kesesuaian kelompok “Tamyīz bilangan” dengan teks opsi 3–10, 11–99, مِائَة dan أَلْف.
+5. كِتَابٌ طَوِيلٌ pada `cp-book-long` sebagai deskripsi buku.
+6. Label dan ejaan transliterasi yang ditunda.

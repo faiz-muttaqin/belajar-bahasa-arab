@@ -932,7 +932,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 				variantVerb(
 					'غَابَتِ',
 					'tidak hadir',
-					'Fi‘il māḍī + tā’ ta’nīth',
+					'Fi‘il māḍī + tā’ ta’nīts',
 					'wikt-ghaba',
 					'3 f sg perf act',
 					'غَابَ'
@@ -953,7 +953,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 			])
 		],
 		'Siswi itu tidak hadir karena sakit.',
-		'Fi‘il feminin (غَابَتْ) karena fā‘ilnya siswi. Tā’ ta’nīth yang sukun diberi kasra (غَابَتِ) agar tidak bertemu dua huruf mati ketika disambung dengan ال-; kasra ini bukan tanda i‘rab. Frasa sebab tidak berubah.',
+		'Fi‘il feminin (غَابَتْ) karena fā‘ilnya siswi. Tā’ ta’nīts yang sukun diberi kasra (غَابَتِ) agar tidak bertemu dua huruf mati ketika disambung dengan ال-; kasra ini bukan tanda i‘rab. Frasa sebab tidak berubah.',
 		own('غَابَتِ disusun dari غَابَ sebagai bentuk feminin; sisanya token contoh G-05.')
 	),
 
@@ -1149,7 +1149,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 				variantVerb(
 					'جَاءَتِ',
 					'telah datang',
-					'Fi‘il māḍī + tā’ ta’nīth',
+					'Fi‘il māḍī + tā’ ta’nīts',
 					'wikt-jaa',
 					'3 f sg perf act',
 					'جَاءَ'
@@ -1170,7 +1170,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 			])
 		],
 		'Siswi itu datang sambil tersenyum.',
-		'Ḥāl mengikuti jenis ṣāḥib al-ḥāl yang feminin: مُبْتَسِمَةً. Tā’ ta’nīth pada جَاءَتْ diberi kasra (جَاءَتِ) agar tidak bertemu dua huruf mati ketika disambung dengan ال-; kasra ini bukan tanda i‘rab.',
+		'Ḥāl mengikuti jenis ṣāḥib al-ḥāl yang feminin: مُبْتَسِمَةً. Tā’ ta’nīts pada جَاءَتْ diberi kasra (جَاءَتِ) agar tidak bertemu dua huruf mati ketika disambung dengan ال-; kasra ini bukan tanda i‘rab.',
 		own('جَاءَتِ dan مُبْتَسِمَةً disusun dari جَاءَ dan مُبْتَسِمًا sebagai bentuk feminin.')
 	),
 
@@ -1353,7 +1353,7 @@ export const clauseGaps: readonly FrameGap[] = [
 		label: 'Bilangan 3–10, مِائَة dan أَلْف, atau puluhan lain',
 		surfaces: [],
 		reason:
-			'Hanya عِشْرِينَ yang tercatat. Bilangan 11–99 mengikuti pola yang sama (benda yang dihitung tunggal dan manṣūb), tetapi bentuknya belum tercatat. Bilangan 3–10 diikuti benda jamak majrūr, sedangkan مِائَة dan أَلْف diikuti benda tunggal majrūr (sebagai muḍāf ilaih); kaidahnya ada di kelompok “Tamyīz bilangan”.'
+			'Hanya عِشْرِينَ yang tercatat. Bilangan 11–99 mengikuti pola yang sama (benda yang dihitung tunggal dan manṣūb), tetapi bentuknya belum tercatat. Bilangan 3–10 diikuti benda jamak majrūr, sedangkan مِائَة dan أَلْف diikuti benda tunggal majrūr; kaidahnya ada di kelompok “Tamyīz bilangan”.'
 	},
 	{
 		id: 'gap-istitsna-negative',

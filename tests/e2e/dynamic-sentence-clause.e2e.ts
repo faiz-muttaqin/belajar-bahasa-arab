@@ -345,7 +345,7 @@ test('G-05 follow-up: the nominal jawāb, reason and contrast cards swap as whol
 	expect(await tokensOf(condition)).toEqual(['إِنْ', 'تَفْهَمْ', 'فَأَنْتَ', 'نَاجِحٌ'].map(nfc));
 	await expect(condition.locator('[data-mood="jussive"]')).toHaveCount(1);
 	await expect(condition.locator('[data-inline-translation]')).toHaveText(
-		'Jika kamu memahami, kamu berhasil.'
+		'Jika kamu paham, kamu berhasil.'
 	);
 
 	const reason = page.locator('figure[data-inline-example="because-sentence"]');
@@ -407,7 +407,7 @@ test('G-05 follow-up: tamyīz changes from three tokens to four when a fā‘il 
 		'tanwin fatḥ'
 	);
 	await expect(card.locator('[data-inline-translation]')).toHaveText(
-		'Murid itu telah menulis dua puluh surat.'
+		'Murid itu menulis dua puluh surat.'
 	);
 	await card.getByRole('button', { name: 'Reset contoh' }).click();
 	expect(await tokensOf(card)).toHaveLength(3);

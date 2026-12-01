@@ -547,7 +547,7 @@ export const clauseRules: readonly ClauseRule[] = [
 							{
 								arabic: 'تَدْرُسْ',
 								gloss: 'kamu belajar',
-								role: 'Fi‘il muḍāri‘',
+								role: 'Fi‘il muḍāri‘; subjek tersirat',
 								mood: 'jussive',
 								marker: 'sukūn'
 							}
@@ -556,7 +556,7 @@ export const clauseRules: readonly ClauseRule[] = [
 					{
 						id: 'result',
 						kind: 'result',
-						note: 'فَــ menghubungkan jawāb nominal',
+						note: 'فَـ menghubungkan jawāb nominal',
 						tokens: [
 							{ arabic: 'فَأَنْتَ', gloss: 'maka kamu', role: 'فَ + dhamir mubtada' },
 							{
@@ -856,7 +856,13 @@ export const clauseRules: readonly ClauseRule[] = [
 						note: 'Pernyataan positif lengkap',
 						tokens: [
 							{ arabic: 'حَضَرَ', gloss: 'telah hadir', role: 'Fi‘il māḍī' },
-							{ arabic: 'الطُّلَّابُ', gloss: 'para murid', role: 'Fā‘il', irab: 'raf', marker: 'ḍamma' }
+							{
+								arabic: 'الطُّلَّابُ',
+								gloss: 'para murid',
+								role: 'Fā‘il; mustatsnā minhu',
+								irab: 'raf',
+								marker: 'ḍamma'
+							}
 						]
 					},
 					{
