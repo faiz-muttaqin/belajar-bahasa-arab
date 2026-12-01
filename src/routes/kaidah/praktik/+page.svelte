@@ -135,6 +135,35 @@
 	</p>
 </section>
 
+<section class="mt-14 max-w-5xl space-y-4" aria-labelledby="lanjut-title">
+	<h2 id="lanjut-title" class="text-2xl font-semibold">Hafalan dan latihan menyusun</h2>
+	<p class="max-w-3xl text-muted-foreground">
+		Dua halaman melengkapi praktik ini. Daftar kaidah menghubungkan tiap kaidah ke kompetensi,
+		pelajaran, wazan dan kosakata, serta menyediakan mode hafalan. Latihan menyusun membawa Anda
+		dari frasa ke kalimat, klausa dan paragraf pendek.
+	</p>
+	<nav aria-label="Hafalan dan latihan menyusun" class="grid gap-3 sm:grid-cols-2">
+		<a
+			href={resolve('kaidah/daftar/')}
+			class="group flex min-h-28 flex-col gap-2 rounded-xl border bg-card p-4 hover:border-primary"
+		>
+			<strong class="group-hover:text-primary">Daftar kaidah dan hafalan</strong>
+			<span class="text-sm text-muted-foreground"
+				>Semua kaidah G-01 sampai G-05, materi terkait, serta mode hafalan.</span
+			>
+		</a>
+		<a
+			href={resolve('kaidah/komposisi/')}
+			class="group flex min-h-28 flex-col gap-2 rounded-xl border bg-card p-4 hover:border-primary"
+		>
+			<strong class="group-hover:text-primary">Latihan menyusun</strong>
+			<span class="text-sm text-muted-foreground"
+				>Frasa, kalimat, dua klausa, lalu paragraf pendek dari contoh kaidah yang sudah ada.</span
+			>
+		</a>
+	</nav>
+</section>
+
 <aside class="mt-14 max-w-4xl space-y-3 rounded-2xl border bg-card p-5">
 	<h2 class="font-semibold">Kembali ke jalur belajar</h2>
 	<p class="text-sm text-muted-foreground">

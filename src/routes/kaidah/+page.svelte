@@ -124,6 +124,26 @@
 			>Peta prasyarat, modal pengganti kata, dan paragraf.</span
 		>
 	</a>
+	<a
+		href={resolve('kaidah/daftar/')}
+		aria-label="Daftar kaidah dan mode hafalan"
+		class="group flex min-h-32 flex-col gap-2 rounded-xl border bg-card p-4 hover:border-primary"
+	>
+		<span class="text-xs font-semibold text-muted-foreground">G-06 · Hafalan</span>
+		<strong class="group-hover:text-primary">Daftar kaidah dan hafalan</strong>
+		<span class="text-sm text-muted-foreground"
+			>Semua kaidah, materi terkait, dan latihan mengingat.</span
+		>
+	</a>
+	<a
+		href={resolve('kaidah/komposisi/')}
+		aria-label="Latihan menyusun frasa sampai paragraf"
+		class="group flex min-h-32 flex-col gap-2 rounded-xl border bg-card p-4 hover:border-primary"
+	>
+		<span class="text-xs font-semibold text-muted-foreground">G-06 · Menyusun</span>
+		<strong class="group-hover:text-primary">Latihan menyusun</strong>
+		<span class="text-sm text-muted-foreground">Frasa, kalimat, klausa, lalu paragraf pendek.</span>
+	</a>
 </nav>
 
 <div class="mt-12 max-w-5xl space-y-16">

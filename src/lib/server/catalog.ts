@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { CATALOG_SCHEMA, type CatalogContent, type CatalogManifest } from '#lib/catalog/types.js';
 import { lessonsFor } from '#lib/content/lessons/index.js';
+import { kaidahSearchRecords } from '#lib/content/kaidah-registry.js';
 import { referenceTables } from '#lib/content/reference.js';
 import { sharafEntries } from '#lib/content/sharaf.js';
 import { publishedVocabulary } from '#lib/content/vocabulary.js';
@@ -20,7 +21,8 @@ const content: CatalogContent = {
 		...publishedVocabulary('msa')
 	].map(publicRecord),
 	references: referenceTables.map(publicRecord),
-	sharaf: sharafEntries
+	sharaf: sharafEntries,
+	kaidah: kaidahSearchRecords()
 };
 
 const version = createHash('sha256')
