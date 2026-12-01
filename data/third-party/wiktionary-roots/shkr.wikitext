@@ -1,0 +1,13 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|forms words related to [[gratitude]]}}
+
+====Derived terms====
+{{ar-verb forms|ش|ك|ر|a|I=+|V=+|V-vn=+|V-ap=+|V-pp=+}}
+* {{l|ar|شُكْر}}
+* {{l|ar|شُكْرًا}}
+* {{l|ar|شَاكِرًا}}

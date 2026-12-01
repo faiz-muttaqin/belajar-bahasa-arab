@@ -1,0 +1,17 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to having a [[seat]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to take seat|I-vn-head=جُلُوس|III=to [[sit]] with|IV=to cause to [[sit]]|VI=to sit with each other|VI-pp=-|X=+}}
+
+; Nouns
+* {{l|ar|جَلْسَة|g=f|t=[[seating]]}}, pl. {{l|ar|جَلَسَات}}
+* {{l|ar|جِلْسَة|g=f}}
+* {{l|ar|جَلِيس|g=m|t=[[table]] [[companion]]}}, pl. {{l|ar|جُلَسَاء}}
+* {{l|ar|مَجْلِس|g=m|t=seating place}}, pl. {{l|ar|مَجَالِس}}

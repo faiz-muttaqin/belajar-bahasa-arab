@@ -221,7 +221,7 @@ for (const rule of PATTERN_RULES) {
 }
 
 /** Nisbah: a noun with `ـِيّ` or `ـِيَّة`. The stem must hold all three radical letters. */
-const NISBAH = /^(.*)ِيّ(َة)?$/u;
+const NISBAH = /^(.*)ِيّ(َ?ة)?$/u;
 
 export function classifyPattern(pattern: string): PatternClass {
 	const normalized = normalizePattern(pattern);
