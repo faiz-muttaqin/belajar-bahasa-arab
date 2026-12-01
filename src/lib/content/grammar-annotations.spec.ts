@@ -18,6 +18,7 @@ import {
 	wordClassAnnotations
 } from './grammar-annotations.js';
 import { phraseEdgeAnnotations } from './phrase-edge-annotations.js';
+import { allSentenceRules } from './sentence-rules-extended.js';
 
 function originOf(origin: AnnotationOrigin) {
 	if (origin.kind === 'lesson') {
@@ -28,8 +29,15 @@ function originOf(origin: AnnotationOrigin) {
 			glosses: source.words.map(([, meaning]) => meaning)
 		};
 	}
-	const rules = origin.kind === 'phrase-rule' ? phraseRules : grammarRules;
-	const rule = rules.find((r) => r.id === origin.ruleId)!;
+	const rules =
+		origin.kind === 'phrase-rule'
+			? phraseRules
+			: origin.kind === 'sentence-rule'
+				? allSentenceRules
+				: grammarRules;
+	const rule = (rules as readonly { id: string; examples: readonly unknown[] }[]).find(
+		(r) => r.id === origin.ruleId
+	)!;
 	const example = (
 		rule.examples as readonly {
 			id: string;
@@ -53,7 +61,8 @@ describe('VP-01 pilot annotations', () => {
 		expect(wordClassAnnotations).toHaveLength(5);
 		expect(phraseAnnotations).toHaveLength(10);
 		expect(phraseEdgeAnnotations).toHaveLength(34);
-		expect(grammarAnnotations).toHaveLength(52);
+		// 52 pilot sentences, plus 16 + 38 for /kaidah/kalimat/ (issue #17).
+		expect(grammarAnnotations).toHaveLength(106);
 		expect(annotationsForGrammarRule('nat-manut').map((s) => s.id)).toEqual([
 			'ph-kitab-jadid',
 			'ph-madrasa-kabira'
@@ -157,8 +166,16 @@ describe('VP-01 pilot annotations', () => {
 			'fiil-maful-bih'
 		] as const)
 			expect(types.has(type), type).toBe(true);
-		// No pilot sentence has a pronoun with a referent inside the same text.
-		expect(types.has('dhamir-marji')).toBe(false);
+		// The pronoun-to-referent relation appears only where the referent is in the same sentence:
+		// the khabar jumlah with a rābiṭ and the SVO verb with a plural doer (G-04, issue #17).
+		const withReferent = grammarAnnotations
+			.filter((item) => item.relations.some((r) => r.type === 'dhamir-marji'))
+			.map((item) => item.id);
+		expect(withReferent).toEqual([
+			'sn-talib-kitabuhu-jadid',
+			'sn-tullab-katabu-dars',
+			'sn-muallimun-katabu-dars'
+		]);
 	});
 
 	it('annotates the edge cases with the roles and case signs the rules teach', () => {

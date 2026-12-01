@@ -10,6 +10,7 @@ import {
 import { grammarAnnotations } from './grammar-annotations.js';
 import { grammarRules } from './grammar-rules.js';
 import { phraseRules } from './phrase-rules.js';
+import { allSentenceRules } from './sentence-rules-extended.js';
 import { sentenceReadingLessons } from './lessons/sentence-reading.js';
 
 describe('VP-03 pilot change sequences', () => {
@@ -26,7 +27,11 @@ describe('VP-03 pilot change sequences', () => {
 			['wc-penjaga-membuka', 'wc-pintu-dibuka', 3],
 			['g1-kitab-talib', 'ph-raaytu-kitab-talib', 2],
 			['ph-jaa-abu-talib', 'ph-raaytu-aba-talib', 2],
-			['ph-jaat-muallimat', 'ph-raaytu-muallimat', 2]
+			['ph-jaat-muallimat', 'ph-raaytu-muallimat', 2],
+			['sn-kitab-jadid', 'sn-kana-kitab-jadid', 3],
+			['sn-kitab-jadid', 'sn-inna-kitab-jadid', 2],
+			['sn-yaktub-talib-dars', 'sn-lam-yaktub', 2],
+			['sn-kataba-tullab-dars', 'sn-tullab-katabu-dars', 2]
 		]);
 	});
 
@@ -66,6 +71,8 @@ describe('VP-03 pilot change sequences', () => {
 				expect(grammarRules.some((rule) => rule.id === placement.ruleId)).toBe(true);
 			if (placement.kind === 'phrase-rule')
 				expect(phraseRules.some((rule) => rule.id === placement.ruleId)).toBe(true);
+			if (placement.kind === 'sentence-rule')
+				expect(allSentenceRules.some((rule) => rule.id === placement.ruleId)).toBe(true);
 			if (placement.kind === 'lesson') {
 				const lesson = sentenceReadingLessons.find((item) => item.slug === placement.lessonSlug);
 				expect(lesson, placement.lessonSlug).toBeDefined();

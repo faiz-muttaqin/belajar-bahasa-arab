@@ -63,7 +63,22 @@ export type RoleId =
 	| 'mudhaf-ilaih'
 	| 'harf-jar'
 	| 'majrur'
-	| 'zharf';
+	| 'zharf'
+	// G-04 (issue #17): operators that enter a sentence, and the words they act on.
+	| 'fiil-nasikh'
+	| 'harf-nasikh'
+	| 'ism-kana'
+	| 'khabar-kana'
+	| 'ism-inna'
+	| 'khabar-inna'
+	| 'ism-la'
+	| 'khabar-la'
+	| 'harf-nafi'
+	| 'harf-nahi'
+	| 'harf-istifham'
+	| 'ism-istifham'
+	| 'maful-bih-kedua'
+	| 'tamyiz';
 
 export const ROLE_LABELS: Record<RoleId, string> = {
 	mubtada: 'Mubtada’',
@@ -78,7 +93,21 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'mudhaf-ilaih': 'Muḍāf ilaih',
 	'harf-jar': 'Harf jarr',
 	majrur: 'Majrūr',
-	zharf: 'Ẓarf'
+	zharf: 'Ẓarf',
+	'fiil-nasikh': 'Fi‘il nāsikh',
+	'harf-nasikh': 'Harf nāsikh',
+	'ism-kana': 'Ism kāna dan saudara-saudaranya',
+	'khabar-kana': 'Khabar kāna dan saudara-saudaranya',
+	'ism-inna': 'Ism inna dan saudara-saudaranya',
+	'khabar-inna': 'Khabar inna dan saudara-saudaranya',
+	'ism-la': 'Ism lā',
+	'khabar-la': 'Khabar lā',
+	'harf-nafi': 'Harf nafi',
+	'harf-nahi': 'Harf nahi',
+	'harf-istifham': 'Harf istifhām',
+	'ism-istifham': 'Ism istifhām',
+	'maful-bih-kedua': 'Maf‘ūl bih kedua',
+	tamyiz: 'Tamyīz'
 };
 
 /** Short Indonesian gloss of the role itself, shown with the legend. */
@@ -95,7 +124,21 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'mudhaf-ilaih': 'kata kedua iḍāfah',
 	'harf-jar': 'huruf yang menjarrkan isim sesudahnya',
 	majrur: 'isim yang dijarrkan',
-	zharf: 'keterangan tempat atau waktu (maf‘ūl fīh)'
+	zharf: 'keterangan tempat atau waktu (maf‘ūl fīh)',
+	'fiil-nasikh': 'kata kerja yang masuk ke kalimat nominal dan mengubah kasus khabar',
+	'harf-nasikh': 'huruf yang masuk ke kalimat nominal dan mengubah kasus ism-nya',
+	'ism-kana': 'mubtada’ lama yang tetap marfū‘ setelah kāna dan saudaranya',
+	'khabar-kana': 'khabar lama yang menjadi manṣūb setelah kāna dan saudaranya',
+	'ism-inna': 'mubtada’ lama yang menjadi manṣūb setelah inna dan saudaranya',
+	'ism-la': 'isim nakirah yang dinaṣabkan lā tanpa tanwin',
+	'khabar-inna': 'khabar lama yang tetap marfū‘ setelah inna dan saudaranya',
+	'khabar-la': 'khabar yang menyertai ism lā; tetap marfū‘',
+	'harf-nafi': 'huruf penolak (negasi)',
+	'harf-nahi': 'huruf larangan; ia menjazmkan muḍāri‘',
+	'harf-istifham': 'huruf yang membuat kalimat tanya ya atau tidak',
+	'ism-istifham': 'kata tanya berupa isim; tugasnya di kalimat dicatat sebagai peran lain',
+	'maful-bih-kedua': 'objek kedua dari fi‘il yang berobjek dua',
+	tamyiz: 'penjelas jumlah atau jenis (di sini sesudah كَمْ)'
 };
 
 export type RelationType =
@@ -106,6 +149,11 @@ export type RelationType =
 	| 'fiil-fail'
 	| 'fiil-naib-fail'
 	| 'fiil-maful-bih'
+	| 'nasikh-ism'
+	| 'ism-khabar-nasikh'
+	| 'fiil-maful-bih-kedua'
+	| 'fiil-zharf'
+	| 'mumayyaz-tamyiz'
 	| 'dhamir-marji';
 
 export const RELATION_LABELS: Record<RelationType, string> = {
@@ -116,6 +164,11 @@ export const RELATION_LABELS: Record<RelationType, string> = {
 	'fiil-fail': 'Fi‘il–fā‘il',
 	'fiil-naib-fail': 'Fi‘il–nā’ib al-fā‘il',
 	'fiil-maful-bih': 'Fi‘il–maf‘ūl bih',
+	'nasikh-ism': 'Nāsikh–ism',
+	'ism-khabar-nasikh': 'Ism–khabar setelah nāsikh',
+	'fiil-maful-bih-kedua': 'Fi‘il–maf‘ūl bih kedua',
+	'fiil-zharf': 'Fi‘il–ẓarf',
+	'mumayyaz-tamyiz': 'Kata yang dihitung–tamyīz',
 	'dhamir-marji': 'Kata ganti–rujukan'
 };
 
@@ -135,6 +188,17 @@ export const RELATION_ROLES: Record<
 	'fiil-fail': { from: ['fiil'], to: ['fail'] },
 	'fiil-naib-fail': { from: ['fiil'], to: ['naib-fail'] },
 	'fiil-maful-bih': { from: ['fiil'], to: ['maful-bih'] },
+	'nasikh-ism': {
+		from: ['fiil-nasikh', 'harf-nasikh'],
+		to: ['ism-kana', 'ism-inna', 'ism-la']
+	},
+	'ism-khabar-nasikh': {
+		from: ['ism-kana', 'ism-inna', 'ism-la'],
+		to: ['khabar-kana', 'khabar-inna', 'khabar-la']
+	},
+	'fiil-maful-bih-kedua': { from: ['fiil'], to: ['maful-bih-kedua'] },
+	'fiil-zharf': { from: ['fiil'], to: ['zharf'] },
+	'mumayyaz-tamyiz': { from: ['ism-istifham'], to: ['tamyiz'] },
 	'dhamir-marji': null
 };
 
@@ -167,7 +231,8 @@ export type FinalVowel = {
 	reason: string;
 };
 
-export type TokenSegmentKind = 'definite-article' | 'stem' | 'attached-pronoun';
+export type TokenSegmentKind =
+	'definite-article' | 'stem' | 'attached-pronoun' | 'attached-particle';
 
 /** A part of one word. Segments are explanation only and never become separate words. */
 export type TokenSegment = {
@@ -210,11 +275,14 @@ export type AnnotationRelation = {
 export type AnnotationOrigin =
 	| { kind: 'lesson'; lessonSlug: string; group: number; sentence: number }
 	| { kind: 'grammar-rule'; ruleId: string; exampleId: string }
-	| { kind: 'phrase-rule'; ruleId: string; exampleId: string };
+	| { kind: 'phrase-rule'; ruleId: string; exampleId: string }
+	| { kind: 'sentence-rule'; ruleId: string; exampleId: string };
 
 export type RuleLink = {
 	label: string;
 	path: RuleLinkPath;
+	/** Fragment on that page, without `#`. Kept apart from `path`: `resolve()` stops type-checking once its pathname union grows past about 25 members. */
+	hash?: string;
 };
 
 /** Pages an annotation may link to. Narrow on purpose: see `SectionPath` in navigation.ts. */
@@ -233,7 +301,8 @@ export type RuleLinkPath =
 	| 'kaidah/frasa/#kata-mabni'
 	| 'kaidah/frasa/#idafah-nasb-marifah'
 	| 'belajar/isim-fiil-harf/#bedah-kalimat'
-	| 'kaidah/kalimat/';
+	| 'kaidah/kalimat/'
+	| 'kaidah/kalimat/#agreement-plural';
 
 export type AnnotatedSentence = {
 	id: string;

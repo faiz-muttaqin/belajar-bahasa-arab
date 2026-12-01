@@ -49,7 +49,10 @@
 		agent: 'border-chart-2/50 bg-chart-2/10',
 		object: 'border-chart-5/50 bg-chart-5/10',
 		deputy: 'border-chart-4/50 bg-chart-4/10',
-		particle: 'border-border bg-secondary/70'
+		particle: 'border-border bg-secondary/70',
+		object2: 'border-chart-5/50 bg-chart-5/10',
+		question: 'border-chart-4/50 bg-chart-4/10',
+		adjunct: 'border-border bg-secondary/70'
 	};
 </script>
 

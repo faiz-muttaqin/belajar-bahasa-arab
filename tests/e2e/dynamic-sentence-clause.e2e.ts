@@ -355,7 +355,7 @@ test.describe('D-05b/c static-first examples with JavaScript disabled', () => {
 		await expect(verbal).toContainText('Murid itu telah menulis pelajaran tersebut.');
 		await expectNoArabic(verbal, 'كَتَبَتِ');
 		await expect(page.getByRole('button', { name: /Ganti/ })).toHaveCount(0);
-		await expect(page.locator('figure[data-inline-example]')).toHaveCount(18);
+		await expect(page.locator('figure[data-inline-example]')).toHaveCount(56);
 		await expectNoOverflow(page);
 	});
 
