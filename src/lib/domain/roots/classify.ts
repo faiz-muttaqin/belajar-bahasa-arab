@@ -276,6 +276,19 @@ export function matchesRoot(lemma: string, root: string): boolean {
 const WAZAN_LETTERS = ['ف', 'ع', 'ل'];
 
 /**
+ * An affix letter as it appears in the wazan. The ت of Form VIII turns into ط after an emphatic
+ * first radical (اِصْطَبَرَ) and into د after ز د ذ (اِزْدَهَرَ); the wazan keeps the ت.
+ */
+function affixLetter(base: string, index: number, positions: (number | null)[], root: string) {
+	const first = positions[0];
+	if (first !== null && first !== undefined && index === first + 1) {
+		if (base === 'ط' && 'صضطظ'.includes(root[0] ?? '')) return 'ت';
+		if (base === 'د' && 'زدذ'.includes(root[0] ?? '')) return 'ت';
+	}
+	return alefForm(base);
+}
+
+/**
  * The wazan of a word of a sound root, with the radicals replaced by ف ع ل. A word can yield
  * several readings when a radical letter also occurs as an affix (for example س in اِسْتَسْلَمَ).
  * Weak roots are not handled: their patterns must be given explicitly.
@@ -291,7 +304,9 @@ export function patternsOf(lemma: string, root: string): string[] {
 				.map((unit, index) => {
 					const radical = positions.indexOf(index);
 					return (
-						(radical === -1 ? alefForm(unit.base) : (WAZAN_LETTERS[radical] as string)) + unit.marks
+						(radical === -1
+							? affixLetter(unit.base, index, positions, root)
+							: (WAZAN_LETTERS[radical] as string)) + unit.marks
 					);
 				})
 				.join('')

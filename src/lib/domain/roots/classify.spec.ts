@@ -125,3 +125,13 @@ describe('weak roots in matchesRoot', () => {
 		expect(matchesRoot('كَتَبَ', 'قول')).toBe(false);
 	});
 });
+
+describe('assimilation of the ت of Form VIII', () => {
+	it('reads اِصْطِبَار of صبر as اِفْتِعَال', () => {
+		expect(patternsOf('اِصْطِبَار', 'صبر').map(normalizePattern)).toContain(normalizePattern('اِفْتِعَال'));
+		expect(classifyLemma('اِصْطَبَرَ', 'صبر')).toMatchObject({ kinds: ['fiil'], verbForm: 8 });
+	});
+	it('reads اِزْدِهَار of زهر as اِفْتِعَال', () => {
+		expect(patternsOf('اِزْدِهَار', 'زهر').map(normalizePattern)).toContain(normalizePattern('اِفْتِعَال'));
+	});
+});
