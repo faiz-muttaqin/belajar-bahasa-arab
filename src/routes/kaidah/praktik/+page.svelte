@@ -1,14 +1,21 @@
 <script lang="ts">
+	import type { PageProps } from './$types';
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import DynamicSentenceExample from '#lib/components/learning/DynamicSentenceExample.svelte';
 	import ClauseGloss from '#lib/components/learning/ClauseGloss.svelte';
+	import SelfAssessment from '#lib/components/learning/SelfAssessment.svelte';
 	import {
 		grammarStages,
 		practiceReading,
 		readingQuestions,
 		type GrammarStageId
 	} from '#lib/content/grammar-pathway.js';
+
+	let { data }: PageProps = $props();
+	const evidenceByQuestion = $derived(
+		new Map(data.readingEvidence.map((entry) => [entry.questionId, entry]))
+	);
 
 	const stageLinks: Record<GrammarStageId, string> = {
 		g01: resolve('kaidah/'),
@@ -78,6 +85,8 @@
 		berdasarkan contoh atau data tashrif yang tercatat, dengan opsi tidak tersedia dinonaktifkan.
 		Bentuk biasa tetap menggunakan fā‘il maskulin tunggal; amr memakai pelaku tersirat orang kedua.
 		Objek dibatasi berdasarkan kecocokan makna, bukan hasil konjugasi otomatis untuk seluruh kamus.
+		Pilihan Anda disimpan di perangkat ini. Kamus verba lengkap baru dimuat saat Anda mengganti
+		fi‘il. Setelah itu kamus bisa dicari tanpa internet, tetapi arti Indonesia mungkin tidak tampil.
 	</p>
 	<nav aria-label="Kamus terkait" class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold">
 		<a href={resolve('kosakata/')} class="text-primary underline">Kamus MSA</a>
@@ -105,12 +114,24 @@
 				</summary>
 				<p class="mt-3 font-semibold">{question.answer}</p>
 				<p class="mt-2 text-sm text-muted-foreground">{question.reason}</p>
+				{#if evidenceByQuestion.get(question.id)}
+					{@const evidence = evidenceByQuestion.get(question.id)!}
+					<SelfAssessment
+						itemId={evidence.itemId}
+						lessonId={evidence.lessonId}
+						contentRevision={evidence.contentRevision}
+						competencyIds={evidence.competencyIds}
+						skill={evidence.skill}
+						evidenceItems={data.evidenceItems}
+					/>
+				{/if}
 			</details>
 		{/each}
 	</div>
 	<p class="text-sm text-muted-foreground">
-		Ini latihan mandiri dengan pembahasan terbuka, belum menyimpan skor atau mengubah progres
-		pelajaran di perangkat. Materi dan contoh masih berstatus draft untuk audit kebahasaan.
+		Ini latihan mandiri dengan pembahasan terbuka. Penilaian diri Anda disimpan di perangkat ini
+		sebagai bukti latihan dan ikut diekspor serta diimpor di halaman Progres. Jawaban tidak
+		diperiksa secara otomatis. Materi dan contoh masih berstatus draft untuk audit kebahasaan.
 	</p>
 </section>
 

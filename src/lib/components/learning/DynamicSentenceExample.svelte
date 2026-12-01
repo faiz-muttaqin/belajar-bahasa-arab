@@ -13,6 +13,20 @@
 		type BuilderState
 	} from '#lib/domain/grammar/dynamic-examples.js';
 	import { verbFrameOptions, type VerbFrameId } from '#lib/domain/grammar/verb-frames.js';
+	import VirtualGrid from './VirtualGrid.svelte';
+	import {
+		bulkSharafState,
+		catalogState,
+		enrichmentState,
+		prepareBulkSharaf,
+		prepareEnrichment
+	} from '#lib/catalog/sync.svelte.js';
+	import { sharafEntries } from '#lib/content/sharaf.js';
+	import { mergeBulkSharaf } from '#lib/domain/sharaf/bulk.js';
+	import { mergeEnrichment } from '#lib/domain/sharaf/enrichment.js';
+	import { normalizeArabicSearch, searchSharaf } from '#lib/domain/sharaf/lexicon.js';
+	import { choiceNotes, contentRevisionOf } from '#lib/progress/dynamic-choices.js';
+	import { choiceStorage, useSlotChoice } from '#lib/progress/dynamic-choices.svelte.js';
 
 	let { mode }: { mode: BuilderMode } = $props();
 	let selection: BuilderState = $state({ ...initialBuilderState });
@@ -22,15 +36,79 @@
 	let notice = $state('');
 	let pickerDialog: HTMLDialogElement;
 	let previousTrigger: HTMLButtonElement | undefined;
+	// The full verb dictionary is fetched only while the verb picker is open.
+	let bulkOpen = $state(false);
 
 	let example = $derived(composeBuilderExample(mode, selection));
 	let results = $derived(searchBuilderChoiceAssessments(selection, activeSlot, query));
 	let hasSelectable = $derived(results.some((item) => item.compatibility.allowed));
 	let availableFrames = $derived(verbFrameOptions(selection.verb));
 
+	// D-06: one record per card, one id per slot the card lets the learner change.
+	const slotKeys: Record<BuilderMode, readonly (keyof BuilderState)[]> = {
+		nominal: ['subject', 'predicate'],
+		verbal: ['verb', 'verbFrame', 'agent', 'object']
+	};
+	const persisted = useSlotChoice({
+		id: () => 'g06-' + mode,
+		revision: () => contentRevisionOf({ mode, initial: initialBuilderState })
+	});
+
+	function persist() {
+		const stored = Object.fromEntries(slotKeys[mode].map((key) => [key, selection[key]]));
+		void persisted.save(stored).then((warning) => {
+			if (warning) notice = notice + ' ' + warning;
+		});
+	}
+
+	/** Fail closed: a saved state is used only if every slot still composes into a valid example. */
+	function restorable(stored: Record<string, string>): BuilderState | undefined {
+		const candidate = { ...initialBuilderState } as Record<string, string>;
+		for (const [key, id] of Object.entries(stored)) {
+			if (!slotKeys[mode].includes(key as keyof BuilderState)) return undefined;
+			candidate[key] = id;
+		}
+		try {
+			composeBuilderExample(mode, candidate as BuilderState);
+			return candidate as BuilderState;
+		} catch {
+			return undefined;
+		}
+	}
+
 	onMount(() => {
 		hydrated = true;
+		void persisted.read().then(async (record) => {
+			if (!record) return;
+			const restored = restorable(record.selection);
+			if (!restored) {
+				notice = choiceNotes.frameGone;
+				await persisted.discard();
+				return;
+			}
+			selection = restored;
+			notice = choiceNotes.restored;
+		});
 	});
+
+	// Lazy, offline-friendly dictionary search for the verb slot. Rows are read-only: no
+	// frame, subject or object has been sourced for them, so they cannot be selected.
+	let curatedIds = $derived(new Set(results.map(({ choice }) => choice.id)));
+	let bulkQuery = $derived(normalizeArabicSearch(query));
+	let bulkEntries = $derived(
+		bulkOpen && bulkSharafState.data
+			? mergeEnrichment(
+					mergeBulkSharaf(catalogState.catalog?.sharaf ?? sharafEntries, bulkSharafState.data),
+					enrichmentState.data
+				)
+			: []
+	);
+	// A one-letter query would match thousands of rows; wait for at least two letters.
+	let bulkMatches = $derived(
+		bulkOpen && bulkQuery.length >= 2
+			? searchSharaf(bulkEntries, query, 'verb').filter((entry) => !curatedIds.has(entry.id))
+			: []
+	);
 
 	function openPicker(slot: BuilderSlot | 'operator', event: MouseEvent) {
 		if (slot === 'operator') return;
@@ -38,6 +116,11 @@
 		query = '';
 		previousTrigger =
 			event.currentTarget instanceof HTMLButtonElement ? event.currentTarget : undefined;
+		bulkOpen = slot === 'verb';
+		if (bulkOpen) {
+			void prepareBulkSharaf();
+			void prepareEnrichment();
+		}
 		pickerDialog.showModal();
 	}
 
@@ -58,17 +141,20 @@
 		notice = changes.length
 			? changes.join(' ')
 			: 'Contoh diperbarui. Perhatikan harakat dan arti setiap kata.';
+		persist();
 		pickerDialog.close();
 	}
 
 	function setFrame(frame: VerbFrameId) {
 		selection = chooseVerbFrame(selection, frame);
 		notice = 'Bentuk fi‘il diperbarui. Perhatikan pengaruh partikel, mood dan pelaku.';
+		persist();
 	}
 
 	function reset() {
 		selection = { ...initialBuilderState };
 		notice = 'Contoh dikembalikan ke bentuk awal.';
+		void persisted.discard();
 	}
 </script>
 
@@ -167,7 +253,10 @@
 
 	<dialog
 		bind:this={pickerDialog}
-		onclose={() => previousTrigger?.focus()}
+		onclose={() => {
+			bulkOpen = false;
+			previousTrigger?.focus();
+		}}
 		onkeydown={(event) => {
 			// Search inputs may consume Escape to clear their value. Close the modal regardless.
 			if (event.key === 'Escape') {
@@ -254,6 +343,66 @@
 					</li>
 				{/if}
 			</ul>
+			{#if activeSlot === 'verb'}
+				<section
+					class="space-y-2 border-t pt-4"
+					aria-labelledby="bulk-{mode}-title"
+					data-bulk-verbs
+				>
+					<h5 id="bulk-{mode}-title" class="text-sm font-semibold">Kamus verba lengkap</h5>
+					<p class="text-xs text-muted-foreground">
+						Verba di kamus ini belum punya contoh kalimat bersumber, jadi hanya bisa dibaca dan
+						belum bisa dipilih.
+					</p>
+					<p role="status" class="text-sm" data-bulk-status>
+						{#if bulkQuery.length < 2}
+							Ketik minimal dua huruf untuk mencari di kamus lengkap.
+						{:else if !bulkSharafState.data && bulkSharafState.busy}
+							Sedang menyiapkan kamus lengkap…
+						{:else if !bulkSharafState.data}
+							Kamus lengkap belum bisa dimuat. Pilihan terkurasi di atas tetap tersedia.
+						{:else if enrichmentState.busy}
+							{bulkMatches.length.toLocaleString('id-ID')} verba ditemukan. Arti Indonesia masih dimuat.
+						{:else}
+							{bulkMatches.length.toLocaleString('id-ID')} verba ditemukan.
+						{/if}
+					</p>
+					{#if bulkMatches.length}
+						<VirtualGrid
+							items={bulkMatches}
+							rowHeight={116}
+							minColumnWidth={240}
+							label="Hasil kamus verba lengkap"
+							class="h-72"
+						>
+							{#snippet children(entry)}
+								<div
+									role="listitem"
+									class="flex h-full flex-col justify-between overflow-hidden rounded-lg border bg-background p-3"
+									data-bulk-verb={entry.id}
+								>
+									<span lang="ar" dir="rtl" class="text-xl leading-[1.8]">{entry.lemma}</span>
+									<span class="line-clamp-2 text-sm font-medium">{entry.meaning}</span>
+									<span class="text-xs text-muted-foreground">
+										{entry.bab ? 'Bab ' + entry.bab.number : 'Bab belum tercatat'}{entry.root
+											? ' · akar ' + entry.root
+											: ''} · belum bisa dipilih
+									</span>
+								</div>
+							{/snippet}
+						</VirtualGrid>
+					{/if}
+				</section>
+			{/if}
+			<p class="text-xs text-muted-foreground" data-choice-storage={choiceStorage.status}>
+				{#if choiceStorage.status === 'unavailable'}
+					Pilihan tidak disimpan karena penyimpanan browser tidak tersedia, misalnya dalam mode
+					privat. Pilihan hilang saat halaman dimuat ulang.
+				{:else}
+					Pilihan disimpan di perangkat ini dan dipulihkan saat Anda membuka halaman ini lagi.
+					Gunakan Reset untuk kembali ke contoh awal.
+				{/if}
+			</p>
 			<p class="text-xs text-muted-foreground">
 				Kata yang cocok ditampilkan sebagai pilihan aktif. Kata yang belum cocok tetap terlihat
 				dengan alasan, tetapi tidak bisa dipilih. Tidak semua entri kamus boleh digunakan langsung.

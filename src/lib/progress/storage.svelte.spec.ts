@@ -1,11 +1,16 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import type { LessonProgress, ProgressBackup } from './lessons.js';
 import {
+	deleteDynamicChoice,
 	importProgressBackup,
+	progressDatabaseVersion,
+	readDynamicChoices,
 	readProgressSnapshot,
 	saveProgress,
-	saveAttempt
+	saveAttempt,
+	saveDynamicChoice
 } from './storage.js';
+import type { DynamicChoice } from './dynamic-choices.js';
 import type { LearningAttempt } from '#lib/domain/roadmap/evidence.js';
 
 // TEST FIXTURE — NOT A LESSON. The browser runner uses its own isolated origin.
@@ -163,5 +168,136 @@ describe('RM-05 immutable attempt transactions', () => {
 			marks: [],
 			attempts: [answer]
 		});
+	});
+});
+
+describe('D-06 schema v4 migration and example choices', () => {
+	const choice: DynamicChoice = {
+		cardId: 'sentence-fixture-card',
+		contentRevision: 5,
+		selection: { frame: 'fixture-frame-b' },
+		at: 100
+	};
+	const answer: LearningAttempt = {
+		id: 'fixture-g06-attempt',
+		itemId: 'g06-reading-action-order',
+		lessonId: 'lesson-u10-01',
+		contentRevision: 1,
+		competencyIds: ['CB-22'],
+		skill: 'structure',
+		outcome: 'correct',
+		assisted: false,
+		selfAssessed: true,
+		seenWhileAuthoring: false,
+		at: 100
+	};
+
+	/** Builds the v3 database exactly as the previous release created it, with data in every store. */
+	async function createVersion3() {
+		await new Promise<void>((resolve, reject) => {
+			const request = indexedDB.open('belajar-bahasa-arab-progres', 3);
+			request.onupgradeneeded = () => {
+				const db = request.result;
+				db.createObjectStore('lessons', { keyPath: 'lessonId' }).put(completed);
+				db.createObjectStore('marks', { keyPath: 'stepId' }).put({
+					stepId: 'step-fixture',
+					mark: 'skipped',
+					at: 10
+				});
+				db.createObjectStore('attempts', { keyPath: 'id' }).put(answer);
+			};
+			request.onsuccess = () => {
+				request.result.close();
+				resolve();
+			};
+			request.onerror = () => reject(request.error);
+		});
+	}
+
+	it('upgrades v3 to v4 in place: existing records survive and the new store exists', async () => {
+		expect(progressDatabaseVersion).toBe(4);
+		await createVersion3();
+		expect(await readProgressSnapshot()).toEqual({
+			lessons: [completed],
+			marks: [{ stepId: 'step-fixture', mark: 'skipped', at: 10 }],
+			attempts: [answer]
+		});
+		expect(await readDynamicChoices()).toEqual([]);
+		const names = await new Promise<string[]>((resolve, reject) => {
+			const request = indexedDB.open('belajar-bahasa-arab-progres');
+			request.onsuccess = () => {
+				const names = [...request.result.objectStoreNames].sort();
+				const version = request.result.version;
+				request.result.close();
+				resolve([...names, 'v' + version]);
+			};
+			request.onerror = () => reject(request.error);
+		});
+		expect(names).toEqual(['attempts', 'dynamicChoices', 'lessons', 'marks', 'v4']);
+	});
+
+	it('creates a fresh database straight at v4 without a second database', async () => {
+		await saveDynamicChoice(choice);
+		const databases = (await indexedDB.databases()).filter(
+			(item) => item.name === 'belajar-bahasa-arab-progres'
+		);
+		expect(databases).toHaveLength(1);
+		expect(databases[0]!.version).toBe(4);
+	});
+
+	it('saves, reads, replaces with the newest write, and deletes a choice', async () => {
+		await saveDynamicChoice(choice);
+		await saveDynamicChoice({ ...choice, at: 300, selection: { frame: 'fixture-frame-c' } });
+		await saveDynamicChoice({ ...choice, at: 200, selection: { frame: 'older' } });
+		expect(await readDynamicChoices()).toEqual([
+			{ ...choice, at: 300, selection: { frame: 'fixture-frame-c' } }
+		]);
+		await deleteDynamicChoice(choice.cardId);
+		expect(await readDynamicChoices()).toEqual([]);
+		await expect(deleteDynamicChoice('never-saved')).resolves.toBeUndefined();
+	});
+
+	it('rejects an invalid choice and ignores malformed stored rows', async () => {
+		await expect(saveDynamicChoice({ ...choice, selection: {} })).rejects.toThrow();
+		await saveDynamicChoice(choice);
+		await new Promise<void>((resolve, reject) => {
+			const request = indexedDB.open('belajar-bahasa-arab-progres');
+			request.onsuccess = () => {
+				const tx = request.result.transaction('dynamicChoices', 'readwrite');
+				tx.objectStore('dynamicChoices').put({ cardId: 'broken', selection: 'nope' });
+				tx.oncomplete = () => {
+					request.result.close();
+					resolve();
+				};
+				tx.onerror = () => reject(tx.error);
+			};
+			request.onerror = () => reject(request.error);
+		});
+		expect(await readDynamicChoices()).toEqual([choice]);
+	});
+
+	it('keeps choices out of the snapshot and the backup, so progress export is unchanged', async () => {
+		await saveDynamicChoice(choice);
+		expect(await readProgressSnapshot()).toEqual({ lessons: [], marks: [], attempts: [] });
+	});
+
+	it('merges a G-06 attempt by id through backup import, idempotently', async () => {
+		const backup: ProgressBackup = {
+			schemaVersion: 2,
+			lessons: [],
+			marks: [],
+			attempts: [answer]
+		};
+		await saveAttempt(answer);
+		await importProgressBackup(backup);
+		await importProgressBackup({
+			...backup,
+			attempts: [{ ...answer, id: 'fixture-g06-attempt-2', at: 200 }, answer]
+		});
+		const { attempts } = await readProgressSnapshot();
+		expect(attempts.map((item) => item.id).sort()).toEqual([
+			'fixture-g06-attempt',
+			'fixture-g06-attempt-2'
+		]);
 	});
 });
