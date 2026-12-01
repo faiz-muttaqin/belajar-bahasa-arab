@@ -138,7 +138,11 @@ export function noun(
 	return reasons;
 }
 
-export function agreeGender(verb: FrameSlot, subject: FrameSlot, subjectLabel: string): FrameReason[] {
+export function agreeGender(
+	verb: FrameSlot,
+	subject: FrameSlot,
+	subjectLabel: string
+): FrameReason[] {
 	if (!verb.features.gender || !subject.features.gender) {
 		return [reason('missing-feature', 'Gender fi‘il atau ' + subjectLabel + ' belum dicatat.')];
 	}
