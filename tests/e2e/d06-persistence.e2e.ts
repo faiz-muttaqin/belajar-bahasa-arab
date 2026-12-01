@@ -126,7 +126,7 @@ test('D-06 a choice whose frame or card changed falls back to the original with 
 	await page.reload();
 	await expect(card).toHaveAttribute('data-inline-selected', 'sifat-nakirah');
 	await expect(card.locator('[aria-live="polite"]')).toContainText(
-		'Contoh ini diperbarui sejak pilihan terakhir'
+		'Contoh ini sudah diperbarui sejak pilihan terakhir'
 	);
 });
 
