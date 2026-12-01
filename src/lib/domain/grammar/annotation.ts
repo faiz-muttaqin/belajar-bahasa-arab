@@ -63,7 +63,27 @@ export type RoleId =
 	| 'mudhaf-ilaih'
 	| 'harf-jar'
 	| 'majrur'
-	| 'zharf';
+	| 'zharf'
+	| 'harf-athaf'
+	| 'maathuf'
+	| 'maathuf-alaih'
+	| 'ism-mawshul'
+	| 'shilah'
+	| 'harf-syarth'
+	| 'fiil-syarth'
+	| 'jawab-syarth'
+	| 'harf-nafy'
+	| 'harf-nasikh'
+	| 'ism-nasikh'
+	| 'khabar-nasikh'
+	| 'harf-istidrak'
+	| 'hal'
+	| 'shahib-hal'
+	| 'adat-istitsna'
+	| 'mustatsna'
+	| 'mustatsna-minhu'
+	| 'tamyiz'
+	| 'mumayyaz';
 
 export const ROLE_LABELS: Record<RoleId, string> = {
 	mubtada: 'Mubtada’',
@@ -78,7 +98,27 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'mudhaf-ilaih': 'Muḍāf ilaih',
 	'harf-jar': 'Harf jarr',
 	majrur: 'Majrūr',
-	zharf: 'Ẓarf'
+	zharf: 'Ẓarf',
+	'harf-athaf': 'Harf ‘aṭf',
+	maathuf: 'Ma‘ṭūf',
+	'maathuf-alaih': 'Ma‘ṭūf ‘alaih',
+	'ism-mawshul': 'Isim mawṣūl',
+	shilah: 'Ṣilah',
+	'harf-syarth': 'Adāt syarṭ',
+	'fiil-syarth': 'Fi‘l asy-syarṭ',
+	'jawab-syarth': 'Jawāb asy-syarṭ',
+	'harf-nafy': 'Harf nafy',
+	'harf-nasikh': 'Harf nāsikh',
+	'ism-nasikh': 'Ism harf nāsikh',
+	'khabar-nasikh': 'Khabar harf nāsikh',
+	'harf-istidrak': 'Harf istidrāk',
+	hal: 'Ḥāl',
+	'shahib-hal': 'Ṣāḥib al-ḥāl',
+	'adat-istitsna': 'Adāt istitsnā’',
+	mustatsna: 'Mustatsnā',
+	'mustatsna-minhu': 'Mustatsnā minhu',
+	tamyiz: 'Tamyīz',
+	mumayyaz: 'Mumayyaz'
 };
 
 /** Short Indonesian gloss of the role itself, shown with the legend. */
@@ -95,7 +135,27 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'mudhaf-ilaih': 'kata kedua iḍāfah',
 	'harf-jar': 'huruf yang menjarrkan isim sesudahnya',
 	majrur: 'isim yang dijarrkan',
-	zharf: 'keterangan tempat atau waktu (maf‘ūl fīh)'
+	zharf: 'keterangan tempat atau waktu (maf‘ūl fīh)',
+	'harf-athaf': 'huruf yang menyambung dua kata atau dua klausa',
+	maathuf: 'unsur yang disambungkan ke unsur sebelumnya',
+	'maathuf-alaih': 'unsur awal tempat unsur berikutnya disambungkan',
+	'ism-mawshul': 'kata “yang” yang membuka klausa ṣilah',
+	shilah: 'klausa yang melengkapi isim mawṣūl',
+	'harf-syarth': 'partikel “jika” yang membuka klausa syarat',
+	'fiil-syarth': 'klausa syarat',
+	'jawab-syarth': 'akibat dari syarat',
+	'harf-nafy': 'partikel negasi',
+	'harf-nasikh': 'inna dan saudaranya: menaṣabkan isim dan merafa‘kan khabar',
+	'ism-nasikh': 'isim yang dinaṣabkan oleh harf nāsikh',
+	'khabar-nasikh': 'khabar yang dirafa‘kan harf nāsikh',
+	'harf-istidrak': 'partikel yang meluruskan atau menyanggah, tanpa menaṣabkan',
+	hal: 'keadaan pelaku atau objek saat kejadian',
+	'shahib-hal': 'kata yang keadaannya diterangkan oleh ḥāl',
+	'adat-istitsna': 'partikel pengecualian',
+	mustatsna: 'yang dikecualikan',
+	'mustatsna-minhu': 'kelompok tempat pengecualian dibuat',
+	tamyiz: 'isim nakirah yang menjelaskan jumlah atau ukuran',
+	mumayyaz: 'bilangan atau ukuran yang dijelaskan tamyīz'
 };
 
 export type RelationType =
@@ -106,7 +166,16 @@ export type RelationType =
 	| 'fiil-fail'
 	| 'fiil-naib-fail'
 	| 'fiil-maful-bih'
-	| 'dhamir-marji';
+	| 'dhamir-marji'
+	| 'athaf'
+	| 'mawshul-shilah'
+	| 'syarth-jawab'
+	| 'nasikh-ism'
+	| 'nasikh-khabar'
+	| 'hal-shahib'
+	| 'adat-mustatsna'
+	| 'mustatsna-minhu'
+	| 'tamyiz-mumayyaz';
 
 export const RELATION_LABELS: Record<RelationType, string> = {
 	'naat-manut': 'Na‘at–man‘ūt',
@@ -116,7 +185,16 @@ export const RELATION_LABELS: Record<RelationType, string> = {
 	'fiil-fail': 'Fi‘il–fā‘il',
 	'fiil-naib-fail': 'Fi‘il–nā’ib al-fā‘il',
 	'fiil-maful-bih': 'Fi‘il–maf‘ūl bih',
-	'dhamir-marji': 'Kata ganti–rujukan'
+	'dhamir-marji': 'Kata ganti–rujukan',
+	athaf: 'Ma‘ṭūf–ma‘ṭūf ‘alaih',
+	'mawshul-shilah': 'Isim mawṣūl–ṣilah',
+	'syarth-jawab': 'Syarṭ–jawāb',
+	'nasikh-ism': 'Harf nāsikh–ism',
+	'nasikh-khabar': 'Ism–khabar harf nāsikh',
+	'hal-shahib': 'Ḥāl–ṣāḥib al-ḥāl',
+	'adat-mustatsna': 'Adāt istitsnā’–mustatsnā',
+	'mustatsna-minhu': 'Mustatsnā–mustatsnā minhu',
+	'tamyiz-mumayyaz': 'Tamyīz–mumayyaz'
 };
 
 /**
@@ -135,7 +213,16 @@ export const RELATION_ROLES: Record<
 	'fiil-fail': { from: ['fiil'], to: ['fail'] },
 	'fiil-naib-fail': { from: ['fiil'], to: ['naib-fail'] },
 	'fiil-maful-bih': { from: ['fiil'], to: ['maful-bih'] },
-	'dhamir-marji': null
+	'dhamir-marji': null,
+	athaf: { from: ['maathuf'], to: ['maathuf-alaih'] },
+	'mawshul-shilah': { from: ['ism-mawshul'], to: ['shilah'] },
+	'syarth-jawab': { from: ['fiil-syarth'], to: ['jawab-syarth'] },
+	'nasikh-ism': { from: ['harf-nasikh'], to: ['ism-nasikh'] },
+	'nasikh-khabar': { from: ['ism-nasikh'], to: ['khabar-nasikh'] },
+	'hal-shahib': { from: ['hal'], to: ['shahib-hal'] },
+	'adat-mustatsna': { from: ['adat-istitsna'], to: ['mustatsna'] },
+	'mustatsna-minhu': { from: ['mustatsna'], to: ['mustatsna-minhu'] },
+	'tamyiz-mumayyaz': { from: ['tamyiz'], to: ['mumayyaz'] }
 };
 
 export type SharafKind =
@@ -167,7 +254,8 @@ export type FinalVowel = {
 	reason: string;
 };
 
-export type TokenSegmentKind = 'definite-article' | 'stem' | 'attached-pronoun';
+export type TokenSegmentKind =
+	'definite-article' | 'stem' | 'attached-pronoun' | 'conjunction' | 'preposition';
 
 /** A part of one word. Segments are explanation only and never become separate words. */
 export type TokenSegment = {
@@ -210,7 +298,8 @@ export type AnnotationRelation = {
 export type AnnotationOrigin =
 	| { kind: 'lesson'; lessonSlug: string; group: number; sentence: number }
 	| { kind: 'grammar-rule'; ruleId: string; exampleId: string }
-	| { kind: 'phrase-rule'; ruleId: string; exampleId: string };
+	| { kind: 'phrase-rule'; ruleId: string; exampleId: string }
+	| { kind: 'clause-rule'; ruleId: string; exampleId: string };
 
 export type RuleLink = {
 	label: string;
@@ -232,6 +321,16 @@ export type RuleLinkPath =
 	| 'kaidah/frasa/#maqshur-manqush'
 	| 'kaidah/frasa/#kata-mabni'
 	| 'kaidah/frasa/#idafah-nasb-marifah'
+	| 'kaidah/klausa/#coordination'
+	| 'kaidah/klausa/#relative-clauses'
+	| 'kaidah/klausa/#conditions'
+	| 'kaidah/klausa/#reasons'
+	| 'kaidah/klausa/#contrast'
+	| 'kaidah/klausa/#adjuncts'
+	| 'kaidah/klausa/#istitsna-edge'
+	| 'kaidah/klausa/#lakin-lakinna'
+	| 'kaidah/klausa/#tamyiz-numbers'
+	| 'kaidah/klausa/#hal-types'
 	| 'belajar/isim-fiil-harf/#bedah-kalimat'
 	| 'kaidah/kalimat/';
 

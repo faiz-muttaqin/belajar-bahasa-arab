@@ -43,7 +43,7 @@ export const aj = {
  * digital copy used for citing is on Arabic Wikisource (the copy is licensed CC BY-SA 4.0). It is
  * one long page without chapter pages, so a locator names the section by its opening words.
  */
-const qatrUrl =
+export const qatrUrl =
 	'https://ar.wikisource.org/wiki/%D8%A7%D8%A8%D9%86_%D9%87%D8%B4%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%B1%D9%8A_-_%D9%82%D8%B7%D8%B1_%D8%A7%D9%84%D9%86%D8%AF%D9%89_%D9%88%D8%A8%D9%84_%D8%A7%D9%84%D8%B5%D8%AF%D9%89';
 const qatrAnNada = (locator: string): AnnotationSource => ({
 	label: 'Qaṭr an-Nadā (Wikisource Arab)',
