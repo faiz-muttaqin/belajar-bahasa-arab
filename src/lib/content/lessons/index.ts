@@ -8,6 +8,7 @@ import { wordClassesLesson } from './word-classes.js';
 import type { ProgressLesson } from '#lib/progress/lessons.js';
 import { competencies } from '../competencies.js';
 import { collectEvidenceItems } from '../evidence.js';
+import { collectG06EvidenceItems, g06ReadingPractice } from '../g06-evidence.js';
 import { stage3CheckpointGroups, collectCheckpointEvidenceItems } from '../checkpoints.js';
 import { stage2CheckpointGroups } from '../checkpoints-stage2.js';
 import { stage1CheckpointGroups } from '../checkpoints-stage1.js';
@@ -47,10 +48,14 @@ for (const group of publishedCheckpointGroups) {
 }
 export const evidenceItems = [
 	...collectEvidenceItems(lessons),
-	...collectCheckpointEvidenceItems(publishedCheckpointGroups)
+	...collectCheckpointEvidenceItems(publishedCheckpointGroups),
+	...collectG06EvidenceItems(lessons)
 ];
 if (new Set(evidenceItems.map((item) => item.id)).size !== evidenceItems.length)
 	throw new Error('Duplicate evidence item across lessons and checkpoints');
+
+/** G-06 reading self-assessments: the item, its published lesson and that lesson's revision. */
+export const g06ReadingEvidence = g06ReadingPractice(lessons);
 
 export function lessonsFor(track: LessonTrack) {
 	return lessons.filter((lesson) => lesson.track === track);

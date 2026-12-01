@@ -284,7 +284,10 @@ test('RM-05 upgrades an existing v2 database without losing completion or marks'
 				};
 			})
 	);
-	expect(snapshot).toEqual({ version: 3, stores: ['attempts', 'lessons', 'marks'] });
+	expect(snapshot).toEqual({
+		version: 4,
+		stores: ['attempts', 'dynamicChoices', 'lessons', 'marks']
+	});
 });
 
 test.describe('RM-05 no-JavaScript fallback', () => {

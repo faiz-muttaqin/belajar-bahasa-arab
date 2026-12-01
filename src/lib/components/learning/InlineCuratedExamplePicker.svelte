@@ -5,6 +5,7 @@
 		type InlineExampleSource
 	} from '#lib/domain/grammar/inline-curated-examples.js';
 	import type { FrameChoice } from '#lib/domain/grammar/sentence-clause-frames.js';
+	import { choiceStorage } from '#lib/progress/dynamic-choices.svelte.js';
 
 	let {
 		source,
@@ -159,9 +160,14 @@
 				</li>
 			{/each}
 		</ul>
-		<p class="text-xs text-muted-foreground">
-			Perubahan hanya berlaku di kartu ini sampai halaman dimuat ulang. Gunakan Reset untuk kembali
-			ke contoh awal.
+		<p class="text-xs text-muted-foreground" data-choice-storage={choiceStorage.status}>
+			{#if choiceStorage.status === 'unavailable'}
+				Pilihan tidak disimpan karena penyimpanan browser tidak tersedia, misalnya dalam mode
+				privat. Pilihan hilang saat halaman dimuat ulang.
+			{:else}
+				Pilihan disimpan di perangkat ini dan dipulihkan saat Anda membuka halaman ini lagi. Gunakan
+				Reset untuk kembali ke contoh awal.
+			{/if}
 		</p>
 	</div>
 </dialog>

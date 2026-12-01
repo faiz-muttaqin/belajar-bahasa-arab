@@ -101,3 +101,15 @@ Kontrak `LexemeRecord`, `WordSurface`, `MorphFeatures`, `SurfaceEvidence`, dan v
 - Setiap bingkai mencatat sumber dan asal bentuk. Bentuk variasi penulis (gender, kasus, klitik) ditandai `authored-variant` dengan bentuk asalnya. Semua tetap `draft`. [Audit D-05b/c](../data/dynamic-clauses-d05bc-audit.md) memuat tiap bingkai, hasil verifikasi bahasa dua tahap oleh Fable dan batas buktinya.
 
 **Masih terbuka:** D-06 (progres latihan, cache, pencarian besar), tinjauan guru bahasa Arab atas seluruh bingkai, dan kartu G-05 yang belum punya alternatif bersumber.
+
+## Catatan D-06: simpan pilihan, latihan G-06 dan pencarian verba bertahap (1 Desember 2026)
+
+**Dikerjakan:**
+
+- **Pilihan contoh disimpan per kartu.** Database progres yang sama naik dari v3 ke v4 dengan satu store baru, `dynamicChoices` (kunci `cardId`); store dan catatan lama tidak disentuh. Satu catatan berisi `cardId` stabil (`grammar-…`, `phrase-…`, `sentence-…`, `clause-…`, `g06-nominal`, `g06-verbal`), `contentRevision` (hash isi kartu asli, berubah otomatis bila kartu ditulis ulang), pilihan (id bingkai, atau satu id per slot untuk G-06) dan waktu. Bila bingkai sudah tidak ada atau kartu berubah, contoh awal ditampilkan dengan satu pesan singkat dan catatan lama dibuang. Reset menghapus catatan. Pilihan **tidak** ikut ekspor atau impor progres karena bukan bukti belajar.
+- **Latihan G-06 memakai model RM-05.** Tiga pertanyaan bacaan di `/kaidah/praktik/` kini punya penilaian diri (`SelfAssessment`) yang menyimpan `LearningAttempt` ke store `attempts`, dengan aturan keterampilan dan kompetensi yang sama. Pemetaan ke pelajaran dan kompetensi adalah **asumsi penulis**, belum ditinjau guru: `action-order` ke `lesson-u10-01` / CB-22; `hidden-agent` dan `object-case` ke `lesson-u9-04` / CB-14, semuanya `structure`. Karena penilaian diri, hasilnya paling tinggi "Paham pada contoh". Jawaban ikut ekspor dan impor (digabung per id).
+- **Pencarian verba bertahap.** Saat pemilih fi‘il G-06 dibuka, leksikon verba lengkap (7.938 lema, aset statis yang sudah ada) dimuat lewat `prepareBulkSharaf`, lalu dicari mulai dua huruf dan ditampilkan dengan `VirtualGrid`. Baris dari kamus lengkap hanya bisa dibaca: belum ada bingkai bersumber, jadi tidak bisa dipilih (fail-closed).
+- **Offline.** Leksikon disimpan di IndexedDB katalog dan service worker tidak perlu diubah; arti Indonesia (`verbs-enrich`) hanya bergantung pada cache HTTP, sehingga saat offline pencarian Arab tetap berjalan, tetapi arti bisa kosong.
+- **Tanpa IndexedDB** (mode privat atau diblokir): semua kartu tetap berfungsi di memori dan satu kalimat menyatakan bahwa pilihan tidak disimpan.
+
+**Masih terbuka:** uji di perangkat nyata dan pembaca layar, tinjauan guru atas pemetaan kompetensi G-06, pilihan ikut ekspor bila kelak dianggap perlu, dan kartu yang masih statis.
