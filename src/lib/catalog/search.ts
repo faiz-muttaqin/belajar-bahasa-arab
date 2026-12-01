@@ -1,5 +1,6 @@
 import { stripHarakat } from '#lib/domain/arabic/harakat.js';
 import { groupOfTable } from '#lib/content/reference-groups.js';
+import { KAIDAH_STAGE_LABELS, type KaidahPage } from '#lib/content/kaidah-competencies.js';
 import type { Catalog } from './types.js';
 import type { SharafEntry } from '#lib/domain/sharaf/lexicon.js';
 import { QURAN_GROUPS } from '#lib/domain/vocabulary/types.js';
@@ -11,7 +12,8 @@ export const searchKinds = {
 	lesson: 'Pelajaran',
 	exercise: 'Latihan',
 	reference: 'Jenis kata',
-	akar: 'Keluarga akar'
+	akar: 'Keluarga akar',
+	kaidah: 'Kaidah'
 } as const;
 
 export type SearchKind = keyof typeof searchKinds;
@@ -19,6 +21,7 @@ type LessonLink = `${'belajar' | 'iqra'}/${string}/`;
 type SearchLink =
 	| LessonLink
 	| `akar/${string}/`
+	| `${KaidahPage}#${string}`
 	| `${LessonLink | 'kosakata/' | 'rujukan/fiil/' | 'rujukan/isim/' | 'rujukan/harf/' | 'rujukan/kata-tanya/' | 'rujukan/' | 'sharaf/'}#${string}`;
 
 type Entry = {
@@ -33,7 +36,12 @@ type SearchEntry = Entry & { primary: string; arabicKey: string; secondary: stri
 const arabicPattern = /\p{Script=Arabic}/u;
 
 function normalize(text: string) {
+	// Transliteration marks (ḍ, ā, ṣ) and the ‘ and ’ of “na‘at” are folded away, so “idafah”
+	// finds “iḍāfah” and “naat” finds “na‘at”. Both sides of a comparison are folded the same way.
 	return stripHarakat(text.normalize('NFKC'))
+		.normalize('NFD')
+		.replace(/\p{M}/gu, '')
+		.replace(/[‘’ʻʼʿʾ'`]/gu, '')
 		.toLowerCase()
 		.replace(/[أإآٱ]/gu, 'ا')
 		.replace(/ى/gu, 'ي')
@@ -244,6 +252,24 @@ export function indexCatalog(
 						WORD_KIND_LABELS[branch.kind]
 					])
 				]
+			)
+		);
+	}
+
+	// G-06: one result per kaidah, linking to its section. The statement and example words are
+	// searchable text only; the card shows the title, the Arabic term and the stage.
+	for (const rule of catalog.kaidah ?? []) {
+		entries.push(
+			buildEntry(
+				{
+					key: `kaidah:${rule.id}`,
+					kind: 'kaidah',
+					href: `${rule.page}#${rule.anchor}`,
+					title: rule.title,
+					arabic: rule.arabicTerm,
+					context: KAIDAH_STAGE_LABELS[rule.stage]
+				},
+				[rule.summary ?? '', rule.statement, ...rule.exampleArabic]
 			)
 		);
 	}

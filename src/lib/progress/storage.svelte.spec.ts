@@ -11,6 +11,8 @@ import {
 	saveDynamicChoice
 } from './storage.js';
 import type { DynamicChoice } from './dynamic-choices.js';
+import { parseProgressBackup, serializeProgress } from './lessons.js';
+import { kaidahComposePractice, kaidahRecallPractice } from '#lib/content/lessons/index.js';
 import type { LearningAttempt } from '#lib/domain/roadmap/evidence.js';
 
 // TEST FIXTURE — NOT A LESSON. The browser runner uses its own isolated origin.
@@ -299,5 +301,53 @@ describe('D-06 schema v4 migration and example choices', () => {
 			'fixture-g06-attempt',
 			'fixture-g06-attempt-2'
 		]);
+	});
+
+	it('stores G-06 recall and composition answers in `attempts` and round-trips them through export and import', async () => {
+		// No new store: recall and composition use the RM-05 attempt model, so the database stays at v4.
+		expect(progressDatabaseVersion).toBe(4);
+		const recall = kaidahRecallPractice[0]!;
+		const compose = kaidahComposePractice[0]!;
+		const attempts: LearningAttempt[] = [
+			{
+				id: 'fixture-kaidah-recall',
+				itemId: recall.itemId,
+				lessonId: recall.lessonId,
+				contentRevision: recall.contentRevision,
+				competencyIds: [...recall.competencyIds],
+				skill: recall.skill,
+				outcome: 'correct',
+				assisted: false,
+				selfAssessed: true,
+				seenWhileAuthoring: false,
+				at: 100
+			},
+			{
+				id: 'fixture-kaidah-compose',
+				itemId: compose.itemId,
+				lessonId: compose.lessonId,
+				contentRevision: compose.contentRevision,
+				competencyIds: [...compose.competencyIds],
+				skill: compose.skill,
+				outcome: 'incorrect',
+				assisted: false,
+				selfAssessed: false,
+				seenWhileAuthoring: false,
+				at: 200
+			}
+		];
+		for (const attempt of attempts) await saveAttempt(attempt);
+		const exported = serializeProgress([], [], (await readProgressSnapshot()).attempts);
+		await clearTestProgress();
+		expect((await readProgressSnapshot()).attempts).toEqual([]);
+		await importProgressBackup(parseProgressBackup(exported));
+		// Importing the same file again changes nothing.
+		await importProgressBackup(parseProgressBackup(exported));
+		const { attempts: restored } = await readProgressSnapshot();
+		expect(restored.map((item) => item.id).sort()).toEqual([
+			'fixture-kaidah-compose',
+			'fixture-kaidah-recall'
+		]);
+		expect(restored.find((item) => item.itemId === recall.itemId)?.skill).toBe('recall');
 	});
 });
