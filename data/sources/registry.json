@@ -215,7 +215,7 @@
 			"license": "CC BY-SA 4.0",
 			"usage": "verbatim",
 			"path": "data/third-party/wiktionary-roots",
-			"caveat": "Raw wikitext of twelve pilot roots at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
+			"caveat": "Raw wikitext of 42 root appendix pages (12 pilot, 30 KA-05) at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
 		},
 		{
 			"id": "maqayis",

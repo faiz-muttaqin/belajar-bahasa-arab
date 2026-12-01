@@ -43,10 +43,16 @@
 		},
 		{
 			"file": "keluarga-akar.md",
-			"status": "planned",
-			"evidence": [],
-			"remaining": "KA-01 to KA-06: data contract and pattern classifier, Wiktionary root and Lane root-article builder, 12-root pilot with Indonesian explanations checked by Fable, /akar/ pages and word-card section, scale-up and translation of English glosses.",
-			"next": "KA-01 to KA-04 pilot PR"
+			"status": "partial",
+			"evidence": [
+				"src/lib/domain/roots/validate.ts",
+				"src/lib/domain/roots/classify.ts",
+				"src/lib/content/root-families/index.ts",
+				"src/routes/akar/[slug]/+page.svelte",
+				"tests/e2e/keluarga-akar.e2e.ts"
+			],
+			"remaining": "KA-05 next waves (roots without a Wiktionary appendix page or Lane article), KA-06 translation of English glosses, Maqayis page numbers against the Harun edition, real-device checks, end-to-end ustadz review. 42 roots and 637 branches are draft.",
+			"next": "KA-05 wave 2 or KA-06 after the owner tries /akar/"
 		},
 		{
 			"file": "kosakata-msa-modern-dan-serapan.md",
