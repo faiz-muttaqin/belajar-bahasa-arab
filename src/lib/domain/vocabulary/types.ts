@@ -5,6 +5,7 @@
  */
 import type { ReviewStatus } from '#lib/domain/reference/table.js';
 import { hasApprovingReview, type ReviewRecord, type ReviewerRole } from '#lib/domain/review.js';
+import { formationIssues, pluralKindIssue } from './morphology.js';
 import {
 	validateResearchAudit,
 	type ResearchAudit,
@@ -191,6 +192,11 @@ export function validateVocab(item: VocabularyItem): VocabIssue[] {
 				add('Feminine adjective belongs to an adjective entry');
 			}
 			if (item.msa.attestation !== 'curated-draft') add('Unexpected MSA attestation status');
+			if (item.msa.plural) {
+				const issue = pluralKindIssue(item.arabic, item.msa.plural);
+				if (issue) add(issue);
+			}
+			for (const message of formationIssues(item)) add(message);
 		}
 	} else if (item.msa) add('MSA metadata outside the MSA collection');
 	if (item.research) {

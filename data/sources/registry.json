@@ -1,6 +1,6 @@
 {
 	"schema": 1,
-	"note": "Every source used for dictionary content. copyrightStatus and usage decide what may enter the public repository; see docs/data/copyright-policy.md. scripts/check-sources.mjs enforces the rules.",
+	"note": "Every source used for dictionary content, plus per-page licence notes (pages) for the open-licence pages that the site cites. copyrightStatus and usage decide what may enter the public repository; see docs/data/copyright-policy.md. scripts/check-sources.mjs enforces the rules.",
 	"sources": [
 		{
 			"id": "tanzil-uthmani",
@@ -226,6 +226,234 @@
 			"copyrightStatus": "public-domain",
 			"usage": "quotation",
 			"caveat": "The original text is public domain, but the Hārūn edition's apparatus may be protected and the digital copy used to check quotations is CC BY-NC-SA 4.0. Only short quotations (at most 120 characters) with a volume/page locator are used; no text is imported. Locators are the volume and page of that digital copy, read with the OpenITI convention that a PageVxxPyyy marker closes page yyy; this was not checked against a printed copy."
+		},
+		{
+			"id": "libretexts-intro-arabic-ii",
+			"title": "Introduction to Arabic II (Hanaa Alkassas, Layla Bahar Al-Aloom, Samira Murtada), LibreTexts Humanities",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)",
+			"copyrightStatus": "open-license",
+			"license": "CC BY 4.0",
+			"usage": "reference-only",
+			"caveat": "Licence is stated page by page; see the pages list. The site cites rule explanations only; no lesson text, example or exercise is copied."
+		},
+		{
+			"id": "libretexts-elementary-arabic",
+			"title": "Elementary Arabic (Ayman Mohamed and Sadam Issa), LibreTexts Humanities",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Elementary_Arabic_(Mohamed_and_Issa)",
+			"copyrightStatus": "open-license",
+			"license": "CC BY 4.0",
+			"usage": "reference-only",
+			"caveat": "Licence is stated page by page; see the pages list. The sibling MSU Intermediate Arabic chapters are CC BY-NC and are not registered as open."
+		},
+		{
+			"id": "libretexts-arabic-level-four",
+			"title": "Arabic Level Four (Hana Kassas), LibreTexts Humanities",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_Four",
+			"copyrightStatus": "open-license",
+			"license": "CC BY 4.0",
+			"usage": "reference-only",
+			"caveat": "Licence is stated page by page; see the pages list. Cited for participle forms only; no text or table is copied."
+		},
+		{
+			"id": "wikipedia-ar",
+			"title": "Arabic Wikipedia, grammar articles",
+			"url": "https://ar.wikipedia.org/",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "reference-only",
+			"caveat": "Encyclopaedia articles used to check rule statements. The site writes its own sentences and does not copy article text."
+		},
+		{
+			"id": "ibn-aqil-wikisource",
+			"title": "Sharḥ Ibn ‘Aqīl ‘alā Alfiyyat Ibn Mālik (Arabic Wikisource)",
+			"author": "Bahā’ ad-Dīn Ibn ‘Aqīl (d. 769 H)",
+			"url": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D8%A8%D9%86_%D8%B9%D9%82%D9%8A%D9%84",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "reference-only",
+			"caveat": "The original medieval text is in the public domain; the Wikisource copy is published under CC BY-SA 4.0. Cited by chapter for G-05 (bab al-mawṣūl); no passage is copied into the site."
+		}
+	],
+	"pages": [
+		{
+			"id": "lt-intro2-1-06",
+			"sourceId": "libretexts-intro-arabic-ii",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)/01:_Myself_and_My_Family/1.06:_Grammar_(1)",
+			"title": "1.6: Grammar (1) النسبة، ال التعريف، أدوات الاستفهام",
+			"author": "Hanaa Alkassas, Layla Bahar Al-Aloom, dan Samira Murtada",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/nisbah/"],
+			"note": "Konsep nisbah dan ma‘rifah. Pernyataan lisensi dibaca pada halaman."
+		},
+		{
+			"id": "lt-elementary-5-02",
+			"sourceId": "libretexts-elementary-arabic",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Elementary_Arabic_(Mohamed_and_Issa)/05:_Hobbies_and_Sports/5.02:_Grammar",
+			"title": "5.2: Grammar",
+			"author": "Ayman Mohamed dan Sadam Issa",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/masdar/"],
+			"note": "Konsep maṣdar sebagai verbal noun. Tidak memuat pola maṣdar bentuk turunan (G-02 audit lanjutan)."
+		},
+		{
+			"id": "lt-level4-2-06",
+			"sourceId": "libretexts-arabic-level-four",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_Four/02:/2.06:___(Active_Participle)",
+			"title": "2.6: اسم الفاعل (Active Participle)",
+			"author": "Hana Kassas",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/participle/"],
+			"note": "Pembentukan isim fā‘il. Tabel dan contoh tidak disalin."
+		},
+		{
+			"id": "lt-level4-3-05",
+			"sourceId": "libretexts-arabic-level-four",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Arabic_Level_Four/03:/3.05:___Past_Participle-",
+			"title": "3.5: اسم المفعول Past Participle",
+			"author": "Hana Kassas",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/participle/"],
+			"note": "Pembentukan isim maf‘ūl. Tabel dan contoh tidak disalin."
+		},
+		{
+			"id": "lt-intro2-3-07",
+			"sourceId": "libretexts-intro-arabic-ii",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_%28Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada%29/03%3A_My_Favorite_Season/3.07%3A_Grammar_%282%29_Answering_Why",
+			"title": "3.7: Grammar (2) Answering Why?",
+			"author": "Hanaa Alkassas, Layla Bahar Al-Aloom, dan Samira Murtada",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/klausa/"],
+			"note": "Perbedaan li’anna dan bisabab untuk klausa sebab."
+		},
+		{
+			"id": "wp-ar-hal",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/%D8%AD%D8%A7%D9%84_(%D9%86%D8%AD%D9%88)",
+			"title": "حال (نحو)",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/klausa/"],
+			"note": "Jenis ḥāl dan rābiṭ jumlah ḥāliyyah; satu-satunya sumber untuk klaim jumlah ḥāliyyah (g05-clause-audit)."
+		},
+		{
+			"id": "wp-ar-ism-fail",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/اسم_الفاعل",
+			"title": "اسم الفاعل",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/participle/amal/"],
+			"note": "Syarat ‘amal isim fā‘il."
+		},
+		{
+			"id": "wp-ar-naib-fail",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/نائب_الفاعل",
+			"title": "نائب الفاعل",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/participle/amal/"],
+			"note": "Syarat ‘amal isim maf‘ūl. Lisensi pada halaman dicek 1 Desember 2026; catatan di participle-amal.ts yang menyebut belum diperiksa sudah terpenuhi."
+		},
+		{
+			"id": "ws-ajurrumiyyah",
+			"sourceId": "ajurrumiyyah-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A2%D8%AC%D8%B1%D9%88%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%86%D8%AD%D9%88",
+			"title": "الآجرومية في النحو",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli Ibn Ājurrūm",
+			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-bab",
+			"usedBy": ["/kaidah/frasa/", "/kaidah/kalimat/", "/kaidah/klausa/"],
+			"note": "Dikutip per bab. Rute dipetakan lewat impor modul anotasi."
+		},
+		{
+			"id": "ws-qatr-an-nada",
+			"sourceId": "qatr-an-nada-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D8%A7%D8%A8%D9%86_%D9%87%D8%B4%D8%A7%D9%85_%D8%A7%D9%84%D9%86%D8%B5%D8%A7%D8%B1%D9%8A_-_%D9%82%D8%B7%D8%B1_%D8%A7%D9%84%D9%86%D8%AF%D9%89_%D9%88%D8%A8%D9%84_%D8%A7%D9%84%D8%B5%D8%AF%D9%89",
+			"title": "ابن هشام الأنصاري - قطر الندى وبل الصدى",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli Ibn Hishām",
+			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-bab",
+			"usedBy": ["/kaidah/frasa/", "/kaidah/kalimat/", "/kaidah/klausa/"],
+			"note": "Satu halaman panjang; bagian dikutip lewat kata pembukanya. Rute dipetakan lewat impor modul anotasi."
+		},
+		{
+			"id": "ws-ibn-aqil-mawsul",
+			"sourceId": "ibn-aqil-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D8%B4%D8%B1%D8%AD_%D8%A7%D8%A8%D9%86_%D8%B9%D9%82%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF_%D8%A7%D9%84%D8%A3%D9%88%D9%84/%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%88%D9%84",
+			"title": "شرح ابن عقيل/المجلد الأول/الموصول",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli Ibn ‘Aqīl",
+			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
+			"checkedOn": "2026-12-01",
+			"useType": "rujukan-bab",
+			"usedBy": ["/kaidah/klausa/"],
+			"note": "Bab al-mawṣūl."
+		},
+		{
+			"id": "wk-arabi",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/عربي",
+			"title": "Wiktionary: عربي",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/nisbah/"],
+			"note": "Pemeriksaan lema dan bentuk; tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-rasmi",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/رسمي",
+			"title": "Wiktionary: رسمي",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/nisbah/"],
+			"note": "Pemeriksaan lema dan bentuk; tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-raqmi",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/رقمي",
+			"title": "Wiktionary: رقمي",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/nisbah/"],
+			"note": "Pemeriksaan lema dan bentuk; tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-tibbi",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/طبي",
+			"title": "Wiktionary: طبي",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-01",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/nisbah/"],
+			"note": "Pemeriksaan lema dan bentuk; tidak ada definisi atau contoh yang disalin."
 		}
 	]
 }

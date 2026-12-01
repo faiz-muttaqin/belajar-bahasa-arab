@@ -79,3 +79,7 @@ Tambah 17 nomina: 13 bisnis/ekonomi dan empat pekerjaan/profesi. Ada 66 klaim pa
 ## P6 — batch 3–8, PR #69
 
 Batch 3–5 menambah 40 entri (total 223); batch 6–8 menambahkan antrean audit, pilot korpus dan rekonsiliasi kandidat. Lihat [status dan reproduksi P6](../data/p6-msa-expansion.md). LM-02 tetap partial: 152 starter masih membutuhkan audit klaim. LM-03 partial; LM-04/05 dan integrasi sense P5 belum selesai. Tidak ada klaim verifikasi penuh.
+
+## LM-02 — validator sumber independen dan klasifikasi morfologi (1 Desember 2026)
+
+Validator riset menghitung Kaikki dan Wiktionary sebagai **satu** sumber hulu, dan `research_verified` mewajibkan dua sumber hulu yang saling bebas per bidang (ADR-005, bagian amendment). `src/lib/domain/vocabulary/morphology.ts` menambah klasifikasi jamak (mudzakkar sālim, muannath sālim, taksir) dan pemeriksaan pembentukan kata (serapan, gabungan, turunan), keduanya gagal-tertutup: tanpa klaim bersumber untuk bidang itu, hasilnya `unclassified`. Tidak ada lema yang berubah status dan tidak ada akar, jamak atau asal yang ditambahkan. Tersisa: audit klaim 152 lema (sesi utama), crosswalk Al Jazeera dan Madinah, dan tinjauan klaim independen.

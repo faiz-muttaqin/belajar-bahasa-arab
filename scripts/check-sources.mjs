@@ -7,6 +7,8 @@
  * - Every folder under data/third-party/ belongs to a verbatim, allowed source.
  * - Every audit.sourceId in the verb data exists in the registry.
  * - Quotations from sources that are not public domain or open stay short.
+ * - Every per-page licence note (registry.pages, OER-04) names a registered open source and records
+ *   URL, author, licence, check date, kind of use and the site routes that rely on it.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
@@ -16,6 +18,8 @@ const USAGE = ['verbatim', 'quotation', 'original-synthesis', 'reference-only'];
 const OPEN = ['public-domain', 'open-license'];
 const MAX_QUOTE = 120; // Internal lint threshold, not a legal safe harbor.
 const ROLES = ['utama', 'pembanding'];
+const PAGE_USE = ['rujukan-konsep', 'rujukan-bab', 'bukti-leksikal'];
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'));
 const errors = [];
@@ -38,6 +42,42 @@ for (const source of registry.sources) {
 		fail(`registry ${source.id}: open-license source needs a license`);
 	if (source.path && !existsSync(source.path))
 		fail(`registry ${source.id}: path ${source.path} missing`);
+}
+
+const pageIds = new Set();
+const pageUrls = new Set();
+const today = new Date().toISOString().slice(0, 10);
+for (const page of registry.pages ?? []) {
+	const where = `registry page ${page.id}`;
+	if (!page.id || pageIds.has(page.id)) fail(`registry pages: missing or duplicate id ${page.id}`);
+	pageIds.add(page.id);
+	const source = byId.get(page.sourceId);
+	if (!source) fail(`${where}: unknown sourceId ${page.sourceId}`);
+	else if (!OPEN.includes(source.copyrightStatus))
+		fail(`${where}: source ${source.id} is not public-domain or open-license`);
+	let url = null;
+	try {
+		url = new URL(page.url);
+	} catch {
+		// reported below
+	}
+	if (!url || url.protocol !== 'https:' || url.pathname.replace(/\/$/, '') === '')
+		fail(`${where}: url must be a specific https page, not a site root`);
+	if (pageUrls.has(page.url)) fail(`${where}: duplicate url`);
+	pageUrls.add(page.url);
+	for (const key of ['title', 'author', 'license']) {
+		if (typeof page[key] !== 'string' || page[key].trim() === '') fail(`${where}: missing ${key}`);
+	}
+	if (!ISO_DATE.test(page.checkedOn ?? '') || Number.isNaN(Date.parse(page.checkedOn)))
+		fail(`${where}: checkedOn must be a YYYY-MM-DD date`);
+	else if (page.checkedOn > today) fail(`${where}: checkedOn is in the future`);
+	if (!PAGE_USE.includes(page.useType)) fail(`${where}: bad useType ${page.useType}`);
+	if (!Array.isArray(page.usedBy) || page.usedBy.length === 0)
+		fail(`${where}: usedBy needs at least one site route`);
+	for (const route of Array.isArray(page.usedBy) ? page.usedBy : []) {
+		if (!/^\/[a-z0-9\-/]*\/$/.test(route) || !existsSync(`src/routes${route}+page.svelte`))
+			fail(`${where}: usedBy route ${route} has no page under src/routes`);
+	}
 }
 
 for (const dir of existsSync('data/third-party') ? readdirSync('data/third-party') : []) {
@@ -90,6 +130,7 @@ if (errors.length) {
 }
 console.log(`check-sources: ${registry.sources.length} sources, provenance rules hold`);
 console.log(`check-sources: ${comparisonCount} comparison links`);
+console.log(`check-sources: ${pageIds.size} per-page licence notes`);
 for (const [id, total] of [...quoteTotals].sort(([a], [b]) => a.localeCompare(b))) {
 	console.log(`quotes ${id}: ${total.count} excerpts, ${total.characters} characters`);
 }

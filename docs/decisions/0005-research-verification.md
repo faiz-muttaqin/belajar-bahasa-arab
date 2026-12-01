@@ -18,6 +18,12 @@ Five existing MSA entries have partial research audits in `src/lib/content/msa-r
 
 The gate `validateResearchAudit` rejects non-specific URLs, missing evidence and unresolved conflicts; `isPublishableVocab` permits a non-religious MSA entry through the research path **only when the full coverage gate passes**. Validating metadata mechanically cannot prove the page actually supports each claim: research checking remains a distinct editorial task. The UI shows partial evidence without claiming that the whole entry is approved.
 
+## Amendment: independent witnesses (LM-02, 1 December 2026)
+
+`research_verified` now also needs **at least two independent upstream sources per displayed field**, each with a supporting claim (`independentWitnesses` and `validateResearchAudit` in `src/lib/domain/research/evidence.ts`). The upstream is the host of the claim URL, except that **kaikki.org and every Wiktionary host count as one upstream**: Kaikki is an extract of Wiktionary, so a Kaikki page and a Wiktionary page are one witness, not two. Two pages on one host (for example two Wiktionary entries) also count once. Claims that conflict or were not found are never witnesses. The rule is deliberately conservative; an added witness from another host is the only way to satisfy it. No entry is promoted by this change, and the five pilot audits stay `partial`.
+
+The same change adds `src/lib/domain/vocabulary/morphology.ts`. Plural classification (jamak mudzakkar sālim, jamak muannath sālim, jamak taksir) and the formation label (`loanword`, `compound`, `derived`) are shown only when the audit has a specific, supporting claim for that field. Otherwise the result is `unclassified`, as it is for a pair that fits no rule (suppletion such as نِسَاء beside اِمْرَأَة, a skeleton too thin to compare, or an ending such as ـَات that a form rule cannot tell from a broken plural). The classifier never creates a plural, root or origin, and `validateVocab` rejects a stored plural kind that contradicts the form, a loanword with a forced root, and a compound that is a single word.
+
 ## Source usage / licensing
 
 - Five checked lexemes: [Wiktionary Arabic entries](https://en.wiktionary.org/wiki/Wiktionary:Copyrights), CC BY-SA 4.0 / GFDL, used to cross-check lexical facts, not as copied prose; author/entry link, source section and date are stored on each claim.
