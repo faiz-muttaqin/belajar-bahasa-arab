@@ -7,7 +7,17 @@
 import type { IrabCase } from './phrase-rules.js';
 
 export type SentenceRole =
-	'topic' | 'predicate' | 'verb' | 'agent' | 'object' | 'deputy' | 'particle';
+	| 'topic'
+	| 'predicate'
+	| 'verb'
+	| 'agent'
+	| 'object'
+	| 'deputy'
+	| 'particle'
+	// Added for the issue #17 groups; the original 18 cards do not use them.
+	| 'object2'
+	| 'question'
+	| 'adjunct';
 
 export const SENTENCE_ROLE_LABELS: Record<SentenceRole, string> = {
 	topic: 'Topik / ism',
@@ -16,7 +26,10 @@ export const SENTENCE_ROLE_LABELS: Record<SentenceRole, string> = {
 	agent: 'Fā‘il / pelaku',
 	object: 'Maf‘ūl bih / objek',
 	deputy: 'Nā’ib al-fā‘il',
-	particle: 'Kata tugas'
+	particle: 'Kata tugas',
+	object2: 'Maf‘ūl bih kedua',
+	question: 'Isim tanya',
+	adjunct: 'Keterangan'
 };
 
 export type VerbMood = 'indicative' | 'jussive' | 'subjunctive';
@@ -47,8 +60,27 @@ export type SentenceExample = {
 	explanation: string;
 };
 
+export type SentenceRuleId =
+	| 'nominal'
+	| 'verbal'
+	| 'passive'
+	| 'negation'
+	| 'nawasikh'
+	| 'questions'
+	// Issue #17 groups, see sentence-rules-extended.ts.
+	| 'kana-sisters'
+	| 'inna-sisters'
+	| 'negation-nominal'
+	| 'la-jins'
+	| 'la-nahiyah'
+	| 'hamzah'
+	| 'ism-istifham'
+	| 'khabar-types'
+	| 'two-objects'
+	| 'agreement-plural';
+
 export type SentenceRule = {
-	id: 'nominal' | 'verbal' | 'passive' | 'negation' | 'nawasikh' | 'questions';
+	id: SentenceRuleId;
 	title: string;
 	arabicTerm: string;
 	summary: string;
@@ -84,7 +116,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 	{
 		id: 'nominal',
 		title: 'Jumlah ismiyyah dan bentuk khabar',
-		arabicTerm: 'الْجُمْلَةُ الْاِسْمِيَّةُ',
+		arabicTerm: 'الْجُمْلَةُ الِاسْمِيَّةُ',
 		summary:
 			'Kalimat nominal menempatkan pokok pembicaraan sebagai mubtada, kemudian memberi berita melalui khabar.',
 		keyRule:
@@ -193,9 +225,9 @@ export const sentenceRules: readonly SentenceRule[] = [
 		summary:
 			'Kalimat verbal dasar diawali fi‘il, diikuti fā‘il sebagai pelaku dan—bila fi‘il transitif—maf‘ūl bih sebagai objek.',
 		keyRule:
-			'Fā‘il adalah marfū‘, sedangkan maf‘ūl bih biasa manṣūb. Tidak semua fi‘il memerlukan objek. Perubahan urutan subjek dan verba memengaruhi analisis struktur: الطَّالِبُ يَكْتُبُ adalah jumlah ismiyyah dengan khabar berupa jumlah fi‘liyyah.',
+			'Fā‘il marfū‘, sedangkan maf‘ūl bih manṣūb. Tidak semua fi‘il memerlukan objek. Perubahan urutan subjek dan verba memengaruhi analisis struktur: الطَّالِبُ يَكْتُبُ adalah jumlah ismiyyah dengan khabar berupa jumlah fi‘liyyah.',
 		limitation:
-			'Contoh dibatasi pada satu pelaku dan satu objek. Dalam VSO dasar, fi‘il sebelum fā‘il jamak sering memakai bentuk tunggal; perlu contoh khusus ketika membahas agreement.',
+			'Contoh dibatasi pada satu pelaku dan satu objek. Dalam urutan fi‘il–fā‘il, fi‘il tetap berbentuk tunggal walaupun fā‘il-nya dual atau jamak; contohnya ada pada kelompok kesesuaian fi‘il dan pelaku jamak di bawah.',
 		examples: [
 			{
 				id: 'verbal-past',
@@ -252,7 +284,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 				],
 				translation: 'Murid itu sedang membaca buku itu.',
 				explanation:
-					'Fi‘il muḍāri‘ memiliki mood (marfū‘), sedangkan isim fā‘il dan objek memiliki i‘rab nomina.'
+					'Fi‘il muḍāri‘ memiliki mood (di sini marfū‘), sedangkan isim yang menjadi fā‘il dan maf‘ūl bih memiliki kasus.'
 			}
 		],
 		exercise: {
@@ -372,7 +404,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 		summary:
 			'Lā, lam dan lan sama-sama menegasikan, tetapi memengaruhi waktu/mood fi‘il secara berbeda.',
 		keyRule:
-			'لَا pada negasi biasa diikuti muḍāri‘ marfū‘; لَمْ menegasikan kejadian lampau dan menjazmkan muḍāri‘; لَنْ menegasikan masa depan dan menashabkan muḍāri‘. Jangan mencampurnya dengan لَا الناهية (larangan), yang juga menjazmkan.',
+			'لَا pada negasi biasa diikuti muḍāri‘ marfū‘; لَمْ menegasikan kejadian lampau dan menjazmkan muḍāri‘; لَنْ menegasikan masa depan dan menashabkan muḍāri‘. Jangan mencampurnya dengan لَا النَّاهِيَةِ (larangan), yang juga menjazmkan.',
 		limitation:
 			'Contoh memakai fi‘il shahih dengan penanda akhir terlihat (ḍamma, sukūn, fatḥa). Fi‘il mu‘tal dan af‘āl al-khamsah memiliki tanda mood lain.',
 		examples: [
@@ -438,7 +470,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 					}
 				],
 				translation: 'Murid itu tidak menulis pelajaran.',
-				explanation: 'لَا النافية tidak membuat fi‘il muḍāri‘ menjadi majzūm dalam contoh ini.'
+				explanation: 'لَا النَّافِيَةُ tidak mengubah mood: fi‘il muḍāri‘ tetap marfū‘.'
 			},
 			{
 				id: 'negation-lam',
@@ -470,7 +502,8 @@ export const sentenceRules: readonly SentenceRule[] = [
 					}
 				],
 				translation: 'Murid itu tidak menulis pelajaran tersebut (pada waktu lampau).',
-				explanation: 'لَمْ mengubah akhir muḍāri‘ dari يَكْتُبُ menjadi يَكْتُبْ (majzūm).'
+				explanation:
+					'لَمْ mengubah akhir muḍāri‘ dari يَكْتُبُ menjadi يَكْتُبْ (majzūm). Bila disambung dengan kata yang diawali hamzah waṣal, misalnya الْـ, sukūn dibaca kasrah agar dua huruf mati tidak bertemu (لَمْ يَكْتُبِ الطَّالِبُ); kasrah itu hanya penolong bacaan, bukan tanda i‘rab, dan fi‘il tetap majzūm.'
 			},
 			{
 				id: 'negation-lan',
@@ -515,7 +548,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 	},
 	{
 		id: 'nawasikh',
-		title: 'Kāna dan inna mengubah susunan nominal',
+		title: 'Kāna dan inna mengubah i‘rab kalimat nominal',
 		arabicTerm: 'كَانَ وَإِنَّ وَأَخَوَاتُهُمَا',
 		summary: 'Amil nāsikh masuk ke kalimat nominal lalu mengubah status kasus salah satu unsurnya.',
 		keyRule:
@@ -606,7 +639,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 	{
 		id: 'questions',
 		title: 'Kalimat tanya dengan hal',
-		arabicTerm: 'الْاِسْتِفْهَامُ بِهَلْ',
+		arabicTerm: 'الِاسْتِفْهَامُ بِهَلْ',
 		summary: 'Partikel هَلْ membentuk pertanyaan ya/tidak tanpa mengubah tanda kasus isim.',
 		keyRule:
 			'هَلْ dapat mendahului jumlah ismiyyah maupun jumlah fi‘liyyah. Partikel ini mengubah fungsi komunikatif menjadi pertanyaan; ia tidak mengubah fā‘il marfū‘ atau maf‘ūl bih manṣūb.',
@@ -636,7 +669,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 				],
 				translation: 'Apakah buku itu baru?',
 				explanation:
-					'هَلْ menanyakan benar/tidaknya berita; i‘rab dasar mubtada dan khabar tidak berubah.'
+					'هَلْ menanyakan benar/tidaknya berita; i‘rab dasar mubtada dan khabar tidak berubah. Bila disambung dengan kata yang diawali hamzah waṣal, misalnya الْـ, sukūn pada هَلْ dibaca kasrah (هَلِ الْكِتَابُ جَدِيدٌ); kasrah itu hanya penolong bacaan.'
 			},
 			{
 				id: 'question-verbal',
@@ -669,7 +702,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 			answer: 'Tidak. الدَّرْسَ tetap maf‘ūl bih yang manṣūb.',
 			reason: 'هَلْ membuat kalimat tanya, bukan amil yang mengubah i‘rab objek.'
 		},
-		sources: nominalSources,
+		sources: [course(43, 'kata tanya (3 dari 3): هَلْ dan hamzah'), ...nominalSources],
 		reviewStatus: 'draft'
 	}
 ];

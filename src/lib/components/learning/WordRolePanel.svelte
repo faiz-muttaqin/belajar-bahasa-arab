@@ -153,7 +153,9 @@
 			<p>
 				Kaidah:
 				{#each sentence.ruleLinks as link, k (link.path + link.label)}
-					{#if k > 0}<span>;&nbsp;</span>{/if}<a href={resolve(link.path)} class="underline"
+					{#if k > 0}<span>;&nbsp;</span>{/if}
+					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- resolve() gives the page; the fragment is the rule section -->
+					<a href={resolve(link.path) + (link.hash ? '#' + link.hash : '')} class="underline"
 						>{link.label}</a
 					>{/each}.
 			</p>
