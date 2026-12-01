@@ -42,6 +42,30 @@ Sumber kebenaran: [`data/sources/registry.json`](../../data/sources/registry.jso
 | ejtaal.net                               | Kode GPL-3.0, pindaian tidak | Tautan untuk memeriksa, bukan sumber salinan                                              |
 | OpenITI                                  | CC BY-NC-SA 4.0              | Calon sumber teks klasik; syarat NonCommercial perlu dicocokkan dulu                      |
 | Qabas (Birzeit)                          | CC BY-ND 4.0                 | Validasi saja; jangan kirim salinan yang diubah                                           |
+| Buku LibreTexts (tiga buku)              | CC BY 4.0 per halaman        | Rujukan konsep; tidak ada teks atau latihan yang disalin                                  |
+| Wikipedia Arab, Wikisource Arab          | CC BY-SA 4.0                 | Rujukan konsep dan bab; tidak ada teks yang disalin                                       |
+
+## Catatan lisensi per halaman (OER-04)
+
+Lisensi buku atau situs tidak selalu berlaku sama untuk setiap halamannya. Karena itu `data/sources/registry.json` punya daftar `pages` di samping `sources`: satu catatan untuk setiap halaman bersumber terbuka yang dikutip situs. Daftar ini mencakup halaman LibreTexts, Wikipedia Arab, Wikisource Arab dan entri Wiktionary yang dirujuk lesson; halaman yang tidak terbuka (Madinah, Al Jazeera, MSU yang CC BY-NC) tidak dicatat di sini.
+
+Setiap catatan berisi:
+
+| Kolom       | Isi                                                                                                                                    |
+| ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`        | ID unik catatan                                                                                                                        |
+| `sourceId`  | ID sumber di daftar `sources`; sumbernya harus domain publik atau berlisensi terbuka                                                   |
+| `url`       | URL halaman yang spesifik, bukan beranda situs                                                                                         |
+| `title`     | Judul halaman                                                                                                                          |
+| `author`    | Penulis yang tertera pada halaman; untuk wiki, kontributor menurut riwayat halaman                                                     |
+| `license`   | Lisensi seperti tertera pada halaman (bukan hanya lisensi bukunya)                                                                     |
+| `checkedOn` | Tanggal `YYYY-MM-DD` saat halaman dibuka dan lisensinya dibaca; tidak boleh di masa depan                                              |
+| `useType`   | `rujukan-konsep` (kaidah dicek, tidak ada teks disalin), `rujukan-bab` (dirujuk per bab, tidak ada teks disalin) atau `bukti-leksikal` |
+| `usedBy`    | Rute situs yang memakai halaman itu; setiap rute harus ada di `src/routes`                                                             |
+
+Catatan ini mencatat pemeriksaan lisensi pada tanggal tertentu, bukan izin menyalin. Pemakaian tetap mengikuti aturan kerja di atas: tidak ada contoh, latihan, tabel atau gambar yang disalin. Spec `src/lib/content/source-notices.spec.ts` memastikan setiap halaman terbuka yang dikutip lesson punya catatan, dan sebaliknya tidak ada catatan untuk halaman yang tidak lagi dikutip. Saat lesson menambah rujukan ke halaman terbuka baru, tambahkan catatannya pada PR yang sama.
+
+Pemeriksaan pertama dilakukan pada 1 Desember 2026 dan membaca pernyataan lisensi pada tiap halaman. `usedBy` untuk Wikisource (Al-Ājurrūmiyyah dan Qaṭr an-Nadā) dipetakan lewat impor modul anotasi ke `/kaidah/frasa/`, `/kaidah/kalimat/` dan `/kaidah/klausa/`, bukan lewat pemeriksaan setiap halaman. Sharḥ Ibn ‘Aqīl (bab al-mawṣūl) hanya dipakai `/kaidah/klausa/`.
 
 ## Di data verba
 
@@ -54,7 +78,8 @@ Setiap `audit` menyimpan `source` (URL), `sourceId` (ID di daftar sumber), dan `
 - `sourceId` yang tidak dikenal;
 - kutipan lebih dari 120 karakter dari sumber yang tidak terbuka;
 - nilai `sourceRole` selain `utama` atau `pembanding`;
-- file `lex.zip` atau `db.sqlite` yang terlacak Git, termasuk jika ditambahkan dengan paksa.
+- file `lex.zip` atau `db.sqlite` yang terlacak Git, termasuk jika ditambahkan dengan paksa;
+- catatan halaman (`pages`) tanpa ID unik, tanpa sumber terdaftar yang terbuka, dengan URL beranda, tanpa judul, penulis atau lisensi, dengan `checkedOn` yang bukan tanggal atau di masa depan, `useType` yang tidak dikenal, atau `usedBy` yang menunjuk rute yang tidak ada.
 
 Pemeriksa juga melaporkan jumlah kutipan bertanda `«…»` dan total karakternya per sumber. Ini indikator audit, bukan bukti izin: kutipan tanpa penanda, parafrasa yang terlalu mirip, hak atas edisi digital, dan dampak kumulatif tetap membutuhkan pemeriksaan substantif. Jangan tambah batch kutipan dari sumber tertutup atau salinan digital tak jelas sebelum pemeriksaan kumulatif. Utamakan fakta kebahasaan, redaksi sendiri, dan locator (lema, akar, bab, jilid/halaman bila tersedia). Tautan pembanding tidak membuktikan sumber utama atau kesesuaian bab. Referensi Lane pada akar yang sama juga bukan verifikasi otomatis atas makna atau vokal mudhari tertentu.
 

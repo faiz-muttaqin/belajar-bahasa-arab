@@ -30,7 +30,7 @@ export type ResearchAudit = {
 	claims: readonly ClaimEvidence[];
 };
 
-function isSpecificSource(raw: string): boolean {
+export function isSpecificSource(raw: string): boolean {
 	try {
 		const url = new URL(raw);
 		if (url.protocol !== 'https:' || !url.hostname || !url.pathname || url.pathname === '/') {
@@ -49,6 +49,46 @@ function isSpecificSource(raw: string): boolean {
 		return false;
 	}
 }
+
+/**
+ * Identifies the upstream a source URL ultimately comes from, so that two pages fed by the same
+ * data are not counted as two witnesses.
+ *
+ * - kaikki.org is a machine extract of English Wiktionary, so kaikki.org and every
+ *   `*.wiktionary.org` host are ONE upstream (`wiktionary`).
+ * - Any other host is its own upstream, with a leading `www.` ignored. Two pages on the same host
+ *   (for example two LibreTexts chapters, or two dictionaries behind one viewer) are also counted
+ *   once. That is deliberately conservative: a researcher can add a witness from another host, but
+ *   a shared upstream can never inflate the count.
+ *
+ * Returns `null` for an unparseable URL, which then counts as no witness at all.
+ */
+export function upstreamSourceOf(raw: string): string | null {
+	try {
+		const host = new URL(raw).hostname.toLowerCase().replace(/^www\./, '');
+		if (!host) return null;
+		if (host === 'kaikki.org' || host === 'wiktionary.org' || host.endsWith('.wiktionary.org')) {
+			return 'wiktionary';
+		}
+		return host;
+	} catch {
+		return null;
+	}
+}
+
+/** Independent upstream sources that SUPPORT the field. Conflicting claims are ignored here. */
+export function independentWitnesses(audit: ResearchAudit, field: ResearchField): string[] {
+	const witnesses = new Set<string>();
+	for (const claim of audit.claims) {
+		if (claim.field !== field || claim.outcome !== 'supports') continue;
+		const upstream = upstreamSourceOf(claim.sourceUrl);
+		if (upstream) witnesses.add(upstream);
+	}
+	return [...witnesses].sort();
+}
+
+/** `research_verified` needs this many independent upstream witnesses per displayed field (LM-02). */
+export const MIN_INDEPENDENT_WITNESSES = 2;
 
 export function validateResearchAudit(
 	audit: ResearchAudit,
@@ -77,6 +117,12 @@ export function validateResearchAudit(
 		for (const field of required) {
 			if (!supported.has(field)) issues.push(`Missing positive evidence for ${field}`);
 			if (blocked.has(field)) issues.push(`Unresolved research conflict for ${field}`);
+			if (
+				supported.has(field) &&
+				independentWitnesses(audit, field).length < MIN_INDEPENDENT_WITNESSES
+			) {
+				issues.push(`Fewer than ${MIN_INDEPENDENT_WITNESSES} independent sources for ${field}`);
+			}
 		}
 	}
 	return issues;
