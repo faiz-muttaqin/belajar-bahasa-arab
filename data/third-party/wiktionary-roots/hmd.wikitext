@@ -1,0 +1,20 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|Related to [[praise|praising]]}}
+
+====Derived terms====
+{{ar-verb forms
+|i|I=to [[praise]], to [[eulogize]], to [[commend]], to be [[angry]] with
+|I-vn-head=حَمْد,مَحْمَد,مَحْمِد,مَحْمَدَة,مَحْمِدَة,حَمَد
+|I-pp-head=مَحْمُود
+|II=+
+|IV=to show oneself [[praiseworthy]]
+}}
+
+* {{l|ar|حَمْدَان}}
+* {{l|ar|حَمِيد}}
+* {{l|ar|أَحْمَد}}

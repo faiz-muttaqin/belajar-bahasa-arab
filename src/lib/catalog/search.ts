@@ -3,18 +3,22 @@ import { groupOfTable } from '#lib/content/reference-groups.js';
 import type { Catalog } from './types.js';
 import type { SharafEntry } from '#lib/domain/sharaf/lexicon.js';
 import { QURAN_GROUPS } from '#lib/domain/vocabulary/types.js';
+import { rootFamilies } from '#lib/content/root-families/index.js';
+import { WORD_KIND_LABELS } from '#lib/domain/roots/types.js';
 
 export const searchKinds = {
 	word: 'Kamus',
 	lesson: 'Pelajaran',
 	exercise: 'Latihan',
-	reference: 'Jenis kata'
+	reference: 'Jenis kata',
+	akar: 'Keluarga akar'
 } as const;
 
 export type SearchKind = keyof typeof searchKinds;
 type LessonLink = `${'belajar' | 'iqra'}/${string}/`;
 type SearchLink =
 	| LessonLink
+	| `akar/${string}/`
 	| `${LessonLink | 'kosakata/' | 'rujukan/fiil/' | 'rujukan/isim/' | 'rujukan/harf/' | 'rujukan/kata-tanya/' | 'rujukan/' | 'sharaf/'}#${string}`;
 
 type Entry = {
@@ -215,6 +219,33 @@ export function indexCatalog(
 				)
 			);
 		}
+	}
+
+	// KA-04: one result per curated root. The branches are searchable text, not separate results.
+	for (const family of rootFamilies) {
+		const letters = [...family.root].join(' ');
+		entries.push(
+			buildEntry(
+				{
+					key: `akar:${family.slug}`,
+					kind: 'akar',
+					href: `akar/${family.slug}/`,
+					title: family.core.short,
+					arabic: letters,
+					context: `Keluarga akar · ${family.branches.length} cabang kata`
+				},
+				[
+					family.root,
+					family.core.keyAr ?? '',
+					...family.branches.flatMap((branch) => [
+						branch.lemma,
+						branch.glossId ?? '',
+						branch.glossEn ?? '',
+						WORD_KIND_LABELS[branch.kind]
+					])
+				]
+			)
+		);
 	}
 
 	return entries;

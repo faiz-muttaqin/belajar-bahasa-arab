@@ -1,0 +1,114 @@
+{
+	"schema": 1,
+	"license": "CC BY-SA 4.0",
+	"metas": {
+		"ghfr": {
+			"root": "غفر",
+			"slug": "ghfr",
+			"title": "Appendix:Arabic roots/غ ف ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%BA_%D9%81_%D8%B1",
+			"revisionId": 93158327,
+			"fetchedOn": "2026-12-01",
+			"sha256": "094267aed9ecabf81857b24deb27913ecea15072ce5ae57ec327dc2ed7c34ffc"
+		},
+		"ktb": {
+			"root": "كتب",
+			"slug": "ktb",
+			"title": "Appendix:Arabic roots/ك ت ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%83_%D8%AA_%D8%A8",
+			"revisionId": 93306424,
+			"fetchedOn": "2026-12-01",
+			"sha256": "a63506b69c29adeab8de2c0ed9be3bfbaedab90843b0c7864111e7c44f1c5849"
+		},
+		"alm": {
+			"root": "علم",
+			"slug": "alm",
+			"title": "Appendix:Arabic roots/ع ل م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%84_%D9%85",
+			"revisionId": 93158278,
+			"fetchedOn": "2026-12-01",
+			"sha256": "cbc3cb8a769d20a55c8261bbe8086531f01b4f71da6b7d98fea6bee646b4e56c"
+		},
+		"rhm": {
+			"root": "رحم",
+			"slug": "rhm",
+			"title": "Appendix:Arabic roots/ر ح م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D8%AD_%D9%85",
+			"revisionId": 93157772,
+			"fetchedOn": "2026-12-01",
+			"sha256": "b8e682ba008acff821be8c0f23bd8187dcb8bc418b8ff20711559acd36d4c201"
+		},
+		"qwl": {
+			"root": "قول",
+			"slug": "qwl",
+			"title": "Appendix:Arabic roots/ق و ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D9%88_%D9%84",
+			"revisionId": 93158514,
+			"fetchedOn": "2026-12-01",
+			"sha256": "c7be4212fa0aca0bcfbeac437b91c968f1d5967e6be05770e227ea48a5538587"
+		},
+		"slm": {
+			"root": "سلم",
+			"slug": "slm",
+			"title": "Appendix:Arabic roots/س ل م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D9%84_%D9%85",
+			"revisionId": 93157913,
+			"fetchedOn": "2026-12-01",
+			"sha256": "c6399c20f43aba6d4a84621a2e6cf396e8fc907a62c26d5724531fc0ed5cc077"
+		},
+		"fth": {
+			"root": "فتح",
+			"slug": "fth",
+			"title": "Appendix:Arabic roots/ف ت ح",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%81_%D8%AA_%D8%AD",
+			"revisionId": 93158353,
+			"fetchedOn": "2026-12-01",
+			"sha256": "5c027984d63f055f901b1c94a04404dabd9e8fc5e9d9c0df636debc6ceac1248"
+		},
+		"nsr": {
+			"root": "نصر",
+			"slug": "nsr",
+			"title": "Appendix:Arabic roots/ن ص ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%B5_%D8%B1",
+			"revisionId": 93158710,
+			"fetchedOn": "2026-12-01",
+			"sha256": "e018d252f49c33b9aee2b81f251e6db72271fd0d5052454b68adadda211fb9fe"
+		},
+		"jls": {
+			"root": "جلس",
+			"slug": "jls",
+			"title": "Appendix:Arabic roots/ج ل س",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AC_%D9%84_%D8%B3",
+			"revisionId": 93158988,
+			"fetchedOn": "2026-12-01",
+			"sha256": "88c5d36405e9132f2378ec1205f7e11a03d5def5f29e8192fb3d143b9c9aa649"
+		},
+		"sbr": {
+			"root": "صبر",
+			"slug": "sbr",
+			"title": "Appendix:Arabic roots/ص ب ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B5_%D8%A8_%D8%B1",
+			"revisionId": 93157993,
+			"fetchedOn": "2026-12-01",
+			"sha256": "ce3e056c7092a50003751087cbaddfdab8515057e52bdc44731cae13bdf5f6d5"
+		},
+		"shkr": {
+			"root": "شكر",
+			"slug": "shkr",
+			"title": "Appendix:Arabic roots/ش ك ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D9%83_%D8%B1",
+			"revisionId": 93157965,
+			"fetchedOn": "2026-12-01",
+			"sha256": "0aad890f057624f34455b4722d8ad31ba392a89ef3d4291948911ed6965c6003"
+		},
+		"hmd": {
+			"root": "حمد",
+			"slug": "hmd",
+			"title": "Appendix:Arabic roots/ح م د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D9%85_%D8%AF",
+			"revisionId": 93157618,
+			"fetchedOn": "2026-12-01",
+			"sha256": "b9a0e08325d814488c2f73b526023544a50892e28cb69b55e7a2ef6a17af7771"
+		}
+	}
+}

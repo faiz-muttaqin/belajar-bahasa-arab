@@ -206,6 +206,26 @@
 			"copyrightStatus": "unknown",
 			"usage": "reference-only",
 			"caveat": "No general content-reuse licence established (see docs/ARABIC_CURRICULUM_SOURCES_AND_LICENSES.md). Cited by lesson and part for sequence and terms only; no lesson text or examples are copied. Part-level topics for lessons 25, 54, 57 and 69 were read through a page summary and must be re-checked on the page."
+		},
+		{
+			"id": "wiktionary-roots",
+			"title": "English Wiktionary, Appendix:Arabic roots pages (wikitext)",
+			"url": "https://en.wiktionary.org/wiki/Appendix:Arabic_roots",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "verbatim",
+			"path": "data/third-party/wiktionary-roots",
+			"caveat": "Raw wikitext of twelve pilot roots at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
+		},
+		{
+			"id": "maqayis",
+			"title": "Muʿjam Maqāyīs al-Lugha",
+			"author": "Aḥmad ibn Fāris (d. 395 H)",
+			"edition": "ed. ʿAbd al-Salām Hārūn, Dār al-Fikr, 1399 H / 1979; digital copy OpenITI Shamela0021710-ara1 (CC BY-NC-SA 4.0), repository OpenITI/0400AH at commit 5bb6966d8df2ed22b1bff5cdbe29bb9c24f3ca29",
+			"url": "https://github.com/OpenITI/0400AH/tree/5bb6966d8df2ed22b1bff5cdbe29bb9c24f3ca29/data/0395IbnFarisQazwini/0395IbnFarisQazwini.MucjamMaqayis",
+			"copyrightStatus": "public-domain",
+			"usage": "quotation",
+			"caveat": "The original text is public domain, but the Hārūn edition's apparatus may be protected and the digital copy used to check quotations is CC BY-NC-SA 4.0. Only short quotations (at most 120 characters) with a volume/page locator are used; no text is imported. Locators are the volume and page of that digital copy, read with the OpenITI convention that a PageVxxPyyy marker closes page yyy; this was not checked against a printed copy."
 		}
 	]
 }

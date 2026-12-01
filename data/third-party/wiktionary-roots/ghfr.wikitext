@@ -1,0 +1,30 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[cover]]ing, [[conceal]]ing
+# {{lb|ar|figurative}} related to [[remission]], [[forgiveness]]
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[cover]]|I-vn-head=غَفْر|I2-pv=a|I2=to [[forgive]]|I2-vn-head=غَفْر,مَغْفِرَة,غُفْرَان|I2-vn=[[forgiveness]]|II=to [[escort]]
+|IV=to produce small herbage|IV-pp=-|V=+|VI=+|VIII=to forgive|X=to ask to remit}}
+
+* {{l|ar|غَفَر|t=hair like down; small herbage}}
+* {{l|ar|غُفْر|t=young of a bovine antelope or mountain goat}}
+* {{l|ar|غُفْرَة|t=cover}}
+* {{l|ar|غَفِير|t=under-helmet; a bodyguard or watchman}}
+* {{l|ar|غِفَارَة|t=bonnet, kerchief}}
+* {{l|ar|غُفَّارَة|t=coat, mantle}}
+* {{l|ar|مِغْفَر|t=what is worn beneath the helmet}}
+* {{l|ar|غَفِيرَة|t=inclination to remit}}
+* {{l|ar|غَفُور}}
+* {{l|ar|غَفَّار|t=inclined to remit}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=217–218}}
+* {{R:ar:Freytag|volume=3|pages=284–285}}
+* {{R:ar:Kazimirski|volume=2|pages=482–484}}
+* {{R:ar:Lane|pages=2273–2275}}
+* {{R:ar:Wehr-4|pages=793–794}}

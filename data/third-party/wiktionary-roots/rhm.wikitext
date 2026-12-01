@@ -1,0 +1,36 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Related to {{cog|he|רחמים|t=mercy, cares}}, {{cog|arc|רחם|t=to be merciful}}. More at {{w|R-Ḥ-M}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|relating to [[mercy]]}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|i|I=+|I-vn-head=رَحْمَة،رُحْم،مَرْحَمَة
+|I2-pv=u|I2=+|I2-vn-head=رَحَامَة|I2-ap=-|I2-pp=-
+|I3-pv=i|I3=+|I3-vn-head=رَحَم|I3-pp=-|I3-ap=-
+|I4-pv=i|I4=+|I4-vn-head=رَحْم|I4-pp=+|I4-ap=-|I4-head=رُحِمَ
+|II=+
+|V=+
+|VI=+
+|X=+
+}}
+
+; Nouns
+* {{l|ar|رَحِم|t=[[womb]]; [[relationship]], [[kinship]]}}
+* {{l|ar|رُحْم|t=[[mercy]], [[commiseration]]}}
+* {{l|ar|رَحَمُوت|t=[[clemency]], [[mercy]]}}
+* {{l|ar|رُحْمَى}}
+
+; Adjectives
+* {{l|ar|رَحِمِيّ}}
+* {{l|ar|رَحِيم|t=[[merciful]], [[compassionate]]}}
+* {{l|ar|رَحُوم}}
+* {{l|ar|رَحْمَاء}}
+* {{l|ar|رحمن|رَحْمَان|t=[[merciful]], [[compassionate]]}}

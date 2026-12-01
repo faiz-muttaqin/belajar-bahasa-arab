@@ -1,0 +1,59 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|xsa|𐩲𐩡𐩣}} "to know; to acknowledge", "mark, sign, signature", {{cog|xqt|𐩲𐩡𐩣}} "to sign", {{cog|uga|𐎓𐎍𐎎}} "to be known".
+
+May further have a relation with {{der|ar|akk|𒂖𒆷𒈬𒌋𒀀|ts=ellamu, illamu|t=front, before; both temporally and in location; coming before your time or being currently physically before you now}} via a sense chain of "front" ↔ "to be in front, to be preceding; to go ahead of" ↔ "to leave traces, footprints; to leave behind" ↔ "trace, footprint", the polar end of that shift represented by Arabic {{m|ar|عَلَم}} "footstep, trace, impression, mark, sign", from which perhaps the rest of the root would be denominally derived, via a sense development of "mark, sign" → "(prominent) mark, sign, landmark by which one may recognize (s.p.) or know (s.t.)" →  "to know, to recognize, to distinguish; to be familiar with". Alternatively, the Akkadian word could be related via a sense chain of "(in) front" ↔ "in plain view, clearly discernable, prominent" ↔ "known, recognizable" ↔ "to know, recognize". In either case, if this Arabic root bears a relation with the Akkadian word, it may subsequently also have a connection with {{m+|he|ע־ל־ם|tr=ʕ-l-m}} "to disappear; to hide, conceal", also found in [[Aramaic]].
+
+===Root===
+{{ar-root-head}}
+
+# Relating to [[know]]ing and [[knowledge]]
+# Relating to the [[world]]
+
+===Definition 1===
+;Verbs
+{{ar-verb forms
+|I=to [[know]]|I-vn-head=عِلْم|I-vn=[[knowledge]]|I-ap=a knowledgable person|I-pp=known, evident, certain
+|II=to [[teach]]||II-vn=[[education]], [[instruction]]|II-pp=[[learned]], [[taught]]|II-ap=[[teacher]]
+|IV=to [[inform]]|IV-pp=+
+|V=to [[learn]], to [[study]]|V-ap=[[educated]]|V-pp=+
+|VI=to pretend to know, feign knowledge|VI-ap=-|VI-pp=-
+|X=to inquire, ask for information|X-vn=[[inquiry]]|X-pp=-|X-ap=-}}
+;Other parts of speech
+{{col|ar|title=Derived terms
+|عِلْم<t:{{l|en|knowledge}}><g:m><pos:noun>
+|* عُلُوم<t:{{l|en|science}}><g:m-p><pos:noun>
+|** عِلْمِيّ<t:{{l|en|scientific}}><pos:adj>
+|** عِلْمِيّة<t:{{l|en|scientificalness}}><pos:n><g:f>
+|عَلَم<t:{{l|en|flag}}, {{l|en|banner}}; {{l|en|sign}}, {{l|en|mark}}><pos:noun><g:m>
+|عَلَامَة<t:{{l|en|sign}}; {{l|en|indication}}><pos:n><g:f>
+|عَلِيم<t:{{l|en|knowing}}, {{l|en|cognizant}}><pos:adj>
+|أُعْلُومَة<t:{{l|en|signpost}}, {{l|en|road sign}}><pos:n><g:f>
+|عَلاّمَة<t:{{l|en|expert}}, {{l|en|scholar}}><pos:adj><id:learned>
+|عَيْلَم<t:tender; a {{l|en|well}} with abundant water><pos:noun>
+|تَعْلِيمِيّ<t:{{l|en|educational}}, {{l|en|instructional}}><pos:adj>
+|إِعْلَام<t:{{l|en|information}}, {{l|en|media}}><pos:noun><g:m>
+|* إِعْلَامِيّ<t:{{lb|ar|relational|nocat=1}} {{l|en|media}}; {{l|en|journalistic}}><pos:adj><id:media>
+|مَعْلُومَة<t:{{l|en|datum}},{{l|en|fact}}, piece of {{l|en|information}}><g:f><pos:n>
+|* مَعْلُومَات<t:{{l|en|data}}, {{l|en|information}}><g:f-p>
+|** مَعْلُومَاتِيَّة<t:{{l|en|informatics}}><pos:n><g:f>
+|** مَعْلُومَاتِيّ<t:{{lb|ar|relational|nocat=1}} information, data><pos:adj>
+|مَعْلُومِيَّة<t:fact or state of something being known><g:f>
+|collapse=0|n=2
+}}
+
+===Definition 2===
+{{col|ar|title=Derived terms
+|عَالَم<t:the {{l|en|world}}><g:m><pos:n>
+|* عَالَمِيّ<t:{{l|en|international}}, {{l|en|worldly}}><pos:adj>
+|* عَالَمِيَّة<t:{{l|en|internationalism}}><g:f><pos:n>
+|عَلْمَانِيّ<t:{{l|en|secular}}, {{l|en|non-religious}}><pos:adj>
+|* عَلْمَانِيّة<t:{{l|en|secularism}}; {{l|en|secularization}}><g:f><pos:n>
+|collapse=0|n=2
+}}
+
+===References===
+* {{R:ar:Wehr-4|علم}}
+* {{R:sem-pro:GC|page=40}}

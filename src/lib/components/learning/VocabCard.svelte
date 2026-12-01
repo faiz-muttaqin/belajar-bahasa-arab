@@ -4,6 +4,7 @@
 	import type { VocabularyItem } from '#lib/domain/vocabulary/types.js';
 	import { vocabIcons } from './vocab-icons.js';
 	import AudioPlayButton from './AudioPlayButton.svelte';
+	import RootFamilyCard from './RootFamilyCard.svelte';
 
 	/**
 	 * One vocabulary item: association icon, the Arabic word large, and its meaning.
@@ -77,5 +78,8 @@
 	</div>
 	{#if meaningVisible && details}
 		<div class="mt-3 border-t pt-1">{@render details()}</div>
+	{/if}
+	{#if meaningVisible}
+		<div class="mt-3"><RootFamilyCard root={item.msa?.root} lemma={item.arabic} level={4} /></div>
 	{/if}
 </article>

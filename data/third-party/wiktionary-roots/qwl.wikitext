@@ -1,0 +1,31 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[say]]ing.
+
+====Derived terms====
+; Verbs and verb forms
+{{ar-verb forms
+|a|I=+|I-vn-head=قَوْل
+|II=+
+|III=+
+|III-vn-head=مُقَاوَلَة
+|VI=+
+|V=+}}
+
+; Nouns
+* {{l|ar|قَوْلَة|t=remark||id=|pos=|tr=|g=f-s}}
+* {{l|ar|قَالَة|t=speech, talk||id=|pos=|tr=|g=f-s}}
+* {{l|ar|قَال وَقِيل}}, {{l|ar|قِيلَ وَقَال}}
+* {{l|ar|قُوَلَة|||id=|pos=|tr=|g=f-s}}
+* {{l|ar|قَوَّال|t=talkative||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مِقْوَل|t=phonograph, gramophone|pos={{ar-tool noun|nocat=1|lc=1}}||id=|tr=|g=m-s}}
+* {{l|ar|مَقَال|||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مَقَالَة|||id=|pos=|tr=|g=f-s}}
+* {{l|ar|مَقُولَة|||id=|pos=|tr=|g=f-s}}
+
+===References===
+{{R:ar:Wehr-4|قول}}
