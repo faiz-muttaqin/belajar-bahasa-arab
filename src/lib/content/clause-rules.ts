@@ -58,7 +58,17 @@ export type ClauseExample = {
 };
 
 export type ClauseRule = {
-	id: 'coordination' | 'relative-clauses' | 'conditions' | 'reasons' | 'contrast' | 'adjuncts';
+	id:
+		| 'coordination'
+		| 'relative-clauses'
+		| 'conditions'
+		| 'reasons'
+		| 'contrast'
+		| 'adjuncts'
+		| 'istitsna-edge'
+		| 'lakin-lakinna'
+		| 'tamyiz-numbers'
+		| 'hal-types';
 	title: string;
 	arabicTerm: string;
 	summary: string;

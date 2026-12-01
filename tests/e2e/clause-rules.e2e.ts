@@ -18,7 +18,7 @@ test('G-05 clause roadmap and previous sentence lessons link in both directions'
 
 test('G-05 renders 16 examples with explicit nested clause and token roles', async ({ page }) => {
 	await page.goto('/kaidah/klausa/');
-	await expect(page.locator('section[id] figure')).toHaveCount(16);
+	await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(16);
 	await expect(page.locator('#coordination figure')).toHaveCount(3);
 	await expect(page.locator('#relative-clauses figure')).toHaveCount(3);
 	await expect(page.locator('#conditions figure')).toHaveCount(3);
@@ -57,8 +57,8 @@ test.describe('G-05 Arabic clause reading without JS on narrow screen', () => {
 		page
 	}) => {
 		await page.goto('/kaidah/klausa/');
-		await expect(page.locator('section[id] figure')).toHaveCount(16);
-		await expect(page.locator('[data-span="relative"]')).toHaveCount(3);
+		await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(16);
+		await expect(page.locator('#klausa-inti [data-span="relative"]')).toHaveCount(3);
 		await expect(page.locator('#conditions [data-mood="jussive"]')).toHaveCount(5);
 		await expect(page.locator('#adjuncts [data-span="specification"]')).toContainText('كِتَابًا');
 

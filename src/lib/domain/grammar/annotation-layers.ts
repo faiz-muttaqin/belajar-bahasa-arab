@@ -90,7 +90,26 @@ const ROLE_SWATCH: Record<RoleId, Swatch> = {
 	'harf-istifham': 'coral',
 	'ism-istifham': 'violet',
 	'maful-bih-kedua': 'amber',
-	tamyiz: 'grey'
+	tamyiz: 'grey',
+	'harf-athaf': 'coral',
+	maathuf: 'teal',
+	'maathuf-alaih': 'blue',
+	'ism-mawshul': 'violet',
+	shilah: 'violet',
+	'harf-syarth': 'coral',
+	'fiil-syarth': 'amber',
+	'jawab-syarth': 'teal',
+	'harf-nafy': 'coral',
+	'ism-nasikh': 'blue',
+	'khabar-nasikh': 'teal',
+	'harf-istidrak': 'coral',
+	hal: 'amber',
+	'shahib-hal': 'blue',
+	'adat-istitsna': 'coral',
+	mustatsna: 'amber',
+	'mustatsna-minhu': 'blue',
+	mumayyaz: 'blue',
+	badal: 'teal'
 };
 
 const SHARAF_SWATCH: Record<SharafKind, Swatch> = {

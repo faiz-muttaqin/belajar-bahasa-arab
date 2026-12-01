@@ -69,6 +69,7 @@ export type ChangeStep = {
 export type ChangePlacement =
 	| { kind: 'grammar-rule'; ruleId: string }
 	| { kind: 'phrase-rule'; ruleId: string }
+	| { kind: 'clause-rule'; ruleId: string }
 	| { kind: 'sentence-rule'; ruleId: string }
 	| { kind: 'lesson'; lessonSlug: string };
 
