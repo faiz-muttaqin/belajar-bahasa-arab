@@ -263,22 +263,154 @@ test('D-05c swaps ‘aṭf and conditional cards and keeps و / ثم as the righ
 	);
 });
 
-test('D-05c leaves cards without a sourced alternative static', async ({ page }) => {
+const staticBefore = [
+	'if-nominal-result',
+	'because-sentence',
+	'because-of-noun',
+	'but-font',
+	'but-lesson',
+	'circumstance',
+	'exception',
+	'number-tamyiz'
+];
+
+test('G-05 follow-up: the eight cards that were static now offer a replacement', async ({
+	page
+}) => {
 	await page.goto('/kaidah/klausa/');
-	for (const id of [
-		'if-nominal-result',
-		'because-sentence',
-		'because-of-noun',
-		'but-font',
-		'but-lesson',
-		'circumstance',
-		'exception',
-		'number-tamyiz'
-	]) {
+	for (const id of staticBefore) {
 		const card = page.locator(`figure[data-inline-example="${id}"]`);
 		await expect(card).toBeVisible();
-		await expect(card.getByRole('button', { name: /Ganti/ })).toHaveCount(0);
+		await expect(card.getByRole('button', { name: /Ganti/ }).first()).toBeVisible();
 	}
+	// The edge-case groups below the paragraph have no curated frames and stay static.
+	await expect(page.locator('#klausa-tepi').getByRole('button', { name: /Ganti/ })).toHaveCount(0);
+});
+
+test('G-05 follow-up: ḥāl changes verb, agent and ḥāl together for a feminine agent', async ({
+	page
+}) => {
+	await page.goto('/kaidah/klausa/');
+	const card = page.locator('figure[data-inline-example="circumstance"]');
+	await card
+		.getByRole('button', { name: /Ganti Fā‘il/ })
+		.first()
+		.click();
+	const modal = modalOf(page);
+	await modal.getByRole('searchbox').fill('siswi');
+	await modal.locator('[data-inline-choice="hl-girl"]').click();
+	await expect(card).toHaveAttribute('data-inline-selected', 'hl-girl');
+	expect(await tokensOf(card)).toEqual(['جَاءَتِ', 'الطَّالِبَةُ', 'مُبْتَسِمَةً'].map(nfc));
+	await expect(card.locator('[data-inline-translation]')).toHaveText(
+		'Siswi itu datang sambil tersenyum.'
+	);
+	await expect(card.locator('[data-span="circumstance"]')).toContainText('Ḥāl');
+	await expect(card.locator('[data-span="circumstance"] [data-irab="nasb"]')).toContainText(
+		'tanwin fatḥ'
+	);
+	await card.getByRole('button', { name: 'Reset contoh' }).click();
+	expect(await tokensOf(card)).toEqual(['جَاءَ', 'الطَّالِبُ', 'مُبْتَسِمًا'].map(nfc));
+});
+
+test('G-05 follow-up: istitsnā’ swaps only the verb, and the plural group never changes', async ({
+	page
+}) => {
+	await page.goto('/kaidah/klausa/');
+	const card = page.locator('figure[data-inline-example="exception"]');
+	await expect(card.getByRole('button', { name: /Ganti/ })).toHaveCount(1);
+	await card.getByRole('button', { name: /Ganti Fi‘il/ }).click();
+	const modal = modalOf(page);
+	await expect(modal.locator('[data-inline-choice]:not([data-inline-gap])')).not.toHaveCount(0);
+	await modal.locator('[data-inline-choice="ex-entered"]').click();
+	expect(await tokensOf(card)).toEqual(['دَخَلَ', 'الطُّلَّابُ', 'إِلَّا', 'طَالِبًا'].map(nfc));
+	await expect(card.locator('[data-inline-translation]')).toHaveText(
+		'Para murid masuk, kecuali seorang murid.'
+	);
+	await expect(card.locator('[data-span="exception"] [data-irab="nasb"]')).toBeVisible();
+});
+
+test('G-05 follow-up: the nominal jawāb, reason and contrast cards swap as whole clauses', async ({
+	page
+}) => {
+	await page.goto('/kaidah/klausa/');
+	const modal = modalOf(page);
+
+	const condition = page.locator('figure[data-inline-example="if-nominal-result"]');
+	await expect(condition.getByRole('button', { name: /Ganti/ })).toHaveCount(2);
+	await condition
+		.getByRole('button', { name: /Ganti Fi‘il muḍāri‘/ })
+		.first()
+		.click();
+	await modal.locator('[data-inline-choice="cn-understand"]').click();
+	expect(await tokensOf(condition)).toEqual(['إِنْ', 'تَفْهَمْ', 'فَأَنْتَ', 'نَاجِحٌ'].map(nfc));
+	await expect(condition.locator('[data-mood="jussive"]')).toHaveCount(1);
+	await expect(condition.locator('[data-inline-translation]')).toHaveText(
+		'Jika kamu memahami, kamu berhasil.'
+	);
+
+	const reason = page.locator('figure[data-inline-example="because-sentence"]');
+	await reason
+		.getByRole('button', { name: /Ganti Mubtada/ })
+		.first()
+		.click();
+	await modal.locator('[data-inline-choice="ra-girl"]').click();
+	expect(await tokensOf(reason)).toEqual(['الطَّالِبَةُ', 'فَرِحَةٌ', 'لِأَنَّ', 'الدَّرْسَ', 'سَهْلٌ'].map(nfc));
+	await expect(reason.locator('[data-span="reason"] [data-irab="nasb"]')).toContainText('الدَّرْسَ');
+
+	const noun = page.locator('figure[data-inline-example="because-of-noun"]');
+	await noun
+		.getByRole('button', { name: /Ganti Fā‘il/ })
+		.first()
+		.click();
+	await modal.locator('[data-inline-choice="rn-girl"]').click();
+	await expectArabic(noun, 'غَابَتِ');
+	await expect(noun.locator('[data-inline-translation]')).toHaveText(
+		'Siswi itu tidak hadir karena sakit.'
+	);
+
+	const lakinna = page.locator('figure[data-inline-example="but-font"]');
+	await lakinna
+		.getByRole('button', { name: /Ganti Mubtada/ })
+		.first()
+		.click();
+	await modal.locator('[data-inline-choice="cf-house-small"]').click();
+	await expect(lakinna.locator('[data-span="contrast"] [data-irab="nasb"]')).toContainText('الْبَابَ');
+	await expect(lakinna.locator('[data-inline-translation]')).toHaveText(
+		'Rumah itu kecil, tetapi pintunya besar.'
+	);
+
+	const pronoun = page.locator('figure[data-inline-example="but-lesson"]');
+	await pronoun
+		.getByRole('button', { name: /Ganti Mubtada/ })
+		.first()
+		.click();
+	await modal.locator('[data-inline-choice="cp-book-small"]').click();
+	expect(await tokensOf(pronoun)).toEqual(['الْكِتَابُ', 'صَغِيرٌ', 'لَكِنَّهُ', 'مُفِيدٌ'].map(nfc));
+	// لَكِنَّهُ stays one token and never offers a replacement.
+	await expect(pronoun.locator('[data-span="link"]').getByRole('button')).toHaveCount(0);
+});
+
+test('G-05 follow-up: tamyīz changes from three tokens to four when a fā‘il is written', async ({
+	page
+}) => {
+	await page.goto('/kaidah/klausa/');
+	const card = page.locator('figure[data-inline-example="number-tamyiz"]');
+	expect(await tokensOf(card)).toHaveLength(3);
+	await card
+		.getByRole('button', { name: /Ganti Fi‘il/ })
+		.first()
+		.click();
+	const modal = modalOf(page);
+	await modal.locator('[data-inline-choice="nt-write-letters"]').click();
+	expect(await tokensOf(card)).toEqual(['كَتَبَ', 'الطَّالِبُ', 'عِشْرِينَ', 'رِسَالَةً'].map(nfc));
+	await expect(card.locator('[data-span="specification"] [data-irab="nasb"]')).toContainText(
+		'tanwin fatḥ'
+	);
+	await expect(card.locator('[data-inline-translation]')).toHaveText(
+		'Murid itu telah menulis dua puluh surat.'
+	);
+	await card.getByRole('button', { name: 'Reset contoh' }).click();
+	expect(await tokensOf(card)).toHaveLength(3);
 });
 
 test('D-05b/c dialogs work from the keyboard: open, Escape closes, focus returns, search filters', async ({

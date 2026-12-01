@@ -569,7 +569,7 @@ export const clauseRules: readonly ClauseRule[] = [
 						]
 					}
 				],
-				translation: 'Jika kamu belajar, maka kamu akan berhasil.',
+				translation: 'Jika kamu belajar, kamu berhasil.',
 				explanation:
 					'Jawāb berupa jumlah ismiyyah, sehingga diawali فَـ; نَاجِحٌ adalah khabar, bukan fi‘il majzūm.'
 			}
@@ -639,7 +639,7 @@ export const clauseRules: readonly ClauseRule[] = [
 						]
 					}
 				],
-				translation: 'Murid itu senang karena pelajarannya mudah.',
+				translation: 'Murid itu senang karena pelajaran itu mudah.',
 				explanation:
 					'Berbeda dari لَمْ atau لَنْ, لِأَنَّ bekerja pada jumlah nominal dan menashabkan ism-nya.'
 			},
@@ -777,7 +777,7 @@ export const clauseRules: readonly ClauseRule[] = [
 						id: 'link',
 						kind: 'link',
 						note: 'Lakinna + dhamir sebagai ism-nya',
-						tokens: [{ arabic: 'لَكِنَّهُ', gloss: 'tetapi itu', role: 'لَكِنَّ + dhamir ism' }]
+						tokens: [{ arabic: 'لَكِنَّهُ', gloss: 'tetapi ia', role: 'لَكِنَّ + dhamir ism' }]
 					},
 					{
 						id: 'contrast',

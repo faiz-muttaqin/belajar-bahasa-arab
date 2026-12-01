@@ -154,7 +154,7 @@ describe('D-05b cards that become interactive and cards that stay static', () =>
 			expect(canEditFrameExample('clause', id), id).toBe(true);
 	});
 
-	it('keeps reason, contrast, adjunct and nominal-result cards static', () => {
+	it('makes the eight cards that were static in D-05c interactive through their own templates', () => {
 		for (const id of [
 			'if-nominal-result',
 			'because-sentence',
@@ -165,7 +165,12 @@ describe('D-05b cards that become interactive and cards that stay static', () =>
 			'exception',
 			'number-tamyiz'
 		])
-			expect(canEditFrameExample('clause', id), id).toBe(false);
+			expect(canEditFrameExample('clause', id), id).toBe(true);
+		// Together with the eight cards above, all 16 original G-05 cards are interactive.
+		expect(clauseRules.flatMap((rule) => rule.examples)).toHaveLength(16);
+		for (const rule of clauseRules)
+			for (const example of rule.examples)
+				expect(canEditFrameExample('clause', example.id), example.id).toBe(true);
 	});
 
 	it('only shows the edit button where an allowed alternative has a different surface', () => {
@@ -625,7 +630,10 @@ describe('D-05b/c lineage: forms come from recorded data', () => {
 	});
 
 	it('lists every frame in the D-05b/c audit document with its source and the limits of the evidence', () => {
-		const audit = readFileSync('docs/data/dynamic-clauses-d05bc-audit.md', 'utf8');
+		// D-05b/c frames are listed in the D-05 audit; the frames added for issue #18 in the G-05 audit.
+		const audit =
+			readFileSync('docs/data/dynamic-clauses-d05bc-audit.md', 'utf8') +
+			readFileSync('docs/data/g05-static-card-frames-audit.md', 'utf8');
 		for (const kind of ['sentence', 'clause'] as const)
 			for (const frame of frameRegistry(kind))
 				expect(audit, frame.id).toContain('`' + frame.id + '`');
