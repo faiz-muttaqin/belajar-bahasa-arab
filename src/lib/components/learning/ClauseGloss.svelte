@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import InlineCuratedExamplePicker from './InlineCuratedExamplePicker.svelte';
+	import { contentRevisionOf } from '#lib/progress/dynamic-choices.js';
+	import { useFrameChoice } from '#lib/progress/dynamic-choices.svelte.js';
 	import type { ClauseExample, ClauseSpanKind } from '#lib/content/clause-rules.js';
 	import { CLAUSE_SPAN_LABELS } from '#lib/content/clause-rules.js';
 	import { IRAB_CASE_LABELS } from '#lib/content/phrase-rules.js';
@@ -22,6 +24,13 @@
 	let notice = $state('');
 	let current = $derived(resolveFrameExample('clause', example.id, activeId) ?? example);
 	let editable = $derived(canEditFrameExample('clause', example.id));
+
+	// D-06: the picked example is kept per card in the progress database (never in the URL).
+	const persisted = useFrameChoice({
+		id: () => 'clause-' + example.id,
+		revision: () => contentRevisionOf(example),
+		originalId: () => example.id
+	});
 	// Flat token index of the first token in each span, matching the registry's token order.
 	let starts = $derived(
 		current.spans.map((_, i) =>
@@ -31,6 +40,15 @@
 
 	onMount(() => {
 		hydrated = true;
+		if (!editable) return;
+		void persisted
+			.restore((id) => !!resolveFrameExample('clause', example.id, id))
+			.then(({ frameId, note }) => {
+				// A choice made while the read was pending is newer than the stored one.
+				if (selectedId !== null) return;
+				if (frameId) selectedId = frameId;
+				if (note) notice = note;
+			});
 	});
 
 	function select(id: string) {
@@ -40,10 +58,14 @@
 			id === example.id
 				? 'Contoh awal dipilih kembali.'
 				: 'Klausa diganti sebagai satu unit; fi‘il, pelaku, ṣilah, glos dan terjemahan ikut disesuaikan.';
+		void persisted.save(id).then((warning) => {
+			if (warning) notice = notice + ' ' + warning;
+		});
 	}
 
 	function reset() {
 		selectedId = null;
+		void persisted.clear();
 		notice = 'Contoh dikembalikan ke bentuk awal.';
 	}
 

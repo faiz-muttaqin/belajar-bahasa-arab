@@ -1,6 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import InlineCuratedExamplePicker from './InlineCuratedExamplePicker.svelte';
+	import { contentRevisionOf } from '#lib/progress/dynamic-choices.js';
+	import { useFrameChoice } from '#lib/progress/dynamic-choices.svelte.js';
 	import type { SentenceExample, SentenceRole } from '#lib/content/sentence-rules.js';
 	import { SENTENCE_ROLE_LABELS, VERB_MOOD_LABELS } from '#lib/content/sentence-rules.js';
 	import { IRAB_CASE_LABELS } from '#lib/content/phrase-rules.js';
@@ -22,8 +24,24 @@
 	let current = $derived(resolveFrameExample('sentence', example.id, activeId) ?? example);
 	let editable = $derived(canEditFrameExample('sentence', example.id));
 
+	// D-06: the picked example is kept per card in the progress database (never in the URL).
+	const persisted = useFrameChoice({
+		id: () => 'sentence-' + example.id,
+		revision: () => contentRevisionOf(example),
+		originalId: () => example.id
+	});
+
 	onMount(() => {
 		hydrated = true;
+		if (!editable) return;
+		void persisted
+			.restore((id) => !!resolveFrameExample('sentence', example.id, id))
+			.then(({ frameId, note }) => {
+				// A choice made while the read was pending is newer than the stored one.
+				if (selectedId !== null) return;
+				if (frameId) selectedId = frameId;
+				if (note) notice = note;
+			});
 	});
 
 	function select(id: string) {
@@ -33,10 +51,14 @@
 			id === example.id
 				? 'Contoh awal dipilih kembali.'
 				: 'Kalimat diganti sebagai satu unit; fi‘il, pelaku, objek, glos, i‘rab dan terjemahan ikut disesuaikan.';
+		void persisted.save(id).then((warning) => {
+			if (warning) notice = notice + ' ' + warning;
+		});
 	}
 
 	function reset() {
 		selectedId = null;
+		void persisted.clear();
 		notice = 'Contoh dikembalikan ke bentuk awal.';
 	}
 

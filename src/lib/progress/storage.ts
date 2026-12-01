@@ -10,13 +10,18 @@ import {
 	type LessonProgress,
 	type ProgressBackup
 } from './lessons.js';
+import { isDynamicChoice, newerChoice, type DynamicChoice } from './dynamic-choices.js';
 
-/** Database schema version is independent of the JSON backup version. */
-export const progressDatabaseVersion = 3;
+/**
+ * Database schema version is independent of the JSON backup version.
+ * v1 lessons; v2 marks; v3 attempts; v4 dynamicChoices (D-06, selected example per card).
+ */
+export const progressDatabaseVersion = 4;
 const databaseName = 'belajar-bahasa-arab-progres';
 const lessonsStore = 'lessons';
 const marksStore = 'marks';
 const attemptsStore = 'attempts';
+const dynamicChoicesStore = 'dynamicChoices';
 
 function openProgress() {
 	return new Promise<IDBDatabase>((resolve, reject) => {
@@ -31,6 +36,9 @@ function openProgress() {
 				database.createObjectStore(marksStore, { keyPath: 'stepId' });
 			if (!database.objectStoreNames.contains(attemptsStore))
 				database.createObjectStore(attemptsStore, { keyPath: 'id' });
+			// v4 only adds a store: nothing in v1-v3 needs rewriting, so no record is touched.
+			if (!database.objectStoreNames.contains(dynamicChoicesStore))
+				database.createObjectStore(dynamicChoicesStore, { keyPath: 'cardId' });
 		};
 		request.onblocked = () => {
 			blocked = true;
@@ -145,6 +153,59 @@ export async function saveAttempt(attempt: LearningAttempt): Promise<{ firstAnsw
 			tx.oncomplete = () => resolve({ firstAnswer });
 			tx.onabort = () => reject(tx.error ?? new Error('ID jawaban bentrok.'));
 			tx.onerror = () => reject(tx.error);
+		});
+	} finally {
+		database.close();
+	}
+}
+
+/** Selected examples are a convenience, not evidence: kept apart from the snapshot and backup. */
+export async function readDynamicChoices(): Promise<DynamicChoice[]> {
+	const database = await openProgress();
+	try {
+		return await new Promise((resolve, reject) => {
+			const transaction = database.transaction(dynamicChoicesStore, 'readonly');
+			const request = transaction.objectStore(dynamicChoicesStore).getAll();
+			transaction.oncomplete = () =>
+				// A malformed row is skipped, never allowed to break the page that reads it.
+				resolve((request.result as unknown[]).filter(isDynamicChoice));
+			transaction.onabort = () => reject(transaction.error);
+			transaction.onerror = () => reject(transaction.error);
+		});
+	} finally {
+		database.close();
+	}
+}
+
+/** The newest write wins inside one transaction, so two tabs cannot restore an older choice. */
+export async function saveDynamicChoice(choice: DynamicChoice): Promise<void> {
+	if (!isDynamicChoice(choice)) throw new Error('Pilihan contoh tidak valid.');
+	const database = await openProgress();
+	try {
+		await new Promise<void>((resolve, reject) => {
+			const transaction = database.transaction(dynamicChoicesStore, 'readwrite');
+			const store = transaction.objectStore(dynamicChoicesStore);
+			const request = store.get(choice.cardId);
+			request.onsuccess = () => store.put(newerChoice(request.result, choice));
+			transaction.oncomplete = () => resolve();
+			transaction.onabort = () => reject(transaction.error);
+			transaction.onerror = () => reject(transaction.error);
+		});
+	} finally {
+		database.close();
+	}
+}
+
+/** Reset removes the record; there is nothing to merge back, so no tombstone is needed. */
+export async function deleteDynamicChoice(cardId: string): Promise<void> {
+	const database = await openProgress();
+	try {
+		await new Promise<void>((resolve, reject) => {
+			const transaction = database.transaction(dynamicChoicesStore, 'readwrite');
+			transaction.objectStore(dynamicChoicesStore).delete(cardId);
+			transaction.oncomplete = () => resolve();
+			transaction.onabort = () => reject(transaction.error);
+			transaction.onerror = () => reject(transaction.error);
 		});
 	} finally {
 		database.close();
