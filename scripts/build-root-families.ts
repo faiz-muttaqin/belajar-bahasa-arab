@@ -15,7 +15,7 @@
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { PILOT_ROOTS, wiktionaryRootTitle } from '../src/lib/domain/roots/pilot-roots.js';
+import { ALL_ROOTS, wiktionaryRootTitle } from '../src/lib/domain/roots/pilot-roots.js';
 import { draftBranches, parseRootPage } from '../src/lib/domain/roots/wiktionary.js';
 
 const RAW_DIR = 'data/third-party/wiktionary-roots';
@@ -29,7 +29,7 @@ const refresh = args.includes('--refresh');
 const offline = args.includes('--offline');
 const rootsArg = args[args.indexOf('--roots') + 1];
 const requested = args.includes('--roots') && rootsArg ? new Set(rootsArg.split(',')) : null;
-const roots = PILOT_ROOTS.filter((item) => !requested || requested.has(item.root));
+const roots = ALL_ROOTS.filter((item) => !requested || requested.has(item.root));
 
 type Meta = {
 	root: string;
@@ -104,7 +104,7 @@ if (!offline) {
 }
 
 const drafts: Record<string, unknown> = {};
-for (const { root, slug } of PILOT_ROOTS) {
+for (const { root, slug } of ALL_ROOTS) {
 	const meta = manifest.metas[slug];
 	const file = `${RAW_DIR}/${slug}.wikitext`;
 	if (!meta || !existsSync(file)) {

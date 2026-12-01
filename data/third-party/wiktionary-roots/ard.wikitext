@@ -1,0 +1,26 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to being [[wide]]
+
+====Derived terms====
+* '''[[Appendix:Arabic_verbs#Form_I|Form I]]''': {{l|ar|عُرِضَ|t=to be seized by madness}}
+** Verbal noun: {{l|ar|عَرْض}}
+** Passive participle: {{l|ar|مَعْرُوض}}
+{{ar-verb forms|a|I=to appear, to happen, to occur, to show, to display, to present, to expose|I-vn-head=عَرْض|I2-pv=u|I2=to be or become wide|I2-vn-head=عِرَض,عَرَاضَة
+|II=to broaden, to widen, to enlarge
+|III=+
+|IV=to turn away
+|V=+
+|VI=+
+|VIII=+
+|X=to ask to be shown}}
+
+; Nouns and adjectives
+* {{l|ar|عَرِيض|t=wide, broad}}
+
+===See also===
+{{rootsee|ar}}

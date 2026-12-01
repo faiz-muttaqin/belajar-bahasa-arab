@@ -38,11 +38,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path, help="Pinned Alpheios repository checkout")
     parser.add_argument("output", type=Path, help="JSON file to write (must not exist)")
-    parser.add_argument("roots", nargs="+", help="Roots without spaces or harakat, e.g. غفر")
+    parser.add_argument(
+        "roots",
+        nargs="+",
+        help="Roots without spaces or harakat, e.g. غفر. Lane spells a hamza as ا or أ where "
+        "Wiktionary writes ء: give such a root as <wiktionary root>=<Lane heading>, e.g. سءل=سأل. "
+        "The output is keyed by the first spelling.",
+    )
     args = parser.parse_args()
+    requested = []
+    for item in args.roots:
+        name, _, lane_head = item.partition("=")
+        requested.append((name, lane_head or name))
+    args.roots = [name for name, _ in requested]
 
     pin = json.loads(PIN.read_text(encoding="utf-8"))
-    wanted = {root_search_key(root): root for root in args.roots}
+    wanted = {root_search_key(lane_head): name for name, lane_head in requested}
     found = {}
     for item in pin["files"]:
         path = item["path"]

@@ -1,0 +1,34 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+An extension of {{ar-root|ف ص ص|nocat=1}} dating to {{cog|sem-cen}}. Compare later development of {{ar-root|ح ص ل|nocat=1}} from {{ar-root|ح ص ص|nocat=1}} and even later {{m|ar|قَصَلَ}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[shedding]], [[separation]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to shed|I-vn-head=فَصْل|II=to {{l|en|subdivide}}|III=to {{l|en|secede}} from|VII=to {{l|en|detach}}, to {{l|en|secede}}|VIII=to [[ablactate]]; to [[transplant]]}}
+
+; Nouns
+* {{l|ar|فَصْلَة|t=a single act of separation}}
+* {{l|ar|فِصْلَة|t={{l|en|extract}}, {{l|en|offprint}}}}
+* {{l|ar|فَصِيل|t={{l|en|wean|weaned}} camel}}; pl. {{l|ar|فِصَال}}
+* {{l|ar|فَصِيلَة|t={{l|en|offshoot}}, {{l|en|faction}}}}; pl. {{l|ar|فَصَائِل}}
+* {{l|ar|مَفْصِل|t={{l|en|joint}}}}; pl. {{l|ar|مَفَاصِل}}
+* {{l|ar|اِنْفِصَالِيَّة|t={{l|en|separatism}}}}
+* {{l|ar|فَصَّال|t=always plauding}}
+* {{l|ar|فَاصِلَة|t=mussel which parts into two; interval; ''a kind of metrical foot''}}
+* {{l|ar|فَيْصَل}}, {{l|ar|فَيْصَلِيّ|t=arbiter}}
+
+; Adjectives
+* {{l|ar|مَفْصِلِيّ|t=joint-related}}
+* {{l|ar|اِنْفِصَالِيّ|t={{l|en|separatist}}}}
+
+===References===
+* [http://corpus.quran.com/qurandictionary.jsp?q=fSl "ف ص ل" in ''The Quranic Arabic Corpus'']
+* {{R:xaa:ELA|II|page=970}}
+* {{R:ar:Freytag|volume=3|pages=352–353}}

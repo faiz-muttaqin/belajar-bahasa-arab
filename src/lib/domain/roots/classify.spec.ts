@@ -126,6 +126,31 @@ describe('weak roots in matchesRoot', () => {
 	});
 });
 
+describe('hamza roots (KA-05)', () => {
+	it.each([
+		['قَرَأَ', 'قرء'],
+		['يَقْرَأُ', 'قرء'],
+		['قِرَاءَة', 'قرء'],
+		['مَقْرُوء', 'قرء'],
+		['قُرْآن', 'قرء'],
+		['سَأَلَ', 'سءل'],
+		['سُؤَال', 'سءل'],
+		['مَسْؤُول', 'سءل'],
+		['جَاءَ', 'جيء'],
+		['مَجِيء', 'جيء']
+	])('%s fits %s', (word, root) => {
+		expect(matchesRoot(word, root)).toBe(true);
+	});
+	it('rejects a word of another root', () => {
+		expect(matchesRoot('كَتَبَ', 'قرء')).toBe(false);
+		expect(matchesRoot('سَجَدَ', 'سءل')).toBe(false);
+	});
+	it('gives no pattern reading, so the wazan must be stated', () => {
+		expect(patternsOf('قَرَأَ', 'قرء')).toEqual([]);
+		expect(classifyLemma('قَرَأَ', 'قرء').status).toBe('tidak-dikenal');
+	});
+});
+
 describe('assimilation of the ت of Form VIII', () => {
 	it('reads اِصْطِبَار of صبر as اِفْتِعَال', () => {
 		expect(patternsOf('اِصْطِبَار', 'صبر').map(normalizePattern)).toContain(normalizePattern('اِفْتِعَال'));

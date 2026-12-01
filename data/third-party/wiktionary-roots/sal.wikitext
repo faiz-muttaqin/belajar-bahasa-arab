@@ -1,0 +1,21 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[ask]]ing
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to {{l|en|ask}}|I-vn-head=سُؤَال,مَسْأَلَة,تَسْآل|III=+|III-vn-head=مُسَاءَلَة|VI=+|}}
+
+; Nouns and adjectives
+* {{l|ar|سَائِل}}
+* {{l|ar|سُؤَال|g=m}}
+* {{l|ar|سُؤْل|g=m}}
+* {{l|ar|مَسْأَلَة|g=f}}
+* {{l|ar|مَسْؤُول}}
+* {{l|ar|مَسْؤُولِيَّة|g=f}}
+* {{l|ar|سَأَّال|pos=adjective}}
+* {{l|ar|سَؤُول|pos=adjective}}

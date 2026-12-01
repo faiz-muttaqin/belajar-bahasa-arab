@@ -1,0 +1,27 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Having to do with giving birth
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[give birth]]|I-vn-head=وِلَادَة,لِدَة,مَوْلِد|I-vn=[[birth]]|I-ap=[[parent]]
+|II=to [[assist]] in [[childbirth]], to [[generate]]
+|IV=to be [[about to]] [[give birth]], to [[cause]] to be [[born]]
+|V=to be [[born]], to [[originate]], to [[result]] from|V-vn=[[genesis]], [[generation]]
+|VI=to [[propagate]], to [[reproduce]], to give birth to offspring
+|VIII=to be [[born]]
+|X=to [[wish]] to have [[children]] from a [[woman]]
+}}
+
+; Nouns and adjectives
+* {{l|ar|مَوْلِد|gloss=[[birthplace]], [[birthday]], [[anniversary]]}}
+* {{l|ar|وَلَد||}}
+* {{l|ar|لِدَة||one [[born]] at the same [[time]] as another}}
+* {{l|ar|وَلِيد||[[newborn]]}}
+* {{l|ar|وِلَاد||[[pregnancy]]}}
+* {{l|ar|مِيلَاد||[[birth]]}}
+* {{l|ar|وَلُود}}
+* {{l|ar|وَلَّادَة}}

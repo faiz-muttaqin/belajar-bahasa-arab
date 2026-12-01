@@ -15,6 +15,7 @@
 	} from '#lib/domain/roots/types.js';
 	import ArabicText from './ArabicText.svelte';
 	import MixedText from './MixedText.svelte';
+	import RootFamilyDiagram from './RootFamilyDiagram.svelte';
 	import RootKindChip from './RootKindChip.svelte';
 	import { rootKindPrefs } from './root-kind-prefs.svelte.js';
 
@@ -79,6 +80,8 @@
 			</ul>
 		</div>
 	</section>
+
+	<RootFamilyDiagram {family} />
 
 	<section aria-labelledby="{uid}-legend" class="space-y-3" data-root-legend>
 		<div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">

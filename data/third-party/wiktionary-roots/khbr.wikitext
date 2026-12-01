@@ -1,0 +1,34 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Inherited from {{inh|ar|sem-pro|-}}, denoting being well associated or integrated with, to be fully involved with, to know a matter or a group inside and out, to be able to give information about them; cognates with {{cog|arc|חבר|tr=|t=to associate with, to join}} and {{cog|he|חָבַר|tr=|t=to join, to be friends with, to associate with, to be acquainted}}.
+
+===Root===
+{{ar-root-head}}
+
+# to be fully aware, well-acquainted
+# to be thoroughly informed or familiar with, to be an expert in or about
+# to be privy to inside or true information about
+# to have news, information, or the scoop about
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|خ|ب|ر|a|u
+|I=to try; to experience|I-vn-head=مَخْبُرَة,مَخْبَرَة,خُبْرَة,خِبْرَة,خُبْر,خِبْر
+|II=to inform, to notify
+|III=to write to, to negotiate
+|IV=to inform, to notify; to communicate, to report
+|V=to inquire, to ask
+|VI=to inform one another, to notify one another
+|VIII=to research; to explore; to examine
+|X=+}}
+
+; Nouns and adjectives
+* {{l|ar|خَبَر||report, message, news}}
+** {{l|ar|أَخْبَار||news, informations, report}}
+* {{l|ar|خَبِير||experienced, well-informed}}
+* {{l|ar|مُخْتَبَر||laboratory}}
+
+; Proper Nouns
+* {{l|ar|اَلْخُبَر}} — [[w:Khubar]] in Saudi Arabia

@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { PILOT_ROOTS, wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
+import { ALL_ROOTS, wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import { MAX_QUOTE_LENGTH, validateRootFamilies } from '#lib/domain/roots/validate.js';
 import { plainText } from '#lib/domain/roots/wiktionary.js';
 import { rootFamilies, rootFamilyByRoot } from './index.js';
-import { WIKTIONARY_REVISIONS } from './sources.js';
+import { WIKTIONARY_REVISIONS, type RootSlug } from './sources.js';
 
 const registry = JSON.parse(readFileSync('data/sources/registry.json', 'utf8')) as {
 	sources: { id: string }[];
@@ -32,19 +32,19 @@ describe('curated root families', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
 	});
 
-	it('cover each pilot root once, with the slug of the pilot list', () => {
-		for (const { root, slug } of PILOT_ROOTS) {
+	it('cover each listed root once (pilot and KA-05 wave 1), with the slug of the list', () => {
+		for (const { root, slug } of ALL_ROOTS) {
 			const family = rootFamilies.find((item) => item.root === root);
 			expect(family?.slug, root).toBe(slug);
 		}
-		expect(rootFamilies.length).toBe(PILOT_ROOTS.length);
+		expect(rootFamilies.length).toBe(ALL_ROOTS.length);
 	});
 
 	it('records the Wiktionary revision that the manifest stores', () => {
-		for (const { root, slug } of PILOT_ROOTS) {
+		for (const { root, slug } of ALL_ROOTS) {
 			const meta = manifest.metas[slug];
 			expect(meta?.title).toBe(wiktionaryRootTitle(root));
-			expect(meta?.revisionId).toBe(WIKTIONARY_REVISIONS[slug]);
+			expect(meta?.revisionId).toBe(WIKTIONARY_REVISIONS[slug as RootSlug]);
 		}
 	});
 
@@ -74,7 +74,11 @@ describe('curated root families', () => {
 						expect(verbIds.has(ref.locator.split('#')[1] ?? ''), ref.locator).toBe(true);
 					} else if (ref.sourceId === 'maqayis') {
 						expect(ref.locator).toMatch(/^jld\. \d+ hlm\. \d+ \(/u);
-						expect(ref.locator.endsWith(`entri ${family.root}`)).toBe(true);
+						expect(
+							ref.locator.endsWith(`entri ${family.root}`) ||
+								ref.locator.endsWith(`, akar ${family.root}`),
+							ref.locator
+						).toBe(true);
 					} else {
 						expect.unreachable(`unexpected source ${ref.sourceId}`);
 					}

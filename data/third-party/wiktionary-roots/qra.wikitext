@@ -1,0 +1,34 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate to {{cog|he|ק־ר־א|tr=q-r-'}} and {{cog|syc|ܩ-ܪ-ܐ|tr=q-r-ʾ}}, from Proto-Semitic [[Reconstruction:Proto-Semitic/ḳ-r-ʔ|*ḳ-r-ʔ]].
+
+===Root===
+{{ar-root-head}}
+
+# related to [[read]]ing, [[utter]]ing, [[vocalize|vocaliz]]ing, [[recite|reciting]]; [[call]]ing, [[invite|invit]]ing
+# related to [[draw]]ing together, [[match]]ing, [[collect]]ing, [[join]]ing together pieces
+# related to [[study]], [[investigation]], [[discovery]], [[review]]ing, [[cite|citing]], [[recollect]]ing, [[bring back|bringing back]], [[hold]]ing on especially to information
+# related to [[timing]], especially [[reoccurring]], [[continuing]], [[periodic]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to read, to recite
+|I-vn-head=قِرَاءَة
+|II=+
+|III=+
+|IV=+
+|V=+
+|VII=to be read
+|VIII=+
+|X=to examine, to investigate
+}}
+
+; Nouns and adjectives
+* {{l|ar|اِسْتَقْرَأَ}}
+** {{l|ar|اِسْتِقْرَاء}}
+*** {{l|ar|اِسْتِقْرَائِيّ}}
+* {{l|ar|قُرْآن}}
+** {{l|ar|الْقُرْآن}}
+** {{l|ar|قُرْآنِيّ}}

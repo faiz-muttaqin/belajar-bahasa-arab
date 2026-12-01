@@ -1,0 +1,33 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Relating to visibility, making clear or understandable
+# Relating to support
+
+====Antonyms====
+* {{l|ar|ب ط ن|pos=root}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|ظ|ه|ر|a|I=+|I-vn-head=ظُهُور
+|II=+
+|III=+
+|IV=+
+|IV-vn=+
+|IV-ap=+
+|IV-pp=+
+|VI=+
+|X=+}}
+
+; Nouns
+* {{l|ar|ظُهْر|t=noon|g=m}}; pl. {{l|ar|أَظْهَار}}
+* {{l|ar|ظَهِيرَة|t=noontime|g=f}}
+* {{l|ar|ظَهْر|t=back|g=m}}, pl. {{l|ar|ظُهُور}} and {{l|ar|أَظْهُر}}
+* {{l|ar|مَظْهَر|t=outer appearance|g=m}}, pl. {{l|ar|مَظَاهِر}}
+* {{l|ar|ظَاهِرَة|t=appearance, phenomenon|g=f}}, pl. {{l|ar|ظَوَاهِر}}
+
+; Proper nouns
+* {{l|ar|ظَهْرَان}} — [[w:Dhahran]], Saudi Arabia

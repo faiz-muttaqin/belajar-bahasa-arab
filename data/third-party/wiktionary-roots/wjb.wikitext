@@ -1,0 +1,41 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[obligatory|obligatoriness]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to be necessary; to be incumbent
+|I-vn-head=وُجُوب
+|I-ap=+}}
+{{ar-verb forms|a|I=+
+|I-vn-head=وَجْبَة
+|I-ap=+
+}}
+{{ar-verb forms|a|I=+
+|I-vn-head=وَجِيب,وَجَبَان
+|I-ap=+
+|II=+
+|IV=+
+|V=+
+|X=+
+}}
+
+; Nouns and adjectives
+* {{l|ar|إِيجَاب|g=m}}
+* {{l|ar|إِيجَابِيّ}}
+* {{l|ar|إِيجَابِيَّة|g=f}}
+* {{l|ar|مُوجَب}}
+* {{l|ar|مُوجِب}}
+* {{l|ar|مُوجِبَة}}
+* {{l|ar|وَاجِب}}
+* {{l|ar|وَجْبَة}}
+* {{l|ar|وَجِيبَة}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=781–782}}
+* {{R:ar:Freytag|volume=4|pages=436–437}}
+* {{R:ar:Wehr-5-de|pages=1375–1376}}

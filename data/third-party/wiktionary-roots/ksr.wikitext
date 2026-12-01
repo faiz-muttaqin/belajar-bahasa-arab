@@ -1,0 +1,34 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[break]]ing
+
+====Derived terms====
+{{ar-verb forms|a|I=+
+|I-vn-head=كَسْر
+|I-pp=+
+|II=+
+|V=+
+|VII=+
+|VII-pp=+}}
+* {{l|ar|اِنْكِسَار}}
+* {{l|ar|اِنْكِسَارِيَّة}}
+* {{l|ar|تَكَسُّر}}
+* {{l|ar|تَكْسِير}}
+** {{l|ar|جَمْع تَكْسِير}}
+* {{l|ar|كَاسِر}}
+* {{l|ar|كُسَارَة}}
+* {{l|ar|كَسْر|t=[[fraction]]}}
+* {{l|ar|كَسْرَة}}
+* {{l|ar|كِسْرَة}}
+* {{l|ar|كَسْرِيّ}}
+** {{l|ar|عَدَد كَسْرِيّ}}
+* {{l|ar|كَسَّارَة}}
+* {{l|ar|كَسِير|t=[[broken]]}}
+* {{l|ar|مَكْسِر}}
+* {{l|ar|مُكَسَّرَات|t=[[nut]]s}}
+* {{l|ar|مَكْسُور}}
+* {{l|ar|إِكْسِير|t=[[elixir]]}} (borrowed word)

@@ -1,0 +1,25 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Maybe extended from {{ar-root|ف ر ر|nocat=1}} meaning “to flee”, wherefore “joy breaking out”; release, breaking out and release from sorrow also being senses of {{ar-root|ف ر ج|nocat=1}}. And the same derivation type in {{ar-root|م ر ح|nocat=1}} related to joy.
+
+===Root===
+{{ar-root}}
+
+# related [[joy]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|ف|ر|ح|i|I=+|I-vn-head=فَرَح|II=+|IV=+}}
+
+; Nouns
+* {{l|ar|فَرْحَة}}
+** {{l|ar|فَرَحَات}}
+* {{l|ar|فَرَح}}
+** {{l|ar|أَفْرَاح}}
+
+; Adjectives
+* {{l|ar|فَرِح}}
+* {{l|ar|فَرْحَان}}
+* {{l|ar|أَفْرَح}}

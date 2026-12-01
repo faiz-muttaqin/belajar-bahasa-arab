@@ -1,0 +1,24 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Presumed from an imperative form of {{m|ar|وَدَعَ}} used as a [[:Category:Arabic defective verbs|defective verb]] and reinterpreted into {{m|ar|دَعَا}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[calling]], [[summoning]], [[inviting]], [[praying]]
+
+====Derived terms====
+{{ar-verb forms|a|u|I=to call; to invite; to pray|I-vn-head=دَعْوَة،دَعْوَى،دُعَاء،دِعَايَة|VI=to collapse|VIII=to allege; to fake|X=to summon; to arraign}}
+
+* {{l|ar|دُعاء|pos=noun|t=prayer}}
+* {{l|ar|دَاعِيَة|pos=noun|t=preacher}}
+* {{l|ar|دَعْوَى|pos=noun|t=allegation; lawsuit}}
+* {{l|ar|دَعْوَة|pos=noun|t=invitation}}
+* {{l|ar|إدَّعَاء|pos=noun|t=allegation}}
+* {{l|ar|إسْتِدْعَاء|pos=noun|t=summoning}}
+* {{l|ar|مَدْعَاة|pos=noun|t=reason, cause}}
+
+===References===
+* {{R:xaa:ELA|II|page=467}}

@@ -1,0 +1,39 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[small]]ness and [[young]]ness
+
+====Antonyms====
+* {{l|ar|ك ب ر|pos=root}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|u|I=to be or become [[small]], [[diminish]], [[decrease]]; to be [[young]]|I-ap=-|I-vn-head=صِغَر, صَغَارَة
+
+|I2-pv=a|I2=to be younger than|I2-vn-head=صَغْر|I2-pp=+
+
+|I3-pv=u|I3=to be [[lowly]], [[humble]]|I3-vn-head=صَغَار،صَغَارَة
+|I4-pv=i|I4= to be [[lowly]], [[humble]]|I4-vn-head=صَغَر|I4-pp=-
+
+|I3-ap=[[lowly]], [[contemptible]], [[humiliated]], [[submissive]], [[subject]]
+|II=to make small or smaller, [[lessen]], [[minimize]], [[reduce]], [[decrease]], [[belittle]], [[deride]], [[ridicule]]
+|II-vn=[[diminution]], lessening, [[decrease]], [[reduction]]
+|II-pp=reduced, decreased, diminished, scaled down
+|IV=to make [[contemptible]], [[consider]] as contemptible
+|IV-vn=[[disdain]], [[contempt]], [[disregard]]
+|VI=to prove oneself contemptible, [[grovel]], to feel small
+|VI-vn=[[servility]], [[groveling]]
+|X=to deem [[small]], [[undervalue]]
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|صَغِير|t=[[small]], [[little]], [[insignificant]], [[tiny]], [[young]]}}
+** {{l|ar|صَغِيرَة|t=[[venial sin]] (Islam), [[minor]] [[mistake]]}}
+** {{l|ar|أَصْغَر|t=smaller, littler, younger, lesser}}; plural {{l|ar|صَغَائِر|t=trifles}}
+
+===References===
+* {{R:ar:Wehr-4|صغر}}
