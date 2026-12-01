@@ -190,7 +190,8 @@ const SINGLE: Rule[] = [
 	{ pattern: 'أَفْعَل', kinds: ['isim-tafdil', 'sifah-musyabbahah'] },
 	{ pattern: 'فُعْلَى', kinds: ['isim-tafdil', 'sifah-musyabbahah'] },
 	{ pattern: 'فَعَّال', kinds: ['mubalaghah'] },
-	{ pattern: 'فُعَّال', kinds: ['mubalaghah'] },
+	// Also the plural of فَاعِل (كُتَّاب, حُرَّاس), so it is not unique.
+	{ pattern: 'فُعَّال', kinds: ['mubalaghah', 'isim-jamid'] },
 	{ pattern: 'فَعُول', kinds: ['mubalaghah', 'masdar', 'isim-maful', 'isim-jamid'] },
 	{ pattern: 'فَعَّالَة', kinds: ['mubalaghah', 'isim-ala'] },
 	{ pattern: 'مِفْعَال', kinds: ['mubalaghah', 'isim-ala'] },
