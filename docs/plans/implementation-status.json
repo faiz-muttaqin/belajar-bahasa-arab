@@ -42,6 +42,13 @@
 			"next": "#52"
 		},
 		{
+			"file": "keluarga-akar.md",
+			"status": "planned",
+			"evidence": [],
+			"remaining": "KA-01 to KA-06: data contract and pattern classifier, Wiktionary root and Lane root-article builder, 12-root pilot with Indonesian explanations checked by Fable, /akar/ pages and word-card section, scale-up and translation of English glosses.",
+			"next": "KA-01 to KA-04 pilot PR"
+		},
+		{
 			"file": "kosakata-msa-modern-dan-serapan.md",
 			"status": "partial",
 			"evidence": [
