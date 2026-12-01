@@ -9,6 +9,7 @@ export const hmd: RootFamily = {
 	root: 'حمد',
 	slug: 'hmd',
 	core: {
+		short: 'Lawan dari mencela; dari situ memuji.',
 		id: 'Ibnu Fāris menyebut akar ح م د sebagai satu kata dan satu asal yang menunjuk pada lawan dari mencela (خلاف الذم): sesuatu yang dinilai baik dan dipuji. Dari situ ia menjelaskan رَجُل مَحْمُود (orang yang banyak sifat terpuji), nama Muhammad, dan bentuk أَحْمَدْتُهُ (mendapatinya terpuji). Wiktionary menggolongkannya sebagai “terkait memuji”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'خِلَاف الذَّمّ',
 		quotes: [

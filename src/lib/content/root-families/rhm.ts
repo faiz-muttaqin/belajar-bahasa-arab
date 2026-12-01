@@ -9,6 +9,7 @@ export const rhm: RootFamily = {
 	root: 'رحم',
 	slug: 'rhm',
 	core: {
+		short: 'Kelembutan dan belas kasih; dari situ rahmat dan kekerabatan.',
 		id: 'Ibnu Fāris menyebut akar ر ح م sebagai satu asal yang menunjuk pada kelembutan, kasih, dan belas kasih (الرقة والعطف والرأفة). Dari situ ia menjelaskan رَحِمَهُ (merasa iba lalu mengasihi), الرحم sebagai hubungan kekerabatan, lalu rahim perempuan yang dinamai dari kekerabatan itu. Lane menempatkan “rahim” sebagai arti utama رَحِم menurut sebagian sumber. Dua pembacaan ini tidak sama urutannya, dan keduanya dicatat di sini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الرِّقَّة وَالْعَطْف وَالرَّأْفَة',
 		quotes: [

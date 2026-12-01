@@ -130,6 +130,8 @@ export type RootFamily = {
 	/** Latin slug for the URL, for example 'ghfr'. */
 	slug: string;
 	core: {
+		/** One Indonesian sentence for cards and search results. */
+		short: string;
 		/** Indonesian explanation of the core meaning. */
 		id: string;
 		/** The key word or phrase of the core meaning in Arabic, with harakat. */

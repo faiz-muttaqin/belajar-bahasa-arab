@@ -9,6 +9,7 @@ export const ktb: RootFamily = {
 	root: 'كتب',
 	slug: 'ktb',
 	core: {
+		short: 'Mengumpulkan sesuatu kepada sesuatu; dari situ menulis dan buku.',
 		id: 'Ibnu Fāris menyebut akar ك ت ب sebagai satu asal yang sahih: mengumpulkan sesuatu kepada sesuatu yang lain. Menulis dibaca sebagai merangkai huruf menjadi satu rangkaian. Wiktionary menggambarkan inti yang mirip, yaitu menata dalam baris dan membuat garis, lalu secara perluasan menulis. Dari “yang dikumpulkan dan ditata” ini bercabang buku, tulisan, ketetapan, pasukan yang dikumpulkan, dan tempat menulis. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'جَمْع شَيْءٍ إِلَى شَيْءٍ',
 		quotes: [

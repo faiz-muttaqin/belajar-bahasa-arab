@@ -24,6 +24,7 @@ const family = (
 	root: 'غفر',
 	slug: 'ghfr',
 	core: {
+		short: 'Menutup.',
 		id: 'Makna inti: menutup.',
 		quotes: [
 			{ text: 'الغفر: الستر', lang: 'ar', sourceId: 'maqayis', locator: 'jilid 4, hlm. 385' }
@@ -119,7 +120,11 @@ describe('validateRootFamilies', () => {
 		const long = 'ا'.repeat(MAX_QUOTE_LENGTH + 1);
 		const result = messages([
 			family([branch()], {
-				core: { id: 'x', quotes: [{ text: long, lang: 'ar', sourceId: 'maqayis', locator: 'a' }] }
+				core: {
+					short: 'x',
+					id: 'x',
+					quotes: [{ text: long, lang: 'ar', sourceId: 'maqayis', locator: 'a' }]
+				}
 			})
 		]);
 		expect(result.some((m) => m.includes('kutipan lebih dari'))).toBe(true);

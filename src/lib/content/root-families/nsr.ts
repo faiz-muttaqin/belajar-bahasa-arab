@@ -9,6 +9,7 @@ export const nsr: RootFamily = {
 	root: 'نصر',
 	slug: 'nsr',
 	core: {
+		short: 'Mendatangkan kebaikan berupa pertolongan; dari situ menolong dan kemenangan.',
 		id: 'Ibnu Fāris menyebut akar ن ص ر sebagai satu asal yang sahih: mendatangkan kebaikan dan memberikannya (إتيان خير وإيتائه). Ia menjelaskan نَصَرَ اللّٰهُ المسلمين sebagai Allah memberi mereka kemenangan atas musuh. Wiktionary menggolongkan akar ini pada “menolong sampai menang”, dan mencatat cabang kedua yang berkaitan dengan agama Kristen. Cabang itu tidak dibahas di sini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'إِتْيَان خَيْرٍ وَإِيتَاؤُه',
 		quotes: [

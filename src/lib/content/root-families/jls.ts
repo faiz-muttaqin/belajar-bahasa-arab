@@ -9,6 +9,7 @@ export const jls: RootFamily = {
 	root: 'جلس',
 	slug: 'jls',
 	core: {
+		short: 'Berada di tempat yang tinggi; dari situ duduk dan tempat duduk.',
 		id: 'Ibnu Fāris menyebut akar ج ل س sebagai satu asal: الارتفاع في الشيء, yaitu naik atau berada di tempat yang tinggi. Ia memberi dua contoh: جَلَسَ (duduk dari posisi berbaring, jadi bangkit sedikit) dan جَلَسَ الرجل (datang ke Najd, dataran tinggi). Lane menyebut bahwa makna utama kata kerjanya adalah menaruh pantat pada tanah yang tinggi dan keras, lalu “duduk”. Wiktionary menggolongkannya sebagai “terkait memiliki tempat duduk”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الارْتِفَاع فِي الشَّيْءِ',
 		quotes: [

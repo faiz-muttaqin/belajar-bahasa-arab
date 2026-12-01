@@ -9,6 +9,7 @@ export const slm: RootFamily = {
 	root: 'سلم',
 	slug: 'slm',
 	core: {
+		short: 'Selamat dari cacat dan bahaya; dari situ salam, damai, dan berserah diri.',
 		id: 'Ibnu Fāris menyebut bagian terbesar akar س ل م berkisar pada kesehatan dan keselamatan: seseorang selamat dari cacat dan gangguan. Ia menambahkan bahwa الإسلام berarti الانقياد (tunduk), karena orang yang tunduk selamat dari penolakan dan pembangkangan. Wiktionary menggolongkannya sebagai “terkait keselamatan, keamanan; damai; berserah; menyerah”. Dari “selamat” ini bercabang salam, damai, penyerahan diri, dan nama tangga yang “menyampaikan” orang ke tempat tujuannya dengan selamat. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الصِّحَّة وَالْعَافِيَة',
 		quotes: [

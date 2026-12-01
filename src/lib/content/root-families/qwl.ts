@@ -11,6 +11,7 @@ export const qwl: RootFamily = {
 	root: 'قول',
 	slug: 'qwl',
 	core: {
+		short: 'Ucapan; dari situ berkata dan yang dikatakan.',
 		id: 'Ibnu Fāris menyebut akar ق و ل sebagai satu asal yang sahih dengan sedikit kata, yaitu القول: ucapan dari mulut. Wiktionary menyebutnya terkait “berkata”. Akar ini memberi contoh akar lemah: huruf tengahnya و tampak sebagai و pada قَوْل tetapi menjadi alif pada قَالَ, sehingga pola kata ditulis eksplisit di sini dan tidak dibaca otomatis dari hurufnya. Dari ucapan ini bercabang pelaku ucapan, yang diucapkan, dan orang yang banyak bicara. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'القَوْل مِنَ النُّطْق',
 		quotes: [

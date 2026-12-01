@@ -9,6 +9,7 @@ export const sbr: RootFamily = {
 	root: 'صبر',
 	slug: 'sbr',
 	core: {
+		short: 'Menahan; dari situ bersabar. Akar ini punya tiga asal yang terpisah.',
 		id: 'Ibnu Fāris tidak menyebut satu inti saja untuk akar ص ب ر. Ia menyebut tiga asal: pertama الحبس (menahan), kedua bagian atas sesuatu, ketiga sejenis batu. Asal pertama adalah yang paling banyak memberi kata turunan, termasuk الصبر (kesabaran): menahan diri dari mengeluh. Lane menautkan pula orang yang ditahan untuk dihukum mati (مَصْبُور) pada makna menahan. Karena itu cabang di bawah ini diberi nomor asal, dan kata yang berasal dari asal kedua tidak boleh dibaca sebagai turunan “menahan”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْحَبْس',
 		senses: ['menahan, bersabar', 'bagian atas atau sisi sesuatu', 'sejenis batu'],

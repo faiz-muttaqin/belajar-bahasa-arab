@@ -9,6 +9,7 @@ export const ghfr: RootFamily = {
 	root: 'غفر',
 	slug: 'ghfr',
 	core: {
+		short: 'Menutup dan menyelubungi; dari situ ampunan, yaitu dosa yang ditutup.',
 		id: 'Makna inti akar غ ف ر adalah menutup atau menyelubungi. Ibnu Fāris menyebut bagian terbesar bab ini berkisar pada ستر (menutup), lalu mencatat beberapa kata yang menyimpang darinya. Lane menyebut “menutup” sebagai makna utama kata kerja غَفَرَ. Makna “mengampuni” dibaca sebagai pemakaian kiasan: dosa yang ditutup tidak lagi tampak dan tidak ditagih. Pembacaan ini adalah asosiasi makna menurut kitab-kitab itu, bukan klaim sejarah bahasa.',
 		keyAr: 'السَّتْر',
 		quotes: [

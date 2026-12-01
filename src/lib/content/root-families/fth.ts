@@ -9,6 +9,7 @@ export const fth: RootFamily = {
 	root: 'فتح',
 	slug: 'fth',
 	core: {
+		short: 'Lawan dari menutup; dari situ membuka, kunci, dan kemenangan.',
 		id: 'Ibnu Fāris menyebut akar ف ت ح sebagai satu asal yang sahih: lawan dari menutup rapat (خلاف الإغلاق). Dari membuka pintu, makna lain dibawa mengikuti: kemenangan yang “membuka” jalan, awal sebuah surah, dan kunci. Wiktionary menggolongkannya sebagai “terkait membuka”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'خِلَاف الإِغْلَاق',
 		quotes: [

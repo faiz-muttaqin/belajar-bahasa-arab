@@ -9,6 +9,8 @@ export const shkr: RootFamily = {
 	root: 'شكر',
 	slug: 'shkr',
 	core: {
+		short:
+			'Memuji kebaikan seseorang, yaitu berterima kasih. Akar ini punya beberapa asal yang terpisah.',
 		id: 'Ibnu Fāris menyatakan akar ش ك ر punya empat asal yang berjauhan maknanya (أصول أربعة متباينة بعيدة القياس). Asal pertama adalah الشكر, yaitu pujian kepada seseorang atas kebaikan yang ia berikan. Asal kedua adalah penuh dan melimpah, seperti ambing yang penuh. Asal ketiga adalah tunas pohon. Asal keempat tidak ditampilkan di sini. Karena asalnya berjauhan, kata-kata di bawah diberi nomor asal, dan “penuh” serta “tunas” tidak boleh dibaca sebagai turunan dari “berterima kasih”. Wiktionary hanya menyebut akar ini sebagai “membentuk kata terkait rasa syukur”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الثَّنَاء عَلَى الْإِنْسَانِ بِمَعْرُوفٍ',
 		senses: ['berterima kasih, memuji kebaikan', 'penuh dan melimpah', 'tunas pohon'],
@@ -144,7 +146,7 @@ export const shkr: RootFamily = {
 			glossId: 'kepenuhan ambing (unta)',
 			link: 'Kata dari asal kedua menurut Ibnu Fāris, yaitu penuh dan melimpah. Lane mencatatnya sebagai kata benda dari أَشْكَرَ القَوْمُ. Kata ini bukan turunan dari “berterima kasih”.',
 			senseIndex: 1,
-			sources: [L(1419), maqayisRef(3, 206, 'شكر')],
+			sources: [L(1419), maqayisRef(3, 207, 'شكر')],
 			confidence: 'medium'
 		},
 		{
@@ -156,7 +158,7 @@ export const shkr: RootFamily = {
 			link: 'Kata dari asal ketiga menurut Ibnu Fāris, yaitu tunas. Lane: “the shoots that grow around a tree”. Kata ini bukan turunan dari “berterima kasih”.',
 			kindEvidence: L(1425),
 			senseIndex: 2,
-			sources: [L(1425), maqayisRef(3, 206, 'شكر')],
+			sources: [L(1425), maqayisRef(3, 207, 'شكر')],
 			confidence: 'medium'
 		}
 	]

@@ -131,6 +131,7 @@ export function validateRootFamilies(
 		slugs.add(family.slug);
 		if (family.reviewStatus !== 'draft') fail(where, 'reviewStatus harus draft');
 		if (!family.core.id.trim()) fail(where, 'penjelasan makna inti kosong');
+		if (!family.core.short?.trim()) fail(where, 'ringkasan makna inti kosong');
 		if (family.core.senses?.some((label) => !label.trim())) fail(where, 'label sense kosong');
 		if (!family.sources.length) fail(where, 'akar tanpa sumber');
 		for (const id of family.sources)

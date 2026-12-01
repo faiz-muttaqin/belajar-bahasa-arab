@@ -9,6 +9,7 @@ export const alm: RootFamily = {
 	root: 'علم',
 	slug: 'alm',
 	core: {
+		short: 'Tanda yang membedakan sesuatu; dari situ mengetahui, ilmu, dan tanda.',
 		id: 'Ibnu Fāris menyebut akar ع ل م sebagai satu asal yang sahih: bekas atau tanda pada sesuatu yang membuatnya berbeda dari yang lain. Dari tanda itu dijelaskan العلامة (tanda), العلم (bendera, gunung sebagai penanda), dan العلم (ilmu, lawan kebodohan), dengan alasan bahwa mengetahui sesuatu adalah mengenali tandanya. Wiktionary menggolongkan akar ini sebagai “terkait mengetahui dan pengetahuan” dan “terkait dunia”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'أَثَر بِالشَّيْءِ يَتَمَيَّزُ بِهِ عَنْ غَيْرِهِ',
 		quotes: [
