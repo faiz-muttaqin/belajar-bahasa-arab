@@ -11,6 +11,7 @@
  * User-Agent, no personal data). Raw wikitext goes to data/third-party/wiktionary-roots/ with
  * attribution (CC BY-SA 4.0); parsed drafts go to data/roots/wiktionary-drafts.json. Nothing here
  * is published as curated content: see src/lib/content/root-families/.
+ * Run `bunx prettier --write data/roots` afterwards: `bun run lint` checks the formatting of the drafts.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
