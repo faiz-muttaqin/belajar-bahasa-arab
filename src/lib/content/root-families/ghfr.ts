@@ -15,7 +15,7 @@ export const ghfr: RootFamily = {
 		quotes: [
 			maqayis(
 				4,
-				384,
+				385,
 				'غفر',
 				'الغين والفاء والراء عظم بابه الستر، ثم يشذ عنه ما يذكر. فالغفر: الستر.'
 			),
@@ -53,7 +53,7 @@ export const ghfr: RootFamily = {
 			lemma: 'غَفْر',
 			kind: 'masdar',
 			pattern: 'فَعْل',
-			glossId: 'menutup; mengampuni (kata benda dari perbuatan)',
+			glossId: 'perbuatan menutup; pengampunan',
 			link: 'Kata benda dari perbuatan غَفَرَ: perbuatan menutup, dan dalam pemakaian dosa, mengampuni.',
 			kindEvidence: L(841),
 			sources: [L(841), w],
@@ -122,7 +122,7 @@ export const ghfr: RootFamily = {
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
 			glossId: 'sangat pengampun; berulang kali mengampuni',
-			link: 'Pola فَعَّال menyatakan perbuatan yang banyak atau berulang. Lane menyebutnya sifat yang bersifat intensif untuk Allah: banyak menutup dan mengampuni dosa.',
+			link: 'Pola فَعَّال menyatakan perbuatan yang banyak atau berulang. Lane mencatatnya sebagai sifat Allah dalam bentuk intensif: banyak menutup dan mengampuni dosa.',
 			register: 'qurani',
 			awaitsUstadz: true,
 			sources: [L(865), w],
@@ -146,7 +146,7 @@ export const ghfr: RootFamily = {
 			lemma: 'مِغْفَر',
 			kind: 'isim-ala',
 			pattern: 'مِفْعَل',
-			glossId: 'penutup kepala yang dipakai di bawah atau pada helm',
+			glossId: 'pelindung kepala dari jalinan besi yang dipakai di bawah helm',
 			link: 'Pola مِفْعَل menamai alat. Alat ini menutup kepala dan leher prajurit.',
 			sources: [L(870), w],
 			confidence: 'high'
@@ -167,8 +167,8 @@ export const ghfr: RootFamily = {
 			lemma: 'غُفَّارَة',
 			kind: 'isim-jamid',
 			pattern: 'فُعَّالَة',
-			glossEn: 'coat, mantle',
-			link: 'Nama pakaian penutup tubuh. Hubungannya dengan makna inti (menutup) disebut oleh Wiktionary hanya dengan menaruhnya dalam daftar akar ini.',
+			glossId: 'mantel; jubah luar',
+			link: 'Nama pakaian penutup tubuh. Wiktionary hanya mencantumkannya dalam daftar akar ini tanpa menjelaskan hubungannya dengan makna menutup.',
 			kindEvidence: w,
 			sources: [w],
 			confidence: 'low'
@@ -191,7 +191,7 @@ export const ghfr: RootFamily = {
 			glossId: 'bulu halus yang menutupi kulit atau permukaan',
 			link: 'Nama benda: bulu halus. Ibnu Fāris memasukkan kata serupa, bulu halus pada kain, ke dalam bab “menutup” karena bulu itu menutupi permukaan kain.',
 			kindEvidence: L(853),
-			sources: [L(853), maqayisRef(4, 384, 'غفر'), w],
+			sources: [L(853), maqayisRef(4, 385, 'غفر'), w],
 			confidence: 'medium'
 		}
 	]

@@ -10,17 +10,17 @@ export const sbr: RootFamily = {
 	slug: 'sbr',
 	core: {
 		short: 'Menahan; dari situ bersabar. Akar ini punya tiga asal yang terpisah.',
-		id: 'Ibnu Fāris tidak menyebut satu inti saja untuk akar ص ب ر. Ia menyebut tiga asal: pertama الحبس (menahan), kedua bagian atas sesuatu, ketiga sejenis batu. Asal pertama adalah yang paling banyak memberi kata turunan, termasuk الصبر (kesabaran): menahan diri dari mengeluh. Lane menautkan pula orang yang ditahan untuk dihukum mati (مَصْبُور) pada makna menahan. Karena itu cabang di bawah ini diberi nomor asal, dan kata yang berasal dari asal kedua tidak boleh dibaca sebagai turunan “menahan”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris tidak menyebut satu inti saja untuk akar ص ب ر. Ia menyebut tiga asal: pertama الحبس (menahan), kedua bagian atas sesuatu, ketiga sejenis batu. Dalam daftar ini, asal pertama adalah yang paling banyak memberi kata turunan, termasuk الصبر (kesabaran): menahan diri dari mengeluh. Lane menautkan pula orang yang ditahan untuk dihukum mati (مَصْبُور) pada makna menahan. Karena itu cabang di bawah ini diberi nomor asal, dan kata dari asal kedua tidak dibaca sebagai turunan “menahan” menurut pembagian Ibnu Fāris. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْحَبْس',
 		senses: ['menahan, bersabar', 'bagian atas atau sisi sesuatu', 'sejenis batu'],
 		quotes: [
 			maqayis(
 				3,
-				328,
+				329,
 				'صبر',
 				'الصاد والباء والراء أصول ثلاثة، الأول الحبس، والثاني أعالي الشيء، والثالث جنس من الحجارة.'
 			),
-			maqayis(3, 328, 'صبر', 'فالأول: الصبر، وهو الحبس.'),
+			maqayis(3, 329, 'صبر', 'فالأول: الصبر، وهو الحبس.'),
 			laneQuote('u_S0', 80, 'He confined him; held him in custody'),
 			wiktQuote('sbr', 'صبر', 'Related to patience')
 		]
@@ -37,7 +37,7 @@ export const sbr: RootFamily = {
 			glossId: 'menahan; bersabar',
 			link: 'Menahan sesuatu atau menahan diri. Bersabar adalah menahan diri dari mengeluh, sesuai asal pertama “menahan”.',
 			senseIndex: 0,
-			sources: [L(80), verb('صبر-1'), maqayisRef(3, 328, 'صبر'), w],
+			sources: [L(80), verb('صبر-1'), maqayisRef(3, 329, 'صبر'), w],
 			confidence: 'high'
 		},
 		{
@@ -58,7 +58,7 @@ export const sbr: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَاعَلَ',
 			verbForm: 3,
-			glossId: 'bersaing dalam kesabaran; bersabar bersama',
+			glossId: 'berlomba dalam kesabaran; bersabar menghadapi seseorang',
 			link: 'Bentuk III (فَاعَلَ) menyatakan perbuatan terhadap atau bersama orang lain. Lane: “vied with him in patience”.',
 			senseIndex: 0,
 			sources: [L(82), w],
@@ -89,12 +89,12 @@ export const sbr: RootFamily = {
 			confidence: 'high'
 		},
 		{
-			id: 'sbr-mubasarah',
+			id: 'sbr-musabarah',
 			lemma: 'مُصَابَرَة',
 			kind: 'masdar',
 			pattern: 'مُفَاعَلَة',
 			verbForm: 3,
-			glossId: 'saling bersabar; bersabar dalam perlombaan',
+			glossId: 'berlomba dalam kesabaran; saling bersabar',
 			link: 'Maṣdar dari صَابَرَ.',
 			senseIndex: 0,
 			sources: [L(82), w],
@@ -106,7 +106,7 @@ export const sbr: RootFamily = {
 			kind: 'masdar',
 			pattern: 'تَفْعِيل',
 			verbForm: 2,
-			glossId: 'penguatan agar sabar',
+			glossId: 'upaya menyabarkan orang lain',
 			link: 'Maṣdar dari صَبَّرَ.',
 			senseIndex: 0,
 			sources: [L(81), verb('صبر-II-1', true)],
@@ -145,7 +145,7 @@ export const sbr: RootFamily = {
 			glossId: 'yang ditahan; yang dikurung untuk dihukum mati',
 			link: 'Yang dikenai perbuatan صَبَرَ dalam arti pertama, menahan. Ibnu Fāris menyebut al-maṣbūrah sebagai yang ditahan untuk dibunuh.',
 			senseIndex: 0,
-			sources: [L(120), maqayisRef(3, 328, 'صبر'), verb('صبر-1')],
+			sources: [L(120), maqayisRef(3, 329, 'صبر'), verb('صبر-1')],
 			confidence: 'high'
 		},
 		{
@@ -167,8 +167,8 @@ export const sbr: RootFamily = {
 			lemma: 'صَبَّار',
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
-			glossId: 'sangat tabah; berkesabaran sangat tinggi',
-			link: 'Pola فَعَّال menyatakan tingkat yang tinggi atau berulang.',
+			glossId: 'sangat sabar; besar kesabarannya',
+			link: 'Pola فَعَّال menyatakan perbuatan yang banyak atau berulang. Menurut Lane, kata ini menunjuk besarnya ukuran kesabaran.',
 			senseIndex: 0,
 			sources: [L(114), w],
 			confidence: 'high'
@@ -191,10 +191,10 @@ export const sbr: RootFamily = {
 			kind: 'isim-jamid',
 			pattern: 'فُعْل',
 			glossId: 'sisi, tepi, atau bagian atas sesuatu',
-			link: 'Kata dari asal kedua menurut Ibnu Fāris, yaitu bagian atas sesuatu. Kata ini bukan turunan dari “menahan”.',
+			link: 'Menurut Ibnu Fāris, kata ini termasuk asal kedua (bagian atas sesuatu), terpisah dari “menahan”. Lane mengutip pendapat bahwa kata ini hasil pertukaran huruf dari بُصْر.',
 			kindEvidence: L(90),
 			senseIndex: 1,
-			sources: [L(90), maqayisRef(3, 328, 'صبر')],
+			sources: [L(90), maqayisRef(3, 329, 'صبر')],
 			confidence: 'medium'
 		}
 	]

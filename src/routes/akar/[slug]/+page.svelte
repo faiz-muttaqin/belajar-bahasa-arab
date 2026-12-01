@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import RootFamilyTree from '#lib/components/learning/RootFamilyTree.svelte';
 	import type { PageProps } from './$types';
 
@@ -16,7 +17,7 @@
 	description={`Makna inti akar ${letters} dan ${data.family.branches.length} cabang katanya, dikelompokkan menurut jenis kata dengan arti Indonesia dan sumber.`}
 >
 	{#snippet lead()}
-		<p>{data.family.core.short}</p>
+		<p><MixedText text={data.family.core.short} /></p>
 	{/snippet}
 </PageIntro>
 

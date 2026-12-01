@@ -91,3 +91,14 @@ KA-01 sampai KA-04 bisa dikerjakan sebagai satu PR pilot. KA-05 dan KA-06 menyus
 - [Visual pembelajaran](./visual-pembelajaran.md): label jenis kata dan mode tanpa warna memakai pola VP-02.
 - [Kamus P7](./p7-dictionary-expansion.md): data keluarga akar tidak menggantikan tinjauan makna P7; keduanya merujuk akar yang sama.
 - [Audit arti](../data/audit-arti-arab-indonesia.md): arti verba di keluarga akar memakai arti yang sudah diaudit bila ada.
+
+## 7. Catatan implementasi (1 Desember 2026)
+
+KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di atas:
+
+- Kontrak data bertambah dua bidang wajib/opsional: `core.short` (satu kalimat untuk kartu dan hasil pencarian), `slug` (URL Latin, mis. `/akar/ghfr/`), serta bidang opsional `core.senses` dan `senseIndex` untuk akar yang menurut sumber punya beberapa asal terpisah (ص ب ر، ش ك ر), `kindEvidence` (sumber yang memilih satu jenis dari pola ambigu), `awaitsUstadz`, dan `note`.
+- Pengklasifikasi pola gagal-tertutup: pola yang cocok dengan beberapa jenis tampil sebagai ambigu, dan validator hanya menerima jenis yang dipilih dengan `kindEvidence`. Pola yang tidak dikenal harus bernilai `belum-ditentukan` atau punya `kindEvidence`.
+- Pembangun ditulis sebagai `scripts/build-root-families.ts` (Bun) dengan pengurai di `src/lib/domain/roots/wiktionary.ts`, sehingga bisa diuji dengan Vitest. Ekstraksi Lane untuk artikel akar lengkap ada di `scripts/lane/extract_lane_roots.py`.
+- Jenis tampil dengan warna dan label teks, legenda, dan sakelar “Tanpa warna jenis kata”. Diagram SVG opsional belum dibuat.
+- Kutipan Maqāyīs diperiksa terhadap salinan OpenITI yang tidak disimpan di repositori; sumber `maqayis` terdaftar sebagai domain publik, hanya kutipan.
+- Audit dan hasil dua putaran Fable: [audit pilot](../research/2026-12-01-keluarga-akar-pilot-audit.md).

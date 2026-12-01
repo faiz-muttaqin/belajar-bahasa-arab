@@ -13,7 +13,7 @@ export const rhm: RootFamily = {
 		id: 'Ibnu Fāris menyebut akar ر ح م sebagai satu asal yang menunjuk pada kelembutan, kasih, dan belas kasih (الرقة والعطف والرأفة). Dari situ ia menjelaskan رَحِمَهُ (merasa iba lalu mengasihi), الرحم sebagai hubungan kekerabatan, lalu rahim perempuan yang dinamai dari kekerabatan itu. Lane menempatkan “rahim” sebagai arti utama رَحِم menurut sebagian sumber. Dua pembacaan ini tidak sama urutannya, dan keduanya dicatat di sini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الرِّقَّة وَالْعَطْف وَالرَّأْفَة',
 		quotes: [
-			maqayis(2, 497, 'رحم', 'الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة.'),
+			maqayis(2, 498, 'رحم', 'الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة.'),
 			laneQuote('ur0', 894, 'Mercy, pity, or compassion'),
 			wiktQuote('rhm', 'رحم', 'relating to mercy')
 		]
@@ -60,7 +60,7 @@ export const rhm: RootFamily = {
 			kind: 'fiil',
 			pattern: 'اِسْتَفْعَلَ',
 			verbForm: 10,
-			glossId: 'memohon dikasihani',
+			glossId: 'memohon belas kasihan',
 			link: 'Bentuk X (اِسْتَفْعَلَ) umumnya bermakna meminta: meminta belas kasih.',
 			sources: [L(887), w],
 			confidence: 'high'
@@ -71,7 +71,7 @@ export const rhm: RootFamily = {
 			kind: 'masdar',
 			pattern: 'فَعْلَة',
 			glossId: 'kasih sayang; rahmat; belas kasih',
-			link: 'Kata benda dari رَحِمَ: kelembutan hati yang mendorong berbuat baik. Lane mencatatnya sebagai maṣdar yang dipakai pula sebagai nama.',
+			link: 'Kata benda dari رَحِمَ: kelembutan hati yang mendorong berbuat baik. Lane mencatatnya sebagai maṣdar yang juga dipakai sebagai kata benda biasa.',
 			kindEvidence: L(894),
 			awaitsUstadz: true,
 			sources: [L(894), w],
@@ -107,7 +107,7 @@ export const rhm: RootFamily = {
 			glossId: 'rahim; hubungan kekerabatan',
 			link: 'Ibnu Fāris menjelaskan رحم sebagai hubungan kekerabatan, lalu rahim perempuan dinamai dari itu karena dari rahim lahir anak yang dikasihani. Lane mencatat “rahim” sebagai arti utama menurut sebagian sumber, jadi urutannya diperselisihkan.',
 			kindEvidence: L(892),
-			sources: [L(892), maqayisRef(2, 497, 'رحم'), w],
+			sources: [L(892), maqayisRef(2, 498, 'رحم'), w],
 			confidence: 'medium'
 		},
 		{
@@ -128,7 +128,7 @@ export const rhm: RootFamily = {
 			pattern: 'مَفْعُول',
 			verbForm: 1,
 			glossId: 'yang dikasihani; almarhum',
-			link: 'Yang dikenai perbuatan رَحِمَ. Arti “almarhum” adalah pemakaian umum masa kini yang dicatat Lane.',
+			link: 'Yang dikenai perbuatan رَحِمَ. Arti “almarhum” adalah pemakaian umum yang sudah dicatat Lane pada zamannya.',
 			sources: [L(908), verb('رحم-1')],
 			confidence: 'high'
 		},
@@ -151,7 +151,7 @@ export const rhm: RootFamily = {
 			kind: 'sifah-musyabbahah',
 			pattern: 'فَعْلَان',
 			glossId: 'Maha Pengasih',
-			link: 'Lane menggolongkannya dalam kelompok kata sifat yang menyatakan keadaan batin seperti غَضْبَانُ dan عَطْشَانُ, tetapi untuk Allah dibaca menurut makna akhirnya, yaitu perbuatan berbuat baik.',
+			link: 'Lane menggolongkan polanya bersama kata sifat seperti غَضْبَانُ dan عَطْشَانُ. Penjelasan maknanya sebagai nama Allah menunggu tinjauan ustadz.',
 			kindEvidence: L(898),
 			register: 'qurani',
 			awaitsUstadz: true,
@@ -163,7 +163,7 @@ export const rhm: RootFamily = {
 			lemma: 'أَرْحَم',
 			kind: 'isim-tafdil',
 			pattern: 'أَفْعَل',
-			glossId: 'lebih/paling penyayang',
+			glossId: 'lebih penyayang; paling penyayang',
 			link: 'Bentuk perbandingan dari makna “penyayang”. Lane mencatat أَرْحَمُ الرَّاحِمِينَ sebagai ungkapan untuk Allah.',
 			kindEvidence: L(905),
 			awaitsUstadz: true,

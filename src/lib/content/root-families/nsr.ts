@@ -9,11 +9,11 @@ export const nsr: RootFamily = {
 	root: 'نصر',
 	slug: 'nsr',
 	core: {
-		short: 'Mendatangkan kebaikan berupa pertolongan; dari situ menolong dan kemenangan.',
-		id: 'Ibnu Fāris menyebut akar ن ص ر sebagai satu asal yang sahih: mendatangkan kebaikan dan memberikannya (إتيان خير وإيتائه). Ia menjelaskan نَصَرَ اللّٰهُ المسلمين sebagai Allah memberi mereka kemenangan atas musuh. Wiktionary menggolongkan akar ini pada “menolong sampai menang”, dan mencatat cabang kedua yang berkaitan dengan agama Kristen. Cabang itu tidak dibahas di sini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		short: 'Datang membawa kebaikan dan memberikannya; dari situ menolong dan kemenangan.',
+		id: 'Ibnu Fāris menyebut akar ن ص ر sebagai satu asal yang sahih: datangnya kebaikan dan pemberiannya (إتيان خير وإيتائه). Ia sendiri mencontohkan الإتيان dengan mendatangi suatu tempat (نصرت بلد كذا، إذا أتيته). Ia menjelaskan نَصَرَ اللّٰهُ المسلمين sebagai Allah memberi mereka kemenangan atas musuh. Wiktionary menggolongkan akar ini pada “menolong sampai menang”, dan mencatat cabang kedua yang berkaitan dengan agama Kristen. Cabang itu tidak dibahas di sini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'إِتْيَان خَيْرٍ وَإِيتَاؤُه',
 		quotes: [
-			maqayis(5, 434, 'نصر', 'النون والصاد والراء أصل صحيح يدل على إتيان خير وإيتائه.'),
+			maqayis(5, 435, 'نصر', 'النون والصاد والراء أصل صحيح يدل على إتيان خير وإيتائه.'),
 			laneQuote('un0', 887, 'Aid or assistance, rendered to another'),
 			wiktQuote('nsr', 'نصر', 'related to aiding (to victory)')
 		]
@@ -29,7 +29,7 @@ export const nsr: RootFamily = {
 			verbForm: 1,
 			glossId: 'menolong; memberi kemenangan',
 			link: 'Menolong orang yang dizalimi atau berperang, yaitu mendatangkan kebaikan berupa bantuan dan kemenangan.',
-			sources: [L(880), verb('نصر-1'), maqayisRef(5, 434, 'نصر'), w],
+			sources: [L(880), verb('نصر-1'), maqayisRef(5, 435, 'نصر'), w],
 			confidence: 'high'
 		},
 		{
@@ -38,7 +38,7 @@ export const nsr: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَاعَلَ',
 			verbForm: 3,
-			glossId: 'saling menolong; menolong seseorang',
+			glossId: 'tolong-menolong dengan seseorang; membela',
 			link: 'Bentuk III (فَاعَلَ) umumnya menyatakan perbuatan terhadap atau bersama orang lain.',
 			sources: [L(882), w],
 			confidence: 'medium'
@@ -61,7 +61,7 @@ export const nsr: RootFamily = {
 			pattern: 'اِفْتَعَلَ',
 			verbForm: 8,
 			glossId: 'menang; membela diri; membalas',
-			link: 'Bentuk VIII (اِفْتَعَلَ) sering bermakna perbuatan untuk diri sendiri: membela dirinya, menuntut haknya, lalu menang. Lane mencatat arti membela diri dan membalas.',
+			link: 'Bentuk VIII (اِفْتَعَلَ) sering bermakna perbuatan untuk diri sendiri. Lane mencatat arti membela diri dan membalas; arti “menang” dicatat Wiktionary.',
 			sources: [L(885), w],
 			confidence: 'high'
 		},
@@ -105,7 +105,7 @@ export const nsr: RootFamily = {
 			kind: 'masdar',
 			pattern: 'تَفَاعُل',
 			verbForm: 6,
-			glossId: 'saling menolong; solidaritas',
+			glossId: 'saling menolong',
 			link: 'Maṣdar dari تَنَاصَرَ.',
 			sources: [L(884), w],
 			confidence: 'medium'
@@ -116,7 +116,7 @@ export const nsr: RootFamily = {
 			kind: 'masdar',
 			pattern: 'فُعْلَة',
 			glossId: 'pertolongan; bantuan yang baik',
-			link: 'Lane menyebutnya nama kata benda dari نَصَرَ, atau pertolongan yang baik.',
+			link: 'Lane mencatat dua pendapat: maṣdar dari نَصَرَ, atau kata benda biasa. Sebagian sumbernya mengartikannya pertolongan yang baik.',
 			kindEvidence: L(880),
 			sources: [L(880), L(887), w],
 			confidence: 'medium'

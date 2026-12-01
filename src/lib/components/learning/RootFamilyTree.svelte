@@ -14,6 +14,7 @@
 		type RootFamily
 	} from '#lib/domain/roots/types.js';
 	import ArabicText from './ArabicText.svelte';
+	import MixedText from './MixedText.svelte';
 	import RootKindChip from './RootKindChip.svelte';
 	import { rootKindPrefs } from './root-kind-prefs.svelte.js';
 
@@ -46,7 +47,7 @@
 		{#if family.core.keyAr}
 			<ArabicText text={family.core.keyAr} size="block" class="text-3xl" />
 		{/if}
-		<p class="max-w-[70ch] text-pretty">{family.core.id}</p>
+		<p class="max-w-[70ch] text-pretty"><MixedText text={family.core.id} /></p>
 		{#if family.core.senses}
 			<div>
 				<h3 class="text-sm font-semibold text-muted-foreground">Asal yang dibedakan sumber</h3>
@@ -70,7 +71,7 @@
 							{quote.text}
 						</blockquote>
 						<p class="mt-1 text-sm text-muted-foreground">
-							{sourceLabel(quote.sourceId)}, {quote.locator}.
+							{sourceLabel(quote.sourceId)}, <MixedText text={quote.locator} />.
 							{#if quote.lang === 'en'}Kutipan bahasa Inggris, belum diterjemahkan.{/if}
 						</p>
 					</li>
@@ -102,8 +103,8 @@
 			{/each}
 		</ul>
 		<p class="text-sm text-muted-foreground">
-			Warna hanya pelengkap. Jenis kata selalu tertulis, dan jenis yang dibaca dari pola yang ambigu
-			ditandai “ditetapkan dari sumber”.
+			Warna hanya pelengkap. Jenis kata selalu tertulis. Bila sebuah pola bisa berarti beberapa
+			jenis, jenisnya dipilih berdasarkan sumber dan ditandai “pola ambigu”.
 		</p>
 	</section>
 
@@ -144,18 +145,20 @@
 									{/if}
 								</div>
 								<p class="text-lg font-medium text-pretty">
-									{#if branch.glossId}{branch.glossId}{:else}<span lang="en">{branch.glossEn}</span>
+									{#if branch.glossId}<MixedText text={branch.glossId} />{:else}<span lang="en"
+											>{branch.glossEn}</span
+										>
 										<span class="text-sm font-normal text-muted-foreground"
 											>(belum diterjemahkan)</span
 										>{/if}
 								</p>
 								<p class="max-w-[70ch] text-pretty">
 									<span class="font-medium">Dari makna inti:</span>
-									{branch.link}
+									<MixedText text={branch.link} />
 								</p>
 								{#if branch.note}
 									<p class="max-w-[70ch] text-sm text-pretty text-muted-foreground">
-										{branch.note}
+										<MixedText text={branch.note} />
 									</p>
 								{/if}
 								<ul class="flex flex-wrap gap-2 text-sm">
@@ -174,7 +177,9 @@
 										</li>
 									{/if}
 									{#if branch.kindEvidence}
-										<li class="rounded-full border px-2.5 py-0.5">Jenis ditetapkan dari sumber</li>
+										<li class="rounded-full border px-2.5 py-0.5">
+											Pola ambigu: jenis dipilih berdasarkan sumber
+										</li>
 									{/if}
 									<li class="rounded-full border px-2.5 py-0.5">
 										Keyakinan {CONFIDENCE_LABELS[branch.confidence]}
@@ -195,12 +200,13 @@
 									>
 									<ul class="mt-1 space-y-1 text-sm text-muted-foreground">
 										{#each branch.sources as source (source.sourceId + source.locator)}
-											<li>{sourceLabel(source.sourceId)}, {source.locator}</li>
+											<li>{sourceLabel(source.sourceId)}, <MixedText text={source.locator} /></li>
 										{/each}
 										{#if branch.kindEvidence}
 											<li>
-												Penetapan jenis: {sourceLabel(branch.kindEvidence.sourceId)}, {branch
-													.kindEvidence.locator}
+												Penetapan jenis: {sourceLabel(branch.kindEvidence.sourceId)}, <MixedText
+													text={branch.kindEvidence.locator}
+												/>
 											</li>
 										{/if}
 									</ul>

@@ -50,7 +50,7 @@ export function verb(id: string, mazid = false): RootSourceRef {
 export function maqayisRef(volume: number, page: number, root: string): RootSourceRef {
 	return {
 		sourceId: 'maqayis',
-		locator: `jld. ${volume} hlm. ${page} (penanda halaman salinan OpenITI Shamela0021710), entri ${root}`
+		locator: `jld. ${volume} hlm. ${page} (salinan OpenITI Shamela0021710, penanda halaman menutup halaman; belum dicek dengan cetakan), entri ${root}`
 	};
 }
 

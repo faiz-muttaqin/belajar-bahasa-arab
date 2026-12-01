@@ -11,13 +11,13 @@ export const shkr: RootFamily = {
 	core: {
 		short:
 			'Memuji kebaikan seseorang, yaitu berterima kasih. Akar ini punya beberapa asal yang terpisah.',
-		id: 'Ibnu Fāris menyatakan akar ش ك ر punya empat asal yang berjauhan maknanya (أصول أربعة متباينة بعيدة القياس). Asal pertama adalah الشكر, yaitu pujian kepada seseorang atas kebaikan yang ia berikan. Asal kedua adalah penuh dan melimpah, seperti ambing yang penuh. Asal ketiga adalah tunas pohon. Asal keempat tidak ditampilkan di sini. Karena asalnya berjauhan, kata-kata di bawah diberi nomor asal, dan “penuh” serta “tunas” tidak boleh dibaca sebagai turunan dari “berterima kasih”. Wiktionary hanya menyebut akar ini sebagai “membentuk kata terkait rasa syukur”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyatakan akar ش ك ر punya empat asal yang berjauhan maknanya (أصول أربعة متباينة بعيدة القياس). Asal pertama adalah الشكر, yaitu pujian kepada seseorang atas kebaikan yang ia berikan. Asal kedua adalah penuh dan melimpah, seperti ambing yang penuh. Asal ketiga adalah tunas pohon. Asal keempat tidak ditampilkan di sini. Karena asalnya berjauhan, kata-kata di bawah diberi nomor asal. Menurut Ibnu Fāris, “penuh” dan “tunas” tidak diturunkan dari “berterima kasih”; Lane menandai keduanya sebagai pemakaian kiasan. Wiktionary hanya menyebut akar ini sebagai “membentuk kata terkait rasa syukur”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الثَّنَاء عَلَى الْإِنْسَانِ بِمَعْرُوفٍ',
 		senses: ['berterima kasih, memuji kebaikan', 'penuh dan melimpah', 'tunas pohon'],
 		quotes: [
 			maqayis(
 				3,
-				206,
+				207,
 				'شكر',
 				'الشين والكاف والراء أصول أربعة متباينة بعيدة القياس. فالأول: الشكر: الثناء على الإنسان بمعروف يوليكه.'
 			),
@@ -37,7 +37,7 @@ export const shkr: RootFamily = {
 			glossId: 'berterima kasih; memuji atas kebaikan',
 			link: 'Memuji seseorang atas kebaikan yang ia berikan, sesuai asal pertama.',
 			senseIndex: 0,
-			sources: [L(1411), verb('شكر-1'), maqayisRef(3, 206, 'شكر'), w],
+			sources: [L(1411), verb('شكر-1'), maqayisRef(3, 207, 'شكر'), w],
 			confidence: 'high'
 		},
 		{
@@ -59,7 +59,7 @@ export const shkr: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'berterima kasih; tampak berterima kasih',
-			link: 'Bentuk V (تَفَعَّلَ). Lane menautkannya ke arti شَكَرَ dan menambahkan arti “berpura-pura berterima kasih”.',
+			link: 'Bentuk V (تَفَعَّلَ). Lane merujukkannya ke arti شَكَرَ dan menambahkan arti “menampakkan rasa terima kasih”.',
 			senseIndex: 0,
 			sources: [L(1414), w],
 			confidence: 'medium'
@@ -70,7 +70,7 @@ export const shkr: RootFamily = {
 			kind: 'masdar',
 			pattern: 'فُعْل',
 			glossId: 'terima kasih; rasa syukur',
-			link: 'Kata benda dari شَكَرَ. Lane menyebutnya maṣdar yang dapat dipakai pula sebagai nama.',
+			link: 'Kata benda dari شَكَرَ. Lane menyebutnya maṣdar yang dapat juga dipakai sebagai kata benda biasa.',
 			kindEvidence: L(1417),
 			senseIndex: 0,
 			sources: [L(1417), verb('شكر-1'), w],
@@ -117,8 +117,8 @@ export const shkr: RootFamily = {
 			lemma: 'شَكُور',
 			kind: 'mubalaghah',
 			pattern: 'فَعُول',
-			glossId: 'sangat bersyukur; Maha Mensyukuri',
-			link: 'Lane menyebutnya sifat intensif yang berarti banyak bersyukur, dan juga yang sungguh-sungguh bersyukur kepada Tuhannya dengan ketaatan.',
+			glossId: 'sangat bersyukur',
+			link: 'Lane menyebutnya sifat intensif yang berarti banyak bersyukur, dan juga yang sungguh-sungguh bersyukur kepada Tuhannya dengan ketaatan. Lane juga mencatat pemakaiannya sebagai nama Allah; penjelasannya menunggu tinjauan ustadz.',
 			kindEvidence: L(1424),
 			senseIndex: 0,
 			register: 'qurani',
@@ -144,9 +144,9 @@ export const shkr: RootFamily = {
 			kind: 'belum-ditentukan',
 			pattern: 'فُعْلَة',
 			glossId: 'kepenuhan ambing (unta)',
-			link: 'Kata dari asal kedua menurut Ibnu Fāris, yaitu penuh dan melimpah. Lane mencatatnya sebagai kata benda dari أَشْكَرَ القَوْمُ. Kata ini bukan turunan dari “berterima kasih”.',
+			link: 'Menurut Ibnu Fāris, kata ini termasuk asal kedua (penuh dan melimpah), terpisah dari “berterima kasih”. Lane mencatatnya sebagai kata benda dari أَشْكَرَ القَوْمُ. Lane menandainya sebagai pemakaian kiasan.',
 			senseIndex: 1,
-			sources: [L(1419), maqayisRef(3, 207, 'شكر')],
+			sources: [L(1419), maqayisRef(3, 208, 'شكر')],
 			confidence: 'medium'
 		},
 		{
@@ -155,10 +155,10 @@ export const shkr: RootFamily = {
 			kind: 'isim-jamid',
 			pattern: 'فَعِيل',
 			glossId: 'tunas yang tumbuh di sekitar pangkal pohon',
-			link: 'Kata dari asal ketiga menurut Ibnu Fāris, yaitu tunas. Lane: “the shoots that grow around a tree”. Kata ini bukan turunan dari “berterima kasih”.',
+			link: 'Menurut Ibnu Fāris, kata ini asal ketiga yang berdiri sendiri. Lane: “the shoots that grow around a tree”, ditandai sebagai pemakaian kiasan.',
 			kindEvidence: L(1425),
 			senseIndex: 2,
-			sources: [L(1425), maqayisRef(3, 207, 'شكر')],
+			sources: [L(1425), maqayisRef(3, 208, 'شكر')],
 			confidence: 'medium'
 		}
 	]

@@ -2,7 +2,7 @@
 
 Single place to see what content exists, what blocks it, and what to do next. Update the row (and the "Updated" date) whenever an item moves stage. Agents: read [AGENTS.md](../../AGENTS.md) and the [research doc](../arabic-learning-pedagogy-ux-research-reissued.md) first; never move an item past **Draft** without a named human reviewer.
 
-**Updated:** 20 November 2026
+**Updated:** 1 Desember 2026
 
 ## Pipeline
 
@@ -255,3 +255,5 @@ Plan bertahap: [peta kaidah nahwu–sharaf](../plans/nahwu-sharaf-knowledge-map.
 - 21 November 2026: P7.1 dan P7.2 retrieval telah merged (#70/#71; semua workflow hijau), belum dianggap audit konten selesai. P7.2 menyediakan 15 lead bab cocok dari 501 unknown, tanpa glos baru. P7.3/P7.4 menyiapkan laporan kelayakan struktur kandidat nyata dan gap 152 lema MSA dalam satu workflow P7; audit sense, lisensi, ekspor dan publikasi tetap pending.
 
 - 21 November 2026: P7.7 benchmark 10k–50k data sintetis berhasil pada [#73](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/73). **Belum production-ready**: fan-out query terlalu umum memilih semua shard; [issue #74](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/74) dan [rencana P7](../plans/p7-dictionary-expansion.md) menyimpan gate optimasi/perangkat nyata. P7.4 tetap pada tahap 27.771 sense lolos pemeriksaan struktur, tanpa impor kamus baru.
+
+- 1 Desember 2026: KA-01 sampai KA-04 — [keluarga akar](../plans/keluarga-akar.md), pilot 12 akar (غ ف ر، ك ت ب، ع ل م، ر ح م، ق و ل، س ل م، ف ت ح، ن ص ر، ج ل س، ص ب ر، ش ك ر، ح م د), 163 cabang, halaman `/akar/` dan bagian “Keluarga kata” di kartu kata. Stage 3 (draft): `reviewStatus: 'draft'`, dua putaran pemeriksaan Fable di [audit](../research/2026-12-01-keluarga-akar-pilot-audit.md). Menunggu: tinjauan ustadz menyeluruh (termasuk kata Asmaul Husna dan bacaan shalat), pencocokan nomor halaman Maqāyīs dengan cetakan, KA-05 dan KA-06.

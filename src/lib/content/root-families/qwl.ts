@@ -1,5 +1,5 @@
 import type { RootFamily } from '#lib/domain/roots/types.js';
-import { lane, laneQuote, maqayis, maqayisRef, wikt, wiktQuote } from './sources.js';
+import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './sources.js';
 
 const w = wikt('qwl', 'قول');
 const L = (entry: number) => lane('uq1', entry);
@@ -11,11 +11,11 @@ export const qwl: RootFamily = {
 	root: 'قول',
 	slug: 'qwl',
 	core: {
-		short: 'Ucapan; dari situ berkata dan yang dikatakan.',
-		id: 'Ibnu Fāris menyebut akar ق و ل sebagai satu asal yang sahih dengan sedikit kata, yaitu القول: ucapan dari mulut. Wiktionary menyebutnya terkait “berkata”. Akar ini memberi contoh akar lemah: huruf tengahnya و tampak sebagai و pada قَوْل tetapi menjadi alif pada قَالَ, sehingga pola kata ditulis eksplisit di sini dan tidak dibaca otomatis dari hurufnya. Dari ucapan ini bercabang pelaku ucapan, yang diucapkan, dan orang yang banyak bicara. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		short: 'Ucapan, yaitu bertutur; dari situ berkata, pelaku ucapan, dan yang dikatakan.',
+		id: 'Ibnu Fāris menyebut akar ق و ل sebagai satu asal yang sahih dengan sedikit kata, yaitu القول dalam arti bertutur (النطق). Wiktionary menyebutnya terkait “berkata”. Akar ini memberi contoh akar lemah: huruf tengahnya و tampak sebagai و pada قَوْل tetapi menjadi alif pada قَالَ, sehingga pola kata ditulis eksplisit di sini dan tidak dibaca otomatis dari hurufnya. Dari ucapan ini bercabang pelaku ucapan, yang diucapkan, dan orang yang banyak bicara. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'القَوْل مِنَ النُّطْق',
 		quotes: [
-			maqayis(5, 41, 'قول', 'القاف والواو واللام أصل واحد صحيح يقل كلمه، وهو القول من النطق.'),
+			maqayis(5, 42, 'قول', 'القاف والواو واللام أصل واحد صحيح يقل كلمه، وهو القول من النطق.'),
 			laneQuote('uq1', 383, 'A saying; something said'),
 			wiktQuote('qwl', 'قول', 'Related to saying.')
 		]
@@ -31,7 +31,7 @@ export const qwl: RootFamily = {
 			verbForm: 1,
 			glossId: 'berkata; mengatakan',
 			link: 'Kata kerja dasar akar ini: mengucapkan sesuatu. Huruf و di tengah menjadi alif (ق-و-ل menjadi قَالَ).',
-			sources: [L(380), maqayisRef(5, 41, 'قول'), w],
+			sources: [L(380), maqayisRef(5, 42, 'قول'), w],
 			confidence: 'high'
 		},
 		{
@@ -40,7 +40,7 @@ export const qwl: RootFamily = {
 			kind: 'fiil',
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
-			glossId: 'mengada-adakan ucapan atas seseorang; berdusta atas',
+			glossId: 'mengada-adakan ucapan atas nama seseorang; berdusta atas namanya',
 			link: 'Bentuk V (تَفَعَّلَ) umumnya bermakna bersusah payah atau berpura-pura melakukan perbuatan: memaksakan ucapan yang tidak pernah dikatakan. Lane mencatat arti “berdusta atas seseorang” (تَقَوَّلَ عَلَيْهِ).',
 			sources: [L(381), w],
 			confidence: 'medium'
@@ -51,10 +51,44 @@ export const qwl: RootFamily = {
 			kind: 'masdar',
 			pattern: 'فَعْل',
 			glossId: 'ucapan; perkataan',
-			link: 'Kata benda dari قَالَ. Ibnu Fāris menyebutkan قَالَ يَقُولُ قَوْلًا, yaitu maṣdar dari kata kerjanya.',
-			kindEvidence: maqayisRef(5, 41, 'قول'),
-			sources: [L(383), maqayisRef(5, 41, 'قول'), w],
+			link: 'Kata benda dari قَالَ. Ibnu Fāris menyebutkan قَالَ يَقُولُ قَوْلًا, dan data Wiktionary mencatatnya sebagai maṣdar.',
+			kindEvidence: maqayisRef(5, 42, 'قول'),
+			sources: [L(383), maqayisRef(5, 42, 'قول'), verb('قال-1'), w],
 			confidence: 'high'
+		},
+		{
+			id: 'qwl-qail',
+			lemma: 'قَائِل',
+			kind: 'isim-fail',
+			pattern: 'فَاعِل',
+			verbForm: 1,
+			glossId: 'yang berkata; pembicara',
+			link: 'Pelaku perbuatan قَالَ. Huruf و di tengah berubah menjadi hamzah pada bentuk pelaku akar lemah ini.',
+			sources: [verb('قال-1')],
+			confidence: 'high'
+		},
+		{
+			id: 'qwl-maqal',
+			lemma: 'مَقَال',
+			kind: 'masdar',
+			pattern: 'مَفْعَل',
+			glossId: 'ucapan; perkataan',
+			link: 'Maṣdar mīmī dari قَالَ. Data Wiktionary mencatatnya di antara kata benda dari kata kerja ini.',
+			kindEvidence: verb('قال-1'),
+			sources: [verb('قال-1'), w],
+			confidence: 'medium'
+		},
+		{
+			id: 'qwl-maqalah',
+			lemma: 'مَقَالَة',
+			kind: 'masdar',
+			pattern: 'مَفْعَلَة',
+			glossId: 'ucapan; tulisan pendek (artikel)',
+			link: 'Maṣdar mīmī dari قَالَ dengan akhiran ة. Arti “artikel” adalah pemakaian modern.',
+			kindEvidence: verb('قال-1'),
+			register: 'msa',
+			sources: [verb('قال-1'), w],
+			confidence: 'low'
 		},
 		{
 			id: 'qwl-maqul',

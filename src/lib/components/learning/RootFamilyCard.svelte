@@ -3,6 +3,7 @@
 	import { rootFamilyByRoot } from '#lib/content/root-families/index.js';
 	import { previewBranches } from '#lib/domain/roots/present.js';
 	import ArabicText from './ArabicText.svelte';
+	import MixedText from './MixedText.svelte';
 	import RootKindChip from './RootKindChip.svelte';
 	import { rootKindPrefs } from './root-kind-prefs.svelte.js';
 
@@ -45,14 +46,19 @@
 				>akar <ArabicText text={[...family.root].join(' ')} class="text-lg" /></span
 			>
 		</svelte:element>
-		<p class="text-pretty"><span class="font-medium">Makna inti:</span> {family.core.short}</p>
+		<p class="text-pretty">
+			<span class="font-medium">Makna inti:</span>
+			<MixedText text={family.core.short} />
+		</p>
 		<ul class="space-y-2">
 			{#each branches as branch (branch.id)}
 				<li class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
 					<ArabicText text={branch.lemma} class="text-xl" />
 					<RootKindChip kind={branch.kind} />
 					<span class="text-sm text-pretty">
-						{#if branch.glossId}{branch.glossId}{:else}<span lang="en">{branch.glossEn}</span>
+						{#if branch.glossId}<MixedText text={branch.glossId} />{:else}<span lang="en"
+								>{branch.glossEn}</span
+							>
 							<span class="text-muted-foreground">(belum diterjemahkan)</span>{/if}
 					</span>
 				</li>

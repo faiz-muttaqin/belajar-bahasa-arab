@@ -6,19 +6,14 @@
 			"slug": "ghfr",
 			"page": "Appendix:Arabic roots/غ ف ر",
 			"revisionId": 93158327,
-			"core": [
-				"related to covering, concealing",
-				"(figurative) related to remission, forgiveness"
-			],
+			"core": ["related to covering, concealing", "(figurative) related to remission, forgiveness"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to cover",
 					"explicit": {
-						"vn": [
-							"غَفْر"
-						],
+						"vn": ["غَفْر"],
 						"ap": [],
 						"pp": []
 					}
@@ -28,11 +23,7 @@
 					"form": 1,
 					"gloss": "to forgive",
 					"explicit": {
-						"vn": [
-							"غَفْر",
-							"مَغْفِرَة",
-							"غُفْرَان"
-						],
+						"vn": ["غَفْر", "مَغْفِرَة", "غُفْرَان"],
 						"ap": [],
 						"pp": []
 					},
@@ -142,10 +133,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -158,10 +146,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -174,10 +159,7 @@
 					"pattern": "مَفْعِلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-makan-zaman"
-						]
+						"kinds": ["masdar", "isim-makan-zaman"]
 					},
 					"needsReview": true
 				},
@@ -190,10 +172,7 @@
 					"pattern": "فُعْلَان",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -205,9 +184,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -220,9 +197,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -235,11 +210,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -252,9 +223,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -267,9 +236,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -282,9 +249,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -297,9 +262,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -312,11 +275,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -329,9 +288,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -344,9 +301,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -359,11 +314,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -376,9 +327,7 @@
 					"pattern": "اِفْتِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -391,9 +340,7 @@
 					"pattern": "مُفْتَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -406,11 +353,7 @@
 					"pattern": "مُفْتَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 8
 					},
 					"needsReview": true
@@ -423,9 +366,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -438,9 +379,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -453,11 +392,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -470,10 +405,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -485,10 +417,7 @@
 					"pattern": "فُعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -500,10 +429,7 @@
 					"pattern": "فُعْلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -515,13 +441,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -533,10 +453,7 @@
 					"pattern": "فِعَالَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -560,9 +477,7 @@
 					"pattern": "مِفْعَل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-ala"
-						]
+						"kinds": ["isim-ala"]
 					},
 					"needsReview": false
 				},
@@ -574,11 +489,7 @@
 					"pattern": "فَعِيلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -589,12 +500,7 @@
 					"pattern": "فَعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"mubalaghah",
-							"masdar",
-							"isim-maful",
-							"isim-jamid"
-						]
+						"kinds": ["mubalaghah", "masdar", "isim-maful", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -606,9 +512,7 @@
 					"pattern": "فَعَّال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"mubalaghah"
-						]
+						"kinds": ["mubalaghah"]
 					},
 					"needsReview": false
 				}
@@ -618,21 +522,14 @@
 			"slug": "ktb",
 			"page": "Appendix:Arabic roots/ك ت ب",
 			"revisionId": 93306424,
-			"core": [
-				"related to putting into rows, creating lines",
-				"(by extension) related to writing"
-			],
+			"core": ["related to putting into rows, creating lines", "(by extension) related to writing"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to write",
 					"explicit": {
-						"vn": [
-							"كَتْب",
-							"كِتَاب",
-							"كِتَابَة"
-						],
+						"vn": ["كَتْب", "كِتَاب", "كِتَابَة"],
 						"ap": [],
 						"pp": []
 					},
@@ -655,9 +552,7 @@
 					"form": 3,
 					"gloss": "to correspond with",
 					"explicit": {
-						"vn": [
-							"مُكَاتَبَة"
-						],
+						"vn": ["مُكَاتَبَة"],
 						"ap": [],
 						"pp": []
 					},
@@ -782,10 +677,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -798,10 +690,7 @@
 					"pattern": "فِعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -814,10 +703,7 @@
 					"pattern": "فِعَالَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -829,9 +715,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -844,9 +728,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -859,11 +741,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -877,9 +755,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -893,9 +769,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -908,11 +782,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -925,9 +795,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -940,9 +808,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -955,11 +821,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -972,9 +834,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -987,9 +847,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -1002,11 +860,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -1019,9 +873,7 @@
 					"pattern": "اِنْفِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 7
 					},
 					"needsReview": false
@@ -1034,9 +886,7 @@
 					"pattern": "مُنْفَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 7
 					},
 					"needsReview": false
@@ -1049,11 +899,7 @@
 					"pattern": "مُنْفَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 7
 					},
 					"needsReview": true
@@ -1066,9 +912,7 @@
 					"pattern": "اِفْتِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -1082,9 +926,7 @@
 					"pattern": "مُفْتَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -1097,11 +939,7 @@
 					"pattern": "مُفْتَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 8
 					},
 					"needsReview": true
@@ -1115,9 +953,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -1130,9 +966,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -1145,11 +979,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -1162,10 +992,7 @@
 					"pattern": "فِعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1189,9 +1016,7 @@
 					"pattern": "فِعَالِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1203,9 +1028,7 @@
 					"pattern": "فُعَيِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"tashghir"
-						]
+						"kinds": ["tashghir"]
 					},
 					"needsReview": false
 				},
@@ -1240,9 +1063,7 @@
 					"pattern": "فُعُلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1254,10 +1075,7 @@
 					"pattern": "مَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -1269,9 +1087,7 @@
 					"pattern": "مَفْعَلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1283,10 +1099,7 @@
 					"pattern": "مَفْعَلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -1298,10 +1111,7 @@
 					"pattern": "مِفْعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"mubalaghah",
-							"isim-ala"
-						]
+						"kinds": ["mubalaghah", "isim-ala"]
 					},
 					"needsReview": true
 				},
@@ -1313,11 +1123,7 @@
 					"pattern": "فَعِيلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1329,9 +1135,7 @@
 					"pattern": "فُعَّال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"mubalaghah"
-						]
+						"kinds": ["mubalaghah"]
 					},
 					"needsReview": false
 				}
@@ -1341,19 +1145,14 @@
 			"slug": "alm",
 			"page": "Appendix:Arabic roots/ع ل م",
 			"revisionId": 93158278,
-			"core": [
-				"Relating to knowing and knowledge",
-				"Relating to the world"
-			],
+			"core": ["Relating to knowing and knowledge", "Relating to the world"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to know",
 					"explicit": {
-						"vn": [
-							"عِلْم"
-						],
+						"vn": ["عِلْم"],
 						"ap": [],
 						"pp": []
 					},
@@ -1439,10 +1238,7 @@
 					"pattern": "فِعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1455,9 +1251,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -1471,9 +1265,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -1487,11 +1279,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -1504,9 +1292,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -1519,9 +1305,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -1534,11 +1318,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -1551,9 +1331,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -1567,9 +1345,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -1582,11 +1358,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -1599,9 +1371,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -1615,9 +1385,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -1630,10 +1398,7 @@
 					"pattern": "فِعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1646,10 +1411,7 @@
 					"pattern": "فُعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1661,9 +1423,7 @@
 					"pattern": "فِعْلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1675,9 +1435,7 @@
 					"pattern": "فِعْلِيّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1689,10 +1447,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1704,10 +1459,7 @@
 					"pattern": "فَعَالَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1719,13 +1471,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -1773,9 +1519,7 @@
 					"pattern": "تَفْعِيلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1787,9 +1531,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -1802,9 +1544,7 @@
 					"pattern": "اِفْعَالِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1816,9 +1556,7 @@
 					"pattern": "مَفْعُولَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-maful"
-						],
+						"kinds": ["isim-maful"],
 						"verbForm": 1
 					},
 					"needsReview": false
@@ -1845,9 +1583,7 @@
 					"pattern": "مَفْعُولَاتِيَّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1860,9 +1596,7 @@
 					"pattern": "مَفْعُولَاتِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1874,9 +1608,7 @@
 					"pattern": "مَفْعُولِيَّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1900,9 +1632,7 @@
 					"pattern": "فَاعَلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1914,9 +1644,7 @@
 					"pattern": "فَاعَلِيَّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1928,9 +1656,7 @@
 					"pattern": "فَعْلَانِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -1942,9 +1668,7 @@
 					"pattern": "فَعْلَانِيّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				}
@@ -1954,19 +1678,13 @@
 			"slug": "rhm",
 			"page": "Appendix:Arabic roots/ر ح م",
 			"revisionId": 93157772,
-			"core": [
-				"relating to mercy"
-			],
+			"core": ["relating to mercy"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"رَحْمَة",
-							"رُحْم",
-							"مَرْحَمَة"
-						],
+						"vn": ["رَحْمَة", "رُحْم", "مَرْحَمَة"],
 						"ap": [],
 						"pp": []
 					}
@@ -1975,9 +1693,7 @@
 					"key": "I2",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"رَحَامَة"
-						],
+						"vn": ["رَحَامَة"],
 						"ap": [],
 						"pp": []
 					},
@@ -1988,9 +1704,7 @@
 					"key": "I3",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"رَحَم"
-						],
+						"vn": ["رَحَم"],
 						"ap": [],
 						"pp": []
 					},
@@ -2001,9 +1715,7 @@
 					"key": "I4",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"رَحْم"
-						],
+						"vn": ["رَحْم"],
 						"ap": [],
 						"pp": []
 					},
@@ -2057,10 +1769,7 @@
 					"pattern": "فَعْلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2072,10 +1781,7 @@
 					"pattern": "فُعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2087,10 +1793,7 @@
 					"pattern": "مَفْعَلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -2102,10 +1805,7 @@
 					"pattern": "فَعَالَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2117,10 +1817,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2132,10 +1829,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2147,9 +1841,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -2162,9 +1854,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -2177,11 +1867,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -2194,9 +1880,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -2209,9 +1893,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -2224,11 +1906,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -2241,9 +1919,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -2256,9 +1932,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -2271,11 +1945,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -2288,9 +1958,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -2303,9 +1971,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -2318,11 +1984,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -2335,11 +1997,7 @@
 					"pattern": "فَعِل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"isim-jamid",
-							"masdar"
-						]
+						"kinds": ["sifah-musyabbahah", "isim-jamid", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -2351,10 +2009,7 @@
 					"pattern": "فُعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2377,10 +2032,7 @@
 					"pattern": "فُعْلَى",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-tafdil",
-							"sifah-musyabbahah"
-						]
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
 					},
 					"needsReview": true
 				},
@@ -2391,9 +2043,7 @@
 					"pattern": "فَعِلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -2405,13 +2055,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2422,12 +2066,7 @@
 					"pattern": "فَعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"mubalaghah",
-							"masdar",
-							"isim-maful",
-							"isim-jamid"
-						]
+						"kinds": ["mubalaghah", "masdar", "isim-maful", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2460,17 +2099,13 @@
 			"slug": "qwl",
 			"page": "Appendix:Arabic roots/ق و ل",
 			"revisionId": 93158514,
-			"core": [
-				"Related to saying."
-			],
+			"core": ["Related to saying."],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"قَوْل"
-						],
+						"vn": ["قَوْل"],
 						"ap": [],
 						"pp": []
 					}
@@ -2488,9 +2123,7 @@
 					"key": "III",
 					"form": 3,
 					"explicit": {
-						"vn": [
-							"مُقَاوَلَة"
-						],
+						"vn": ["مُقَاوَلَة"],
 						"ap": [],
 						"pp": []
 					}
@@ -2665,19 +2298,14 @@
 			"slug": "slm",
 			"page": "Appendix:Arabic roots/س ل م",
 			"revisionId": 93157913,
-			"core": [
-				"related to safety, security; peace; submission; surrender"
-			],
+			"core": ["related to safety, security; peace; submission; surrender"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to be safe and sound, be blameless, be clearly proven, be free, escape",
 					"explicit": {
-						"vn": [
-							"سَلَامَة",
-							"سَلَام"
-						],
+						"vn": ["سَلَامَة", "سَلَام"],
 						"ap": [],
 						"pp": []
 					},
@@ -2701,10 +2329,7 @@
 					"form": 3,
 					"gloss": "to keep or make peace",
 					"explicit": {
-						"vn": [
-							"مُسَالَمَة",
-							"سِلَام"
-						],
+						"vn": ["مُسَالَمَة", "سِلَام"],
 						"ap": [],
 						"pp": []
 					},
@@ -2808,10 +2433,7 @@
 					"pattern": "فَعَالَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2823,10 +2445,7 @@
 					"pattern": "فَعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2838,9 +2457,7 @@
 					"pattern": "فَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 1
 					},
 					"needsReview": false
@@ -2853,9 +2470,7 @@
 					"pattern": "مَفْعُول",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-maful"
-						],
+						"kinds": ["isim-maful"],
 						"verbForm": 1
 					},
 					"needsReview": false
@@ -2868,9 +2483,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -2883,9 +2496,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -2898,11 +2509,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -2915,9 +2522,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -2930,10 +2535,7 @@
 					"pattern": "فِعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -2945,9 +2547,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -2960,11 +2560,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -2977,9 +2573,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -2992,9 +2586,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -3007,11 +2599,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -3024,9 +2612,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -3039,9 +2625,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -3054,11 +2638,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -3071,9 +2651,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -3086,9 +2664,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -3101,11 +2677,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -3118,9 +2690,7 @@
 					"pattern": "اِفْتِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -3133,9 +2703,7 @@
 					"pattern": "مُفْتَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -3148,11 +2716,7 @@
 					"pattern": "مُفْتَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 8
 					},
 					"needsReview": true
@@ -3165,9 +2729,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -3180,9 +2742,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -3195,11 +2755,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -3212,10 +2768,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3227,10 +2780,7 @@
 					"pattern": "فِعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3242,9 +2792,7 @@
 					"pattern": "فِعْلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -3256,10 +2804,7 @@
 					"pattern": "فَعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3271,13 +2816,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3300,10 +2839,7 @@
 					"pattern": "اَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-tafdil",
-							"sifah-musyabbahah"
-						]
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
 					},
 					"needsReview": true
 				},
@@ -3327,9 +2863,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -3341,11 +2875,7 @@
 					"pattern": "فَعِل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"isim-jamid",
-							"masdar"
-						]
+						"kinds": ["sifah-musyabbahah", "isim-jamid", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -3357,10 +2887,7 @@
 					"pattern": "فِعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3372,10 +2899,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3387,10 +2911,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3402,10 +2923,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				}
@@ -3415,17 +2933,13 @@
 			"slug": "fth",
 			"page": "Appendix:Arabic roots/ف ت ح",
 			"revisionId": 93158353,
-			"core": [
-				"related to opening"
-			],
+			"core": ["related to opening"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"فَتْح"
-						],
+						"vn": ["فَتْح"],
 						"ap": [],
 						"pp": []
 					},
@@ -3505,10 +3019,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -3520,9 +3031,7 @@
 					"pattern": "مَفْعُول",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-maful"
-						],
+						"kinds": ["isim-maful"],
 						"verbForm": 1
 					},
 					"needsReview": false
@@ -3535,9 +3044,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -3550,9 +3057,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -3565,11 +3070,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -3582,9 +3083,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -3597,9 +3096,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -3612,11 +3109,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -3629,9 +3122,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -3644,9 +3135,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -3659,11 +3148,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -3676,9 +3161,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -3691,9 +3174,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -3706,11 +3187,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -3723,9 +3200,7 @@
 					"pattern": "اِنْفِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 7
 					},
 					"needsReview": false
@@ -3738,9 +3213,7 @@
 					"pattern": "مُنْفَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 7
 					},
 					"needsReview": false
@@ -3753,11 +3226,7 @@
 					"pattern": "مُنْفَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 7
 					},
 					"needsReview": true
@@ -3770,9 +3239,7 @@
 					"pattern": "اِفْتِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -3785,9 +3252,7 @@
 					"pattern": "مُفْتَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -3800,11 +3265,7 @@
 					"pattern": "مُفْتَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 8
 					},
 					"needsReview": true
@@ -3817,9 +3278,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -3832,9 +3291,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -3847,11 +3304,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -3863,10 +3316,7 @@
 					"pattern": "فَاعِلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-fail",
-							"masdar"
-						],
+						"kinds": ["isim-fail", "masdar"],
 						"verbForm": 1
 					},
 					"needsReview": true
@@ -3878,10 +3328,7 @@
 					"pattern": "مِفْعَال",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"mubalaghah",
-							"isim-ala"
-						]
+						"kinds": ["mubalaghah", "isim-ala"]
 					},
 					"needsReview": true
 				},
@@ -3892,9 +3339,7 @@
 					"pattern": "فَعَّال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"mubalaghah"
-						]
+						"kinds": ["mubalaghah"]
 					},
 					"needsReview": false
 				},
@@ -3905,10 +3350,7 @@
 					"pattern": "مَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -3919,9 +3361,7 @@
 					"pattern": "مِفْعَل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-ala"
-						]
+						"kinds": ["isim-ala"]
 					},
 					"needsReview": false
 				},
@@ -3942,20 +3382,14 @@
 			"slug": "nsr",
 			"page": "Appendix:Arabic roots/ن ص ر",
 			"revisionId": 93158710,
-			"core": [
-				"related to aiding (to victory)",
-				"related to Christianity"
-			],
+			"core": ["related to aiding (to victory)", "related to Christianity"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to help, aid, assist; to render victorious, let triumph",
 					"explicit": {
-						"vn": [
-							"نَصْر",
-							"نُصُور"
-						],
+						"vn": ["نَصْر", "نُصُور"],
 						"ap": [],
 						"pp": []
 					},
@@ -4045,10 +3479,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4060,10 +3491,7 @@
 					"pattern": "فُعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4076,9 +3504,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -4091,9 +3517,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -4106,11 +3530,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -4124,9 +3544,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -4139,9 +3557,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -4154,11 +3570,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -4171,9 +3583,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -4187,9 +3597,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -4202,9 +3610,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -4217,9 +3623,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -4233,9 +3637,7 @@
 					"pattern": "اِفْتِعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -4249,9 +3651,7 @@
 					"pattern": "مُفْتَعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 8
 					},
 					"needsReview": false
@@ -4264,11 +3664,7 @@
 					"pattern": "مُفْتَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 8
 					},
 					"needsReview": true
@@ -4281,9 +3677,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -4296,9 +3690,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -4311,11 +3703,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -4340,9 +3728,7 @@
 					"pattern": "فَاعِلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -4354,10 +3740,7 @@
 					"pattern": "مَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -4380,9 +3763,7 @@
 					"pattern": "فَاعِلِيّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -4394,9 +3775,7 @@
 					"pattern": "فَاعِلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -4420,9 +3799,7 @@
 					"pattern": "فَعْلَانِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -4445,9 +3822,7 @@
 					"pattern": "فَعْلَانِيَّة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				},
@@ -4459,13 +3834,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4499,9 +3868,7 @@
 					"pattern": "فُعَيْلِيّ",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-mansub"
-						]
+						"kinds": ["isim-mansub"]
 					},
 					"needsReview": false
 				}
@@ -4511,18 +3878,14 @@
 			"slug": "jls",
 			"page": "Appendix:Arabic roots/ج ل س",
 			"revisionId": 93158988,
-			"core": [
-				"related to having a seat"
-			],
+			"core": ["related to having a seat"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to take seat",
 					"explicit": {
-						"vn": [
-							"جُلُوس"
-						],
+						"vn": ["جُلُوس"],
 						"ap": [],
 						"pp": []
 					}
@@ -4578,10 +3941,7 @@
 					"pattern": "فُعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4593,9 +3953,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -4608,9 +3966,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -4623,11 +3979,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -4640,9 +3992,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -4655,9 +4005,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -4670,11 +4018,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -4687,9 +4031,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -4702,9 +4044,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -4717,9 +4057,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -4732,9 +4070,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -4747,11 +4083,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -4764,10 +4096,7 @@
 					"pattern": "فَعْلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4789,10 +4118,7 @@
 					"pattern": "فِعْلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4804,13 +4130,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4833,10 +4153,7 @@
 					"pattern": "مَفْعِل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -4857,19 +4174,13 @@
 			"slug": "sbr",
 			"page": "Appendix:Arabic roots/ص ب ر",
 			"revisionId": 93157993,
-			"core": [
-				"Related to binding",
-				"Related to patience",
-				"Related to perseverance, endurance"
-			],
+			"core": ["Related to binding", "Related to patience", "Related to perseverance, endurance"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"explicit": {
-						"vn": [
-							"صَبْر"
-						],
+						"vn": ["صَبْر"],
 						"ap": [],
 						"pp": []
 					}
@@ -4948,10 +4259,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -4963,9 +4271,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -4978,9 +4284,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -4993,11 +4297,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -5010,9 +4310,7 @@
 					"pattern": "مُفَاعَلَة",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -5025,9 +4323,7 @@
 					"pattern": "مُفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 3
 					},
 					"needsReview": false
@@ -5040,11 +4336,7 @@
 					"pattern": "مُفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 3
 					},
 					"needsReview": true
@@ -5057,9 +4349,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -5072,9 +4362,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -5087,11 +4375,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -5104,9 +4388,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -5119,9 +4401,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -5134,11 +4414,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -5151,9 +4427,7 @@
 					"pattern": "تَفَاعُل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -5166,9 +4440,7 @@
 					"pattern": "مُتَفَاعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 6
 					},
 					"needsReview": false
@@ -5181,11 +4453,7 @@
 					"pattern": "مُتَفَاعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 6
 					},
 					"needsReview": true
@@ -5198,9 +4466,7 @@
 					"pattern": "اِسْتِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -5213,9 +4479,7 @@
 					"pattern": "مُسْتَفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 10
 					},
 					"needsReview": false
@@ -5228,11 +4492,7 @@
 					"pattern": "مُسْتَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 10
 					},
 					"needsReview": true
@@ -5244,9 +4504,7 @@
 					"pattern": "فَعَّال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"mubalaghah"
-						]
+						"kinds": ["mubalaghah"]
 					},
 					"needsReview": false
 				},
@@ -5257,10 +4515,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5271,12 +4526,7 @@
 					"pattern": "فَعُول",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"mubalaghah",
-							"masdar",
-							"isim-maful",
-							"isim-jamid"
-						]
+						"kinds": ["mubalaghah", "masdar", "isim-maful", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5298,9 +4548,7 @@
 					"pattern": "فَعَّال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"mubalaghah"
-						]
+						"kinds": ["mubalaghah"]
 					},
 					"needsReview": false
 				},
@@ -5333,9 +4581,7 @@
 			"slug": "shkr",
 			"page": "Appendix:Arabic roots/ش ك ر",
 			"revisionId": 93157965,
-			"core": [
-				"forms words related to gratitude"
-			],
+			"core": ["forms words related to gratitude"],
 			"verbForms": [
 				{
 					"key": "I",
@@ -5368,9 +4614,7 @@
 					"pattern": "تَفَعُّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -5383,9 +4627,7 @@
 					"pattern": "مُتَفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 5
 					},
 					"needsReview": false
@@ -5398,11 +4640,7 @@
 					"pattern": "مُتَفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 5
 					},
 					"needsReview": true
@@ -5414,10 +4652,7 @@
 					"pattern": "فُعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5449,27 +4684,16 @@
 			"slug": "hmd",
 			"page": "Appendix:Arabic roots/ح م د",
 			"revisionId": 93157618,
-			"core": [
-				"Related to [[praise"
-			],
+			"core": ["Related to [[praise"],
 			"verbForms": [
 				{
 					"key": "I",
 					"form": 1,
 					"gloss": "to praise, to eulogize, to commend, to be angry with",
 					"explicit": {
-						"vn": [
-							"حَمْد",
-							"مَحْمَد",
-							"مَحْمِد",
-							"مَحْمَدَة",
-							"مَحْمِدَة",
-							"حَمَد"
-						],
+						"vn": ["حَمْد", "مَحْمَد", "مَحْمِد", "مَحْمَدَة", "مَحْمِدَة", "حَمَد"],
 						"ap": [],
-						"pp": [
-							"مَحْمُود"
-						]
+						"pp": ["مَحْمُود"]
 					}
 				},
 				{
@@ -5502,10 +4726,7 @@
 					"pattern": "فَعْل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5517,10 +4738,7 @@
 					"pattern": "مَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -5532,10 +4750,7 @@
 					"pattern": "مَفْعِل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -5547,10 +4762,7 @@
 					"pattern": "مَفْعَلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-makan-zaman",
-							"masdar"
-						]
+						"kinds": ["isim-makan-zaman", "masdar"]
 					},
 					"needsReview": true
 				},
@@ -5562,10 +4774,7 @@
 					"pattern": "مَفْعِلَة",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-makan-zaman"
-						]
+						"kinds": ["masdar", "isim-makan-zaman"]
 					},
 					"needsReview": true
 				},
@@ -5577,10 +4786,7 @@
 					"pattern": "فَعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5592,9 +4798,7 @@
 					"pattern": "مَفْعُول",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-maful"
-						],
+						"kinds": ["isim-maful"],
 						"verbForm": 1
 					},
 					"needsReview": false
@@ -5607,9 +4811,7 @@
 					"pattern": "تَفْعِيل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -5622,9 +4824,7 @@
 					"pattern": "مُفَعِّل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 2
 					},
 					"needsReview": false
@@ -5637,11 +4837,7 @@
 					"pattern": "مُفَعَّل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 2
 					},
 					"needsReview": true
@@ -5654,9 +4850,7 @@
 					"pattern": "اِفْعَال",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"masdar"
-						],
+						"kinds": ["masdar"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -5669,9 +4863,7 @@
 					"pattern": "مُفْعِل",
 					"classification": {
 						"status": "unik",
-						"kinds": [
-							"isim-fail"
-						],
+						"kinds": ["isim-fail"],
 						"verbForm": 4
 					},
 					"needsReview": false
@@ -5684,11 +4876,7 @@
 					"pattern": "مُفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-maful",
-							"masdar",
-							"isim-makan-zaman"
-						],
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
 						"verbForm": 4
 					},
 					"needsReview": true
@@ -5700,10 +4888,7 @@
 					"pattern": "فَعْلَان",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5714,13 +4899,7 @@
 					"pattern": "فَعِيل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"sifah-musyabbahah",
-							"mubalaghah",
-							"isim-maful",
-							"masdar",
-							"isim-jamid"
-						]
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
 					},
 					"needsReview": true
 				},
@@ -5731,10 +4910,7 @@
 					"pattern": "اَفْعَل",
 					"classification": {
 						"status": "ambigu",
-						"kinds": [
-							"isim-tafdil",
-							"sifah-musyabbahah"
-						]
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
 					},
 					"needsReview": true
 				}

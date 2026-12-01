@@ -225,7 +225,7 @@
 			"url": "https://github.com/OpenITI/0400AH/tree/5bb6966d8df2ed22b1bff5cdbe29bb9c24f3ca29/data/0395IbnFarisQazwini/0395IbnFarisQazwini.MucjamMaqayis",
 			"copyrightStatus": "public-domain",
 			"usage": "quotation",
-			"caveat": "The original text is public domain, but the Hārūn edition's apparatus may be protected and the digital copy used to check quotations is CC BY-NC-SA 4.0. Only short quotations (at most 120 characters) with a volume/page locator are used; no text is imported. Locators are the volume and page markers of that digital copy."
+			"caveat": "The original text is public domain, but the Hārūn edition's apparatus may be protected and the digital copy used to check quotations is CC BY-NC-SA 4.0. Only short quotations (at most 120 characters) with a volume/page locator are used; no text is imported. Locators are the volume and page of that digital copy, read with the OpenITI convention that a PageVxxPyyy marker closes page yyy; this was not checked against a printed copy."
 		}
 	]
 }

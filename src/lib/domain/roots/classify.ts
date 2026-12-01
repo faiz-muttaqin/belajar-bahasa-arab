@@ -205,6 +205,8 @@ const SINGLE: Rule[] = [
 	{ pattern: 'فُعَيْل', kinds: ['tashghir'] },
 	{ pattern: 'فُعَيِّل', kinds: ['tashghir'] },
 	{ pattern: 'فُعَيْعِل', kinds: ['tashghir'] },
+	// Also a plural pattern (قُضَاة, رُمَاة), so it is not unique.
+	{ pattern: 'فُعَلَة', kinds: ['mubalaghah', 'isim-jamid'] },
 	{ pattern: 'فُعَيْلَة', kinds: ['tashghir'] },
 	{ pattern: 'فُعَيِّلَة', kinds: ['tashghir'] }
 ];

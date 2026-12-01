@@ -10,10 +10,10 @@ export const fth: RootFamily = {
 	slug: 'fth',
 	core: {
 		short: 'Lawan dari menutup; dari situ membuka, kunci, dan kemenangan.',
-		id: 'Ibnu Fāris menyebut akar ف ت ح sebagai satu asal yang sahih: lawan dari menutup rapat (خلاف الإغلاق). Dari membuka pintu, makna lain dibawa mengikuti: kemenangan yang “membuka” jalan, awal sebuah surah, dan kunci. Wiktionary menggolongkannya sebagai “terkait membuka”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ف ت ح sebagai satu asal yang sahih: lawan dari menutup rapat (خلاف الإغلاق). Dari membuka pintu, menurutnya makna lain dibawa mengikuti: keputusan hukum, pertolongan dan kemenangan, serta awal surah. Kunci adalah kata turunan yang dibahas Lane. Wiktionary menggolongkannya sebagai “terkait membuka”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'خِلَاف الإِغْلَاق',
 		quotes: [
-			maqayis(4, 468, 'فتح', 'الفاء والتاء والحاء أصل صحيح يدل على خلاف الإغلاق.'),
+			maqayis(4, 469, 'فتح', 'الفاء والتاء والحاء أصل صحيح يدل على خلاف الإغلاق.'),
 			laneQuote('uf0', 79, 'He opened'),
 			wiktQuote('fth', 'فتح', 'related to opening')
 		]
@@ -28,7 +28,7 @@ export const fth: RootFamily = {
 			pattern: 'فَعَلَ',
 			verbForm: 1,
 			glossId: 'membuka; menaklukkan',
-			link: 'Arti dasarnya membuka pintu, lawan dari menutup. Dari membuka jalan ke suatu negeri, kata ini dipakai untuk menaklukkan.',
+			link: 'Arti dasarnya membuka pintu, lawan dari menutup. Lane mencatat “menaklukkan negeri” sebagai pemakaian kiasan.',
 			sources: [L(79), L(88), verb('فتح-1'), w],
 			confidence: 'high'
 		},
@@ -38,7 +38,7 @@ export const fth: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
-			glossId: 'membuka banyak atau dengan sungguh-sungguh',
+			glossId: 'membuka banyak hal; membuka lebar-lebar',
 			link: 'Bentuk II (فَعَّلَ) sering menyatakan perbuatan yang banyak atau intens: membuka banyak pintu.',
 			sources: [L(80), verb('فتح-II-1', true), w],
 			confidence: 'high'
@@ -50,7 +50,7 @@ export const fth: RootFamily = {
 			pattern: 'اِنْفَعَلَ',
 			verbForm: 7,
 			glossId: 'terbuka',
-			link: 'Bentuk VII (اِنْفَعَلَ) bermakna pasif atau hasil: pintu itu terbuka. Lane menyebutnya pasif semu dari فَتَحَ.',
+			link: 'Bentuk VII (اِنْفَعَلَ) bermakna akibat atau hasil: pintu itu terbuka. Lane menyebutnya bentuk akibat (muṭāwa‘ah) dari فَتَحَ.',
 			sources: [L(85), w],
 			confidence: 'high'
 		},
@@ -61,7 +61,7 @@ export const fth: RootFamily = {
 			pattern: 'اِفْتَعَلَ',
 			verbForm: 8,
 			glossId: 'memulai; membuka (acara, bagian)',
-			link: 'Bentuk VIII (اِفْتَعَلَ). Lane menautkannya ke arti membuka pada فَتَحَ; “memulai” adalah pemakaian lanjut.',
+			link: 'Bentuk VIII (اِفْتَعَلَ). Lane menautkannya ke arti membuka pada فَتَحَ; “memulai” adalah pemakaian kiasan menurut Lane.',
 			sources: [L(86), w],
 			confidence: 'medium'
 		},
@@ -71,9 +71,9 @@ export const fth: RootFamily = {
 			kind: 'fiil',
 			pattern: 'اِسْتَفْعَلَ',
 			verbForm: 10,
-			glossId: 'memohon pembukaan; memohon kemenangan',
+			glossId: 'meminta dibukakan; memohon kemenangan',
 			link: 'Bentuk X (اِسْتَفْعَلَ) umumnya bermakna meminta. Ibnu Fāris mencatat arti “meminta pertolongan (kemenangan)”.',
-			sources: [L(87), maqayisRef(4, 468, 'فتح'), w],
+			sources: [L(87), maqayisRef(4, 469, 'فتح'), w],
 			confidence: 'medium'
 		},
 		{
@@ -85,7 +85,7 @@ export const fth: RootFamily = {
 			link: 'Kata benda dari فَتَحَ. Ibnu Fāris juga mencatat arti “pertolongan dan kemenangan” untuk kata ini, dan Lane “penaklukan sebuah negeri”.',
 			kindEvidence: L(88),
 			register: 'qurani',
-			sources: [L(88), maqayisRef(4, 468, 'فتح'), verb('فتح-1'), w],
+			sources: [L(88), maqayisRef(4, 469, 'فتح'), verb('فتح-1'), w],
 			confidence: 'high'
 		},
 		{
@@ -126,11 +126,11 @@ export const fth: RootFamily = {
 			lemma: 'فَتَّاح',
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
-			glossId: 'Maha Pembuka; yang sangat sering membuka',
-			link: 'Pola فَعَّال menyatakan perbuatan yang banyak atau berulang. Lane mencatat arti “pembuka” dan “pembuka kunci”; Ibnu Fāris menyebut فَاتِح sebagai nama Allah dalam arti yang memberi keputusan.',
+			glossId: 'yang banyak membuka; pemberi keputusan (hakim)',
+			link: 'Pola فَعَّال menyatakan perbuatan yang banyak atau berulang. Lane mencatat arti pembuka, penakluk, dan hakim. Ibnu Fāris menyebut الفاتح bagi Allah dalam arti الحاكم (yang memberi keputusan). Penjelasan sebagai nama Allah menunggu tinjauan ustadz.',
 			register: 'qurani',
 			awaitsUstadz: true,
-			sources: [L(98), maqayisRef(4, 468, 'فتح'), w],
+			sources: [L(98), maqayisRef(4, 469, 'فتح'), w],
 			confidence: 'medium'
 		},
 		{
@@ -138,8 +138,8 @@ export const fth: RootFamily = {
 			lemma: 'مِفْتَاح',
 			kind: 'isim-ala',
 			pattern: 'مِفْعَال',
-			glossId: 'kunci',
-			link: 'Alat untuk membuka kunci. Lane: “an instrument with which a lock is opened”.',
+			glossId: 'kunci (alat pembuka gembok atau pintu)',
+			link: 'Alat untuk membuka gembok atau pintu yang terkunci. Lane: “an instrument with which a lock is opened”.',
 			kindEvidence: L(104),
 			sources: [L(104), w],
 			confidence: 'high'
@@ -168,11 +168,10 @@ export const fth: RootFamily = {
 		{
 			id: 'fth-fatihah',
 			lemma: 'فَاتِحَة',
-			kind: 'masdar',
+			kind: 'belum-ditentukan',
 			pattern: 'فَاعِلَة',
 			glossId: 'pembukaan; bagian awal',
-			link: 'Bagian awal sesuatu, yang “membuka” keseluruhan. Lane menyebut فَاتِحَةُ الكِتَابِ sebagai surah pembuka Al-Qur’an.',
-			kindEvidence: L(100),
+			link: 'Bagian awal sesuatu, yang “membuka” keseluruhan. Lane menyebut فَاتِحَةُ الكِتَابِ sebagai surah pembuka Al-Qur’an. Bentuk فَاعِلَة ini dipakai sebagai nama; sumber yang dikutip tidak menyebut jenisnya.',
 			awaitsUstadz: true,
 			sources: [L(100), w],
 			confidence: 'medium'

@@ -10,16 +10,16 @@ export const alm: RootFamily = {
 	slug: 'alm',
 	core: {
 		short: 'Tanda yang membedakan sesuatu; dari situ mengetahui, ilmu, dan tanda.',
-		id: 'Ibnu Fāris menyebut akar ع ل م sebagai satu asal yang sahih: bekas atau tanda pada sesuatu yang membuatnya berbeda dari yang lain. Dari tanda itu dijelaskan العلامة (tanda), العلم (bendera, gunung sebagai penanda), dan العلم (ilmu, lawan kebodohan), dengan alasan bahwa mengetahui sesuatu adalah mengenali tandanya. Wiktionary menggolongkan akar ini sebagai “terkait mengetahui dan pengetahuan” dan “terkait dunia”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ع ل م sebagai satu asal yang sahih: bekas atau tanda pada sesuatu yang membuatnya berbeda dari yang lain. Ia menyebut العلامة (tanda), العلم (bendera, gunung sebagai penanda), dan العلم (ilmu, lawan kebodohan), dan menyatakan bahwa qiyās ilmu sama dengan qiyās tanda dan penanda. Wiktionary menggolongkan akar ini sebagai “terkait mengetahui dan pengetahuan” dan “terkait dunia”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'أَثَر بِالشَّيْءِ يَتَمَيَّزُ بِهِ عَنْ غَيْرِهِ',
 		quotes: [
 			maqayis(
 				4,
-				108,
+				109,
 				'علم',
 				'العين واللام والميم أصل صحيح واحد، يدل على أثر بالشيء يتميز به عن غيره.'
 			),
-			maqayis(4, 109, 'علم', 'والعلم: نقيض الجهل، وقياسه قياس العلم والعلامة'),
+			maqayis(4, 110, 'علم', 'والعلم: نقيض الجهل، وقياسه قياس العلم والعلامة'),
 			laneQuote('u_E0', 2768, 'He knew it'),
 			wiktQuote('alm', 'علم', 'Relating to knowing and knowledge')
 		]
@@ -34,7 +34,7 @@ export const alm: RootFamily = {
 			pattern: 'فَعِلَ',
 			verbForm: 1,
 			glossId: 'mengetahui',
-			link: 'Mengetahui sesuatu berarti mengenali tandanya sehingga dapat dibedakan dari yang lain.',
+			link: 'Ibnu Fāris menyatakan العِلْم satu qiyās dengan العلامة (tanda). Hubungan yang lazim dipahami: mengetahui sesuatu berarti mengenali tandanya.',
 			sources: [L(2768), verb('علم-1'), w],
 			confidence: 'high'
 		},
@@ -67,7 +67,7 @@ export const alm: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'belajar',
-			link: 'Bentuk V (تَفَعَّلَ) sering bermakna menjadi atau menerima hasil bentuk II. Lane menyebutnya bentuk pasif semu dari عَلَّمَ: menjadi diberi tahu, yaitu belajar.',
+			link: 'Bentuk V (تَفَعَّلَ) sering menyatakan akibat dari bentuk II. Lane menyebutnya bentuk akibat (muṭāwa‘ah) dari عَلَّمَ: diajari lalu menjadi tahu, yaitu belajar.',
 			sources: [L(2772), w],
 			confidence: 'high'
 		},
@@ -167,7 +167,7 @@ export const alm: RootFamily = {
 			pattern: 'مُفَعَّل',
 			verbForm: 2,
 			glossId: 'yang diajar; yang diberi tanda',
-			link: 'Yang dikenai perbuatan عَلَّمَ. Lane juga mencatat arti “yang ditandai”.',
+			link: 'Yang dikenai perbuatan عَلَّمَ. Data Wiktionary juga mencatat arti “menandai” untuk عَلَّمَ, sehingga مُعَلَّم dapat berarti “yang diberi tanda”.',
 			kindEvidence: L(2804),
 			sources: [L(2804), verb('علم-II-1', true)],
 			confidence: 'high'
@@ -202,9 +202,9 @@ export const alm: RootFamily = {
 			kind: 'isim-jamid',
 			pattern: 'فَعَالَة',
 			glossId: 'tanda',
-			link: 'Nama benda: tanda yang membuat sesuatu dikenali. Inilah makna inti akar dalam bentuk yang paling dekat.',
+			link: 'Nama benda: tanda yang membuat sesuatu dikenali. Kata ini paling dekat dengan makna inti menurut Ibnu Fāris.',
 			kindEvidence: L(2788),
-			sources: [L(2788), maqayisRef(4, 108, 'علم'), w],
+			sources: [L(2788), maqayisRef(4, 109, 'علم'), w],
 			confidence: 'high'
 		},
 		{
@@ -215,17 +215,17 @@ export const alm: RootFamily = {
 			glossId: 'tanda; bendera; gunung sebagai penanda',
 			link: 'Penanda yang menonjol sehingga mudah dikenali. Ibnu Fāris menyebut bendera dan gunung sebagai contoh penanda.',
 			kindEvidence: L(2788),
-			sources: [L(2778), L(2788), maqayisRef(4, 108, 'علم'), w],
+			sources: [L(2778), L(2788), maqayisRef(4, 109, 'علم'), w],
 			confidence: 'high'
 		},
 		{
 			id: 'alm-aalam-world',
 			lemma: 'عَالَم',
-			kind: 'isim-ala',
+			kind: 'isim-jamid',
 			pattern: 'فَاعَل',
 			glossId: 'alam; dunia',
-			link: 'Menurut Lane, pada dasarnya nama bagi sarana untuk mengetahui (Sang Pencipta), seperti خَاتَم adalah sarana untuk menyegel. Wiktionary menaruhnya sebagai cabang kedua akar ini.',
-			note: 'Penjelasan asal kata ini milik Lane dan sumber yang ia kutip; belum diperiksa lebih lanjut.',
+			link: 'Lane mengutip penjelasan bahwa kata ini pada mulanya nama bagi sesuatu yang dipakai untuk mengetahui, seperti خَاتَم bagi alat menyegel. Ibnu Fāris memberi penjelasan lain: setiap jenis makhluk adalah tanda pada dirinya. Wiktionary menaruhnya sebagai makna kedua akar ini.',
+			note: 'Penjelasan asal kata ini milik sumber yang dikutip dan belum diperiksa lebih lanjut.',
 			kindEvidence: L(2794),
 			sources: [L(2794), w],
 			confidence: 'medium'

@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
 	import { rootFamilies } from '#lib/content/root-families/index.js';
 </script>
@@ -33,7 +34,9 @@
 					class="block h-full rounded-2xl border border-t-4 border-t-chart-1 bg-card p-5 transition-colors hover:bg-secondary"
 				>
 					<ArabicText text={[...family.root].join(' ')} size="block" class="text-4xl" />
-					<span class="mt-3 block text-pretty text-muted-foreground">{family.core.short}</span>
+					<span class="mt-3 block text-pretty text-muted-foreground"
+						><MixedText text={family.core.short} /></span
+					>
 					<span class="mt-3 block text-sm text-muted-foreground"
 						>{family.branches.length} cabang kata</span
 					>

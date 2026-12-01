@@ -10,10 +10,10 @@ export const ktb: RootFamily = {
 	slug: 'ktb',
 	core: {
 		short: 'Mengumpulkan sesuatu kepada sesuatu; dari situ menulis dan buku.',
-		id: 'Ibnu Fāris menyebut akar ك ت ب sebagai satu asal yang sahih: mengumpulkan sesuatu kepada sesuatu yang lain. Menulis dibaca sebagai merangkai huruf menjadi satu rangkaian. Wiktionary menggambarkan inti yang mirip, yaitu menata dalam baris dan membuat garis, lalu secara perluasan menulis. Dari “yang dikumpulkan dan ditata” ini bercabang buku, tulisan, ketetapan, pasukan yang dikumpulkan, dan tempat menulis. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ك ت ب sebagai satu asal yang sahih: mengumpulkan sesuatu kepada sesuatu yang lain. Ia memasukkan الكتاب dan الكتابة ke dalam makna itu tanpa merinci alasannya. Wiktionary memberi gambaran lain: menata dalam baris dan membuat garis, lalu secara perluasan menulis. Dalam daftar ini, buku, tulisan, ketetapan, pasukan yang dikumpulkan, dan tempat menulis dibaca sebagai cabang dari makna itu. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'جَمْع شَيْءٍ إِلَى شَيْءٍ',
 		quotes: [
-			maqayis(5, 157, 'كتب', 'الكاف والتاء والباء أصل صحيح واحد يدل على جمع شيء إلى شيء.'),
+			maqayis(5, 158, 'كتب', 'الكاف والتاء والباء أصل صحيح واحد يدل على جمع شيء إلى شيء.'),
 			laneQuote('uk0', 149, 'He wrote it'),
 			wiktQuote('ktb', 'كتب', 'related to putting into rows, creating lines')
 		]
@@ -28,7 +28,7 @@ export const ktb: RootFamily = {
 			pattern: 'فَعَلَ',
 			verbForm: 1,
 			glossId: 'menulis',
-			link: 'Menulis berarti merangkaikan huruf satu per satu menjadi satu tulisan, sejalan dengan makna inti mengumpulkan sesuatu kepada sesuatu.',
+			link: 'Ibnu Fāris memasukkan menulis ke dalam makna mengumpulkan. Penjelasan yang lazim dipahami: huruf-huruf dirangkai menjadi satu tulisan.',
 			sources: [L(149), verb('كتب-1'), w],
 			confidence: 'high'
 		},
@@ -49,8 +49,8 @@ export const ktb: RootFamily = {
 			kind: 'fiil',
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
-			glossId: 'mendiktekan; meminta supaya ditulis',
-			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan menyebabkan orang lain melakukan perbuatan: membuat orang lain menulis, yaitu mendiktekan.',
+			glossId: 'mendiktekan; mengajarkan menulis',
+			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan menyebabkan orang lain melakukan perbuatan: membuat orang lain menulis, yaitu mendiktekan. Lane juga mencatat arti mengajarkan menulis.',
 			sources: [L(152), w],
 			confidence: 'medium'
 		},
@@ -59,8 +59,8 @@ export const ktb: RootFamily = {
 			lemma: 'كَتْب',
 			kind: 'masdar',
 			pattern: 'فَعْل',
-			glossId: 'menulis (kata benda dari perbuatan)',
-			link: 'Maṣdar yang paling beraturan dari كَتَبَ menurut Lane.',
+			glossId: 'penulisan; perbuatan menulis',
+			link: 'Menurut Lane, inilah maṣdar كَتَبَ yang sesuai kaidah (qiyāsī).',
 			kindEvidence: L(149),
 			sources: [L(149), w],
 			confidence: 'high'
@@ -93,8 +93,8 @@ export const ktb: RootFamily = {
 			kind: 'masdar',
 			pattern: 'اِفْتِعَال',
 			verbForm: 8,
-			glossId: 'mendaftar; berlangganan',
-			link: 'Maṣdar bentuk VIII (اِفْتِعَال). Wiktionary mencatat arti “subscribe”, yaitu namanya dituliskan ke dalam daftar.',
+			glossId: 'pendaftaran diri; penyalinan',
+			link: 'Maṣdar bentuk VIII (اِفْتِعَال). Lane mencatat arti menuliskan nama sendiri ke dalam daftar; Wiktionary menambahkan arti menyalin dan ikut menyetor dana.',
 			sources: [L(155), w],
 			confidence: 'medium'
 		},
@@ -108,7 +108,7 @@ export const ktb: RootFamily = {
 			note: 'Lane juga mencatat كِتَاب sebagai maṣdar dari كَتَبَ.',
 			kindEvidence: L(160),
 			register: 'qurani',
-			sources: [L(160), maqayisRef(5, 158, 'كتب'), w],
+			sources: [L(160), maqayisRef(5, 159, 'كتب'), w],
 			confidence: 'high'
 		},
 		{
@@ -150,7 +150,7 @@ export const ktb: RootFamily = {
 			lemma: 'مَكْتَبَة',
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَلَة',
-			glossId: 'perpustakaan; toko buku',
+			glossId: 'perpustakaan',
 			link: 'Tempat tulisan dan buku dikumpulkan.',
 			kindEvidence: w,
 			register: 'msa',
@@ -172,7 +172,7 @@ export const ktb: RootFamily = {
 			lemma: 'كِتَابِيّ',
 			kind: 'isim-mansub',
 			pattern: 'فِعَالِيّ',
-			glossId: 'yang tertulis; yang bersifat kepenulisan',
+			glossId: 'tertulis; berkaitan dengan tulisan atau buku',
 			link: 'Kata bernisbah dari كِتَاب: yang berkaitan dengan tulisan atau buku.',
 			sources: [w],
 			confidence: 'high'
@@ -185,7 +185,7 @@ export const ktb: RootFamily = {
 			glossId: 'pasukan; batalion',
 			link: 'Prajurit yang dikumpulkan menjadi satu kesatuan. Ibnu Fāris memasukkan كتائب الخيل ke dalam bab “mengumpulkan”.',
 			kindEvidence: L(163),
-			sources: [L(163), maqayisRef(5, 158, 'كتب'), w],
+			sources: [L(163), maqayisRef(5, 159, 'كتب'), w],
 			confidence: 'medium'
 		},
 		{
@@ -193,8 +193,8 @@ export const ktb: RootFamily = {
 			lemma: 'كُتَّاب',
 			kind: 'belum-ditentukan',
 			pattern: 'فُعَّال',
-			glossEn: 'Qur’an school',
-			link: 'Menurut Lane, bentuk ini dipakai sebagai jamak dari كَاتِب, dan sebagian ulama mencatatnya sebagai nama tempat belajar menulis. Jenisnya belum ditentukan.',
+			glossId: 'sekolah dasar tradisional tempat belajar menulis dan Al-Qur’an',
+			link: 'Lane mencatatnya sebagai tempat belajar menulis. Sebagian ahli bahasa yang ia kutip menolak arti itu dan menganggapnya jamak كَاتِب yang dipakai secara kiasan untuk sekolah. Jenisnya belum ditentukan.',
 			sources: [L(166), w],
 			confidence: 'low'
 		}

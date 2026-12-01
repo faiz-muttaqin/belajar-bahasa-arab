@@ -13,8 +13,8 @@ export const slm: RootFamily = {
 		id: 'Ibnu Fāris menyebut bagian terbesar akar س ل م berkisar pada kesehatan dan keselamatan: seseorang selamat dari cacat dan gangguan. Ia menambahkan bahwa الإسلام berarti الانقياد (tunduk), karena orang yang tunduk selamat dari penolakan dan pembangkangan. Wiktionary menggolongkannya sebagai “terkait keselamatan, keamanan; damai; berserah; menyerah”. Dari “selamat” ini bercabang salam, damai, penyerahan diri, dan nama tangga yang “menyampaikan” orang ke tempat tujuannya dengan selamat. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الصِّحَّة وَالْعَافِيَة',
 		quotes: [
-			maqayis(3, 89, 'سلم', 'السين واللام والميم معظم بابه من الصحة والعافية'),
-			maqayis(3, 89, 'سلم', 'ومن الباب أيضا الإسلام، وهو الانقياد'),
+			maqayis(3, 90, 'سلم', 'السين واللام والميم معظم بابه من الصحة والعافية'),
+			maqayis(3, 90, 'سلم', 'ومن الباب أيضا الإسلام، وهو الانقياد'),
 			laneQuote('us0', 2106, 'Safety, security, immunity, or freedom'),
 			wiktQuote('slm', 'سلم', 'related to safety, security; peace; submission; surrender')
 		]
@@ -53,7 +53,7 @@ export const slm: RootFamily = {
 			glossId: 'menyerahkan diri; tunduk',
 			link: 'Menurut Ibnu Fāris, الإسلام adalah الانقياد (tunduk) karena yang tunduk selamat dari penolakan dan pembangkangan.',
 			awaitsUstadz: true,
-			sources: [L(2090), maqayisRef(3, 89, 'سلم'), w],
+			sources: [L(2090), maqayisRef(3, 90, 'سلم'), w],
 			confidence: 'medium'
 		},
 		{
@@ -63,7 +63,7 @@ export const slm: RootFamily = {
 			pattern: 'اِسْتَفْعَلَ',
 			verbForm: 10,
 			glossId: 'menyerah; pasrah',
-			link: 'Bentuk X (اِسْتَفْعَلَ) umumnya bermakna meminta atau menganggap: menyerahkan diri. Lane menautkannya ke أَسْلَمَ.',
+			link: 'Bentuk X (اِسْتَفْعَلَ). Lane menyamakannya dengan أَسْلَمَ dalam arti tunduk dan berserah.',
 			sources: [L(2094), w],
 			confidence: 'medium'
 		},
@@ -119,9 +119,9 @@ export const slm: RootFamily = {
 			pattern: 'إِفْعَال',
 			verbForm: 4,
 			glossId: 'penyerahan diri; Islam',
-			link: 'Maṣdar dari أَسْلَمَ. Lane mencatatnya sebagai istilah untuk agama yang dibawa Muhammad.',
+			link: 'Maṣdar dari أَسْلَمَ. Lane mencatatnya sebagai sebutan umum bagi agama Islam.',
 			awaitsUstadz: true,
-			sources: [L(2116), maqayisRef(3, 89, 'سلم')],
+			sources: [L(2116), maqayisRef(3, 90, 'سلم')],
 			confidence: 'high'
 		},
 		{
@@ -153,7 +153,7 @@ export const slm: RootFamily = {
 			kind: 'sifah-musyabbahah',
 			pattern: 'فَعِيل',
 			glossId: 'selamat; sehat; tak bercacat',
-			link: 'Sifat yang melekat: tidak cacat. Lane menyamakannya dengan سَالِم.',
+			link: 'Sifat yang melekat: tidak cacat. Lane menyamakannya dengan سَالِم; jenisnya dipilih dari kandidat pola berdasarkan arti itu.',
 			kindEvidence: L(2108),
 			sources: [L(2108), w],
 			confidence: 'medium'
@@ -175,9 +175,9 @@ export const slm: RootFamily = {
 			kind: 'isim-jamid',
 			pattern: 'فُعَّل',
 			glossId: 'tangga',
-			link: 'Nama benda. Lane mengutip penjelasan bahwa tangga dinamai demikian karena ia “menyampaikan” orang ke tempat yang dituju, dan orang berharap selamat dengannya.',
+			link: 'Nama benda. Lane mengutip penjelasan bahwa tangga dinamai demikian karena ia “menyampaikan” orang ke tempat yang dituju, dan orang berharap selamat dengannya. Ibnu Fāris juga menyebut tangga sebagai kata yang berkaitan dengan السلامة, karena orang yang turun lewatnya diharapkan selamat.',
 			kindEvidence: L(2113),
-			sources: [L(2113)],
+			sources: [L(2113), maqayisRef(3, 91, 'سلم')],
 			confidence: 'medium'
 		},
 		{
@@ -185,7 +185,7 @@ export const slm: RootFamily = {
 			lemma: 'إِسْلَامِيّ',
 			kind: 'isim-mansub',
 			pattern: 'إِفْعَالِيّ',
-			glossId: 'yang bersifat Islam; keislaman',
+			glossId: 'islami; berkaitan dengan Islam',
 			link: 'Kata bernisbah dari إِسْلَام.',
 			sources: [L(2117)],
 			confidence: 'high'

@@ -10,11 +10,11 @@ export const jls: RootFamily = {
 	slug: 'jls',
 	core: {
 		short: 'Berada di tempat yang tinggi; dari situ duduk dan tempat duduk.',
-		id: 'Ibnu Fāris menyebut akar ج ل س sebagai satu asal: الارتفاع في الشيء, yaitu naik atau berada di tempat yang tinggi. Ia memberi dua contoh: جَلَسَ (duduk dari posisi berbaring, jadi bangkit sedikit) dan جَلَسَ الرجل (datang ke Najd, dataran tinggi). Lane menyebut bahwa makna utama kata kerjanya adalah menaruh pantat pada tanah yang tinggi dan keras, lalu “duduk”. Wiktionary menggolongkannya sebagai “terkait memiliki tempat duduk”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ج ل س sebagai satu asal: الارتفاع في الشيء, yaitu naik atau berada di tempat yang tinggi. Ia memberi dua contoh: جَلَسَ (duduk dari posisi berbaring, jadi bangkit sedikit) dan جَلَسَ الرجل (datang ke Najd, dataran tinggi). Lane menyebut bahwa makna utama kata kerjanya adalah duduk di atas tanah yang keras dan tinggi (جَلْس), lalu dipakai untuk duduk secara umum. Wiktionary menggolongkannya sebagai “terkait memiliki tempat duduk”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الارْتِفَاع فِي الشَّيْءِ',
 		quotes: [
-			maqayis(1, 472, 'جلس', 'الجيم واللام والسين كلمة واحدة وأصل واحد، وهو الارتفاع في الشيء'),
-			laneQuote('uj0', 1368, 'this is the primary signification'),
+			maqayis(1, 473, 'جلس', 'الجيم واللام والسين كلمة واحدة وأصل واحد، وهو الارتفاع في الشيء'),
+			laneQuote('uj0', 1363, 'this is the primary signification'),
 			wiktQuote('jls', 'جلس', 'related to having a seat')
 		]
 	},
@@ -28,8 +28,8 @@ export const jls: RootFamily = {
 			pattern: 'فَعَلَ',
 			verbForm: 1,
 			glossId: 'duduk',
-			link: 'Menurut Lane, arti dasarnya menaruh tubuh di tanah yang tinggi, lalu dipakai untuk duduk. Ibnu Fāris menyebutnya “naik dari berbaring”.',
-			sources: [L(1363), verb('جلس-1'), maqayisRef(1, 472, 'جلس'), w],
+			link: 'Menurut Lane, arti dasarnya duduk di tanah yang keras dan tinggi, lalu dipakai untuk duduk secara umum. Ibnu Fāris menyebut bahwa جلوس terjadi setelah tidur atau berbaring.',
+			sources: [L(1363), verb('جلس-1'), maqayisRef(1, 473, 'جلس'), w],
 			confidence: 'high'
 		},
 		{
@@ -70,7 +70,7 @@ export const jls: RootFamily = {
 			lemma: 'جُلُوس',
 			kind: 'masdar',
 			pattern: 'فُعُول',
-			glossId: 'duduk (kata benda dari perbuatan)',
+			glossId: 'perbuatan duduk',
 			link: 'Maṣdar dari جَلَسَ menurut Lane dan Wiktionary.',
 			kindEvidence: L(1363),
 			sources: [L(1363), verb('جلس-1'), w],
@@ -81,8 +81,8 @@ export const jls: RootFamily = {
 			lemma: 'جَلْسَة',
 			kind: 'masdar',
 			pattern: 'فَعْلَة',
-			glossId: 'sekali duduk; sebuah pertemuan',
-			link: 'Pola فَعْلَة menunjukkan satu kali perbuatan. Lane: “a single sitting”. Arti “sidang” adalah pemakaian lanjut.',
+			glossId: 'sekali duduk; sidang, pertemuan',
+			link: 'Isim marrah, yaitu bentuk yang menunjuk satu kali perbuatan. Lane: “a single sitting”. Arti “sidang” adalah pemakaian kemudian.',
 			kindEvidence: L(1370),
 			sources: [L(1370), w],
 			confidence: 'high'
@@ -93,7 +93,7 @@ export const jls: RootFamily = {
 			kind: 'masdar',
 			pattern: 'فِعْلَة',
 			glossId: 'cara atau posisi duduk',
-			link: 'Pola فِعْلَة menunjukkan cara atau keadaan. Lane: “a mode or manner, kind, or state”.',
+			link: 'Isim hai’ah, yaitu bentuk yang menunjuk cara atau keadaan perbuatan. Lane: “a mode or manner, kind, or state”.',
 			kindEvidence: L(1371),
 			sources: [L(1371), w],
 			confidence: 'high'
@@ -133,10 +133,11 @@ export const jls: RootFamily = {
 		{
 			id: 'jls-julasah',
 			lemma: 'جُلَسَة',
-			kind: 'belum-ditentukan',
+			kind: 'mubalaghah',
 			pattern: 'فُعَلَة',
 			glossId: 'orang yang banyak duduk',
-			link: 'Lane: “a man who sits much; sedentary”. Pola فُعَلَة menyatakan orang yang sering melakukan sesuatu, tetapi pola ini belum ada di daftar pola proyek.',
+			link: 'Pola فُعَلَة menyatakan orang yang sering melakukan sesuatu. Lane: “a man who sits much; sedentary”.',
+			kindEvidence: L(1372),
 			sources: [L(1372)],
 			confidence: 'medium'
 		},
@@ -148,7 +149,7 @@ export const jls: RootFamily = {
 			glossId: 'tanah tinggi dan keras; dataran tinggi (Najd)',
 			link: 'Arti yang paling dekat dengan makna inti “ketinggian”. Ibnu Fāris menyebut Najd dan tanah yang keras; Lane menyebutnya arti utama.',
 			kindEvidence: L(1368),
-			sources: [L(1368), maqayisRef(1, 472, 'جلس')],
+			sources: [L(1368), maqayisRef(1, 473, 'جلس')],
 			confidence: 'high'
 		}
 	]

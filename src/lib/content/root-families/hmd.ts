@@ -13,7 +13,7 @@ export const hmd: RootFamily = {
 		id: 'Ibnu Fāris menyebut akar ح م د sebagai satu kata dan satu asal yang menunjuk pada lawan dari mencela (خلاف الذم): sesuatu yang dinilai baik dan dipuji. Dari situ ia menjelaskan رَجُل مَحْمُود (orang yang banyak sifat terpuji), nama Muhammad, dan bentuk أَحْمَدْتُهُ (mendapatinya terpuji). Wiktionary menggolongkannya sebagai “terkait memuji”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'خِلَاف الذَّمّ',
 		quotes: [
-			maqayis(2, 99, 'حمد', 'الحاء والميم والدال كلمة واحدة وأصل واحد يدل على خلاف الذم.'),
+			maqayis(2, 100, 'حمد', 'الحاء والميم والدال كلمة واحدة وأصل واحد يدل على خلاف الذم.'),
 			laneQuote('u_H0', 2361, 'Praise, eulogy, or commendation'),
 			wiktQuote('hmd', 'حمد', 'Related to praising')
 		]
@@ -51,7 +51,7 @@ export const hmd: RootFamily = {
 			verbForm: 4,
 			glossId: 'mendapati seseorang terpuji; sampai pada keadaan yang terpuji',
 			link: 'Ibnu Fāris menjelaskan أَحْمَدْتُ فُلَانًا sebagai “aku mendapatinya terpuji”, seperti أَبْخَلْتُهُ “aku mendapatinya kikir”.',
-			sources: [L(2356), maqayisRef(2, 99, 'حمد'), w],
+			sources: [L(2356), maqayisRef(2, 100, 'حمد'), w],
 			confidence: 'medium'
 		},
 		{
@@ -72,7 +72,7 @@ export const hmd: RootFamily = {
 			kind: 'masdar',
 			pattern: 'تَفْعِيل',
 			verbForm: 2,
-			glossId: 'pemujian berulang; ucapan memuji Allah',
+			glossId: 'pujian yang berulang-ulang; ucapan memuji Allah',
 			link: 'Maṣdar dari حَمَّدَ.',
 			sources: [L(2355), verb('حمد-II-1', true)],
 			confidence: 'high'
@@ -83,7 +83,7 @@ export const hmd: RootFamily = {
 			kind: 'masdar',
 			pattern: 'مَفْعَلَة',
 			glossId: 'hal yang patut dipuji; perbuatan terpuji',
-			link: 'Lane mencatatnya sebagai salah satu maṣdar حَمِدَ yang tidak lazim, dan sebagai hal yang membuat seseorang dipuji; lawannya مَذَمَّة.',
+			link: 'Lane mencatatnya sebagai salah satu maṣdar حَمِدَ; menurut pendapat lain yang ia kutip, kata ini berarti sifat yang membuat seseorang dipuji. Lawannya مَذَمَّة.',
 			kindEvidence: L(2354),
 			sources: [L(2354), L(2370), w],
 			confidence: 'medium'
@@ -107,16 +107,16 @@ export const hmd: RootFamily = {
 			verbForm: 1,
 			glossId: 'yang dipuji; terpuji',
 			link: 'Yang dikenai perbuatan حَمِدَ. Ibnu Fāris menyebut رَجُل مَحْمُود untuk orang yang banyak sifat terpujinya.',
-			sources: [L(2366), maqayisRef(2, 99, 'حمد'), verb('حمد-1')],
+			sources: [L(2366), maqayisRef(2, 100, 'حمد'), verb('حمد-1')],
 			confidence: 'high'
 		},
 		{
 			id: 'hmd-hamid-attr',
 			lemma: 'حَمِيد',
-			kind: 'isim-maful',
+			kind: 'sifah-musyabbahah',
 			pattern: 'فَعِيل',
 			glossId: 'terpuji; yang patut dipuji',
-			link: 'Lane menyamakannya dengan مَحْمُود: yang dipuji. Pola فَعِيل di sini bermakna “yang dikenai”.',
+			link: 'Lane menyamakannya dengan مَحْمُود: yang dipuji. Bentuk فَعِيل di sini bermakna مَفْعُول menurut Lane.',
 			kindEvidence: L(2366),
 			register: 'qurani',
 			awaitsUstadz: true,
@@ -144,7 +144,7 @@ export const hmd: RootFamily = {
 			note: 'Nama diri; kata ini juga muncul dalam bacaan tasyahud.',
 			kindEvidence: L(2371),
 			awaitsUstadz: true,
-			sources: [L(2371), maqayisRef(2, 99, 'حمد'), verb('حمد-II-1', true)],
+			sources: [L(2371), maqayisRef(2, 100, 'حمد'), verb('حمد-II-1', true)],
 			confidence: 'high'
 		},
 		{
@@ -152,7 +152,7 @@ export const hmd: RootFamily = {
 			lemma: 'أَحْمَد',
 			kind: 'isim-tafdil',
 			pattern: 'أَفْعَل',
-			glossId: 'lebih terpuji; yang paling banyak memuji atau dipuji',
+			glossId: 'lebih terpuji; lebih banyak mendatangkan pujian',
 			link: 'Bentuk perbandingan dari makna “terpuji”. Lane mencatat peribahasa العَوْدُ أَحْمَدُ, “mengulang lebih patut dipuji”.',
 			kindEvidence: L(2369),
 			sources: [L(2369), w],
