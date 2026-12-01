@@ -41,6 +41,8 @@ Semua teks dibuka dan dibaca pada 1 Desember 2026; kalimat contoh ditulis proyek
 
 ## Kartu yang tetap statis
 
+> **Diperbarui 1 Desember 2026:** bagian ini mencatat keadaan pada PR #102. Hambatan teknis yang diuraikan di bawah diselesaikan pada PR lanjutan dengan delapan templat dan validator baru; semua delapan kartu kini interaktif. Lihat [audit bingkai kartu statis](g05-static-card-frames-audit.md).
+
 Delapan kartu D-05c tidak mendapat bingkai alternatif pada PR ini. Alasannya sama untuk semuanya dan bersifat teknis, bukan linguistik: `ClauseTemplate` di `frame-types.ts` hanya mengenal lima templat (`athaf-actions`, `athaf-sequence`, `athaf-subjects`, `relative`, `condition`), dan `checkTemplate` di `sentence-clause-frames.ts` hanya punya validator untuk kelima templat itu. Bingkai dengan templat lain tidak bisa dinilai oleh validator, sehingga registri menolaknya (gagal tertutup). Menambah templat berarti mengubah `frame-types.ts`, `sentence-clause-constraints.ts` dan `sentence-clause-frames.ts`, bukan hanya `clause-frames.ts`. Itu di luar batas tugas ini dan dapat bertabrakan dengan sesi D-06 dan G-04 yang memakai berkas yang sama.
 
 | Kartu                                 | Mengapa belum bisa                                                                                                                                                                       | Yang diperlukan                                                                                          |

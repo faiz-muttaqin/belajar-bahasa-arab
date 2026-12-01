@@ -41,6 +41,15 @@ import {
 	type FrameReason,
 	type FrameSlot
 } from './sentence-clause-constraints.js';
+import {
+	evaluateConditionNominal,
+	evaluateContrastPronoun,
+	evaluateHalMufrad,
+	evaluateIstitsnaPositive,
+	evaluateNasikhClause,
+	evaluateNumberTamyiz,
+	evaluateReasonPrepositional
+} from './clause-card-constraints.js';
 import { resolveVerbFrame, verbFrameIds, verbFrameLabels } from './verb-frames.js';
 
 export type FrameKind = 'sentence' | 'clause';
@@ -403,6 +412,80 @@ function checkTemplate(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameR
 				...shapeReason(s.length, 3, 3),
 				...evaluateCondition({ particle: s[0], condition: s[1], result: s[2] })
 			];
+		case 'condition-nominal':
+			return [
+				...shapeReason(s.length, 4, 4),
+				...evaluateConditionNominal({
+					particle: s[0],
+					condition: s[1],
+					joined: s[2],
+					khabar: s[3]
+				})
+			];
+		case 'reason-anna':
+		case 'contrast-lakinna':
+			return [
+				...shapeReason(s.length, 5, 5),
+				...evaluateNasikhClause({
+					operatorText: clause.template === 'reason-anna' ? 'لِأَنَّ' : 'لَكِنَّ',
+					subject: s[0],
+					predicate: s[1],
+					operator: s[2],
+					ism: s[3],
+					khabar: s[4]
+				})
+			];
+		case 'contrast-pronoun':
+			return [
+				...shapeReason(s.length, 4, 4),
+				...evaluateContrastPronoun({
+					subject: s[0],
+					predicate: s[1],
+					operator: s[2],
+					khabar: s[3]
+				})
+			];
+		case 'reason-prepositional':
+			return [
+				...shapeReason(s.length, 4, 4),
+				...evaluateReasonPrepositional({
+					verb: s[0],
+					agent: s[1],
+					cause: s[2],
+					complement: s[3],
+					valency: valency(s[0])
+				})
+			];
+		case 'hal-mufrad':
+			return [
+				...shapeReason(s.length, 3, 3),
+				...evaluateHalMufrad({ verb: s[0], agent: s[1], hal: s[2], valency: valency(s[0]) })
+			];
+		case 'istitsna-positive':
+			return [
+				...shapeReason(s.length, 4, 4),
+				...evaluateIstitsnaPositive({
+					verb: s[0],
+					agent: s[1],
+					particle: s[2],
+					mustatsna: s[3],
+					valency: valency(s[0])
+				})
+			];
+		case 'number-tamyiz': {
+			// Two shapes: verb + number + tamyīz (first person), or verb + fā‘il + number + tamyīz.
+			const withAgent = s.length === 4;
+			return [
+				...shapeReason(s.length, 3, 4),
+				...evaluateNumberTamyiz({
+					verb: s[0],
+					agent: withAgent ? s[1] : undefined,
+					number: withAgent ? s[2] : s[1],
+					tamyiz: withAgent ? s[3] : s[2],
+					valency: valency(s[0])
+				})
+			];
+		}
 	}
 }
 

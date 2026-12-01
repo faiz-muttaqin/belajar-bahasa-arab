@@ -50,7 +50,20 @@ export type SentenceTemplate =
 	| 'question-verbal';
 
 export type ClauseTemplate =
-	'athaf-actions' | 'athaf-sequence' | 'athaf-subjects' | 'relative' | 'condition';
+	| 'athaf-actions'
+	| 'athaf-sequence'
+	| 'athaf-subjects'
+	| 'relative'
+	| 'condition'
+	// Added for the eight G-05 cards that had no curated alternative (issue #18).
+	| 'condition-nominal'
+	| 'reason-anna'
+	| 'contrast-lakinna'
+	| 'contrast-pronoun'
+	| 'reason-prepositional'
+	| 'hal-mufrad'
+	| 'istitsna-positive'
+	| 'number-tamyiz';
 
 export type FrameProvenance = {
 	/** Indonesian note: what comes from recorded data and what the author wrote. */

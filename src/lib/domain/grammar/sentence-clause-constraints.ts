@@ -63,7 +63,7 @@ const moodMarkers: Readonly<Record<VerbMood, readonly string[]>> = {
 	subjunctive: ['fatḥa']
 };
 
-function reason(code: FrameReasonCode, message: string): FrameReason {
+export function reason(code: FrameReasonCode, message: string): FrameReason {
 	return { code, message };
 }
 
@@ -105,7 +105,7 @@ export function evaluateCaseMarker(slot: FrameSlot): FrameReason[] {
 	return [];
 }
 
-function noun(
+export function noun(
 	slot: FrameSlot | undefined,
 	irab: IrabCase,
 	label: string,
@@ -138,7 +138,11 @@ function noun(
 	return reasons;
 }
 
-function agreeGender(verb: FrameSlot, subject: FrameSlot, subjectLabel: string): FrameReason[] {
+export function agreeGender(
+	verb: FrameSlot,
+	subject: FrameSlot,
+	subjectLabel: string
+): FrameReason[] {
 	if (!verb.features.gender || !subject.features.gender) {
 		return [reason('missing-feature', 'Gender fi‘il atau ' + subjectLabel + ' belum dicatat.')];
 	}
@@ -158,7 +162,7 @@ function agreeGender(verb: FrameSlot, subject: FrameSlot, subjectLabel: string):
 			];
 }
 
-function checkValency(
+export function checkValency(
 	verb: FrameSlot,
 	object: FrameSlot | undefined,
 	valency: VerbValency | undefined
@@ -185,7 +189,7 @@ function checkValency(
 		: [reason('valency', 'Fi‘il ini dikurasi sebagai muta‘addi dan contohnya memerlukan objek.')];
 }
 
-function verbBasics(
+export function verbBasics(
 	verb: FrameSlot | undefined,
 	options: {
 		aspects: readonly ('perfect' | 'imperfect' | 'imperative')[];
