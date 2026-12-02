@@ -316,6 +316,40 @@ test('D-06 after the first load the verb dictionary search still works offline',
 			)
 		)
 		.toBe(true);
+	// Meanings must survive browser HTTP-cache eviction as well as a full page reload.
+	await expect
+		.poll(
+			() =>
+				page.evaluate(
+					() =>
+						new Promise<boolean>((resolve) => {
+							const request = indexedDB.open('belajar-bahasa-arab-materi');
+							request.onerror = () => resolve(false);
+							request.onsuccess = () => {
+								const db = request.result;
+								const get = db
+									.transaction('sharaf-lexicon')
+									.objectStore('sharaf-lexicon')
+									.get('enrichment');
+								get.onsuccess = () => {
+									const ready = Boolean(get.result?.revision && get.result?.data?.wk?.length);
+									db.close();
+									resolve(ready);
+								};
+								get.onerror = () => {
+									db.close();
+									resolve(false);
+								};
+							};
+						})
+				),
+			{ timeout: 30_000 }
+		)
+		.toBe(true);
+	const cdp = await context.newCDPSession(page);
+	await cdp.send('Network.enable');
+	await cdp.send('Network.clearBrowserCache');
+	await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
 
 	await context.setOffline(true);
 	await page.goto('/kaidah/praktik/');
@@ -323,6 +357,15 @@ test('D-06 after the first load the verb dictionary search still works offline',
 	await modal.getByRole('searchbox').fill('كتب');
 	await expect(modal.locator('[data-bulk-verb]').first()).toBeVisible({ timeout: 30_000 });
 	await expect(modal.locator('[data-bulk-status]')).toContainText(/verba ditemukan/);
+	await modal.getByRole('searchbox').fill('menulis');
+	await expect(
+		modal
+			.locator('[data-bulk-verb]')
+			.filter({ hasText: /menulis/i })
+			.first()
+	).toBeVisible({
+		timeout: 30_000
+	});
 	// Curated choices work offline as before.
 	await modal.getByRole('searchbox').fill('فتح');
 	await expect(modal.locator('[data-choice="fiil-fataha"]')).toBeEnabled();

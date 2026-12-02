@@ -1,9 +1,15 @@
 import type { Catalog } from './types.js';
 import type { BulkSharafLexicon } from '#lib/domain/sharaf/bulk.js';
+import {
+	ENRICHMENT_REVISION,
+	isVerbEnrichment,
+	type VerbEnrichment
+} from '#lib/domain/sharaf/enrichment.js';
 
 const DATABASE = 'belajar-bahasa-arab-materi';
 const STORE = 'packages';
 const BULK_STORE = 'sharaf-lexicon';
+const ENRICHMENT_KEY = 'enrichment';
 const BULK_LOCAL_KEY = 'belajar-bahasa-arab:sharaf-bulk:v1';
 const BULK_LOCAL_MAX = 850_000;
 const KEY = 'active';
@@ -23,6 +29,7 @@ function readLocalFallback(): unknown {
 function openCatalog() {
 	return new Promise<IDBDatabase>((resolve, reject) => {
 		const request = indexedDB.open(DATABASE, 2);
+		let blocked = false;
 		request.onupgradeneeded = () => {
 			for (const store of [STORE, BULK_STORE]) {
 				if (!request.result.objectStoreNames.contains(store)) {
@@ -31,12 +38,64 @@ function openCatalog() {
 			}
 		};
 		request.onerror = () => reject(request.error);
-		request.onblocked = () => reject(new Error('Penyimpanan materi sedang digunakan.'));
+		request.onblocked = () => {
+			blocked = true;
+			reject(new Error('Penyimpanan materi sedang digunakan.'));
+		};
 		request.onsuccess = () => {
 			request.result.onversionchange = () => request.result.close();
-			resolve(request.result);
+			if (blocked) request.result.close();
+			else resolve(request.result);
 		};
 	});
+}
+
+/** The enrichment shares the existing catalog store, but uses a separate key from the lexicon. */
+export async function readEnrichmentCache(): Promise<VerbEnrichment | undefined> {
+	try {
+		const db = await openCatalog();
+		try {
+			const record: unknown = await new Promise((resolve, reject) => {
+				const request = db
+					.transaction(BULK_STORE, 'readonly')
+					.objectStore(BULK_STORE)
+					.get(ENRICHMENT_KEY);
+				request.onsuccess = () => resolve(request.result);
+				request.onerror = () => reject(request.error);
+			});
+			if (!record || typeof record !== 'object' || !('revision' in record) || !('data' in record))
+				return undefined;
+			return record.revision === ENRICHMENT_REVISION && isVerbEnrichment(record.data)
+				? record.data
+				: undefined;
+		} finally {
+			db.close();
+		}
+	} catch {
+		return undefined;
+	}
+}
+
+/** Only replace a saved copy after a complete, validated download; never use localStorage for 2.4 MB. */
+export async function saveEnrichmentCache(data: VerbEnrichment): Promise<boolean> {
+	if (!isVerbEnrichment(data)) return false;
+	try {
+		const db = await openCatalog();
+		try {
+			await new Promise<void>((resolve, reject) => {
+				const tx = db.transaction(BULK_STORE, 'readwrite');
+				tx.oncomplete = () => resolve();
+				tx.onabort = () => reject(tx.error);
+				tx.onerror = () => reject(tx.error);
+				tx.objectStore(BULK_STORE).put({ revision: ENRICHMENT_REVISION, data }, ENRICHMENT_KEY);
+			});
+			return true;
+		} finally {
+			db.close();
+		}
+	} catch {
+		return false;
+	}
 }
 
 async function readIndexedDb(): Promise<unknown> {

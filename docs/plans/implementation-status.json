@@ -14,10 +14,12 @@
 			"evidence": [
 				"src/lib/domain/grammar/lexeme-forms.ts",
 				"src/lib/components/learning/InlineCuratedExamplePicker.svelte",
-				"tests/e2e/grammar-inline-examples.e2e.ts"
+				"tests/e2e/grammar-inline-examples.e2e.ts",
+				"src/lib/catalog/storage.ts",
+				"tests/e2e/d06-persistence.e2e.ts"
 			],
-			"remaining": "D-05b/c: G-04/G-05, bentuk verba mu‘tal/pronomina lain, D-06 bukti progres; cakupan semua kartu belum tercapai",
-			"next": "#24"
+			"remaining": "D-05 expands verified example frames; D-06 saves choices and evidence, supports lazy search and versioned offline verb meanings. Morphological coverage, difficulty/prerequisite adaptation, real-device and screen-reader tests, and teacher review remain open.",
+			"next": "#24: verified forms, adaptation and manual evaluation; see D-06 plan"
 		},
 		{
 			"file": "glosarium-istilah-arab.md",

@@ -107,5 +107,7 @@ describe('isVerbEnrichment', () => {
 		expect(isVerbEnrichment(data)).toBe(true);
 		expect(isVerbEnrichment({ ...data, totals: { wiktionary: 1, recall: 2 } })).toBe(false);
 		expect(isVerbEnrichment(null)).toBe(false);
+		expect(isVerbEnrichment({ ...data, wk: [null, data.wk[1]] })).toBe(false);
+		expect(isVerbEnrichment({ ...data, rc: [['bad'], data.rc[1]] })).toBe(false);
 	});
 });
