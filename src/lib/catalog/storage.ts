@@ -51,17 +51,18 @@ function openCatalog() {
 }
 
 /** The enrichment shares the existing catalog store, but uses a separate key from the lexicon. */
-export async function readEnrichmentCache(): Promise<VerbEnrichment | undefined> {
+export async function readEnrichmentCache(
+	openDatabase: () => Promise<IDBDatabase> = openCatalog
+): Promise<VerbEnrichment | undefined> {
 	try {
-		const db = await openCatalog();
+		const db = await openDatabase();
 		try {
 			const record: unknown = await new Promise((resolve, reject) => {
-				const request = db
-					.transaction(BULK_STORE, 'readonly')
-					.objectStore(BULK_STORE)
-					.get(ENRICHMENT_KEY);
-				request.onsuccess = () => resolve(request.result);
-				request.onerror = () => reject(request.error);
+				const tx = db.transaction(BULK_STORE, 'readonly');
+				const request = tx.objectStore(BULK_STORE).get(ENRICHMENT_KEY);
+				tx.oncomplete = () => resolve(request.result);
+				tx.onabort = () => reject(tx.error);
+				tx.onerror = () => reject(tx.error);
 			});
 			if (!record || typeof record !== 'object' || !('revision' in record) || !('data' in record))
 				return undefined;
@@ -77,10 +78,13 @@ export async function readEnrichmentCache(): Promise<VerbEnrichment | undefined>
 }
 
 /** Only replace a saved copy after a complete, validated download; never use localStorage for 2.4 MB. */
-export async function saveEnrichmentCache(data: VerbEnrichment): Promise<boolean> {
+export async function saveEnrichmentCache(
+	data: VerbEnrichment,
+	openDatabase: () => Promise<IDBDatabase> = openCatalog
+): Promise<boolean> {
 	if (!isVerbEnrichment(data)) return false;
 	try {
-		const db = await openCatalog();
+		const db = await openDatabase();
 		try {
 			await new Promise<void>((resolve, reject) => {
 				const tx = db.transaction(BULK_STORE, 'readwrite');
