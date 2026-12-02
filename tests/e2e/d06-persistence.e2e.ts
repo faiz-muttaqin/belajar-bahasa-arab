@@ -316,6 +316,40 @@ test('D-06 after the first load the verb dictionary search still works offline',
 			)
 		)
 		.toBe(true);
+	// Meanings must survive browser HTTP-cache eviction as well as a full page reload.
+	await expect
+		.poll(
+			() =>
+				page.evaluate(
+					() =>
+						new Promise<boolean>((resolve) => {
+							const request = indexedDB.open('belajar-bahasa-arab-materi');
+							request.onerror = () => resolve(false);
+							request.onsuccess = () => {
+								const db = request.result;
+								const get = db
+									.transaction('sharaf-lexicon')
+									.objectStore('sharaf-lexicon')
+									.get('enrichment');
+								get.onsuccess = () => {
+									const ready = Boolean(get.result?.revision && get.result?.data?.wk?.length);
+									db.close();
+									resolve(ready);
+								};
+								get.onerror = () => {
+									db.close();
+									resolve(false);
+								};
+							};
+						})
+				),
+			{ timeout: 30_000 }
+		)
+		.toBe(true);
+	const cdp = await context.newCDPSession(page);
+	await cdp.send('Network.enable');
+	await cdp.send('Network.clearBrowserCache');
+	await cdp.send('Network.setCacheDisabled', { cacheDisabled: true });
 
 	await context.setOffline(true);
 	await page.goto('/kaidah/praktik/');
@@ -323,9 +357,87 @@ test('D-06 after the first load the verb dictionary search still works offline',
 	await modal.getByRole('searchbox').fill('كتب');
 	await expect(modal.locator('[data-bulk-verb]').first()).toBeVisible({ timeout: 30_000 });
 	await expect(modal.locator('[data-bulk-status]')).toContainText(/verba ditemukan/);
+	await modal.getByRole('searchbox').fill('menulis');
+	await expect(
+		modal
+			.locator('[data-bulk-verb]')
+			.filter({ hasText: /menulis/i })
+			.first()
+	).toBeVisible({
+		timeout: 30_000
+	});
 	// Curated choices work offline as before.
 	await modal.getByRole('searchbox').fill('فتح');
 	await expect(modal.locator('[data-choice="fiil-fataha"]')).toBeEnabled();
+});
+
+test('D-06 refuses a mismatched enrichment download and can retry', async ({ page }) => {
+	let sendMismatch = true;
+	await page.route('**/data/verbs-enrich-v1.json?*', async (route) => {
+		if (sendMismatch) {
+			// Valid schema with deliberately wrong bytes; the revision must not be mislabeled.
+			await route.fulfill({
+				status: 200,
+				contentType: 'application/json',
+				body: JSON.stringify({
+					schema: 1,
+					attribution: 'test fixture',
+					totals: { wiktionary: 0, recall: 0 },
+					wk: [],
+					rc: []
+				})
+			});
+		} else await route.continue();
+	});
+	await page.goto('/kaidah/praktik/');
+	const trigger = page
+		.getByRole('region', { name: 'Contoh Arab interaktif verbal' })
+		.getByRole('button', { name: 'Ganti Fi‘il · pilih kata kerja' });
+	const modal = page.getByRole('dialog', { name: 'Cari pengganti kata' });
+	await trigger.click();
+	await modal.getByRole('searchbox').fill('سطر');
+	await expect(modal.locator('[data-bulk-status]')).toContainText(
+		'Arti Indonesia belum dapat dimuat',
+		{
+			timeout: 30_000
+		}
+	);
+	const stored = await page.evaluate(
+		() =>
+			new Promise<unknown>((resolve, reject) => {
+				const request = indexedDB.open('belajar-bahasa-arab-materi');
+				request.onerror = () => reject(request.error);
+				request.onsuccess = () => {
+					const db = request.result;
+					const get = db
+						.transaction('sharaf-lexicon')
+						.objectStore('sharaf-lexicon')
+						.get('enrichment');
+					get.onsuccess = () => {
+						db.close();
+						resolve(get.result);
+					};
+					get.onerror = () => {
+						db.close();
+						reject(get.error);
+					};
+				};
+			})
+	);
+	expect(stored).toBeUndefined();
+
+	sendMismatch = false;
+	await page.keyboard.press('Escape');
+	await trigger.click();
+	await modal.getByRole('searchbox').fill('menulis');
+	await expect(
+		modal
+			.locator('[data-bulk-verb]')
+			.filter({ hasText: /menulis/i })
+			.first()
+	).toBeVisible({
+		timeout: 30_000
+	});
 });
 
 test('D-06 a G-06 reading self-assessment is an RM-05 attempt that exports and imports', async ({

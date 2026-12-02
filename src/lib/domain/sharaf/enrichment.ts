@@ -10,6 +10,9 @@ import type { GlossAudit } from './wiktionary-verbs.js';
 import { patternCatalog } from './patterns.js';
 
 export const ENRICHMENT_PATH = 'data/verbs-enrich-v1.json';
+/** SHA-256 of the published asset; the build test requires updates when its contents change. */
+export const ENRICHMENT_REVISION =
+	'c9b746dcc309969e20cc186d34e2af94b27ca46543bac612e14c488470be4eb7';
 
 /** [lemma, bab, translit, mudhari, mashdar (، separated), fail, maful, idMeaning, enMeaning, pageTitle] */
 type WiktionaryTuple = [
@@ -41,10 +44,41 @@ export function isVerbEnrichment(value: unknown): value is VerbEnrichment {
 	const data = value as Partial<VerbEnrichment>;
 	return (
 		data.schema === 1 &&
+		typeof data.attribution === 'string' &&
 		Array.isArray(data.wk) &&
 		Array.isArray(data.rc) &&
 		data.wk.length === data.totals?.wiktionary &&
-		data.rc.length === data.totals?.recall
+		data.rc.length === data.totals?.recall &&
+		data.wk.every(
+			(row) =>
+				Array.isArray(row) &&
+				(row.length === 10 || row.length === 11) &&
+				Number.isInteger(row[1]) &&
+				[0, 2, 3, 4, 5, 6, 7, 8, 9].every((i) => typeof row[i] === 'string') &&
+				(row.length === 10 || isGlossAudit(row[10]))
+		) &&
+		data.rc.every(
+			(row) =>
+				Array.isArray(row) &&
+				(row.length === 8 || row.length === 9) &&
+				[0, 1, 4, 7].every((i) => typeof row[i] === 'string') &&
+				[2, 3, 5, 6].every((i) => Number.isInteger(row[i])) &&
+				(row.length === 8 || isGlossAudit(row[8]))
+		)
+	);
+}
+
+function isGlossAudit(value: unknown): value is GlossAudit {
+	if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+	const audit = value as Record<string, unknown>;
+	return (
+		typeof audit.source === 'string' &&
+		['note', 'sourceId', 'lane'].every(
+			(key) => audit[key] === undefined || typeof audit[key] === 'string'
+		) &&
+		(audit.sourceRole === undefined ||
+			audit.sourceRole === 'utama' ||
+			audit.sourceRole === 'pembanding')
 	);
 }
 

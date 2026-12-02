@@ -1,5 +1,12 @@
 import { resolve } from '$app/paths';
-import { readCatalog, saveCatalog, readBulkSharafCache, saveBulkSharafCache } from './storage.js';
+import {
+	readCatalog,
+	saveCatalog,
+	readBulkSharafCache,
+	saveBulkSharafCache,
+	readEnrichmentCache,
+	saveEnrichmentCache
+} from './storage.js';
 import { prepareSharafSearchIndex } from '#lib/domain/sharaf/lexicon.js';
 import {
 	BULK_SHARAF_PATH,
@@ -32,7 +39,7 @@ export const bulkSharafState = $state<{
 	error: boolean;
 }>({ busy: false, saved: false, error: false });
 
-/** Meanings, mudhari and mashdar for thousands of verbs; a separate asset, HTTP-cached. */
+/** Meanings, mudhari and mashdar are also saved in the catalog for offline use. */
 export const enrichmentState = $state<{ data?: VerbEnrichment; busy: boolean; error: boolean }>({
 	busy: false,
 	error: false
@@ -46,7 +53,15 @@ export function prepareEnrichment() {
 	enrichmentState.error = false;
 	enrichmentInFlight = (async () => {
 		try {
-			enrichmentState.data = await fetchEnrichment();
+			const saved = await readEnrichmentCache();
+			if (saved) {
+				enrichmentState.data = saved;
+				return;
+			}
+			const data = await fetchEnrichment();
+			enrichmentState.data = data;
+			// The download is usable in memory even if IndexedDB is blocked or full.
+			await saveEnrichmentCache(data);
 		} catch {
 			enrichmentState.error = true;
 		} finally {

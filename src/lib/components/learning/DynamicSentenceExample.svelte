@@ -363,6 +363,9 @@
 							Kamus lengkap belum bisa dimuat. Pilihan terkurasi di atas tetap tersedia.
 						{:else if enrichmentState.busy}
 							{bulkMatches.length.toLocaleString('id-ID')} verba ditemukan. Arti Indonesia masih dimuat.
+						{:else if enrichmentState.error}
+							{bulkMatches.length.toLocaleString('id-ID')} verba ditemukan. Arti Indonesia belum dapat
+							dimuat; tutup dan buka kembali saat online untuk mencoba lagi.
 						{:else}
 							{bulkMatches.length.toLocaleString('id-ID')} verba ditemukan.
 						{/if}
