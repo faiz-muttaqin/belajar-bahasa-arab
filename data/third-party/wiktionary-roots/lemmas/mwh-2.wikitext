@@ -1,0 +1,12 @@
+{{also|میاه}}
+==Arabic==
+{{ety|ar|id=waters}}
+
+===Pronunciation===
+{{ar-pr|مِيَاه}}
+
+===Noun===
+{{ar-head|nounf|مِيَاه|m-p}}
+
+# {{plural of|ar|مَاء}}
+## {{lb|ar|geography}} [[territorial waters]], [[coastal waters]]

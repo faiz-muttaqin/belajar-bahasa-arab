@@ -1,0 +1,28 @@
+==Arabic==
+{{ar-rootbox|و ظ ف}}
+
+===Etymology===
+{{ety|ar|id=employment|:root|و ظ ف<id:root>|tree=1}}
+{{ar-verbal noun}} of {{l|ar|وَظَّفَ|t=to [[employ]]}}
+
+===Pronunciation===
+{{ar-pr|تَوْظِيف}}
+* {{rhymes|ar|iːf|s=2}}
+
+===Noun===
+{{ar-noun|تَوْظِيف|m}}
+
+# [[employment]]
+#: {{uxa|ar|وَكَالَة تَوْظِيف|t=employment agency}}
+# [[investment]]
+# [[appointment]]
+
+====Declension====
+{{ar-decl-noun|تَوْظِيف}}
+
+====Descendants====
+* {{desc|fa|توظیف|bor=1}}
+* {{desc|ota|توظیف|tr=tavzîf|bor=1}}
+
+===References===
+* {{R:ar:Steingass}}

@@ -1,0 +1,18 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[publicity]]
+
+====Derived terms====
+{{ar-verb forms|u,a|I=to be public|I2-pv=a|I2=to make public|I2-vn-head=عَلْن|I-vn-head=عُلُون,عَلَانِيَة|III=to act openly to; to lay open to|IV=to reveal to the public, to publish, to [[publicize]]|VIII=to become public|VIII-pp=-|X=to try to bring to light}}
+
+* {{l|ar|عَلَن|pos=noun|t=public}}
+* {{l|ar|عَلِن|pos=adjective|t=public}}
+
+===References===
+* {{R:ar:Freytag|volume=3|page=214}}
+* {{R:ar:Lane|page=2142}}
+* {{R:ar:Wehr-5-de|page=871}}

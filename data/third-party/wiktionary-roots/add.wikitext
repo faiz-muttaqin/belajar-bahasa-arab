@@ -1,0 +1,48 @@
+==Arabic==
+{{etymon|ar|id=root|pos=root}}
+
+===Root===
+{{ar-root-head}}
+
+# relating to [[counting]] and [[preparing]]
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|a|I=[[count]], [[enumerate]], [[calculate]], [[consider]]
+|I-vn-head=عَدّ|I-vn=[[counting]], [[enumeration]], [[calculation]]
+|I-pp=[[countable]], [[calculable]], [[limited]] in number, [[few]]
+|II=to [[count off]], [[lament]], [[multiply]]
+|III=+
+|III-vn-head=مُعَادَّة,عِدَاد
+|IV=to [[prepare]], [[get ready]], [[adapt]], [[adjust]], [[arrange]], [[draw up]]
+|IV-vn=preparation, readying, arranging, drawing up
+|IV-pp=intended, prepared
+|V=to be or become numerous, to multiply, [[increase]] in number
+|V-vn=[[variety]], [[diversity]], [[multiplicity]], [[plurality]], [[multitude]]
+|V-ap=[[manifold]], [[numerous]], [[various]], [[diverse]], [[multi-]], [[poly-]]
+|V-pp=-<!-- intransitive -->
+|VI=+
+|VI-vn-head=تَعَادّ
+|VIII=to [[regard]], [[deem]], [[rely]] on
+|VIII-vn=[[confidence]], [[reliance]], [[trust]]
+|X=to [[get ready]], [[prepare]] oneself, be [[ready]]
+|X-ap=[[ready]], [[predisposed]], [[susceptible]]
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|عَدِّيَّة|t=[[numeration]], [[recitation]]}}
+* {{l|ar|عُدَّة|t=[[readiness]], [[equipment]]}}
+* {{l|ar|عِدَّة|t=[[number]]; [[several]]}}
+* {{l|ar|عَدَد|t=[[number]], [[numeral]], [[figure]], [[digit]], [[cipher]], [[quantity]]}}
+** {{l|ar|عَدَدِيّ|t=[[numerical]], [[numeral]]}}
+* {{l|ar|عَدِيد|t=[[numerous]], [[frequent]]}}
+* {{l|ar|عَدَّاد|t=[[counter]], [[meter]], measuring instrument|pos={{ar-occupational noun|nocat=1|lc=1}}}}
+* {{l|ar|مِعْدَاد|t=[[abacus]]|pos={{ar-tool noun|nocat=1|lc=1}}}}, plural {{l|ar|مَعَادِيد}}
+* {{l|ar|مُعَدِّدَة|t=hired female [[mourner]]}}
+* {{l|ar|اِعْدَادِيّ|t=[[preparatory]]}}
+* {{l|ar|اِسْتِعْدَادِيّ|t=preparatory}}
+* {{l|ar|مُعَدَّات|g=p-np|t=[[equipment]], [[gear]], [[appliance]]s, [[gadget]]s}}; singular {{l|ar|مُعَدَّة}}
+
+====References====
+* {{R:ar:Wehr-4|عد}}

@@ -1,0 +1,38 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Inner-Arabic extension of the root {{ar-root|ح م م|nocat=1}}, and of {{m|ar|حِمَار|t=donkey}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|Related to the color [[red]].}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|ح|م|ر|a|II=+|IX=+|X=+|XI=+}}
+
+; Nouns
+* {{l|ar|حُمَر}}
+* {{l|ar|حُمْرَة}}
+* {{l|ar|حِمَار}}
+** {{l|ar|حَمير|g=p}}
+** {{l|ar|حُمُر|g=p}}
+** {{l|ar|أَحْمِرَة|g=p}}
+* {{l|ar|حِمَارَة}}
+** {{l|ar|حَمَائِر|g=p}}
+* {{l|ar|حُمَيْرَة}}
+* {{l|ar|حَمَّار}}
+* {{l|ar|حَمْرَاء}}
+* {{l|ar|يَحْمُور}}
+* {{l|ar|إحْمِرَار}}
+
+; Adjectives
+* {{l|ar|حُمَرِيّ}}
+* {{l|ar|حُمُور}}
+* {{l|ar|أَحْمَر}}, {{l|ar|حَمْرَاء|g=f}}, {{l|ar|حُمْر|g=p}}
+* {{l|ar|مُحَمَّر}}
+
+===References===
+* {{R:sem:Bulakh:2016}}

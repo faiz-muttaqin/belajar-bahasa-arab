@@ -1,0 +1,49 @@
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|و ظ ف}}
+{{ety|ar|id=to employ|:root|و ظ ف<id:root>|tree=1}}
+
+====Pronunciation====
+{{ar-pr|وَظَّفَ}}
+
+====Verb====
+{{ar-verb|II}}
+
+# to assign an office to
+# to [[employ]], to [[hire]]
+#: {{ux|ar|تَرَاجَعَتْ نِسْبَةُ الْبِطَالَةِ فِي الْمَدِينَةِ بِشَكْلٍ مَلْحُوظٍ خِلَالَ السَّنَوَاتِ الْأَخِيرَةِ، بَعْدَ أَنْ أَطْلَقَتِ الْحُكُومَةُ عَدَدًا مِنَ الْبَرَامِجِ الَّتِي سَاعَدَتِ الشَّبَابَ عَلَى الْحُصُولِ عَلَى فُرَصِ عَمَلٍ جَدِيدَةٍ وَشَجَّعَتِ الشَّرِكَاتِ عَلَى تَوْسِيعِ اسْتِثْمَارَاتِهَا وَتَوْظِيفِ عُمَّالٍ جُدُدٍ.|The unemployment rate in the city declined noticeably in recent years, after the government launched a number of programs that helped young people obtain new employment opportunities and encouraged companies to expand their investments and hire new workers.}}
+# to [[apply]], to [[use]], to  [[utilize]]
+
+=====Conjugation=====
+{{ar-conj|II}}
+
+===Etymology 2===
+{{ety|ar|nl=1}}
+
+====Pronunciation====
+{{ar-pr|وُظُف}}
+
+====Noun====
+{{ar-head|nounf|وُظُف|f-p}}
+
+# {{plural of|ar|وَظِيفَة}}
+
+==South Levantine Arabic==
+{{ajp-root|و ظ ف}}
+
+===Etymology===
+{{ety|ajp|:lbor|ar:وَظَّفَ|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|waẓẓaf<p:ˈwɑzˤ.zˤɑf>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-وَظَّف.wav|a=al-Lidd}}
+
+===Verb===
+{{ajp-verb|head=وظّف|II|tr=waẓẓaf|pres=بوظّف|prestr=biwaẓẓef}}
+
+# to [[employ]], to [[hire]]
+#: {{syn|ajp|شغّل|tr=šaḡḡal}}
+
+====Conjugation====
+{{ajp-conj/2A|و|ظ|ف|w|ẓ|f}}

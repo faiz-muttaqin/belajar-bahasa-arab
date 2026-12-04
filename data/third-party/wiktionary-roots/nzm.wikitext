@@ -1,0 +1,28 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Prefixed from {{ar-root|ض م م|nocat=1}}.<ref>{{R:xaa:ELA|II|pages=1272–1273}}</ref> Attribution of {{m|ar|نِظَام|t=order; a kind of rope on which beads are rowed}} to ancestors of {{cog|fa|نیام|tr=niyâm|t=scabbard}},<ref>{{R:ar:Shapira-IA|pages=177–178 fn. 86}}</ref> of which the other formations within the root would be denominal, is hardly acceptable.
+
+===Root===
+{{ar-root|ن ظ م}}
+
+# forms words related to [[organizing]], [[organization]], [[arrangement]], [[orderliness]] or [[composition]]
+
+====Derived terms====
+* {{ar-verb forms|ن|ظ|م|a|I=+|I-vn-head=نَظْم|II=+|II-vn=+|II-ap=+|II-pp=+|V=+|VI=+|VIII=+}}
+
+* {{l|ar|نَظْم}}
+* {{l|ar|نَاظِم|t=[[versifier]]}}
+* {{l|ar|نَظَّام|t=[[versifier]]}}
+* {{l|ar|نِظَام}}
+* {{l|ar|نَظِيم}}
+* {{l|ar|مَنْظَم}}
+* {{l|ar|مُنَظَّمَة}}
+* {{l|ar|مَنْظُومَة}}
+
+===References===
+{{reflist}}
+
+===Further reading===
+* {{R:ar:Freytag|volume=4|pages=299–300}}

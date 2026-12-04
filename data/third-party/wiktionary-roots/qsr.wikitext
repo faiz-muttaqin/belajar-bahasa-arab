@@ -1,0 +1,33 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|}}. Compare {{cog|he|ק־צ־ר}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to being [[short]]
+
+====Derived terms====
+{{ar-verb forms
+|a|I=+
+|I-vn-head=قَصَارَة,قَصْر,قُصُور
+|I2-pv=i|I2=to become short
+|I2-ap=-
+
+|I3-pv=u|I3=to become short|I3-ap=-
+|I3-vn-head=قَصَارَة,قَصْر,قِصَر
+
+|II=to shorten
+|IV=+
+|VI=+
+|VIII=+
+|X=+}}
+
+; Nouns and adjectives
+* {{l|ar|قَاصِر|t=[[underage]], [[minor]]}}
+* {{l|ar|قَصِير|t=[[short]]}}
+* {{l|ar|قُصَارَى|t=[[maximum]] {{q|effort}}}}
+* {{l|ar|قَوصَرّة|t=a container for dates made of cane}}
+* {{l|ar|قَصْرِيَّة|t=a [[pot]] or [[bowl]]}}

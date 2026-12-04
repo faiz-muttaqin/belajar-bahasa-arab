@@ -1,0 +1,62 @@
+{{also|وظیفه}}
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=job|:root|و ظ ف<id:root>|tree=1}}
+From the root {{ar-root|و ظ ف}}. See also {{m|ar|تَوْظِيف}}.
+
+===Pronunciation===
+{{ar-pr|وَظِيفَة}}
+* {{audio|ar|Ar-وظيفة.ogg}}
+
+===Noun===
+{{ar-noun|وَظِيفَة|f|pl=وَظَائِف,وُظُف}}
+
+# [[job]], [[profession]], [[occupation]]
+#: {{uxa|ar|هَلْ تَبْحَثُ عَن '''وَظِيفَةٍ''' جَدِيدَةٍ؟|Are you looking for a new '''job'''?}}
+# [[employment]]
+# {{lb|ar|general|mathematics|computing}} [[function]]
+# [[daily]] [[ration]] of [[food]]
+# [[pay]], [[salary]], [[pension]]
+# [[office]], [[dignity]]
+# [[task]], [[duty]]
+# [[aim]]
+# [[business]]
+# [[agreement]]
+# {{lb|ar|Islam|Sufism}} [[regimen]] of [[remembrance]], [[daily]] [[assignment]] of [[reflection]], [[daily]] [[devotions]], especially [[contemplation]] on a [[Divine]] [[characteristic]] to [[make]] it a [[more]] [[intimate]] [[part]] of one's [[daily]] [[life]]
+
+====Declension====
+{{ar-decl-noun|وَظِيفَة|f|pl=وَظَائِف|pl2=وُظُف}}
+
+====Descendants====
+* {{desc|az|vəzifə|bor=1}}
+* {{desc|ba|вазифа|bor=1}}
+* {{desc|crh|вазифе|vazife|bor=1}}
+* {{desc|ky|вазифа|bor=1}}
+* {{desc|kk|уәзипа|bor=1}}
+* {{desc|ota|وظیفه|tr=vazıfe, vazıfa|bor=1}}
+*: {{desc|tr|vazife|inh=1}}
+* {{desc|fa|وظیفه|tr=vazife|bor=1}}
+* {{desc|tt|вазифа|wazıyfa|bor=1}}
+* {{desc|tg|вазифа|bor=1}}
+* {{desc|tk|wezipe|bor=1}}
+* {{desc|ug|ۋەزىپە|bor=1}}
+* {{desc|uz|vazifa|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}
+
+==South Levantine Arabic==
+
+===Etymology===
+{{ety|ajp|:slbor|ar:وَظِيفَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|waẓīfe<p:wɑˈzˤiː.fe>|waẓīfa<p:wɑˈzˤiː.fa>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-AmmanM (AdrianAbdulBaha)-وظيفة.wav|a=Amman}}
+
+===Noun===
+{{ajp-noun|g=f|tr=waẓīfe|pl=وظايف|pltr=waẓāyef}}
+
+# [[post]], [[position]], [[job]]
+# [[homework]]

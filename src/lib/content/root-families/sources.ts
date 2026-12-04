@@ -7,7 +7,10 @@
 import { wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import type { RootQuote, RootSourceRef } from '#lib/domain/roots/types.js';
 
-/** Revision of each stored Wiktionary appendix page, pilot then KA-05 wave 1 (see manifest.json; the spec compares). */
+/**
+ * Revision of each stored Wiktionary appendix page, pilot, KA-05 wave 1, then wave 2 (see manifest.json;
+ * the spec compares). Roots of wave 2 without an appendix page have no entry here.
+ */
 export const WIKTIONARY_REVISIONS = {
 	ghfr: 93158327,
 	ktb: 93306424,
@@ -50,9 +53,41 @@ export const WIKTIONARY_REVISIONS = {
 	daw: 93157713,
 	wjb: 93158812,
 	khdm: 93157646,
-	brd: 83192754
+	brd: 83192754,
+	fal: 93158385,
+	sbb: 93157857,
+	mrd: 93158631,
+	qdm: 93630409,
+	add: 93421421,
+	qsr: 93158495,
+	hmr: 93157624,
+	aln: 93158277,
+	azm: 93158259,
+	akhr: 93158888,
+	mtr: 93158634,
+	awd: 93158292,
+	nzm: 93158728,
+	urd: 93157125,
+	dwr: 93157731,
+	hsn: 93157589,
+	rkz: 93157808,
+	shrk: 93157949,
+	dhkr: 93157751,
+	qrr: 93158469
 } as const;
 
+/**
+ * Revision of each stored Wiktionary entry of a single word (roots whose Lane article is too short,
+ * `lemmas` in pilot-roots.ts; see `lemmas` in manifest.json; the spec compares).
+ */
+export const WIKTIONARY_LEMMA_REVISIONS = {
+	mwh: { ماء: 96022878, مياه: 93332382, موه: 33098299 },
+	qlm: { قلم: 96016944, مقلمة: 95813615, تقليم: 93323837 },
+	wzf: { وظيفة: 93333300, موظف: 93332356, توظيف: 93324164, وظف: 95375093 },
+	nzf: { نظيف: 93332722, نظافة: 93332717, تنظيف: 93324042, نظف: 88978122 }
+} as const;
+
+export type LemmaSlug = keyof typeof WIKTIONARY_LEMMA_REVISIONS;
 export type RootSlug = keyof typeof WIKTIONARY_REVISIONS;
 /** @deprecated use RootSlug (the list now holds the KA-05 roots too) */
 export type PilotSlug = RootSlug;
@@ -62,6 +97,19 @@ export function wikt(slug: RootSlug, root: string, part?: string): RootSourceRef
 	return {
 		sourceId: 'wiktionary-roots',
 		locator: `${wiktionaryRootTitle(root)}, rev. ${WIKTIONARY_REVISIONS[slug]}${part ? `, ${part}` : ''}`
+	};
+}
+
+/** The Wiktionary entry of a word, for a root listed with `lemmas`; optionally the part of the entry used. */
+export function wiktLemma<S extends LemmaSlug>(
+	slug: S,
+	title: keyof (typeof WIKTIONARY_LEMMA_REVISIONS)[S] & string,
+	part?: string
+): RootSourceRef {
+	const revision = (WIKTIONARY_LEMMA_REVISIONS[slug] as Record<string, number>)[title];
+	return {
+		sourceId: 'wiktionary-roots',
+		locator: `Wiktionary, entri ${title}, rev. ${revision}${part ? `, ${part}` : ''}`
 	};
 }
 

@@ -1,0 +1,27 @@
+==Arabic==
+{{ar-rootbox|ن ظ ف}}
+{{ety|ar|id=clean|:root|ن ظ ف<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|نَظِيف}}
+* {{rhymes|ar|iːf|s=2}}
+
+===Adjective===
+{{ar-adj+|نَظِيف|cpl=نِظَاف|pl=+,نُظَفَاء|el=أَنْظَف}}
+
+# [[clean]], [[pure]], [[cleanly]]
+
+====Declension====
+{{ar-decl-adj|نَظِيف|f=نَظِيفَة|cpl=نِظَاف|pl=نَظِيفُون|pl2=نُظَفَاء|fpl=نَظِيفَات}}
+
+====Descendants====
+* {{desc|mt|nadif}}
+* {{desc|ary|نضيف|tr=nḍīf}}
+* {{desc|fa|نظیف|tr=nazif|bor=1}}
+** {{→}} Hindustani:
+**: {{desc|hi|नज़ीफ़}}
+**: {{desc|ur|نظیف|tr=nazīf}}
+* {{desc|so|nadiif|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}

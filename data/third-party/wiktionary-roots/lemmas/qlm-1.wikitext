@@ -1,0 +1,418 @@
+{{also|فلم}}
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|ق ل م}}
+
+====Pronunciation====
+{{ar-pr|قَلَمَ}}
+
+====Verb====
+{{ar-verb|I/a~i.pass.vn:قَلْم}}
+
+# to [[cut]], to [[clip]], to [[pare]], to [[prune]], to [[trim]], to [[lop]], to [[truncate]], to [[snip]], to [[cut]] back, to [[cut down]]
+# to [[make]] [[stripes]], to [[stripe]]
+# to [[fleece]], to fleece wool
+
+=====Conjugation=====
+{{ar-conj|I/a~i.pass.vn:قَلْم}}
+
+===Etymology 2===
+Intensive form II verb derived from form I verb {{m|ar|قَلَمَ||to [[cut]]}}.
+
+====Pronunciation====
+{{ar-pr|قَلَّمَ}}
+
+====Verb====
+{{ar-verb|II}}
+
+# to [[cut]] much or frequently
+# to [[striate]], to [[stripe]]
+
+=====Conjugation=====
+{{ar-conj|II}}
+
+=====References=====
+* {{R:ar:Steingass}}
+
+===Etymology 3===
+{{ety|ar|id=reed|:der|grc:κάλαμος|text=+|tree=1}} {{w|Theodor Nöldeke|Nöldeke}} and {{w|Arthur Jeffery|Jeffery}} are convinced that it comes thence via {{bor|ar|gez|ቀለም|t={{l|en|reed}}}}, while {{w|Wolf Leslau|Leslau}} notes that {{m|gez|ቀለም|t={{l|en|reed}}}} could come from Arabic. But the meaning “reed” – referring to a plant – is not actually attested for the Arabic word, and given the peculiar semantics in Ge'ez where the word {{m|gez|ቀለም}} is mixed into the root of {{m|gez|ቀለመ|t=to {{l|en|color}}, to {{l|en|stain}}, to {{l|en|write}}}} and as well means “{{l|en|color}}”, “{{l|en|ink}}”, “{{l|en|inkstand}}”, as Leslau separates himself, a Ge'ez origin can explain why in Arabic the meaning is restricted to “pen” in the beginning compared with the {{cog|grc|κάλαμος}} meaning “reed cane” in general.
+
+====Pronunciation====
+{{ar-pr|قَلَم}}
+** {{IPA|arz|/ʔa.lam/|a=Egyptian}}
+** {{IPA|afb|/qələm/|a=Kuwait}}
+** {{IPA|acw|/ɡa.lam/|a=Hijazi}}
+** {{IPA|aeb|/qlam/|a=Tunisian}}
+** {{IPA|ary|/qa.lam/|a=Moroccan}}
+** {{IPA|apc|/ʔa.lam/|a=North Levantine}}
+
+====Noun====
+{{ar-noun|قَلَم|m|pl=أَقْلَام}}
+
+# [[pen]], reed pen
+#* {{RQ|ar|Quran|96|4|passage=الَّذِىۡ عَلَّمَ بِالۡقَلَمِ}}
+# [[pencil]]
+#: {{uxa|ar|[[قَلَم]] [[رَصَاص]]|[[pencil]]|inline=t}}
+# [[writing]], [[script]], calligraphic style, [[ductus]], [[handwriting]]
+# [[style]]
+# [[office]], [[bureau]], [[agency]]
+# [[window]], [[counter]]
+# {{rfquote-sense|ar}} ''(commerce)'' [[item]], [[entry]]
+# {{rfquote-sense|ar}} [[stripe]], [[streak]], [[line]], [[bar]], [[stria]]
+# {{+obj|ar|بِـ:}} {{l|ar|'''بِقَلَم'''}}: [[written]] by (often used to indicate the writer of an article)
+
+=====Declension=====
+{{ar-decl-noun|قَلَم|pl=أَقْلَام}}
+
+=====Descendants=====
+{{top2}}
+* {{desc|arz|قلم|tr=ʾalam}}
+* {{desc|afb|قلم|tr=qalam}}
+* {{desc|acw|قلم|tr=galam}}
+* {{desc|ary|قلم|tr=qalam}}
+* {{desc|ajp|قلم|tr=ʔalam}}
+* {{desc|aa|galám|bor=1}}
+* {{desc|az|qələm|bor=1}}
+* {{desc|ba|ҡәләм|bor=1}}
+* {{desc|fa-cls|قلم|tr=qalam|bor=1}} {{see desc}}
+* {{desc|dng|гэран|alts=1|bor=1}}
+* {{desc|en|qalam|bor=1}}
+* {{desc|ky|калем|bor=1}}
+* {{desc|kk|қалам|bor=1}}
+* {{desc|kmr|qelem|bor=1}}
+* {{desctree|ms|kalam|bor=1}}
+* {{desc|axm|ղալամ|խալամ|bor=1}}
+* {{desc|oge|კალამი|bor=1}}
+** {{desc|ka|კალამი|ყალამი}}
+* {{desc|ota|قلم|tr=kalem|bor=1}} {{see desc}}
+* {{desc|so|qalin|bor=1}}
+* {{desctree|sw|kalamu|bor=1}}
+* {{desc|ug|قەلەم|bor=1}}
+* {{desc|zza|qeleme|bor=1}}
+{{bottom}}
+
+====References====
+* {{R:ar:Ahrens-Christliches|page=24}}
+* {{R:ar:Jeffery-Foreign|pages=242–243|entry=قَلَمٌ}}
+* {{R:gez:Leslau-Comp.|pages=428–429|entry=qalama}}
+* {{R:arc:Löw-Flora|volume=1|pages=662–685}}
+* {{R:Nöldeke:Neue Beitr.|page=50}}
+
+===Etymology 4===
+
+====Pronunciation====
+{{ar-pr|قَلْم}}
+
+====Noun====
+{{ar-noun|قَلْم|m}}
+
+# {{ar-verbal noun of|قَلَمَ|form=I}}
+
+=====Declension=====
+{{ar-decl-noun|قَلْم}}
+
+====References====
+* {{R:ar:Freytag|volume=3|pages=492}}
+* {{R:ar:Steingass|pages=853–854}}
+* {{R:ar:Wehr-4|قلم|page=922}}
+
+{{C|ar|Writing instruments}}
+
+==Egyptian Arabic==
+
+===Etymology 1===
+{{ety|arz|:inh|ar:قَلَم|text=+|tree=1}} {{doublet|arz|شليموه|كاليماري}}
+
+====Pronunciation====
+* {{IPA|arz|/ʔa.lam/|[ˈʔælæm]}}
+* {{IPA|arz|/ɡa.lam/}}
+
+====Noun====
+{{arz-noun|g=m|tr=ʔalam, galam|pl=أقلام|pltr=aʔlām, iʔlām, iglām}}
+
+# [[pen]]
+
+=====Derived terms=====
+* {{l|arz|قلم جاف|tr=ʔalam gāf, galam jāf|t=pen}}
+* {{l|arz|قلم رصاص|tr=ʔalam/galam ruṣāṣ|t=pencil}}
+* {{l|arz|قلم حبر|tr=ʔalam/galam ḥibr|t=ink pen}}
+* {{l|arz|قلم سنون|tr=ʔalam/galam sunūn|t=mechanical pencil}}
+* {{l|arz|مقلمة|tr=maʔlama, maglama|t=pencil case}}
+
+===Etymology 2===
+{{ety|arz|:inh|ar:قَلَّم|text=+|tree=1}}
+
+====Pronunciation====
+* {{IPA|arz|/ʔal.lim/|[ˈʔælːem]}}
+* {{IPA|arz|/ɡal.lam/}}
+* {{IPA|arz|/ʔal.lam/}}
+
+====Verb====
+{{arz-verb|II|tr=ʔallim, gallam, ʔallam}}
+
+# to [[stripe]]
+#: {{syn|arz|خطط|tr=ḵaṭṭaṭ}}
+
+=====Conjugation=====
+{{arz-conj/II-sound-i|ق|ل|م|ʔ|l|m}}
+{{arz-conj/II-sound-a|ق|ل|م|ʔ|l|m}}
+{{arz-conj/II-sound-a|ق|ل|م|g|l|m}}
+
+==Gulf Arabic==
+
+===Etymology===
+{{ety|afb|:inh|ar:قَلَم|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|afb|/ˈqələm/|a=Kuwait}}
+* {{a|afb|historical or regional}} <!-- please replace with the name of the dialect/region in which this pronunciation is used --> {{IPA|afb|/ˈɡələm/}}
+
+===Noun===
+{{afb-noun|g=m|head=قَلَم|tr=qalam|pl=اقلام|pltr=aqlām}}
+
+# [[pen]]
+#: {{syn|afb|قلم حبر}}
+# [[pencil]]
+#: {{syn|afb|قلم رصاص}}
+
+==Hijazi Arabic==
+
+===Etymology===
+{{ety|acw|:inh|ar:قَلَم|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/ɡa.lam/}}
+
+===Noun===
+{{acw-noun|g=m|tr=galam|pl=أقلام|pltr=ʔaglām}}
+
+# [[pen]]
+#: {{syn|acw|قلم حبر|tr=galam ḥibir}}
+# [[pencil]]
+#: {{syn|acw|قلم رصاص|tr=galam ruṣāṣ}}
+
+==Munji==
+
+===Noun===
+{{head|mnj|noun|g=|tr=qalam}}
+
+# [[pen]]
+
+==Old Anatolian Turkish==
+
+===Etymology===
+{{ety|trk-oat|:bor|fa-cls:قَلَم}}
+{{bor+|trk-oat|fa-cls|قَلَم}}, from {{der|trk-oat|ar|قَلَم}}, from {{der|trk-oat|grc|κάλαμος||reed}}.
+
+===Noun===
+{{head|trk-oat|nouns|head=قَلَمۡ|tr=qalem}}
+
+# [[reed]] [[pen]]
+#* {{quote-book|trk-oat|author=Yunus Emre|authorlink=Yunus Emre|title=دیوان|text=[[بن]] [[بر]] [[كتاب]] [[اوقدم]] '''قلم''' [[یزمدی]] [[آنی]]<br />[[مركب]] [[ایلرسم]] [[یتمهٔ]] [[یدی]] [[دكیز]] |tr=ben bir kitāb oqudum '''qalem''' yazmadı anı<br />mürekkeb eylerisem yitmeye yẹdi deŋiz}}
+
+====Descendants====
+* {{desc|az|qələm|inh=1}}
+* {{desc|ota|قلم|inh=1}}
+** {{desc|tr|kalem|inh=1}}
+** {{desc|hy|խալեմ|bor=1}}
+** {{desc|lad|kalem|bor=1}}
+** {{desc|sh|kàlem|bor=1}} / {{l|sh|ка̀лем}}
+
+==Ottoman Turkish==
+
+===Alternative forms===
+* {{alt|ota|գալէմ||Armeno-Turkish}}
+
+===Etymology===
+{{ety|ota|:inh|trk-oat:قلم<alt:قَلَمۡ><tr:qalem>|text=++|tree=1}}
+
+===Noun===
+{{ota-noun|tr=kalem|pl=قلام|pl2=اقلام|pl2tr=aklam}}
+
+# [[reed]], especially when [[cut]] and [[dry|dried]] for use
+#: {{syn|ota|خامه|tr=hame}}
+# {{lb|ota|botany}} any [[joint]]ed and [[hollow]] [[stem]] of a [[plant]]
+# {{lb|ota|botany}} any [[slip]] or [[cutting]] taken from a [[plant]] for [[root]]ing or [[graft]]ing
+# a writing implement, originally one made from [[reed]]s
+## [[pen]]
+##: {{syn|ota|خامه|tr=hame}}
+## [[pencil]], a writing [[utensil]] with a [[graphite]] [[shaft]]
+##: {{syn|ota|خامه|tr=hame}}
+## [[stylus]] or any sharp [[object]] similar to a [[stylus]]
+# office for clerical work
+
+====Derived terms====
+{{col2|ota
+|قلمتراش<t:knife for cutting reed pens><tr:kalemtıraş>
+|قلمجی<t:seller of reeds for pens><tr:kalemci>
+|قلمدان<t:pen-case><tr:kalemdan>
+|قلمی<t:shaped like a reed><tr:kalemî>
+}}
+
+====Descendants====
+* {{desc|tr|kalem}}
+* {{desc|hy|խալեմ|bor=1}}
+* {{desc|el|καλέμι|bor=1}}
+* {{desc|lad|kalem|bor=1}}
+* {{desc|sh|kàlem|bor=1}} / {{l|sh|ка̀лем}}
+
+===Further reading===
+* {{R:tr:OTK|kalem|vol=1|page=2352}}
+* {{R:ota:Kelekian|page=969}}
+* {{R:ota:Meninski|C|column=134|Calamus}}
+* {{R:ota:Meninski|T|column=3751}}
+* {{R:ota:Gustav Meyer|page=48}}
+* {{R:tr:Nishanyan|kalem}}
+* {{R:ota:Redhouse|page=1472}}
+
+{{topics|ota|Writing instruments}}
+
+==Persian==
+{{wp|fa:}}
+
+===Etymology===
+{{etymon|fa|id=reed|:bor|ar:قَلَم<id:reed>}}
+{{bor+|fa|ar|قَلَم}}, from {{der|fa|grc|κάλαμος||reed}}.
+
+===Pronunciation===
+{{fa-IPA|qa`lam}}
+
+===Noun===
+{{fa-noun|cls=قَلَم|pl=قلم‌ها|pl2=اقلام|pl2tr={{fa-xlit|اَقْلَام}}}}
+
+# [[reed]] [[pen]]
+#* {{RQ:fa:Selim Divan|159
+|گویی که هست شعله تیغ زبان من<br>آهم که پای لوح و '''قلم''' را قلم کند
+|گویی کِه هَسْت شَعْلَهٔ تیغِ زَبَانِ مَن<br>آهَم کِه پَایِ لَوح و '''قَلَم''' رَا قَلَم کُنَد
+|The sigh which breaks the base of the tablet and the '''reed pen'''<small> [because the sigh of love cannot be written down]</small><br>Is as if it were a spark from the blade of my tongue.
+}}
+# [[pen]] (in general)
+# {{lb|fa|commerce}} [[item]], [[entry]]
+#: {{uxa|fa|چندین '''قلم''' جنس در مغازه داریم.|tr=čandin '''qalam''' jens dar maġâze dârim.|t=We have various kinds of articles (or goods) in our store.}}
+# {{lb|fa|computing}} [[font]]
+
+====Usage notes====
+* Use only broken plural {{m|fa|اقلام|tr={{fa-xlit|اَقْلَام}}}} for the sense "item; entry".
+
+====Derived terms====
+{{col|fa
+|قلمدان<tr:qalamdân>
+|قلمتراش<tr:qalam-tarâš>
+|قلم کردن<tr:qalam kardan>
+}}
+
+====Descendants====
+{{top2}}
+* {{desctree|tg|қалам|inh=1}}
+* {{desctree|bor=1|bn|কলম}}
+* {{desc|dv|ގަލަން|tr=galan|bor=1}}
+* {{desc|gu|કલમ|bor=1}}
+* {{desc|inc-hnd|-|bor=1}}
+*: {{desc|hi|क़लम|alts=1}}
+*: {{desctree|ur|قَلَم}}
+* {{desc|ks|قَلَم|bor=1}}
+* {{desc|mr|कलम|bor=1}}
+* {{desc|mnj|bor=1|قلم}}
+* {{desc|bor=1|or|କଲମ}}
+* {{desc|pa|-|bor=1}}
+*: {{desc|sclang=1|pa|ਕ਼ਲਮ}}
+*: {{desc|sclang=1|pa|قَلَم}}
+* {{desc|sd|-|bor=1}}
+*: {{desc|sd|sclang=1|قَلَمُ}}
+*: {{desc|sd|sclang=1|क़लमु}}
+{{bottom}}
+
+{{C|fa|Writing instruments}}
+
+==Punjabi==
+
+===Etymology===
+{{ety|pa|id=pen|:bor|fa-cls:قَلَم<id:reed>|tree=1|text=++}}
+
+===Pronunciation===
+* {{IPA|pa|/kə.ləmə̆/|a=pa}}
+
+===Noun===
+{{pa-noun|f|head=قَلَم|gur=ਕ਼ਲਮ}}
+
+# [[pen]]
+
+====Declension====
+{{pnb-noun-f-c|قلم|qalam}}
+
+{{C|pa|Writing instruments}}
+
+==Sindhi==
+
+===Etymology===
+{{ety|sd|id=pen|:bor|fa-cls:قَلَم<id:reed>|tree=1|text=++}}
+
+===Pronunciation===
+{{rfp|sd}}
+
+===Noun===
+{{sd-noun|قَلَمُ|tr=qalamu|g=m|d=क़लमु}}
+
+# [[pen]]
+
+====Declension====
+{{sd-ndecl-auto|قَلَمُ<M>}}
+
+===References===
+* {{R:sd:Mewaram|قَلَمُ|page=388}}
+* {{R:sd:Stack|कलमु|page=120}}
+* {{R:sd:SLA}}
+
+{{C|sd|Writing instruments}}
+
+==South Levantine Arabic==
+
+===Etymology===
+{{ety|ajp|:inh|ar:قَلَم|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ʔalam<p:ˈʔa.lam><q:Ramallah>|ɡalam<p:ˈɡa.lam><q:Gaza>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-قلم.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-noun|g=m|tr=ʔalam|pl=قلام|pltr=ʔlām|pl2=أقلام|pl2tr=ʔaʔlām}}
+
+# [[pen]]
+
+==Urdu==
+
+===Etymology===
+{{ety|ur|id=pen|:bor|fa-cls:قَلَم<id:reed>|tree=1|text=++}}
+
+===Pronunciation===
+* {{ur-IPA|qalam}}
+* {{audio|ur|LL-Q1617 (urd)-نعم البدل-قلم.wav|a=Pakistan}}
+* {{rhyme|ur|əm|s=2}}
+
+===Noun===
+{{ur-noun|mf|head=قَلَم}}
+
+# [[pen]]
+#: {{lb|ur|historical}} [[reed]] pen
+# [[reed]]
+
+====Declension====
+{{ur-noun-c-f|قلم|qalam}}
+
+====Descendants====
+* {{desctree|bor=1|my|ကလောင်}}
+* {{desc|bor=1|ne|कलम}}
+
+===References===
+* {{R:ur:Pakistani Dictionary}}
+* {{R:ur:Rekhta}}
+
+{{C|ur|Writing instruments}}
+
+==Yidgha==
+
+===Noun===
+{{head|ydg|noun|g=|tr=qalam}}
+
+# [[pen]]

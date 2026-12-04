@@ -1,0 +1,48 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[decrease|decreasing]] [[movement]], [[come|coming]] to a [[halt]]<!--which is what cooling down physically is-->
+
+====Derived terms====
+{{ar-verb forms|ق|ر|ر|a|I=to be cold
+|I-vn-head=قَرّ
+|I2-vn-head=قَرَار
+|I2-pv=a
+|I2=to come to a halt, to alight
+|I-pp=-
+|I2-pp=-
+|II=to establish, to determine
+|III=to be reposeful towards
+|IV=to consolidate
+|V=to be determined, to be established
+|VI-pp=-
+|VI=to abide
+|VIII=to stay firmly; to treat oneself with cold water
+|X=to settle, to be or become stable}}
+
+* {{l|ar|قَارَّة|t=continent}}
+* {{l|ar|مَقَرّ|t=place of abode}}
+* {{l|ar|قِرَّة|t=freshness}}
+* {{l|ar|قُرَّة|t=soothing means for the eye; water-cress; water-parsnip; residue of soup in a vessel}}
+* {{l|ar|قَرَارَة|t=low, firm ground}}
+* {{l|ar|قُرَارَة|t=residue of food in a vessel}}
+* {{l|ar|قِرَارَة|t=fresh water to be hurled onto cold water}}
+* {{l|ar|قَارُورَة|t=bottle}}
+* {{l|ar|قَرِير|t=cooled; consoled; trottoir}}
+* {{l|ar|قَارّ|t=reposeful; cold}}
+* {{l|ar|قَرّ|t=cold; coldness; firm setting}}
+* {{l|ar|قُرّ|t=coldness}}
+* {{l|ar|قَرُور|t=cold water; standing firmly}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=318–320}}
+* {{R:ar:Freytag|volume=3|pages=415–417}}
+* {{R:ar:Kazimirski|volume=2|pages=698–701}}
+* {{R:ar:Lane|pages=2499–2502}}
+* {{R:ar:Steingass|page=825}}
+* {{R:ar:Wehr-3|pages=751–753}}
+* {{R:ar:Wehr-4|pages=880–882}}
+* {{R:ar:Wehr-5-de|pages=1010–1012}}

@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{ng|Related to [[sharing]] and [[participation]].}}
+
+====Derived terms====
+{{ar-verb forms|ش|ر|ك|a|I=+
+|I-vn-head=شِرْك
+|I-ap=+
+|I-pp=+
+|II=+
+|III=+
+|III-vn=+
+|IV=+
+|IV-vn=+
+|VI=+
+|VI-vn=+
+|VIII=+
+|VIII-vn=+
+|X=+}}
+* {{l|ar|شَرِكَة}}

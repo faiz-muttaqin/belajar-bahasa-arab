@@ -1,0 +1,44 @@
+==Hijazi Arabic==
+{{acw-root|ق ل م}}
+[[File:School pencil cases.jpg|thumb|210px|{{lang|acw|مِقْلَمَة}}]]
+
+===Etymology===
+{{ety|acw|:inh|ar:مِقْلَمَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/miɡ.la.ma/|[mɪɡlama]}}
+
+===Noun===
+{{acw-noun|g=f|tr=miglama|pl=مقالم|pltr=magālim|pl2=مقلمات|pl2tr=miglamāt}}
+
+# [[pencil case]], [[pencil box]]
+
+==Moroccan Arabic==
+{{ary-root|ق ل م}}
+[[File:School pencil cases.jpg|thumb|210px|{{lang|ary|مِقْلَمَة}}]]
+
+===Etymology===
+{{ety|ary|:inh|ar:مِقْلَمَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|ary|/miqlama/}}
+
+===Noun===
+{{ary-noun|g=f|tr=miqlama|pl=مقلمات|pltr=miqlamāt}}
+
+# [[pencil case]], [[pencil box]]
+
+==South Levantine Arabic==
+{{ajp-root|ق ل م}}
+[[File:School pencil cases.jpg|thumb|210px|{{lang|ajp|مِقْلَمَة}}]]
+
+===Etymology===
+{{ety|ajp|:inh|ar:مِقْلَمَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|ajp|/maɡ.la.me/}}
+
+===Noun===
+{{ajp-noun|g=f|tr=maglame|pl=مقالم|pltr=magālem|pl2=مقلمات|pl2tr=maglamāt}}
+
+# [[pencil case]], [[pencil box]]

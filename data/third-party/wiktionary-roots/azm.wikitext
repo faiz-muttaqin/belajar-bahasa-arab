@@ -1,0 +1,42 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|*ʕaṯ̣m-}}, {{doublet|ar|ع ص م|nocap=1}}.
+
+===Root===
+{{ar-root-head}}
+# related to [[greatness]]
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|u|I=to be or become great, huge, difficult
+|I-vn-head=عَظَمَة، عِظَم, عُظْم, عَظَامَة|
+|I-pp=-
+|II=to make great or greater, to exalt
+|II-vn=aggrandizement, glorification, exaltation, military salute
+|II-pp=glorified, exalted, august, splendid, magnificent
+|IV=to make great or greater, to exalt; to regard as great, huge, difficult
+|IV-pp=most of, the majority, maximum
+|V=to be proud, to boast, to be arrogant; to ossify
+|V-pp=-<!-- intransitive, so probably no passive -->
+|VI=to be arrogant, great, huge; to equal in greatness, to be serious
+|VI-ap=arrogant
+|X=to be arrogant, to regard as great
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|عَظْم|t=bone}}
+* {{l|ar|عَظْمَة|t=piece of bone}}
+* {{l|ar|عَظْمِيّ|t=related to bones}}
+* {{l|ar|مُعَظَّم|t=bony, ossified}}
+* {{l|ar|عَظِيم|t=great, strong, glorious, enormous, distressing}}
+** {{l|ar|عَظِيمَة|t=calamity}}
+** {{l|ar|أَعْظَم|t=greater}}
+* {{l|ar|عَظَمَة|t=majesty, arrogance, exaltedness}}
+* {{l|ar|عَظَمُوت|t=greatness}}
+* {{l|ar|عِظَامِيّ|t=of noble descent, aristocrat}}
+
+====References====
+{{R:ar:Wehr-4|عظم}}

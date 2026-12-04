@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04 dan KA-05 gelombang 1 diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04 dan KA-05 gelombang 1 dan 2 diimplementasikan**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
@@ -110,3 +110,11 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - Diagram SVG desktop dibangun saat build dari `layoutRootDiagram` (`src/lib/domain/roots/diagram.ts`) dan `RootFamilyDiagram.svelte`; tampil mulai breakpoint `lg`, tersembunyi dari pembaca layar karena memuat ulang isi daftar.
 - Audit dan hasil dua putaran Fable: [audit KA-05](../research/2026-12-01-keluarga-akar-ka05-audit.md).
 - Gelombang berikutnya menunggu akar nomina, akar yang belum punya halaman Appendix atau artikel Lane, dan keputusan untuk artikel Lane ganda (قدم، ذكر).
+
+## 9. Catatan KA-05 gelombang 2 (4 Desember 2026)
+
+- 32 akar baru (479 cabang), sehingga ada 74 akar dan 1.116 cabang. Daftar dan slug: `KA05_WAVE2_ROOTS` di `src/lib/domain/roots/pilot-roots.ts`. Akar dipilih manual dari `data/roots/ka05-candidates.json` (dijalankan ulang) karena pemeringkat salah membaca sebagian akar (باب di bawah بوب dan بيب, ماء di bawah مءي dan موء).
+- Akar yang gugur di gelombang 1 hanya karena tidak ada halaman Appendix atau artikel Lane boleh masuk bila ada sumber terbuka lain yang cukup: artikel Lane saja (12 akar tanpa halaman Appendix; `appendix: false`), halaman Appendix tanpa artikel Lane (4 akar), atau, bila artikel Lane terlalu pendek, entri lema Wiktionary per kata (14 entri untuk موه، قلم، وظف، نظف; `lemmas`, disimpan di `data/third-party/wiktionary-roots/lemmas/`). `confidence` diturunkan untuk cabang satu sumber. Akar tanpa sumber terbuka sama sekali (حيي) tidak ditampilkan.
+- Artikel Lane ganda (قدم، قلم، ذكر) ternyata satu artikel dalam dua berkas korpus yang tumpang tindih; satu salinan disimpan (`--pick` di `extract_lane_roots.py`). Alasan dan perbandingannya ada di [audit gelombang 2](../research/2026-12-04-keluarga-akar-ka05-gelombang-2-audit.md).
+- Validator menerima ه terakhir yang tampil sebagai hamza (مَاء dari موه) dan huruf bertasydid yang menutup dua radikal kembar (عَدَّ dari عدد); wazannya tidak dibaca otomatis.
+- Tiga putaran pemeriksaan Fable (217, 52, lalu 17 butir khusus) dicatat di [audit gelombang 2](../research/2026-12-04-keluarga-akar-ka05-gelombang-2-audit.md), termasuk akar yang ditunda atau gugur.

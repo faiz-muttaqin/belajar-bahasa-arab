@@ -1,0 +1,9 @@
+==Arabic==
+
+===Noun===
+{{ar-noun|مَوْه|m}}
+
+# {{ar-verbal noun of|مَاهَ|form=I}}
+
+====Declension====
+{{ar-decl-noun|مَوْه}}

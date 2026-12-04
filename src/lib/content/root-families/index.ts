@@ -41,10 +41,43 @@ import { daw } from './daw.js';
 import { wjb } from './wjb.js';
 import { khdm } from './khdm.js';
 import { brd } from './brd.js';
+import { bwb } from './bwb.js';
+import { byt } from './byt.js';
+import { mwh } from './mwh.js';
+import { fal } from './fal.js';
+import { swq } from './swq.js';
+import { qlm } from './qlm.js';
+import { wzf } from './wzf.js';
+import { rjl } from './rjl.js';
+import { nzf } from './nzf.js';
+import { sbb } from './sbb.js';
+import { mrd } from './mrd.js';
+import { rwd } from './rwd.js';
+import { qdm } from './qdm.js';
+import { add } from './add.js';
+import { sjl } from './sjl.js';
+import { qsr } from './qsr.js';
+import { lab } from './lab.js';
+import { bda } from './bda.js';
+import { hmr } from './hmr.js';
+import { aln } from './aln.js';
+import { azm } from './azm.js';
+import { akhr } from './akhr.js';
+import { mtr } from './mtr.js';
+import { awd } from './awd.js';
+import { nzm } from './nzm.js';
+import { urd } from './urd.js';
+import { dwr } from './dwr.js';
+import { hsn } from './hsn.js';
+import { rkz } from './rkz.js';
+import { shrk } from './shrk.js';
+import { dhkr } from './dhkr.js';
+import { qrr } from './qrr.js';
 
 /**
- * The curated root families: the KA-03 pilot, then KA-05 wave 1 (roots of verbs and words used in
- * the lessons, in the order of data/roots/ka05-candidates.json). Everything is `draft` (ADR-004 D-9).
+ * The curated root families: the KA-03 pilot, then KA-05 wave 1 and wave 2 (roots of verbs and
+ * words used in the lessons, in the order of data/roots/ka05-candidates.json). Everything is
+ * `draft` (ADR-004 D-9).
  */
 export const rootFamilies: readonly RootFamily[] = [
 	ghfr,
@@ -88,7 +121,39 @@ export const rootFamilies: readonly RootFamily[] = [
 	daw,
 	wjb,
 	khdm,
-	brd
+	brd,
+	bwb,
+	byt,
+	mwh,
+	fal,
+	swq,
+	qlm,
+	wzf,
+	rjl,
+	nzf,
+	sbb,
+	mrd,
+	rwd,
+	qdm,
+	add,
+	sjl,
+	qsr,
+	lab,
+	bda,
+	hmr,
+	aln,
+	azm,
+	akhr,
+	mtr,
+	awd,
+	nzm,
+	urd,
+	dwr,
+	hsn,
+	rkz,
+	shrk,
+	dhkr,
+	qrr
 ];
 
 const bySlug = new Map(rootFamilies.map((family) => [family.slug, family]));

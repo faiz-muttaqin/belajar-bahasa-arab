@@ -1,0 +1,18 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|forms words related to [[rain]]ing}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to rain upon, to pour out|I-vn-head=مَطْر|IV=+|X=+}}
+
+; Nouns
+* {{l|ar|مَطَر|g=m|t={{l|en|rain}}}}; pl. {{l|ar|أَمْطَار}}
+* {{l|ar|مَطَرة|g=m|t={{l|en|rain}} shower}}; pl. {{l|ar|مَطَرَات}}
+* {{l|ar|مِمْطَر|g=m|t={{l|en|raincoat}}}}; pl. {{l|ar|مَمَاطِر}}
+
+{{C|ar|Rain}}

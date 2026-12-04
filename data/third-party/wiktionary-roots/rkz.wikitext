@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[stick]]ing into the ground
+
+====Derived terms====
+{{ar-verb forms|I=to [[plant]] into the [[ground]], to [[embed]]|I-vn-head=رَكْز|II=to [[fix]] [[firmly]], to [[stick]] with [[intensity]]; to [[concentrate]], to [[focus]]|IV=to find ores, to have abundance of ores|IV-pp=-|V=to concentrate|V-pp=-|VIII=to become fixed into the ground|VIII-pp=-}}
+
+* {{l|ar|رِكْز|t=[[low]] [[sound]]; a [[forbearing]], [[munificent]] or [[liberal]] [[man]]}}
+* {{l|ar|رِكَاز|t=ore}}
+* {{l|ar|رِكْزَة|t=firmity}}
+* {{l|ar|رَكْزَة|t=puncture; rapier}}
+* {{l|ar|رَكِيزَة|t=carrying pole, supporting pillar; prop, bedrock}}
+* {{l|ar|مَرْكَز|t=center, place of fixedness}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=554–555}}
+* {{R:ar:Freytag|volume=2|pages=186–187}}
+* {{R:ar:Kazimirski|volume=1|page=916}}
+* {{R:ar:Lane|pages=1145–1146}}
+* {{R:ar:Wehr-4|pages=414–415}}
