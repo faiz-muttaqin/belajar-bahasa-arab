@@ -1,0 +1,21 @@
+==Arabic==
+{{ar-rootbox|ن ظ ف}}
+{{ety|ar|id=cleanliness|:root|ن ظ ف<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|نَظَافَة}}
+
+===Noun===
+{{ar-noun|نَظَافَة|f}}
+
+# {{ar-verbal noun of|نَظُفَ|form=I}}
+# [[cleanliness]]
+#: {{uxa|ar|'''اَلنَّظَافَةُ''' مِنَ الْإِيمَان|'''Cleanliness''' is part of faith|inline=1}}
+
+====Declension====
+{{ar-decl-noun|نَظَافَة}}
+
+====Descendants====
+* {{desc|ota|نظافت|tr=nezafet}}
+
+{{C|ar|Hygiene|Cleaning}}

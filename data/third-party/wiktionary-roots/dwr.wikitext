@@ -1,0 +1,27 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[circling]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|د|و|ر|a|I=to {{l|en|turn}}, {{l|en|rotate}}|I-vn-head=دَوْر،دَوَرَان|II=to make {{l|en|turn}}|III=to walk around (with someone)|IV={{lb|ar|transitive|nocat=1}} to {{l|en|revolve}}, {{l|en|spin}} (something)|V=to be or become {{l|en|round}}|V-pp=-|X=to {{l|en|invert}}, {{l|en|turn around}}}}
+
+; Nouns and adjectives
+* {{l|ar|دَار|t=house}}
+* {{l|ar|دَارَة|t=villa; circuit}}
+* {{l|ar|دَائِرَة|t=circle}}
+* {{l|ar|دَائِرِيّ|t={{l|en|circular}}}}
+* {{l|ar|دَوْر|t=round}}
+* {{l|ar|دَوْرَة|t=rotation}}
+* {{l|ar|دِيرَة|t=route; ends}}
+* {{l|ar|دَوْرِيّ|t={{l|en|periodical}}; {{l|en|patrol}} related}}
+* {{l|ar|دَوْرِيَّة|t={{l|en|periodicity}}; {{l|en|patrol}}}}
+* {{l|ar|دَوَّارة|t={{l|en|vortex}}}}
+* {{l|ar|مَدَار|t={{l|en|orbit}}}}
+* {{l|ar|دُوَار|t=vertigo}}
+* {{l|ar|دَوَّار|t=wandering ’round}}
+* {{l|ar|مُسْتَدِيرَة|t={{l|en|semibreve}}, {{l|en|whole note}}}}

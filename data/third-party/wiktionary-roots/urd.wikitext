@@ -1,0 +1,17 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|he|א־ר־ץ|tr=ʾ-r-ṣ}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[earth]], [[land]]}}
+# {{non-gloss|related to [[coryza]], [[common cold]]}}
+
+====Nouns====
+* {{l|ar|أَرْض|t=land}}
+** {{l|ar|اَلْأَرْض|t=the [[Earth]]}}
+** {{l|ar|أَرِضِي|t=related to earth: [[earthly]], [[earthling]]}}
+* {{l|ar|أَرَضَة|t=type of [[insect]], [[termite]]}}

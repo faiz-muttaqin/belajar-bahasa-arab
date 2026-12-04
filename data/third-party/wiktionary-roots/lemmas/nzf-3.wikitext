@@ -1,0 +1,17 @@
+==Arabic==
+{{ar-rootbox|ن ظ ف}}
+{{ety|ar|id=cleaning|:root|ن ظ ف<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|تَنْظِيف}}
+
+===Noun===
+{{ar-noun|تَنْظِيف|m}}
+
+# {{ar-verbal noun of|نَظَّفَ|form=II}}
+# [[cleaning]]
+
+====Declension====
+{{ar-decl-noun|تَنْظِيف}}
+
+{{C|ar|Cleaning|Hygiene}}

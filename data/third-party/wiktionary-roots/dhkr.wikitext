@@ -1,0 +1,58 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|arc|ד־כ־ר|tr=d-k-r}} / {{cog|he|ז־כ־ר|tr=z-k-r||related to [[remembrance]] and [[maleness]]}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[remembrance]].
+# related to [[maleness]].
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I-vn-head=ذِكْر,تَذْكَار
+|I=to remember, to recall
+|II=to remind, to point out|II-vn-head=تَذْكِير,تَذْكِرَة
+|II2=to make masculine|II2-vn-head=تَذْكِير
+|III=to parley, negotiate, to have a talk
+|IV=to remind, to call to mind
+|V=to remember, to bear in mind
+|V-head=تَذَكَّرَ،اِذَّكَّرَ
+|V-vn-head=تَذَكُّر
+|V-ap-head=مُتَذَكِّر،مُذَّكِّر
+|V-pp-head=مُتَذَكَّر،مُذَّكَّر
+|VI=to remind one another of (something), to confer together, to have a talk
+|VIII=to remember, to bear in mind
+|VIII-head=اِذَّكَرَ،اِدَّكَرَ
+|VIII-vn-head=اِذِّكَار،اِدِّكَار
+|VIII-ap-head=مُذَّكِر،مُدَّكِر
+|VIII-pp-head=مُذَّكَر،مُدَّكَر
+|X=to remember, to recall, to memorize}}
+
+; Nouns
+* {{l|ar|ذِكْر|t=recollection, remembrance, dhikr}}
+* {{l|ar|ذَكَر|t=male}}
+* {{l|ar|ذَكَر|t=penis}}
+* {{l|ar|ذَكَرِيّ|t=masculine, manly, virile}}
+* {{l|ar|ذَاكِرَة|t=memory}}
+* {{l|ar|ذُكَّار|t=the [[male]] of a [[dioecious]] [[tree]]}}
+* {{l|ar|ذَكِير|t=who holds his memory}}
+* {{l|ar|ذِكِّير|t=who partakes in dhikr}}
+* {{l|ar|ذُكْرَة|t=vehemence; rumor}}
+* {{l|ar|ذِكْرَى|t=monition}}
+* {{l|ar|تَذْكَار}}
+* {{l|ar|تَذْكَارِيّ}}
+* {{l|ar|تَذْكِرَة|t=[[reminder]]; [[ticket]]}}
+* {{l|ar|مُذَاكَرَة}}
+* {{l|ar|مُذَكِّرَة}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=486–488}}
+* {{R:ar:Freytag|volume=2|pages=90–91}}
+* {{R:ar:Kazimirski|volume=1|pages=776–778}}
+* {{R:ar:Lane|pages=968-971}}
+* {{R:ar:Steingass|page=387}}
+* {{R:ar:Wehr-4|pages=358–359}}
+* {{R:ar:Wehr-5-de|pages=428–430}}

@@ -1,0 +1,15 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[sickness]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|م ر ض|i|I=to be or become [[sick]]|I-vn-head=مَرَض|I-vn=[[sickness]], [[disease]]|I-ap=-|I-pp=-|II=to nurse|IV=to become [[diseased]]; to cause [[disease]]|VI=to pretend to be [[sick]]}}
+
+; Nouns and adjectives
+* {{l|ar|مَرِيض|t=[[sick]], [[ill]]}}
+* {{l|ar|مُمَرِّض|t=[[nurse]]}}

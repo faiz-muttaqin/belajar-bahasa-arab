@@ -45,7 +45,17 @@ def main():
         "Wiktionary writes ء: give such a root as <wiktionary root>=<Lane heading>, e.g. سءل=سأل. "
         "The output is keyed by the first spelling.",
     )
+    parser.add_argument(
+        "--pick",
+        action="append",
+        default=[],
+        metavar="ROOT=FILE",
+        help="Keep only the article of ROOT that lies in FILE (a file name such as uq1.xml). For a "
+        "root that the pinned corpus holds twice, in two overlapping files (قدم، قلم in uq1.xml and "
+        "uq2.xml, ذكر in u_0.xml and ua0.xml). Without --pick every article is kept.",
+    )
     args = parser.parse_args()
+    picks = dict(item.split("=", 1) for item in args.pick)
     requested = []
     for item in args.roots:
         name, _, lane_head = item.partition("=")
@@ -86,6 +96,11 @@ def main():
                 "head": label,
                 "entries": entries,
             })
+    for root, file_name in picks.items():
+        kept = [a for a in found.get(root, []) if a["locator"].split("/")[-1].startswith(f"{file_name}#")]
+        if len(kept) != 1:
+            raise ValueError(f"--pick {root}={file_name}: expected exactly one article, found {len(kept)}")
+        found[root] = kept
     missing = [root for root in args.roots if root not in found]
     if missing:
         raise ValueError(f"Roots without a Lane article: {missing}")

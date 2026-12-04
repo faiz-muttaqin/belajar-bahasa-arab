@@ -270,12 +270,23 @@ function embeddings(units: readonly Unit[], root: string): (number | null)[][] {
 		const weak = WEAK.has(radical);
 		for (let i = from; i < units.length; i++) {
 			const base = alefForm((units[i] as Unit).base);
+			// A final ه can surface as a hamza: مَاء is read as موه (Lane: مَاءٌ for مَوَهٌ).
+			const finalHeh = radical === 'ه' && radicalIndex === radicals.length - 1;
 			const match = weak
 				? WEAK_SURFACE.has(base)
 				: hamza
 					? HAMZA_SURFACE.has(base)
-					: base === alefForm(radical);
+					: base === alefForm(radical) || (finalHeh && HAMZA_SURFACE.has(base));
 			if (match) walk(radicalIndex + 1, i + 1, [...chosen, i]);
+			// A doubled radical written with shadda (عَدَّ for ع د د): one letter closes both.
+			if (
+				!weak &&
+				!hamza &&
+				radicals[radicalIndex + 1] === radical &&
+				base === alefForm(radical) &&
+				(units[i] as Unit).marks.includes('ّ')
+			)
+				walk(radicalIndex + 2, i + 1, [...chosen, i, i]);
 		}
 		if (weak || hamza) walk(radicalIndex + 1, from, [...chosen, null]);
 	};

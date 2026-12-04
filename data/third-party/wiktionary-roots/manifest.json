@@ -379,6 +379,308 @@
 			"revisionId": 83192754,
 			"fetchedOn": "2026-12-01",
 			"sha256": "2d7fd203ebfcb5b49070dce8beb1fd4326c03cb814b8af8462dad0f84ad792f7"
+		},
+		"fal": {
+			"root": "فعل",
+			"slug": "fal",
+			"title": "Appendix:Arabic roots/ف ع ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%81_%D8%B9_%D9%84",
+			"revisionId": 93158385,
+			"fetchedOn": "2026-12-04",
+			"sha256": "0aec533a6f3136db38a748d20380fdc05c0fefbd702b8ead3604c975aadcd48c"
+		},
+		"sbb": {
+			"root": "سبب",
+			"slug": "sbb",
+			"title": "Appendix:Arabic roots/س ب ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D8%A8_%D8%A8",
+			"revisionId": 93157857,
+			"fetchedOn": "2026-12-04",
+			"sha256": "0a276ba7155195d4e4dfe7d463aa7d95db752341db1277e20a402f197387bad0"
+		},
+		"mrd": {
+			"root": "مرض",
+			"slug": "mrd",
+			"title": "Appendix:Arabic roots/م ر ض",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D8%B1_%D8%B6",
+			"revisionId": 93158631,
+			"fetchedOn": "2026-12-04",
+			"sha256": "e8332b590e80f23ada648fd3ebcfed60ab8c0bd3301d89048f9e43992288ee09"
+		},
+		"qdm": {
+			"root": "قدم",
+			"slug": "qdm",
+			"title": "Appendix:Arabic roots/ق د م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%AF_%D9%85",
+			"revisionId": 93630409,
+			"fetchedOn": "2026-12-04",
+			"sha256": "fa1bf8fcc5aa0dfba53047794e4563bdfa225e9893595bd11bfea7a5d3b0de06"
+		},
+		"add": {
+			"root": "عدد",
+			"slug": "add",
+			"title": "Appendix:Arabic roots/ع د د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D8%AF_%D8%AF",
+			"revisionId": 93421421,
+			"fetchedOn": "2026-12-04",
+			"sha256": "316d1497849cc5d842326dbf3a3f1aaa1195113c6f479ab643d30156907e17e1"
+		},
+		"qsr": {
+			"root": "قصر",
+			"slug": "qsr",
+			"title": "Appendix:Arabic roots/ق ص ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%B5_%D8%B1",
+			"revisionId": 93158495,
+			"fetchedOn": "2026-12-04",
+			"sha256": "03a5f3037187eaf2dd3b64a4bd80abc405d3c4c59e3a8ad1010b87b9f280a261"
+		},
+		"hmr": {
+			"root": "حمر",
+			"slug": "hmr",
+			"title": "Appendix:Arabic roots/ح م ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D9%85_%D8%B1",
+			"revisionId": 93157624,
+			"fetchedOn": "2026-12-04",
+			"sha256": "84b294cccb6fca7b31e59f7a8d2b6651064c08878609cc2e29e8882bfeac6c71"
+		},
+		"aln": {
+			"root": "علن",
+			"slug": "aln",
+			"title": "Appendix:Arabic roots/ع ل ن",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%84_%D9%86",
+			"revisionId": 93158277,
+			"fetchedOn": "2026-12-04",
+			"sha256": "b538987f64acdbb58c1fcc9bec34385d51186f09f3013ef24a95b1e6d75b4e26"
+		},
+		"azm": {
+			"root": "عظم",
+			"slug": "azm",
+			"title": "Appendix:Arabic roots/ع ظ م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D8%B8_%D9%85",
+			"revisionId": 93158259,
+			"fetchedOn": "2026-12-04",
+			"sha256": "7d4efb4011c64a41a6d3113d945ca9f6859ab2e3603fe7382864cb3fb01b065b"
+		},
+		"akhr": {
+			"root": "ءخر",
+			"slug": "akhr",
+			"title": "Appendix:Arabic roots/ء خ ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A1_%D8%AE_%D8%B1",
+			"revisionId": 93158888,
+			"fetchedOn": "2026-12-04",
+			"sha256": "26967017d72622f9b2eb7743083782211a8773382392decd90ac252e05be7937"
+		},
+		"mtr": {
+			"root": "مطر",
+			"slug": "mtr",
+			"title": "Appendix:Arabic roots/م ط ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D8%B7_%D8%B1",
+			"revisionId": 93158634,
+			"fetchedOn": "2026-12-04",
+			"sha256": "9f09daab8f8ccbfd708d298b163eac4d242371fa812f4680b4474a66bf989f4e"
+		},
+		"awd": {
+			"root": "عود",
+			"slug": "awd",
+			"title": "Appendix:Arabic roots/ع و د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%88_%D8%AF",
+			"revisionId": 93158292,
+			"fetchedOn": "2026-12-04",
+			"sha256": "77322954fc315d1181230814d398da33bc13cc38429647224aeb3b6cf4faf76b"
+		},
+		"nzm": {
+			"root": "نظم",
+			"slug": "nzm",
+			"title": "Appendix:Arabic roots/ن ظ م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%B8_%D9%85",
+			"revisionId": 93158728,
+			"fetchedOn": "2026-12-04",
+			"sha256": "86066fb8c4126553d493b290231f6567ef83d6ae57f5eca671ab71fdd0c954d2"
+		},
+		"urd": {
+			"root": "ءرض",
+			"slug": "urd",
+			"title": "Appendix:Arabic roots/ء ر ض",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A1_%D8%B1_%D8%B6",
+			"revisionId": 93157125,
+			"fetchedOn": "2026-12-04",
+			"sha256": "b7cdaded5b8bcf2e6aeb57d5e73301c6eb15d4a840c10e1508ec56da8691456f"
+		},
+		"dwr": {
+			"root": "دور",
+			"slug": "dwr",
+			"title": "Appendix:Arabic roots/د و ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AF_%D9%88_%D8%B1",
+			"revisionId": 93157731,
+			"fetchedOn": "2026-12-04",
+			"sha256": "f06ff94cc2523fd409b12e0ff352312ed75d5495b31a5544809bbbf074371614"
+		},
+		"hsn": {
+			"root": "حسن",
+			"slug": "hsn",
+			"title": "Appendix:Arabic roots/ح س ن",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D8%B3_%D9%86",
+			"revisionId": 93157589,
+			"fetchedOn": "2026-12-04",
+			"sha256": "3a55ff3ce8a12bfb78b33e140007dd4840b8ffba4cdef0e12c95338e3949e729"
+		},
+		"rkz": {
+			"root": "ركز",
+			"slug": "rkz",
+			"title": "Appendix:Arabic roots/ر ك ز",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D9%83_%D8%B2",
+			"revisionId": 93157808,
+			"fetchedOn": "2026-12-04",
+			"sha256": "c8d9fae764cd534f64a0e8a280b9b210cb90ec4ab5290258030dbb1398ce0f94"
+		},
+		"shrk": {
+			"root": "شرك",
+			"slug": "shrk",
+			"title": "Appendix:Arabic roots/ش ر ك",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D8%B1_%D9%83",
+			"revisionId": 93157949,
+			"fetchedOn": "2026-12-04",
+			"sha256": "74fd9dacd70a01cd1d0ab97fae9386a879365024f5d7843cf2d996c94af4cc17"
+		},
+		"dhkr": {
+			"root": "ذكر",
+			"slug": "dhkr",
+			"title": "Appendix:Arabic roots/ذ ك ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B0_%D9%83_%D8%B1",
+			"revisionId": 93157751,
+			"fetchedOn": "2026-12-04",
+			"sha256": "fb429bd1694d1fd50f9f178d4ab483075feb75697a65e85050742e76186c634a"
+		},
+		"qrr": {
+			"root": "قرر",
+			"slug": "qrr",
+			"title": "Appendix:Arabic roots/ق ر ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%B1_%D8%B1",
+			"revisionId": 93158469,
+			"fetchedOn": "2026-12-04",
+			"sha256": "bd3eb58bf25e4a1bc1c488cb8c07e5698981cdc68757ffb7f38a387b97d560a8"
 		}
+	},
+	"lemmas": {
+		"mwh": [
+			{
+				"title": "ماء",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D8%A1",
+				"file": "lemmas/mwh-1.wikitext",
+				"revisionId": 96022878,
+				"fetchedOn": "2026-12-04",
+				"sha256": "792389a991d8d27d8a14d9ae7b007a3220bdc79c75988292416c1d36e8e96df3"
+			},
+			{
+				"title": "مياه",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%8A%D8%A7%D9%87",
+				"file": "lemmas/mwh-2.wikitext",
+				"revisionId": 93332382,
+				"fetchedOn": "2026-12-04",
+				"sha256": "e54f492653ff9bf8d5a471c17481704443c2d534d0c8301ca43f9b78e487d403"
+			},
+			{
+				"title": "موه",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%87",
+				"file": "lemmas/mwh-3.wikitext",
+				"revisionId": 33098299,
+				"fetchedOn": "2026-12-04",
+				"sha256": "7e2e41ba6b6e53b1f8261244af80f8b8429fbb2a181e1e0c9a13ed743e7e679f"
+			}
+		],
+		"qlm": [
+			{
+				"title": "قلم",
+				"url": "https://en.wiktionary.org/wiki/%D9%82%D9%84%D9%85",
+				"file": "lemmas/qlm-1.wikitext",
+				"revisionId": 96016944,
+				"fetchedOn": "2026-12-04",
+				"sha256": "5c518bb3089f8e933c927e176231b2bd737d803fa2d4e4d3551d5696d495021f"
+			},
+			{
+				"title": "مقلمة",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%82%D9%84%D9%85%D8%A9",
+				"file": "lemmas/qlm-2.wikitext",
+				"revisionId": 95813615,
+				"fetchedOn": "2026-12-04",
+				"sha256": "d072b8a795612e17048b8c7b57fc32bce1cbe3a810653a5743b42a697e93353f"
+			},
+			{
+				"title": "تقليم",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D9%84%D9%8A%D9%85",
+				"file": "lemmas/qlm-3.wikitext",
+				"revisionId": 93323837,
+				"fetchedOn": "2026-12-04",
+				"sha256": "1262f6988af0240dab26bccd32cab2dd881ef66035b60b94d0bba605c57903de"
+			}
+		],
+		"wzf": [
+			{
+				"title": "وظيفة",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D8%B8%D9%8A%D9%81%D8%A9",
+				"file": "lemmas/wzf-1.wikitext",
+				"revisionId": 93333300,
+				"fetchedOn": "2026-12-04",
+				"sha256": "bc1d06688fc3ce39c07dde61b79d5d60fa0b5814100e643626cc9205adcbcd6a"
+			},
+			{
+				"title": "موظف",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D8%B8%D9%81",
+				"file": "lemmas/wzf-2.wikitext",
+				"revisionId": 93332356,
+				"fetchedOn": "2026-12-04",
+				"sha256": "3afa75564131c14ee5b881963b64b2812f5b5b89cc5434f2370c793d5b33c2fe"
+			},
+			{
+				"title": "توظيف",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%B8%D9%8A%D9%81",
+				"file": "lemmas/wzf-3.wikitext",
+				"revisionId": 93324164,
+				"fetchedOn": "2026-12-04",
+				"sha256": "89e9b574d61f4ec0912b5dc1969edb7c2ebe84a804b634bfdce32ee0ee3f601e"
+			},
+			{
+				"title": "وظف",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D8%B8%D9%81",
+				"file": "lemmas/wzf-4.wikitext",
+				"revisionId": 95375093,
+				"fetchedOn": "2026-12-04",
+				"sha256": "a1ffc7c74ebde4181e3becb8006b152fdc580ebf114ad3955df189d9b5531df6"
+			}
+		],
+		"nzf": [
+			{
+				"title": "نظيف",
+				"url": "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D9%8A%D9%81",
+				"file": "lemmas/nzf-1.wikitext",
+				"revisionId": 93332722,
+				"fetchedOn": "2026-12-04",
+				"sha256": "3e7a108d93140e1ed812fd303cd62ca3238de2137ee39c425c404b41e32390f0"
+			},
+			{
+				"title": "نظافة",
+				"url": "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D8%A7%D9%81%D8%A9",
+				"file": "lemmas/nzf-2.wikitext",
+				"revisionId": 93332717,
+				"fetchedOn": "2026-12-04",
+				"sha256": "50edc2250a0aa76e9a499f9a8a51103266019139b109737bb3fcfe70c5c680a4"
+			},
+			{
+				"title": "تنظيف",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%86%D8%B8%D9%8A%D9%81",
+				"file": "lemmas/nzf-3.wikitext",
+				"revisionId": 93324042,
+				"fetchedOn": "2026-12-04",
+				"sha256": "b326b3b985e32c6b8553b1906fa76822da9f683b64e0dcda6d7ed05f1af1de7f"
+			},
+			{
+				"title": "نظف",
+				"url": "https://en.wiktionary.org/wiki/%D9%86%D8%B8%D9%81",
+				"file": "lemmas/nzf-4.wikitext",
+				"revisionId": 88978122,
+				"fetchedOn": "2026-12-04",
+				"sha256": "5c806d9d577b0144e0254008b817cdacaf9773c7a344847baa1953ea72813886"
+			}
+		]
 	}
 }

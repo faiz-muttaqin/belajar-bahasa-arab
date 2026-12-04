@@ -1,3 +1,22 @@
+/**
+ * A root with a curated family. `lane` is the spelling of the root heading in Lane's Lexicon when
+ * it differs from the Wiktionary spelling. `appendix: false` marks a root without a Wiktionary
+ * `Appendix:Arabic roots/…` page: nothing is fetched or stored for it, and its family rests on
+ * Lane's article and the other sources instead.
+ */
+export type ListedRoot = {
+	root: string;
+	slug: string;
+	lane?: string;
+	appendix?: false;
+	/**
+	 * Titles of Wiktionary entries (main namespace, letters without harakat) that are fetched and
+	 * stored beside the appendix pages, for roots whose Lane article is too short to carry the
+	 * words that the lessons use. Each is cited as a source of its own (`wiktLemma`).
+	 */
+	lemmas?: readonly string[];
+};
+
 /** The twelve roots of the KA-03 pilot. */
 export const PILOT_ROOTS = [
 	{ root: 'غفر', slug: 'ghfr' },
@@ -24,7 +43,7 @@ export const wiktionaryRootTitle = (root: string) => `Appendix:Arabic roots/${[.
  * Wiktionary spelling: Lane writes an initial hamza as ا and a medial or final one as أ, where
  * Wiktionary writes ء.
  */
-export const KA05_WAVE1_ROOTS: readonly { root: string; slug: string; lane?: string }[] = [
+export const KA05_WAVE1_ROOTS: readonly ListedRoot[] = [
 	{ root: 'طلب', slug: 'tlb' },
 	{ root: 'درس', slug: 'drs' },
 	{ root: 'قرء', slug: 'qra', lane: 'قرأ' },
@@ -57,8 +76,58 @@ export const KA05_WAVE1_ROOTS: readonly { root: string; slug: string; lane?: str
 	{ root: 'برد', slug: 'brd' }
 ];
 
-/** Every root with curated content or a stored Wiktionary page: pilot, then wave 1. */
-export const ALL_ROOTS: readonly { root: string; slug: string; lane?: string }[] = [
-	...PILOT_ROOTS,
-	...KA05_WAVE1_ROOTS
+/**
+ * KA-05 wave 2: the next roots of the ranking in `data/roots/ka05-candidates.json`, among them
+ * the roots that wave 1 skipped because no Appendix page or no Lane article was found (the audit
+ * of wave 2 records which source each root rests on). The ranking misreads a few roots (it lists
+ * ماء under مءي and موء, باب under بوب and بيب); the roots here are the real ones, chosen by hand.
+ */
+export const KA05_WAVE2_ROOTS: readonly ListedRoot[] = [
+	{ root: 'بوب', slug: 'bwb', appendix: false },
+	{ root: 'بيت', slug: 'byt', appendix: false },
+	{ root: 'موه', slug: 'mwh', appendix: false, lemmas: ['ماء', 'مياه', 'موه'] },
+	{ root: 'فعل', slug: 'fal' },
+	{ root: 'سوق', slug: 'swq', appendix: false },
+	{ root: 'قلم', slug: 'qlm', appendix: false, lemmas: ['قلم', 'مقلمة', 'تقليم'] },
+	{ root: 'وظف', slug: 'wzf', appendix: false, lemmas: ['وظيفة', 'موظف', 'توظيف', 'وظف'] },
+	{ root: 'رجل', slug: 'rjl', appendix: false },
+	{ root: 'نظف', slug: 'nzf', appendix: false, lemmas: ['نظيف', 'نظافة', 'تنظيف', 'نظف'] },
+	{ root: 'سبب', slug: 'sbb' },
+	{ root: 'مرض', slug: 'mrd' },
+	{ root: 'رود', slug: 'rwd', appendix: false },
+	{ root: 'قدم', slug: 'qdm' },
+	{ root: 'عدد', slug: 'add' },
+	{ root: 'سجل', slug: 'sjl', appendix: false },
+	{ root: 'قصر', slug: 'qsr' },
+	{ root: 'لعب', slug: 'lab', appendix: false },
+	{ root: 'بدء', slug: 'bda', lane: 'بدأ', appendix: false },
+	{ root: 'حمر', slug: 'hmr' },
+	{ root: 'علن', slug: 'aln' },
+	{ root: 'عظم', slug: 'azm' },
+	{ root: 'ءخر', slug: 'akhr', lane: 'اخر' },
+	{ root: 'مطر', slug: 'mtr' },
+	{ root: 'عود', slug: 'awd' },
+	{ root: 'نظم', slug: 'nzm' },
+	{ root: 'ءرض', slug: 'urd', lane: 'ارض' },
+	{ root: 'دور', slug: 'dwr' },
+	{ root: 'حسن', slug: 'hsn' },
+	{ root: 'ركز', slug: 'rkz' },
+	{ root: 'شرك', slug: 'shrk' },
+	{ root: 'ذكر', slug: 'dhkr' },
+	{ root: 'قرر', slug: 'qrr' }
 ];
+
+/** Every root with curated content: pilot, wave 1, wave 2. */
+export const ALL_ROOTS: readonly ListedRoot[] = [
+	...PILOT_ROOTS,
+	...KA05_WAVE1_ROOTS,
+	...KA05_WAVE2_ROOTS
+];
+
+/** The roots whose Wiktionary appendix page is fetched and stored. */
+export const APPENDIX_ROOTS: readonly ListedRoot[] = ALL_ROOTS.filter(
+	(item) => item.appendix !== false
+);
+
+/** Wiktionary entry file for the i-th lemma of a root (see `lemmas` in the manifest). */
+export const lemmaFile = (slug: string, index: number) => `lemmas/${slug}-${index + 1}.wikitext`;

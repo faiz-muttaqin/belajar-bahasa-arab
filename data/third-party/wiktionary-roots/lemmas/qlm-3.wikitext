@@ -1,0 +1,18 @@
+==Arabic==
+{{ar-rootbox|ق ل م}}
+
+===Etymology===
+{{ety|ar|id=trimming|:root|ق ل م<id:root>|tree=1}}
+{{ar-verbal noun}} of {{l|ar|قَلَّمَ}}.
+
+===Pronunciation===
+{{ar-pr|تَقْلِيم}}
+* {{rhymes|ar|iːm|s=2}}
+
+===Noun===
+{{ar-noun|تَقْلِيم|m}}
+
+# {{ar-verbal noun of|قَلَّمَ|form=II}}
+
+====Declension====
+{{ar-decl-noun|تَقْلِيم}}

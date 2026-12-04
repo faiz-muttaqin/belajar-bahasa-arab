@@ -1,0 +1,44 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|-}}, cognate to {{cog|he|פ־ע־ל|tr=p-'-l}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[doing]]; [[perform]]ing actions
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[do]]
+|I-vn-head=فَعْل,فِعْل,فَعَال,فَعْلَة,فِعْلَة|I-ap=+|I-pp=+
+|II=to activate; to effectuate
+|III=to cause (something) to react|III-vn-head=فِعَال,مُفَاعَلَة
+|V=to become activated; to come into operation|V-pp=-
+|VI-vn=interaction
+|VI=to interact; to combine (with something); to react
+|VII=to undergo (something); to be influenced; to be moved|VII-pp=+
+|VIII=to concoct; to invent; to create; to fabricate
+|X=to forge (writing); to slander; to make false allegations against
+}}
+
+; Nouns and other parts of speech
+{{col|ar
+|اِفْتِعَال
+|تَفْعِيل
+|فَاعِل
+|* أَفْعَل
+|* فَاعِلَة
+|فَعْل
+|فِعْل
+|* فِعْلًا
+|* فِعْلِيّ
+|** فِعْلِيَّة
+|** فِعْلِيًّا
+|فَعْلَة
+|فَعَّال
+|* فَعَالِيَة,فَعَّالِيَّة
+|مَفْعُول
+|مَفْعُولٌ بِهِ
+|مُفَاعِل
+}}

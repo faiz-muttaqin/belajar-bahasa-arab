@@ -1,0 +1,30 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[termination]]}}
+
+====Descendants====
+; Verbs
+{{ar-verb forms
+|II=to [[postpone]], [[set back]], [[delay]]
+|II-vn=[[delay]], [[deferment]], [[postponement]]
+|II-ap=
+|II-pp=
+|V=to [[go back]], [[retreat]], be late, come last
+|V-vn=
+|V-ap=
+}}
+
+; Adjectives
+* {{l|ar|آخِر|t=last, ultimate}}
+* {{l|ar|أَخِر|t=outcast, [[distant]], [[remote]]}}
+* {{l|ar|أَخِير|t=last, final, most recent}}
+
+; Nouns and other parts of speech
+* {{l|ar|آخِر|t=[[end]], [[conclusion]], bottom}}
+* {{l|ar|أُخُر|t=back part}}
+* {{l|ar|أَخِيرًا|tr=ʔaḵīrān|t=[[finally]], [[at last]], [[recently]]}}
+* {{l|ar|مُؤَخَّرَة|t=[[buttocks]], [[backside]]}}

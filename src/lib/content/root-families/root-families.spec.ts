@@ -1,17 +1,26 @@
-import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { ALL_ROOTS, wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import { MAX_QUOTE_LENGTH, validateRootFamilies } from '#lib/domain/roots/validate.js';
 import { plainText } from '#lib/domain/roots/wiktionary.js';
 import { rootFamilies, rootFamilyByRoot } from './index.js';
-import { WIKTIONARY_REVISIONS, type RootSlug } from './sources.js';
+import {
+	WIKTIONARY_LEMMA_REVISIONS,
+	WIKTIONARY_REVISIONS,
+	type LemmaSlug,
+	type RootSlug
+} from './sources.js';
 
 const registry = JSON.parse(readFileSync('data/sources/registry.json', 'utf8')) as {
 	sources: { id: string }[];
 };
 const manifest = JSON.parse(
 	readFileSync('data/third-party/wiktionary-roots/manifest.json', 'utf8')
-) as { metas: Record<string, { root: string; title: string; revisionId: number }> };
+) as {
+	metas: Record<string, { root: string; title: string; revisionId: number }>;
+	lemmas: Record<string, { title: string; file: string; revisionId: number; sha256: string }[]>;
+};
 const laneData = JSON.parse(readFileSync('data/third-party/lane/root-articles.json', 'utf8')) as {
 	roots: Record<string, { entries: { locator: string; text: string }[] }[]>;
 };
@@ -32,7 +41,7 @@ describe('curated root families', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
 	});
 
-	it('cover each listed root once (pilot and KA-05 wave 1), with the slug of the list', () => {
+	it('cover each listed root once (pilot, KA-05 waves 1 and 2), with the slug of the list', () => {
 		for (const { root, slug } of ALL_ROOTS) {
 			const family = rootFamilies.find((item) => item.root === root);
 			expect(family?.slug, root).toBe(slug);
@@ -41,10 +50,40 @@ describe('curated root families', () => {
 	});
 
 	it('records the Wiktionary revision that the manifest stores', () => {
-		for (const { root, slug } of ALL_ROOTS) {
+		for (const { root, slug, appendix } of ALL_ROOTS) {
 			const meta = manifest.metas[slug];
+			if (appendix === false) {
+				// no appendix page: nothing stored, nothing to cite
+				expect(meta, root).toBeUndefined();
+				expect(WIKTIONARY_REVISIONS, root).not.toHaveProperty(slug);
+				continue;
+			}
 			expect(meta?.title).toBe(wiktionaryRootTitle(root));
 			expect(meta?.revisionId).toBe(WIKTIONARY_REVISIONS[slug as RootSlug]);
+		}
+	});
+
+	it('stores the Wiktionary entries listed under `lemmas`, with their revisions and checksums', () => {
+		for (const { root, slug, lemmas } of ALL_ROOTS) {
+			if (!lemmas) {
+				expect(manifest.lemmas[slug], root).toBeUndefined();
+				continue;
+			}
+			const stored = manifest.lemmas[slug] ?? [];
+			expect(
+				stored.map((meta) => meta.title),
+				root
+			).toEqual([...lemmas]);
+			for (const meta of stored) {
+				const file = `data/third-party/wiktionary-roots/${meta.file}`;
+				expect(createHash('sha256').update(readFileSync(file)).digest('hex'), file).toBe(
+					meta.sha256
+				);
+				expect(
+					(WIKTIONARY_LEMMA_REVISIONS[slug as LemmaSlug] as Record<string, number>)[meta.title],
+					file
+				).toBe(meta.revisionId);
+			}
 		}
 	});
 
@@ -65,11 +104,21 @@ describe('curated root families', () => {
 			];
 			it(`${family.root}`, () => {
 				const title = wiktionaryRootTitle(family.root);
+				const listed = ALL_ROOTS.find((item) => item.root === family.root);
+				const hasAppendix = listed?.appendix !== false;
+				const storedLemmas = manifest.lemmas[family.slug] ?? [];
 				for (const ref of refs) {
 					if (ref.sourceId === 'lane') {
 						expect(laneEntry(family.root, ref.locator), ref.locator).toBeTruthy();
 					} else if (ref.sourceId === 'wiktionary-roots') {
-						expect(ref.locator.startsWith(`${title}, rev. `), ref.locator).toBe(true);
+						const lemma = /^Wiktionary, entri (\S+), rev\. (\d+)(?:, |$)/u.exec(ref.locator);
+						if (lemma) {
+							const meta = storedLemmas.find((item) => item.title === lemma[1]);
+							expect(meta?.revisionId, ref.locator).toBe(Number(lemma[2]));
+						} else {
+							expect(hasAppendix, `${ref.locator}: this root has no appendix page`).toBe(true);
+							expect(ref.locator.startsWith(`${title}, rev. `), ref.locator).toBe(true);
+						}
 					} else if (ref.sourceId === 'wiktionary') {
 						expect(verbIds.has(ref.locator.split('#')[1] ?? ''), ref.locator).toBe(true);
 					} else if (ref.sourceId === 'maqayis') {
@@ -86,16 +135,15 @@ describe('curated root families', () => {
 			});
 
 			it(`${family.root}: English quotes are verbatim from the stored source`, () => {
-				const wikitext = readFileSync(
-					`data/third-party/wiktionary-roots/${family.slug}.wikitext`,
-					'utf8'
-				);
+				const file = `data/third-party/wiktionary-roots/${family.slug}.wikitext`;
+				const wikitext = existsSync(file) ? readFileSync(file, 'utf8') : undefined;
 				for (const quote of family.core.quotes) {
 					expect(quote.text.length).toBeLessThanOrEqual(MAX_QUOTE_LENGTH);
 					if (quote.sourceId === 'lane') {
 						expect(laneEntry(family.root, quote.locator)?.text, quote.text).toContain(quote.text);
 					} else if (quote.sourceId === 'wiktionary-roots') {
-						expect(plainText(wikitext), quote.text).toContain(quote.text);
+						expect(wikitext, `${quote.text}: no appendix page stored`).toBeDefined();
+						expect(plainText(wikitext ?? ''), quote.text).toContain(quote.text);
 					}
 				}
 			});

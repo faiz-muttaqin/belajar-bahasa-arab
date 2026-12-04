@@ -1,0 +1,31 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[cause|causing]] or [[blame|blaming]]
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+|I-vn-head=سَبّ
+|II=+
+|III=+
+|V=+
+|VI=+
+|VIII=+
+}}
+
+; Nouns
+<!-- meaning not clearly related to causing or blaming:
+* {{l|ar|سِبَّة}}
+* {{l|ar|سَبِيب}}
+-->
+* {{l|ar|سَبَب}}
+** {{l|ar|سَبَبِيَّة}}
+* {{l|ar|سَبَّاب}}
+** {{l|ar|سَبَّابّة}}
+
+===References===
+{{R:ar:Wehr-4|سب}}

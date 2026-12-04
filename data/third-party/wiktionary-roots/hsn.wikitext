@@ -1,0 +1,26 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+{{rfe|ar}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|Related to [[goodness]].}}
+
+====Derived terms====
+{{ar-verb forms|u
+|I=+|I-vn-head=حُسْن|I-ap-head=حَسَن|I-pp=-
+|II=+|II-vn=+|II-ap=+|II-pp=+
+|IV=+|IV-vn=+|IV-ap=+
+|V=+|V-vn=+|V-ap=+|V-pp=+
+|X=+|X-vn=+|X-ap=+|X-pp=+
+|}}
+
+* {{l|ar|حَسْنَاء}}
+* {{l|ar|حَسَن}}
+* {{l|ar|حَسَّان}}
+* {{l|ar|حَسَنَة}}
+* {{l|ar|أَحْسَن}}
+* {{l|ar|مَحَاسِن|pos=plurale tantum}}

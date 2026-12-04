@@ -151,6 +151,32 @@ describe('hamza roots (KA-05)', () => {
 	});
 });
 
+describe('a final ه that surfaces as a hamza (KA-05 wave 2)', () => {
+	it('reads مَاء as the root موه, and only in the last position', () => {
+		expect(matchesRoot('مَاء', 'موه')).toBe(true);
+		expect(matchesRoot('مِيَاه', 'موه')).toBe(true);
+		expect(matchesRoot('مَاء', 'هوم')).toBe(false);
+		expect(matchesRoot('مَاء', 'مكر')).toBe(false);
+	});
+});
+
+describe('doubled radicals written with shadda (KA-05 wave 2)', () => {
+	it.each([
+		['عَدَّ', 'عدد'],
+		['مُعَدّ', 'عدد'],
+		['سَبّ', 'سبب'],
+		['مَقَرّ', 'قرر'],
+		['اِسْتَقَرَّ', 'قرر'],
+		['عَدَد', 'عدد']
+	])('%s fits %s', (word, root) => {
+		expect(matchesRoot(word, root)).toBe(true);
+	});
+	it('does not let shadda stand for a letter that is not doubled in the root', () => {
+		expect(matchesRoot('عَدَّ', 'عدل')).toBe(false);
+		expect(matchesRoot('سَبّ', 'سقط')).toBe(false);
+	});
+});
+
 describe('assimilation of the ت of Form VIII', () => {
 	it('reads اِصْطِبَار of صبر as اِفْتِعَال', () => {
 		expect(patternsOf('اِصْطِبَار', 'صبر').map(normalizePattern)).toContain(normalizePattern('اِفْتِعَال'));

@@ -1,0 +1,21 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|*ḳ-d-m}}.
+
+===Root===
+{{ar-root-head}}
+
+# to [[precede]], come [[before]]
+# to [[come forth]], [[arrive]]
+# [[old]], [[ancient]], [[primal]]
+
+====Derived terms====
+{{ar-verb forms|ق|د|م|a|I=+
+|II=+
+|IV=+
+|V=+
+|VI=+
+|VII=+
+|X=+}}

@@ -1,0 +1,99 @@
+==Arabic==
+{{ar-rootbox|و ظ ف}}
+
+===Etymology===
+{{ety|ar|id=employee|:root|و ظ ف<id:root>|tree=1}}
+{{ar-passive participle}} of {{m|ar|وَظَّفَ}}.
+
+===Pronunciation===
+{{ar-pr|مُوَظَّف}}
+
+===Noun===
+{{ar-noun+|مُوَظَّف|m|pl=+}}
+
+# [[employee]]
+# [[official]], [[dignitary]]
+# [[civil servant]]
+
+====Declension====
+{{ar-decl-gendered-noun|مُوَظَّف|pl=مُوَظَّفُون}}
+
+====Descendants====
+* {{desc|fa|موظف|tr=movazzaf|bor=1}}
+* {{desc|ota|موظف|tr=muvazzaf|bor=1}}
+** {{desc|tr|muvazzaf|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}
+
+{{C|ar|Occupations}}
+
+==Egyptian Arabic==
+{{arz-root|و ظ ف}}
+
+===Etymology===
+{{ety|arz|:lbor|ar:مُوَظَّف|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|arz|/muˈwazˤ.zˤaf/|[muˈwɑzˤ.zˤɑf]}}
+
+===Noun===
+{{arz-noun|head=موظّف|g=m|tr=muwaẓẓaf|pl=موظّفين|pltr=muwaẓẓafīn}}
+
+# [[employee]]
+
+{{C|arz|Occupations}}
+
+==Ottoman Turkish==
+
+===Etymology===
+{{ety|ota|:bor|ar:مُوَظَّف|text=+|tree=1}}
+
+===Adjective===
+{{head|ota|adjective|tr=muvazzaf}}
+
+# [[salaried]], [[paid]]; especially, [[mercenary]] [[troops]]
+# [[fixed]], [[regular]] {{q|tax}}
+
+====Descendants====
+* {{desc|tr|muvazzaf}}
+
+===Further reading===
+* {{R:ota:BdM|موظف|vol=II|page=797}}
+* {{R:tr:Nishanyan|muvazzaf}}
+* {{R:ota:Redhouse|page=2032}}
+
+{{C|ota|Occupations}}
+
+==Persian==
+
+===Etymology===
+{{bor+|fa|ar|مُوَظَّف}}.{{root|fa|ar|و ظ ف}}
+
+===Pronunciation===
+{{fa-IPA|muwazˈzaf}}
+
+===Adjective===
+{{fa-adj|cls=مُوَظَّف}}
+
+# [[charged]], [[bound]]; having the [[responsibility]] to
+
+===Further reading===
+* {{NPED}}
+
+==South Levantine Arabic==
+{{ajp-root|و ظ ف}}
+
+===Etymology===
+{{ety|ajp|:lbor|ar:مُوَظَّف|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|muwaẓẓaf<p:muˈwɑzˤ.zˤɑf>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Mohammad-LPA-موظّف.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-noun|head=موظّف|g=m|tr=muwaẓẓaf|pl=موظّفين|pltr=muwaẓẓafīn}}
+
+# [[employee]]
+
+{{C|ajp|Occupations}}

@@ -1,0 +1,48 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[returning]], to coming back
+
+====Derived terms====
+{{ar-verb forms
+|a|I=to [[return]], [[go back]]
+|I-vn-head=عَوْد,عَوْدَة,مَعَاد
+|I2-pv=i|I2=to visit (a patient)
+|I2-vn-head=عِيَادَة
+|II=+
+|II2=+
+|II2-head=عَيَّدَ
+|II2-vn-head=تَعْيِيد
+|II2-ap-head=مُعَيِّد
+|II2-pp-head=مُعَيَّد
+|III=+
+|III-vn-head=مُعَاوَدَة
+|III2=+
+|III2-head=عَايَدَ
+|III2-vn-head=مُعَايَدَة
+|III2-ap-head=مُعَايِد
+|III2-pp-head=مُعَايَد
+|IV=to [[repeat]], [[bring back]], [[restore]]
+|V=+
+|VIII=to [[get used to]]
+|X=+
+}}
+
+; Nouns and adjectives
+* {{l|ar|عَادَة||[[custom]]}}
+* {{l|ar|عَادَةً||[[usually]]}}
+* {{l|ar|عِيد}}
+* {{l|ar|عَوَّاد}}
+* {{l|ar|عَادِيّ}}
+* {{l|ar|اِعْتِيَادِيّ}}
+* {{l|ar|أَعْوَد}}
+* {{l|ar|عَائِد}}
+* {{l|ar|عَوْدَة}}
+* {{l|ar|عِيَادَة}}
+* {{l|ar|عِيدِيَّة}}
+* {{l|ar|مَعَاد}}
+* {{l|ar|عَوْدِيّ|pos=adj|t={{l|en|recursive}}|g=m}}
+** {{l|ar|عَوْدِيَّة|pos=noun|t={{l|en|recursion}}|g=f}}

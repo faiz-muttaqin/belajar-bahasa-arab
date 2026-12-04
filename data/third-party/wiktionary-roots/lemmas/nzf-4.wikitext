@@ -1,0 +1,50 @@
+==Arabic==
+
+===Etymology 1.1===
+{{ar-rootbox|ن ظ ف}}
+
+====Pronunciation====
+{{ar-pr|نَظُفَ}}
+
+====Verb====
+{{ar-verb|I/u~u.vn:نَظافَة.ap:++}}
+
+# {{lb|ar|stative|intransitive}} to be [[clean]]
+
+=====Conjugation=====
+{{ar-conj|I/u~u.vn:نَظافَة.ap:++}}
+
+===Etymology 1.2===
+
+====Pronunciation====
+{{ar-pr|نَظَّفَ}}
+
+====Verb====
+{{ar-verb|II}}
+
+# {{lb|ar|transitive|causative}} to [[clean]]
+#: {{uxa|ar|أَغْسِلُ يَدَيَّ وَوَجْهِي بِالْمَاءِ الْبَارِدِ وَالصَّابُونِ وَ'''أُنَظِّفُ''' أَسْنَانِي بِفُرْشَةِ الْأَسْنَانِ.|I wash my hands and face with cold water and soap and '''clean''' my teeth with a toothbrush.|subst=وَوَجْهِي/وَ-وَجْهِي,وَالصَّابُونِ وَ/وَ-ٱلصَّابُونِ وَ-,بِفُرْشَةِ/بِ-فُرْشَةِ}}
+
+=====Conjugation=====
+{{ar-conj|II}}
+
+=====Descendants=====
+* {{desc|mt|naddaf}}
+
+===References===
+* {{R:ar:Wehr-4|نظف}}
+
+{{C|ar|Hygiene}}
+
+==South Levantine Arabic==
+
+===Pronunciation===
+* {{ajp-IPA|naḍḍaf<p:ˈnɑdˤ.dˤɑf>}}
+
+===Verb===
+{{ajp-verb|II|head=نظّف|tr=naḍḍaf|pres=بنظّف|prestr=binaḍḍef}}
+
+# {{alternative spelling of|ajp|نضّف|tr=naḍḍaf}}
+
+====Conjugation====
+{{ajp-conj/2A|ن|ظ|ف|n|ḍ|f}}
