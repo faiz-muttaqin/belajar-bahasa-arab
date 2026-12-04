@@ -72,10 +72,14 @@ test('deep links and original phrase examples remain in static HTML with JavaScr
 	await expect(page.locator('#kata-msa-kitab')).toContainText('كِتَابٌ جَدِيدٌ');
 	await expect(page.locator('#kata-msa-internet')).toContainText('Kata serapan');
 	const research = page.locator('#kata-msa-hasub details');
-	await expect(research).toContainText('Bukti pustaka · 6 klaim');
+	await expect(research).toContainText('Bukti pustaka · 7 kolom didukung');
 	await research.locator('summary').click();
 	await expect(research).toContainText('Verifikasi sebagian');
-	await expect(research.getByRole('link', { name: 'Lihat sumber' })).toHaveCount(6);
+	await expect(research.getByRole('link', { name: 'Lihat sumber' })).toHaveCount(13);
+	const verified = page.locator('#kata-msa-rajul details');
+	await verified.locator('summary').click();
+	await expect(verified).toContainText('Terverifikasi riset');
+	await expect(verified.getByRole('link', { name: 'Lihat sumber' })).toHaveCount(10);
 	await expect(page.locator('#kata-msa-internet')).toContainText('Serapan · draf');
 	await expect(page.locator('#kata-msa-hasub')).not.toContainText('Serapan · draf');
 });

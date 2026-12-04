@@ -16,3 +16,6 @@ bun.lockb
 /data/wiktionary/
 /data/recall/
 /data/third-party/**/*.json
+
+# LM-02 research audit record (see docs/research/2026-12-04-msa-claim-audit.md)
+/data/research/
