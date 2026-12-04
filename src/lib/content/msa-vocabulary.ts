@@ -11,6 +11,7 @@ import { msaModernVocabulary } from './msa-modern-vocabulary.js';
 import { msaHealthVocabulary } from './msa-health-vocabulary.js';
 import { msaNewsScienceVocabulary } from './msa-news-science-vocabulary.js';
 import { msaResearchAudits } from './msa-research.js';
+import { msaClaimAudit, msaClaimAuditSources } from './msa-claim-audits.js';
 
 /**
  * First-party Indonesian glosses and a deliberately SMALL MSA starter set.
@@ -67,7 +68,7 @@ masjid|مَسْجِدٌ|masjid|noun
 mustashfa|مُسْتَشْفًى|rumah sakit|noun
 suq|سُوقٌ|pasar|noun
 matam|مَطْعَمٌ|restoran|noun
-mahattah|مَحَطَّةٌ|stasiun, terminal|noun
+mahattah|مَحَطَّةٌ|stasiun|noun
 matar|مَطَارٌ|bandara|noun
 matjar|مَتْجَرٌ|toko|noun
 `,
@@ -77,13 +78,13 @@ qalam|قَلَمٌ|pena|noun
 waraqah|وَرَقَةٌ|lembar kertas|noun
 tawilah|طَاوِلَةٌ|meja|noun
 nafidhah|نَافِذَةٌ|jendela|noun
-thawb|ثَوْبٌ|pakaian, jubah|noun
+thawb|ثَوْبٌ|pakaian, baju|noun
 hidha|حِذَاءٌ|sepatu|noun
 nazzarah|نَظَّارَةٌ|kacamata|noun
 sayyarah|سَيَّارَةٌ|mobil|noun
 darrajah|دَرَّاجَةٌ|sepeda|noun
 hafilah|حَافِلَةٌ|bus|noun
-qitar|قِطَارٌ|kereta|noun
+qitar|قِطَارٌ|kereta api|noun
 kharitah|خَرِيطَةٌ|peta|noun
 jaridah|جَرِيدَةٌ|surat kabar|noun
 surah-photo|صُورَةٌ|gambar, foto|noun
@@ -123,7 +124,7 @@ thalj|ثَلْجٌ|salju|noun
 yawm|يَوْمٌ|hari|noun
 laylah|لَيْلَةٌ|malam|noun
 sabah|صَبَاحٌ|pagi|noun
-masa|مَسَاءٌ|sore, malam hari|noun
+masa|مَسَاءٌ|sore, petang|noun
 usbu|أُسْبُوعٌ|pekan|noun
 shahr|شَهْرٌ|bulan (kalender)|noun
 sanah|سَنَةٌ|tahun|noun
@@ -132,7 +133,7 @@ waqt|وَقْتٌ|waktu|noun
 daqiqah|دَقِيقَةٌ|menit|noun
 lahzah|لَحْظَةٌ|sekejap|noun
 bidayah|بِدَايَةٌ|awal, permulaan|noun
-nihayah|نِهَايَةٌ|akhir, penutup|noun
+nihayah|نِهَايَةٌ|akhir, ujung|noun
 `,
 	qualities: `
 jadid|جَدِيدٌ|baru|adjective
@@ -157,7 +158,7 @@ qarib|قَرِيبٌ|dekat|adjective
 baid|بَعِيدٌ|jauh|adjective
 muhimm|مُهِمٌّ|penting|adjective
 mumkin|مُمْكِنٌ|mungkin, dapat dilakukan|adjective
-daruri|ضَرُورِيٌّ|perlu, mendesak|adjective
+daruri|ضَرُورِيٌّ|perlu, sangat penting|adjective
 mufid|مُفِيدٌ|bermanfaat|adjective
 said|سَعِيدٌ|bahagia|adjective
 hazin|حَزِينٌ|sedih|adjective
@@ -178,8 +179,8 @@ shashah|شَاشَةٌ|layar|noun
 shabakah|شَبَكَةٌ|jaringan|noun
 barnamaj|بَرْنَامَجٌ|program|noun
 tatbiq|تَطْبِيقٌ|aplikasi, penerapan|noun
-mawqi-iliktruni|مَوْقِعٌ إِلِكْتُرُونِيٌّ|situs web|noun
-barid-iliktruni|بَرِيدٌ إِلِكْتُرُونِيٌّ|surat elektronik, email|noun
+mawqi-iliktruni|مَوْقِعٌ إِلِكْتْرُونِيٌّ|situs web|noun
+barid-iliktruni|بَرِيدٌ إِلِكْتْرُونِيٌّ|surat elektronik, email|noun
 kalimat-murur|كَلِمَةُ مُرُورٍ|kata sandi|noun
 milaff|مِلَفٌّ|berkas, file|noun
 bayanat|بَيَانَاتٌ|data|noun
@@ -198,7 +199,7 @@ sabah-khayr|صَبَاحُ الْخَيْرِ|selamat pagi|expression
 masa-khayr|مَسَاءُ الْخَيْرِ|selamat sore, selamat malam|expression
 shukran|شُكْرًا|terima kasih|expression
 afwan|عَفْوًا|sama-sama, maaf|expression
-min-fadlik|مِنْ فَضْلِكَ|tolong, silakan (kepada laki-laki)|expression
+min-fadlik|مِنْ فَضْلِكَ|tolong (kepada laki-laki)|expression
 ila-liqa|إِلَى اللِّقَاءِ|sampai jumpa|expression
 maa-salamah|مَعَ السَّلَامَةِ|selamat jalan, sampai jumpa|expression
 salam-alaykum|السَّلَامُ عَلَيْكُمْ|semoga keselamatan atas kalian|expression
@@ -312,6 +313,19 @@ const starterVocabulary: readonly VocabularyItem[] = Object.entries(seeds).flatM
 			})
 );
 
+/**
+ * LM-02 (4 December 2026): the claim audit in msa-claim-audits.ts replaces the earlier partial audits,
+ * which it re-checked. The specific entry pages come first in `sources`; earlier references (such as
+ * the general Kaikki index that sentence frames cite) stay after them.
+ */
+function withClaimAudit(item: VocabularyItem): VocabularyItem {
+	const specific = msaClaimAuditSources(item.id);
+	if (!specific.length) return item;
+	const research = msaClaimAudit(item.id);
+	const kept = item.sources.filter((source) => !specific.includes(source));
+	return { ...item, research, sources: [...specific, ...kept] };
+}
+
 export const msaVocabulary: readonly VocabularyItem[] = [
 	...starterVocabulary,
 	...msaModernVocabulary,
@@ -319,7 +333,7 @@ export const msaVocabulary: readonly VocabularyItem[] = [
 	...msaBusinessVocabulary,
 	...msaHealthVocabulary,
 	...msaNewsScienceVocabulary
-];
+].map(withClaimAudit);
 
 const uniqueIds = new Set<string>();
 for (const item of msaVocabulary) {

@@ -33,8 +33,12 @@ const wiktionaryOnly = fields.map((field) => witness(field, WIKTIONARY));
 const sources = fields.flatMap((field) => [witness(field, WIKTIONARY), witness(field, OTHER)]);
 
 describe('research evidence gate for general MSA', () => {
-	it('displays only audited fields and does not claim all 223 MSA lemmas have been checked', () => {
-		expect(msaVocabulary.filter((item) => item.research)).toHaveLength(71);
+	it('displays only audited fields and promotes only fully covered MSA lemmas', () => {
+		// LM-02 claim audit (4 December 2026): 220 of 223 entries have at least one recorded claim.
+		expect(msaVocabulary.filter((item) => item.research)).toHaveLength(220);
+		expect(
+			msaVocabulary.filter((item) => item.research?.status === 'research_verified')
+		).toHaveLength(54);
 		expect(msaVocabulary.every((item) => item.reviewStatus === 'draft')).toBe(true);
 		expect(audit.status).toBe('partial');
 		expect(supportedResearchFields(audit)).toContain('root');

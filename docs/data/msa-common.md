@@ -68,3 +68,7 @@ Total 200 entri: 154 nomina/unit nominal, 34 sifat, 11 ungkapan, satu partikel. 
 ## P6 — batch 3–8
 
 Total katalog 223 entri draf dalam 19 tema, 71 audit parsial. Lihat [P6 expansion](./p6-msa-expansion.md) untuk daftar pekerjaan, sumber, metode korpus dan reproduksi. Kandidat hasil korpus tidak dianggap entri terbit.
+
+## LM-02 — audit klaim, 4 Desember 2026
+
+Semua 223 entri diaudit per kolom terhadap Wiktionary dan Wikidata Lexemes, lalu diperiksa ulang secara independen oleh Fable. 220 entri kini punya bukti; 54 berstatus `research_verified` (setiap kolom yang ditampilkan didukung dua sumber independen dan lolos pemeriksaan tolak-ulang), sisanya parsial. Halaman lema spesifik menggantikan indeks Kaikki sebagai sumber pertama. Metode, angka, glos yang diubah dan temuan yang belum diputuskan: [audit LM-02](../research/2026-12-04-msa-claim-audit.md).
