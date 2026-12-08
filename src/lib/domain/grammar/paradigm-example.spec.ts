@@ -15,7 +15,13 @@ import {
 	type ParadigmAxis,
 	type ParadigmState
 } from './paradigm-example.js';
-import { paradigmVerbs, personKeys, tenseKeys } from './verb-paradigms.js';
+import {
+	paradigmVerbs,
+	personInfo,
+	personKeys,
+	resolveParadigmForm,
+	tenseKeys
+} from './verb-paradigms.js';
 
 const apply = (state: ParadigmState, ...patches: [ParadigmAxis, string][]) => {
 	let current = state;
@@ -376,5 +382,54 @@ describe('Tashrif dinamis card', () => {
 		const imperative = composeParadigmExample(apply(build, ['tense', 'imperative']));
 		expect(imperative.explanation).toContain('kasrah-nya asli');
 		expect(imperative.tokens[0]!.arabic).toBe('اِبْنِ');
+	});
+
+	it('prints the recorded cell (or its connected spelling) with the right gender and number for every person, tense and voice', () => {
+		let checked = 0;
+		for (const verb of paradigmVerbs) {
+			for (const voice of ['active', 'passive'] as const) {
+				for (const tense of tenseKeys) {
+					for (const person of personKeys) {
+						const result = resolveParadigmForm({ verbId: verb.id, voice, tense, person });
+						if (!result.ok) continue;
+						let state: ParadigmState | undefined;
+						for (const object of nouns.map((noun) => noun.id)) {
+							const candidate: ParadigmState = {
+								verb: verb.id,
+								voice,
+								tense,
+								person,
+								agent: '',
+								object
+							};
+							if (validateParadigmState(candidate).valid) {
+								state = candidate;
+								break;
+							}
+						}
+						if (!state) continue;
+						const example = composeParadigmExample(state);
+						const token = example.tokens.find((item) => item.slot === 'verb')!;
+						const next = example.tokens[example.tokens.indexOf(token) + 1];
+						const expected =
+							next && next.arabic.startsWith('ال')
+								? connectBeforeArticle(result.form.text)
+								: result.form.text;
+						expect(token.arabic, [verb.id, voice, tense, person].join('/')).toBe(expected);
+						const info = personInfo[person];
+						expect(result.form.features.number).toBe(info.number);
+						expect(result.form.features.person).toBe(info.person);
+						expect(result.form.features.gender).toBe(info.gender);
+						// The translation names the same person, gender and number.
+						if (voice === 'active' && tense !== 'imperative')
+							expect(example.translation.toLowerCase()).toContain(
+								info.gloss.split(' (')[0]!.toLowerCase()
+							);
+						checked++;
+					}
+				}
+			}
+		}
+		expect(checked).toBeGreaterThan(400);
 	});
 });

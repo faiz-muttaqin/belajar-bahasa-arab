@@ -20,7 +20,7 @@ export type ClauseFrame = FrameDef<ClauseExample, ClauseTemplate>;
 
 export type Part = { token: ClauseToken; slot: SlotMeta };
 
-const noun = (
+export const noun = (
 	arabic: string,
 	gloss: string,
 	role: string,
