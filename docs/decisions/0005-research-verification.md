@@ -24,6 +24,10 @@ The gate `validateResearchAudit` rejects non-specific URLs, missing evidence and
 
 The same change adds `src/lib/domain/vocabulary/morphology.ts`. Plural classification (jamak mudzakkar sālim, jamak muannath sālim, jamak taksir) and the formation label (`loanword`, `compound`, `derived`) are shown only when the audit has a specific, supporting claim for that field. Otherwise the result is `unclassified`, as it is for a pair that fits no rule (suppletion such as نِسَاء beside اِمْرَأَة, a skeleton too thin to compare, or an ending such as ـَات that a form rule cannot tell from a broken plural). The classifier never creates a plural, root or origin, and `validateVocab` rejects a stored plural kind that contradicts the form, a loanword with a forced root, and a compound that is a single word.
 
+## Application: MSA claim audit (LM-02, 4 December 2026)
+
+All 223 MSA entries were audited against English Wiktionary and Wikidata Lexemes, then re-checked by an independent model pass; a third pass tried to refute each promotion. 54 entries are `research_verified`, 166 stay partial and 3 have no supported claim. These are model checks under this ADR, not teacher approval. Details: [MSA claim audit](../research/2026-12-04-msa-claim-audit.md).
+
 ## Source usage / licensing
 
 - Five checked lexemes: [Wiktionary Arabic entries](https://en.wiktionary.org/wiki/Wiktionary:Copyrights), CC BY-SA 4.0 / GFDL, used to cross-check lexical facts, not as copied prose; author/entry link, source section and date are stored on each claim.

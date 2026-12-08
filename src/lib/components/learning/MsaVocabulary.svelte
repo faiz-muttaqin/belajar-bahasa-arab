@@ -178,14 +178,22 @@
 										{#if item.research}
 											<details class="border-t pt-2">
 												<summary class="min-h-11 cursor-pointer py-2 font-medium">
-													Bukti pustaka · {supportedResearchFields(item.research).length} klaim
+													Bukti pustaka · {supportedResearchFields(item.research).length} kolom didukung
 												</summary>
 												<p class="text-muted-foreground">
-													Verifikasi sebagian, bukan persetujuan seluruh lema atau contoh.
+													{#if item.research.status === 'research_verified'}
+														Terverifikasi riset: setiap kolom yang ditampilkan didukung dua sumber
+														independen. Diperiksa oleh model, belum ditinjau pengajar.
+													{:else}
+														Verifikasi sebagian: belum semua kolom didukung dua sumber independen.
+													{/if}
 												</p>
 												<ul class="mt-2 list-disc space-y-2 ps-5">
-													{#each item.research.claims as claim (claim.field)}
+													{#each item.research.claims as claim, index (index)}
 														<li>
+															{#if claim.outcome === 'conflicts'}
+																<span class="font-medium">Bertentangan:</span>
+															{/if}
 															{claim.assertion}
 															<span class="text-muted-foreground">
 																· {claim.section} · {claim.checkedOn}
