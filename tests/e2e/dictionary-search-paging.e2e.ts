@@ -7,14 +7,18 @@ import { expect, test, type Page, type Route } from '@playwright/test';
  */
 const fixtureDir = 'tests/e2e/.generated/dictionary-wide';
 
-async function serveWideIndex(page: Page, state: { failing: boolean; requests: string[] }) {
+async function serveWideIndex(
+	page: Page,
+	state: { failing: boolean; requests: string[] },
+	dir = fixtureDir
+) {
 	await page.route('**/data/dictionary-generated/**', async (route: Route) => {
 		const name = new URL(route.request().url()).pathname.split('/').pop()!;
 		state.requests.push(name);
 		if (state.failing) return route.abort('internetdisconnected');
 		await route.fulfill({
 			contentType: 'application/json',
-			body: await readFile(fixtureDir + '/' + name, 'utf8')
+			body: await readFile(dir + '/' + name, 'utf8')
 		});
 	});
 }
@@ -27,7 +31,7 @@ test('a broad query shows the first page and loads the rest from a keyboard-reac
 	await page.goto('/sharaf/kamus/');
 	await page.getByRole('searchbox').fill('ك');
 	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
-	await expect(page.locator('#dictionary-status')).toContainText('Masih ada hasil lain');
+	await expect(page.locator('#dictionary-status')).toContainText('Mungkin masih ada hasil lain');
 	await expect(page.getByRole('article')).toHaveCount(20);
 	// 12 shards exist; the first page must not download them all.
 	const shardRequests = () =>
@@ -152,4 +156,23 @@ test('the generated pilot index is a tiny manifest plus buckets, and shards load
 	expect(manifest.ok).toBe(true);
 	expect(manifest.text.length).toBeLessThan(256);
 	expect(JSON.parse(manifest.text)).toMatchObject({ schema: 2, total: 5 });
+});
+
+test('a search paused at the shard limit with no result yet never says nothing matched', async ({
+	page
+}) => {
+	const state = { failing: false, requests: [] as string[] };
+	await serveWideIndex(page, state, 'tests/e2e/.generated/dictionary-crowded');
+	await page.goto('/sharaf/kamus/');
+	await page.getByRole('searchbox').fill('antor');
+	await expect(page.getByRole('heading', { name: 'Belum ada lema yang ditemukan' })).toBeVisible();
+	await expect(page.locator('#dictionary-status')).toContainText('Pencarian belum selesai');
+	await expect(page.getByText('Tidak ada lema yang cocok')).toHaveCount(0);
+	await expect(page.getByRole('button', { name: 'Lanjutkan pencarian' })).toBeVisible();
+	await expect(page.getByRole('article')).toHaveCount(0);
+
+	await page.getByRole('button', { name: 'Lanjutkan pencarian' }).click();
+	await expect(page.getByRole('heading', { name: '1 lema', exact: true })).toBeVisible();
+	await expect(page.getByRole('article')).toHaveCount(1);
+	await expect(page.locator('#dictionary-status')).toContainText('Semua hasil');
 });

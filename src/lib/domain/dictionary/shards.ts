@@ -19,7 +19,7 @@
  */
 import { normalizeArabicSearch } from '#lib/domain/sharaf/lexicon.js';
 import {
-	searchDictionary,
+	createDictionaryScorer,
 	validateDictionary,
 	type DictionaryEntry,
 	type DictionaryPos,
@@ -198,6 +198,8 @@ export type DictionarySearchOptions = {
 	pos?: DictionaryPos | 'all';
 	register?: DictionaryRegister | 'all';
 	pageSize?: number;
+	/** Stops a superseded search before its next chunk of shards. Requests in flight finish. */
+	signal?: AbortSignal;
 };
 export type DictionaryPage = {
 	entries: DictionaryEntry[];
@@ -328,6 +330,8 @@ export function createDictionaryLoader(read: DictionaryReader) {
 				})
 				.catch((error: unknown) => {
 					shardCache.delete(key);
+					// The revision may have been replaced on the host; read the manifest again next time.
+					manifestPromise = undefined;
 					throw error;
 				});
 			shardCache.set(key, pending);
@@ -348,6 +352,8 @@ export function createDictionaryLoader(read: DictionaryReader) {
 				})
 				.catch((error: unknown) => {
 					bucketCache.delete(cacheKey);
+					// The revision may have been replaced on the host; read the manifest again next time.
+					manifestPromise = undefined;
 					throw error;
 				});
 			bucketCache.set(cacheKey, pending);
@@ -387,42 +393,101 @@ export function createDictionaryLoader(read: DictionaryReader) {
 				posting(manifest, 'w', key.slice(0, DICTIONARY_KEY_LENGTH)),
 				...windows.map((gram) => posting(manifest, 'g', gram))
 			]);
-			// Rank order: whole-word spelling, root, whole gloss, then prefix and substring candidates.
-			const candidates = [
-				...new Set([...words, ...roots, ...glosses, ...union(prefixes, intersect(substrings))])
+			// Candidates in rank order, each ordinal once. Scores 0 and 1 can only come from `e`, score 2
+			// only from `r`, score 3 only from `x`; everything else that survives scores 4.
+			const seen = new Set<number>();
+			const take = (list: readonly number[]) => {
+				const kept = list.filter((ordinal) => !seen.has(ordinal));
+				kept.forEach((ordinal) => seen.add(ordinal));
+				return kept;
+			};
+			// A strict segment is verified completely before any of it is shown, because its entries can
+			// score differently: exact spelling (0) versus normalised (1), or a whole-gloss match that a
+			// register filter weakens to score 4. The other segments have one score and can stream.
+			type Segment = { ordinals: readonly number[]; strict: boolean; maxScore: number };
+			const segments: Segment[] = [
+				{ ordinals: take(words), strict: true, maxScore: 1 },
+				{ ordinals: take(roots), strict: false, maxScore: 2 },
+				{ ordinals: take(glosses), strict: register !== 'all', maxScore: 3 },
+				{ ordinals: take(union(prefixes, intersect(substrings))), strict: false, maxScore: 4 }
 			];
+			const candidateCount = segments.reduce((sum, segment) => sum + segment.ordinals.length, 0);
 			const shardIds = new Set(
-				candidates.map((ordinal) => Math.floor(ordinal / manifest.shardSize))
+				segments.flatMap((segment) =>
+					segment.ordinals.map((ordinal) => Math.floor(ordinal / manifest.shardSize))
+				)
 			);
-			let position = 0;
-			let pending: DictionaryEntry[] = [];
+			const score = createDictionaryScorer(query, pos, register);
+			type Held = ReturnType<typeof score> & { ordinal: number };
+			let state = {
+				segments,
+				segment: 0,
+				at: 0,
+				held: [] as Held[],
+				ready: [] as DictionaryEntry[]
+			};
+			const signal = options.signal;
 			let chain: Promise<unknown> = Promise.resolve();
 
 			async function step(): Promise<DictionaryPage> {
-				const found = [...pending];
-				let at = position;
+				const next = {
+					...state,
+					segments: [...state.segments],
+					held: [...state.held],
+					ready: [...state.ready]
+				};
 				let budget = MAX_DICTIONARY_SHARDS_PER_STEP;
 				let paused = false;
-				while (found.length < pageSize && at < candidates.length) {
+				while (next.segment < next.segments.length) {
+					const current = next.segments[next.segment]!;
+					const finished = next.at >= current.ordinals.length;
+					// A full page stops reading, but a finished segment is still closed so that the last
+					// page reports `exhausted` instead of needing one more empty call.
+					if (next.ready.length >= pageSize && !finished) break;
+					if (finished) {
+						if (current.strict) {
+							// Release what kept its tier, best score first. Weaker matches rejoin the last
+							// segment by ordinal, which is where searchDictionary ranks them.
+							const sorted = [...next.held].sort((x, y) => x.score - y.score);
+							const kept = (item: Held) => item.score <= current.maxScore;
+							next.ready.push(...sorted.filter(kept).map((item) => item.entry));
+							const demoted = sorted
+								.filter((item) => !kept(item) && Number.isFinite(item.score))
+								.map((item) => item.ordinal)
+								.sort((x, y) => x - y);
+							if (demoted.length) {
+								const last = next.segments.length - 1;
+								next.segments[last] = {
+									...next.segments[last]!,
+									ordinals: union(next.segments[last]!.ordinals, demoted)
+								};
+							}
+							next.held = [];
+						}
+						next.segment++;
+						next.at = 0;
+						continue;
+					}
 					if (budget <= 0) {
 						paused = true;
 						break;
 					}
+					signal?.throwIfAborted();
 					const chunk: number[] = [];
 					const needed = new Set<number>();
-					let fresh = 0;
+					let cost = 0;
 					// Read about one page of candidates at a time: a broad query must not over-fetch.
 					const limit = Math.min(
 						MAX_CANDIDATES_PER_CHUNK,
-						Math.max(MIN_CANDIDATES_PER_CHUNK, pageSize - found.length)
+						Math.max(MIN_CANDIDATES_PER_CHUNK, pageSize - next.ready.length)
 					);
-					while (at + chunk.length < candidates.length && chunk.length < limit) {
-						const ordinal = candidates[at + chunk.length]!;
+					while (next.at + chunk.length < current.ordinals.length && chunk.length < limit) {
+						const ordinal = current.ordinals[next.at + chunk.length]!;
 						const shard = Math.floor(ordinal / manifest.shardSize);
-						const cost = needed.has(shard) || shardCache.has(shardKey(manifest, shard)) ? 0 : 1;
-						if (chunk.length > 0 && fresh + cost > budget) break;
+						const extra = needed.has(shard) || shardCache.has(shardKey(manifest, shard)) ? 0 : 1;
+						if (chunk.length > 0 && cost + extra > budget) break;
 						needed.add(shard);
-						fresh += cost;
+						cost += extra;
 						chunk.push(ordinal);
 					}
 					const loaded = new Map(
@@ -430,27 +495,33 @@ export function createDictionaryLoader(read: DictionaryReader) {
 							[...needed].map(async (id) => [id, await getShard(manifest, id)] as const)
 						)
 					);
-					budget -= fresh;
-					const batch = chunk.map(
-						(ordinal) =>
+					budget -= cost;
+					const scored: Held[] = chunk.map((ordinal) => ({
+						...score(
 							loaded.get(Math.floor(ordinal / manifest.shardSize))![ordinal % manifest.shardSize]!
-					);
-					found.push(...searchDictionary(batch, query, pos, register));
-					at += chunk.length;
+						),
+						ordinal
+					}));
+					if (current.strict) next.held.push(...scored);
+					else
+						next.ready.push(
+							...scored.filter((item) => Number.isFinite(item.score)).map((item) => item.entry)
+						);
+					next.at += chunk.length;
 				}
 				// Commit only after every request of this step succeeded, so a retry repeats it whole.
-				position = at;
-				pending = found.slice(pageSize);
-				const exhausted = at >= candidates.length && pending.length === 0;
+				state = { ...next, ready: next.ready.slice(pageSize) };
+				const exhausted = next.segment >= next.segments.length && state.ready.length === 0;
+				const entries = next.ready.slice(0, pageSize);
 				return {
-					entries: found.slice(0, pageSize),
+					entries,
 					exhausted,
-					budgetReached: paused && !exhausted && found.length < pageSize
+					budgetReached: paused && !exhausted && entries.length < pageSize
 				};
 			}
 
 			return {
-				candidates: candidates.length,
+				candidates: candidateCount,
 				candidateShards: shardIds.size,
 				next() {
 					const run = chain.then(step);

@@ -73,8 +73,8 @@ Biaya kueri pada 50.000 lema sintetis, cache dingin. "Skema 1" adalah jumlah sha
 | `con`      | 50.000 | 391 (ditolak) |                                  1 + 5 + 1 |                     264.998 / 25.804 |                       2.500, 391 |
 | `contoh`   | 50.000 | 391 (ditolak) |                                  1 + 7 + 1 |                     700.368 / 38.176 |                       2.500, 391 |
 | `contohzz` |     37 | 391 (ditolak) |                                  1 + 8 + 3 |                     664.698 / 45.207 |                             2, 3 |
-| `s1`       |     74 |  40 (ditolak) |                                 1 + 5 + 30 |                   2.326.491 / 81.072 |                            4, 40 |
+| `s1`       |     74 |  40 (ditolak) |                                 1 + 5 + 20 |                   1.575.121 / 61.589 |                            4, 40 |
 
-Setiap pemindaian penuh menghasilkan jumlah hasil yang sama dengan pencarian dalam memori. Pada `s1` halaman pertama membaca 30 shard karena 74 hasilnya tersebar di 40 shard; ini masih di bawah batas 32 per langkah, tetapi menunjukkan bahwa biaya halaman pertama bergantung pada sebaran hasil, bukan hanya pada ukuran halaman.
+Setiap pemindaian penuh menghasilkan daftar ID yang sama, dalam urutan yang sama, dengan pencarian dalam memori (benchmark gagal bila berbeda). Pada `s1` halaman pertama membaca 20 shard (satu shard per hasil) karena 74 hasilnya tersebar di 40 shard; ini masih di bawah batas 32 per langkah, tetapi menunjukkan bahwa biaya halaman pertama bergantung pada sebaran hasil, bukan hanya pada ukuran halaman.
 
 Keterbatasan: tidak ada pengukuran jaringan nyata, header `Content-Encoding`, cache CDN, waktu dekompresi atau perangkat Android; tidak ada distribusi kueri nyata (p50/p95); fan-out `كاااب` dan `contohzz` bergantung pada pola token sintetis. Waktu build dan RSS bergantung runner dan tidak dijadikan ambang lulus/gagal.

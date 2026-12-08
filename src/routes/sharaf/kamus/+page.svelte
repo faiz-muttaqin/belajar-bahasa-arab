@@ -39,6 +39,8 @@
 	let loadFailed = $state(false);
 	let moreFailed = $state(false);
 	let offline = $state(false);
+	/** A 404 means the site was redeployed while paging: only a fresh search can recover. */
+	let restartNeeded = $state(false);
 	let families = $state.raw<Record<string, FamilyState>>({});
 
 	const loader = createDictionaryLoader(async (path) => {
@@ -50,7 +52,8 @@
 			cache: path === DICTIONARY_MANIFEST_PATH ? 'no-cache' : 'default',
 			signal: AbortSignal.timeout(15_000)
 		});
-		if (!response.ok) throw new Error('Dictionary asset unavailable');
+		if (!response.ok)
+			throw Object.assign(new Error('Dictionary asset unavailable'), { status: response.status });
 		return response.json();
 	});
 	const rootKey = (root: string) => root.normalize('NFC').replace(/\s/g, '');
@@ -62,19 +65,21 @@
 		const filters = { pos, register };
 		void attempt;
 		let current = true;
+		const controller = new AbortController();
 		cursor = undefined;
 		loaded = undefined;
 		exhausted = true;
 		budgetReached = false;
 		loadFailed = false;
 		moreFailed = false;
+		restartNeeded = false;
 		loadingMore = false;
 		loading = !!requested;
 		// Short pause so each keystroke does not start its own downloads.
 		const timer = requested
 			? setTimeout(async () => {
 					try {
-						const opened = await loader.open(requested, filters);
+						const opened = await loader.open(requested, { ...filters, signal: controller.signal });
 						const page = await opened.next();
 						if (!current) return;
 						cursor = opened;
@@ -92,6 +97,7 @@
 			: undefined;
 		return () => {
 			current = false;
+			controller.abort();
 			clearTimeout(timer);
 		};
 	});
@@ -114,8 +120,9 @@
 				(first && document.getElementById(first.id)) ||
 				document.getElementById('dictionary-status')
 			)?.focus();
-		} catch {
+		} catch (error) {
 			if (cursor !== active) return;
+			restartNeeded = (error as { status?: number }).status === 404;
 			moreFailed = true;
 			offline = !navigator.onLine;
 		} finally {
@@ -124,7 +131,7 @@
 	}
 
 	function retry() {
-		if (loadFailed) attempt += 1;
+		if (loadFailed || restartNeeded) attempt += 1;
 		else void loadMore();
 	}
 
@@ -207,7 +214,11 @@
 
 <section class="mt-8 space-y-4" aria-label="Hasil kamus">
 	<h2 class="text-xl font-semibold">
-		{results.length} lema{usingIndex && !exhausted ? ' pertama' : ''}
+		{#if usingIndex && !exhausted && results.length === 0}
+			Belum ada lema yang ditemukan
+		{:else}
+			{results.length} lema{usingIndex && !exhausted ? ' pertama' : ''}
+		{/if}
 	</h2>
 	<p id="dictionary-status" tabindex="-1" class="text-sm text-muted-foreground" role="status">
 		{#if loading}
@@ -216,16 +227,22 @@
 			{offline
 				? 'Tidak ada koneksi internet, jadi kamus belum bisa dimuat.'
 				: 'Kamus belum bisa dimuat.'}
-			Untuk sementara hanya lema pilot yang tampil. Periksa koneksi, lalu coba lagi.
+			Untuk sementara hanya lema pilot yang tampil.
+			{offline ? 'Periksa koneksi, lalu coba lagi.' : 'Coba lagi sebentar lagi.'}
 		{:else if moreFailed}
 			{offline
 				? 'Tidak ada koneksi internet, jadi hasil berikutnya belum bisa dimuat.'
 				: 'Hasil berikutnya belum bisa dimuat.'}
-			Hasil yang sudah tampil tetap ada. Periksa koneksi, lalu coba lagi.
+			{restartNeeded
+				? 'Kamus baru saja diperbarui, jadi pencarian akan diulang dari awal.'
+				: 'Hasil yang sudah tampil tetap ada.'}
+			{offline ? 'Periksa koneksi, lalu coba lagi.' : 'Coba lagi sebentar lagi.'}
 		{:else if loadingMore}
 			Memuat hasil berikutnya…
+		{:else if usingIndex && !exhausted && results.length === 0}
+			Pencarian belum selesai. Belum ada hasil di bagian yang sudah diperiksa.
 		{:else if usingIndex && !exhausted}
-			Menampilkan {results.length} lema. Masih ada hasil lain.
+			Menampilkan {results.length} lema. Mungkin masih ada hasil lain.
 		{:else if usingIndex}
 			Semua hasil sudah ditampilkan.
 		{/if}
@@ -235,7 +252,7 @@
 			Coba lagi
 		</button>
 	{/if}
-	{#if results.length === 0 && !loading && !loadFailed}
+	{#if results.length === 0 && !loading && !loadFailed && (!usingIndex || exhausted)}
 		<p>
 			{usingIndex
 				? 'Tidak ada lema yang cocok. Coba kata lain atau hapus filter.'
@@ -327,7 +344,7 @@
 							{family?.status === 'loading'
 								? 'Memuat keluarga akar…'
 								: family?.status === 'failed'
-									? 'Gagal memuat keluarga akar. Coba lagi'
+									? 'Gagal memuat keluarga akar. Coba lagi.'
 									: 'Tampilkan keluarga akar'}
 						</button>
 					{/if}
@@ -340,7 +357,7 @@
 			{#if budgetReached}
 				<p id="dictionary-more-note" class="text-sm text-muted-foreground">
 					Pencarian dijeda agar tidak memakai terlalu banyak data. Pencarian belum selesai; tekan
-					“Lanjutkan pencarian” untuk mencari lagi.
+					“Lanjutkan pencarian” untuk meneruskannya.
 				</p>
 			{/if}
 			<button

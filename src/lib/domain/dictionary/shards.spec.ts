@@ -257,6 +257,119 @@ describe('P7.7 paginated static index: broad queries', () => {
 	});
 });
 
+describe('P7.7 ranking across chunks', () => {
+	const sense = (glossId: string, register: 'msa' | 'classical', id = 's') => ({
+		...seedSense,
+		id,
+		glossId,
+		register
+	});
+	const entry = (
+		id: string,
+		lemma: string,
+		senses: DictionaryEntry['senses']
+	): DictionaryEntry => ({
+		...seed,
+		id,
+		lemma,
+		root: undefined,
+		forms: [],
+		senses
+	});
+
+	it('keeps exact vocalised spellings ahead of other homographs when they outnumber a page', async () => {
+		// 25 unvocalised entries sort first by ID; the 5 exact كَتَبَ entries come last.
+		const homographs = [
+			...Array.from({ length: 25 }, (_, i) =>
+				entry('h' + String(i).padStart(2, '0'), 'كتب', [sense('x', 'msa')])
+			),
+			...Array.from({ length: 5 }, (_, i) => entry('h' + (25 + i), 'كَتَبَ', [sense('x', 'msa')]))
+		];
+		const assets = buildDictionaryAssets(homographs, revision, 3);
+		const loader = createDictionaryLoader(host(assets).read);
+		const expected = searchDictionary(assets.shards.flat(), 'كَتَبَ').map((e) => e.id);
+		expect(expected.slice(0, 5)).toEqual(['h25', 'h26', 'h27', 'h28', 'h29']);
+		const cursor = await loader.open('كَتَبَ', { pageSize: 5 });
+		const first = await cursor.next();
+		expect(first.entries.map((e) => e.id)).toEqual(expected.slice(0, 5));
+		const rest = await drain(cursor);
+		expect([...first.entries.map((e) => e.id), ...rest.ids]).toEqual(expected);
+	});
+
+	it('ranks whole-gloss matches ahead of weaker ones when a register filter weakens some', async () => {
+		const books = [
+			// The whole-gloss sense is classical, so under "msa" these only match weakly (score 4).
+			...Array.from({ length: 10 }, (_, i) =>
+				entry('r' + String(i).padStart(2, '0'), 'ا' + String.fromCharCode(0x0628 + i), [
+					sense('buku', 'classical', 'a'),
+					sense('buku tulis', 'msa', 'b')
+				])
+			),
+			...Array.from({ length: 20 }, (_, i) =>
+				entry('r' + (10 + i), 'ب' + String.fromCharCode(0x0628 + i), [sense('buku', 'msa')])
+			),
+			// An ordinary weak match that sits between the demoted ones by ordinal.
+			entry('r05x', 'ا' + String.fromCharCode(0x062d), [sense('perbukuan', 'msa')])
+		];
+		const assets = buildDictionaryAssets(books, revision, 4);
+		const ordered = assets.shards.flat();
+		const loader = createDictionaryLoader(host(assets).read);
+		for (const pageSize of [3, 7, 50]) {
+			for (const register of ['msa', 'all', 'classical'] as const) {
+				const expected = searchDictionary(ordered, 'buku', 'all', register).map((e) => e.id);
+				const { ids } = await drain(await loader.open('buku', { register, pageSize }));
+				expect(ids, register + ' ' + pageSize).toEqual(expected);
+			}
+		}
+		const first = await (await loader.open('buku', { register: 'msa', pageSize: 3 })).next();
+		expect(first.entries.map((e) => e.id)).toEqual(['r10', 'r11', 'r12']);
+	});
+});
+
+describe('P7.7 paused search without results', () => {
+	it('reports paused and empty, not exhausted, while false positives fill the shard limit', async () => {
+		const crowded = Array.from({ length: 80 }, (_, i) => ({
+			...seed,
+			id: 'p' + String(i).padStart(2, '0'),
+			lemma: 'كتب',
+			root: undefined,
+			forms: [],
+			senses: [{ ...seedSense, glossId: i === 79 ? 'kantor pos' : 'kantong motor ' + i }]
+		}));
+		const assets = buildDictionaryAssets(crowded, revision, 1);
+		const { requests, read } = host(assets);
+		const cursor = await createDictionaryLoader(read).open('antor', { pageSize: 20 });
+		expect(cursor.candidates).toBe(80);
+		const first = await cursor.next();
+		expect(first.entries).toEqual([]);
+		expect(first.exhausted).toBe(false);
+		expect(first.budgetReached).toBe(true);
+		expect(requests.filter(isShardPath)).toHaveLength(MAX_DICTIONARY_SHARDS_PER_STEP);
+		const rest = await drain(cursor);
+		expect(rest.ids).toEqual(['p79']);
+	});
+
+	it('stops a superseded search before its next chunk', async () => {
+		const crowded = Array.from({ length: 80 }, (_, i) => ({
+			...seed,
+			id: 'q' + String(i).padStart(2, '0'),
+			lemma: 'كتب',
+			root: undefined,
+			forms: [],
+			senses: [{ ...seedSense, glossId: 'kantong motor ' + i }]
+		}));
+		const { requests, read } = host(buildDictionaryAssets(crowded, revision, 1));
+		const controller = new AbortController();
+		const cursor = await createDictionaryLoader(read).open('antor', {
+			pageSize: 20,
+			signal: controller.signal
+		});
+		controller.abort();
+		await expect(cursor.next()).rejects.toThrow();
+		expect(requests.filter(isShardPath)).toEqual([]);
+	});
+});
+
 describe('P7.7 deterministic static assets', () => {
 	it('builds identical files regardless of input order and names shards from the revision', () => {
 		const forward = buildDictionaryAssets(dictionaryPilot, revision, 2);

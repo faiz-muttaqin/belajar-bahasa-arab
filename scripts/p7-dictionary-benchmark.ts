@@ -153,14 +153,18 @@ export async function runBenchmark(sizes: readonly number[] = [10000, 25000, 500
 				budgetReached: first.budgetReached,
 				...tally(requested)
 			};
-			let found = first.entries.length;
+			const foundIds = first.entries.map((entry) => entry.id);
 			let pages = 1;
 			for (let page = first; !page.exhausted; pages++) {
 				page = await cursor.next();
-				found += page.entries.length;
+				foundIds.push(...page.entries.map((entry) => entry.id));
 			}
-			const expected = searchDictionary(entries, query).length;
-			if (found !== expected) throw new Error('Benchmark lost results for ' + query);
+			// Same IDs in the same order, not just the same count.
+			const expectedIds = searchDictionary(entries, query).map((entry) => entry.id);
+			if (foundIds.length !== expectedIds.length || foundIds.some((id, i) => id !== expectedIds[i]))
+				throw new Error('Benchmark result differs from in-memory search for ' + query);
+			const found = foundIds.length;
+			const expected = expectedIds.length;
 			queries[query] = {
 				expectedMatches: expected,
 				candidates: cursor.candidates,

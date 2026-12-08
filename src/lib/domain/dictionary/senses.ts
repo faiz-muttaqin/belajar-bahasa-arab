@@ -191,44 +191,58 @@ export function rootFamily(
 	);
 }
 
+/**
+ * Scores one entry for a query: 0 exact spelling, 1 same normalised spelling, 2 root, 3 whole gloss,
+ * 4 prefix or substring, Infinity no match. The paged loader uses this directly so that it ranks
+ * exactly like `searchDictionary`.
+ */
+export function createDictionaryScorer(
+	query: string,
+	pos: DictionaryPos | 'all' = 'all',
+	register: DictionaryRegister | 'all' = 'all'
+): (entry: DictionaryEntry) => { entry: DictionaryEntry; score: number } {
+	const key = normalizeArabicSearch(query);
+	const exact = query.trim().normalize('NFC');
+	return (entry) => {
+		if (pos !== 'all' && entry.pos !== pos) return { entry, score: Infinity };
+		const senses = entry.senses.filter(
+			(sense) => register === 'all' || sense.register === register
+		);
+		if (!senses.length) return { entry, score: Infinity };
+		const words = [
+			entry.lemma,
+			...entry.forms.filter((f) => f.origin === 'attested').map((f) => f.ar)
+		];
+		const normalized = words.map(normalizeArabicSearch);
+		const root = normalizeArabicSearch(entry.root?.ar ?? '');
+		const gloss = senses.map((sense) => normalizeArabicSearch(sense.glossId));
+		const score = !key
+			? 0
+			: words.includes(exact)
+				? 0
+				: normalized.includes(key)
+					? 1
+					: root === key
+						? 2
+						: gloss.includes(key)
+							? 3
+							: normalized.some((word) => word.startsWith(key)) ||
+								  gloss.some((word) => word.includes(key))
+								? 4
+								: Infinity;
+		return { entry: { ...entry, senses }, score };
+	};
+}
+
 export function searchDictionary(
 	entries: readonly DictionaryEntry[],
 	query: string,
 	pos: DictionaryPos | 'all' = 'all',
 	register: DictionaryRegister | 'all' = 'all'
 ): DictionaryEntry[] {
-	const key = normalizeArabicSearch(query);
-	const exact = query.trim().normalize('NFC');
+	const score = createDictionaryScorer(query, pos, register);
 	return entries
-		.filter((entry) => pos === 'all' || entry.pos === pos)
-		.map((entry) => {
-			const senses = entry.senses.filter(
-				(sense) => register === 'all' || sense.register === register
-			);
-			if (!senses.length) return { entry, score: Infinity };
-			const words = [
-				entry.lemma,
-				...entry.forms.filter((f) => f.origin === 'attested').map((f) => f.ar)
-			];
-			const normalized = words.map(normalizeArabicSearch);
-			const root = normalizeArabicSearch(entry.root?.ar ?? '');
-			const gloss = senses.map((sense) => normalizeArabicSearch(sense.glossId));
-			const score = !key
-				? 0
-				: words.includes(exact)
-					? 0
-					: normalized.includes(key)
-						? 1
-						: root === key
-							? 2
-							: gloss.includes(key)
-								? 3
-								: normalized.some((word) => word.startsWith(key)) ||
-									  gloss.some((word) => word.includes(key))
-									? 4
-									: Infinity;
-			return { entry: { ...entry, senses }, score };
-		})
+		.map(score)
 		.filter((result) => Number.isFinite(result.score))
 		.sort((a, b) => a.score - b.score)
 		.map((result) => result.entry);
