@@ -11,10 +11,12 @@ test('every lesson listed in the public catalogs has a static Arabic reader', as
 		const catalog = await readFile(`build/${route}/index.html`, 'utf8');
 		const links = new RegExp(`href="[^"]*/${route}/([a-z0-9-]+)/"`, 'g');
 		// Catalog navigation also links to stage checkpoints. Those are static exercises,
-		// not LessonReader pages, so keep this assertion scoped to lesson slugs.
+		// not LessonReader pages, and so is the OER-03 reading collection, so keep this
+		// assertion scoped to lesson slugs.
 		const slugs = new Set(
 			Array.from(catalog.matchAll(links), ([, slug]) => slug).filter(
-				(slug): slug is string => typeof slug === 'string' && !slug.startsWith('checkpoint-')
+				(slug): slug is string =>
+					typeof slug === 'string' && !slug.startsWith('checkpoint-') && slug !== 'bacaan-dokumen'
 			)
 		);
 		expect(slugs).toContain(first);
