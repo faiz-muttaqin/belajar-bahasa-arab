@@ -99,7 +99,21 @@ Dua pilihan penulis dipertahankan: "murid itu" di samping "siswi itu" (gloss yan
 | "pelaku berupa ḍamīr أَنْتَ" pada ḍamīr bersambung (akhiran bukan أَنْتَ)                                                                                                                                      | "bersambung pada fi‘il (setara أَنْتَ, kamu (lk))"                                                                                                                                                 |
 | Catatan "ada / terdapat" muncul juga pada وُجِدَ dan orang pertama atau kedua                                                                                                                               | Catatan hanya muncul pada pasif muḍāri‘ يُوجَدُ                                                                                                                                                    |
 
-**Keterbatasan:** perbaikan putaran 2 diperiksa oleh uji unit dan E2E, tidak oleh putaran Fable ketiga. Fable adalah model bahasa, bukan penutur atau guru bahasa Arab; hasilnya dihitung sebagai pemeriksaan bahasa tahap awal, bukan tashih.
+**Putaran 3** (satu putaran Fable atas butir bahasa yang diubah setelah tinjauan sesi utama; dump 543 baris). Tidak ada bentuk Arab yang salah dan semua 60 bentuk berharakat penghubung benar. Temuan dan penanganannya:
+
+| Temuan                                                                                                                    | Penanganan                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Catatan jazm nāqiṣ muncul pada jamak feminin (yang mabnī) dengan klausa "nūn gugur"                                       | Jamak feminin mendapat catatan sendiri: nūn an-niswah tidak gugur                                                                           |
+| Catatan ajwaf pada kartu pasif tidak menggambarkan bentuk yang tampil                                                     | Catatan pasif memakai sel pasif (māḍī, muḍāri‘, bentuk dengan huruf ‘illat gugur)                                                           |
+| Catatan harakat penghubung tidak menyebut mengapa ḍamma; amr nāqiṣ (`اِبْنِ`) tampak seperti harakat penghubung              | Alasan ditambah (ḍamma pada mīm jamak dan wāw jamā‘ah, selain itu kasra); catatan amr nāqiṣ: kasra asli                                     |
+| Catatan pasif nāqiṣ memakai sel orang ketiga maskulin pada kartu feminin                                                  | Memakai sel milik ḍamīr yang tampil; klausa "fatḥah muqaddarah" hanya untuk bentuk tanpa ḍamīr bersambung                                   |
+| "Fi‘il lazim" ambigu dengan "lazim" (umum); kalimat penolakan pasif dual/jamak dan pasif orang pertama/kedua kurang tepat | "Fi‘il lāzim (intransitif)"; "merujuk kepada isim yang sudah disebut"; "yang bersangkutan sendiri yang mengalami ... makna itu tidak lazim" |
+| Kurung bersarang pada penanda ḍamīr bersambung                                                                            | "bersambung pada fi‘il, setara هُمَا = mereka berdua (lk)"                                                                                    |
+| Contoh `وَجِلَ` bukan verba tabel                                                                                            | Ditandai: fi‘il itu tidak ada di tabel ini                                                                                                  |
+
+Tidak diubah: alasan penolakan amr untuk orang lain (`لِـ` + majzūm) dan penolakan amr `غَابَ` sudah ada di kode tetapi tidak tampil di dump karena hanya muncul pada keadaan tertentu (uji unit memeriksanya); kombinasi dia perempuan dengan isim maskulin tidak dapat dicapai karena pilihan isim menyesuaikan ḍamīr; imperatif `بَنَى` tetap "dirikanlah" agar glos token tidak terbaca "bangunlah" (bangun tidur).
+
+**Keterbatasan:** perbaikan sesudah putaran 3 diperiksa oleh uji unit dan E2E, bukan putaran Fable berikutnya. Fable adalah model bahasa, bukan penutur atau guru bahasa Arab; hasilnya dihitung sebagai pemeriksaan bahasa tahap awal, bukan tashih.
 
 ## Uji
 

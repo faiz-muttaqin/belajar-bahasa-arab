@@ -100,7 +100,7 @@ test.describe('tashrif dinamis', () => {
 		await pick(scope, 'Pelaku (ḍamīr)', '3md');
 		expect(await arabic(scope)).toEqual(['كَتَبَا', 'الرِّسَالَةَ']);
 		await expect(scope.locator('[data-slot="verb"]')).toContainText(
-			'bersambung pada fi‘il (setara هُمَا'
+			'bersambung pada fi‘il, setara هُمَا'
 		);
 		await pick(scope, 'Pelaku (ḍamīr)', '3fp');
 		expect(await arabic(scope)).toEqual(['كَتَبْنَ', 'الرِّسَالَةَ']);
