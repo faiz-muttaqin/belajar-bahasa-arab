@@ -2,7 +2,7 @@
 
 Single place to see what content exists, what blocks it, and what to do next. Update the row (and the "Updated" date) whenever an item moves stage. Agents: read [AGENTS.md](../../AGENTS.md) and the [research doc](../arabic-learning-pedagogy-ux-research-reissued.md) first; never move an item past **Draft** without a named human reviewer.
 
-**Updated:** 1 Desember 2026
+**Updated:** 8 Desember 2026
 
 ## Pipeline
 
@@ -148,6 +148,11 @@ See the [post-Iqra learning roadmap](../curriculum/ROADMAP.md) for the delivery 
 | RS-12 | Personal-use local copies of source-repo content in gitignored `/content-local/` (importers, loader, `/pustaka/` routes); owner decision 2026-11-14                                    | 🟡 design done, not built    | [Plan](../plans/local-content-import.md), contract `src/lib/domain/local-content/types.ts`. Nothing third-party committed.                                                                                                                                                                                                                                                                                       |
 | RS-13 | Daftar kata kerja 22 wazan dari Wiktionary (2.788 Form I + 4.479 mazid dan ruba'i, transliterasi, mudhari, mashdar, arti Inggris, terjemahan Indonesia oleh Claude, pembanding Google) | 🟡 draft, belum ditinjau     | [wiktionary-verbs](../data/wiktionary-verbs.md). Tidak bergantung pada PR #6.                                                                                                                                                                                                                                                                                                                                    |
 | RS-14 | Arti 5.005 kata kerja Qutrub/Arramooz tanpa data Wiktionary dari pengetahuan model (Sonnet 5.5, Fable 5.2), dengan verba kontrol                                                       | 🟡 draft, tidak diverifikasi | [model-recall](../data/model-recall.md). Ketepatan 86% pada kontrol; lebih rendah pada kata langka.                                                                                                                                                                                                                                                                                                              |
+
+## Sumber terbuka · OER-03 dan OER-05 (8 Desember 2026)
+
+- **OER-03 — 🟡 Draf bersumber:** `/belajar/bacaan-dokumen/` memuat delapan bacaan dokumen formal orisinal (pengumuman, petunjuk, formulir, jadwal, surat resmi, berita, pemberitahuan, lowongan) dengan harakat penuh, glos tertaut ke kosakata MSA, keluarga akar atau entri kamus, terjemahan, soal pemahaman dan catatan i‘rāb per bab Ājurrūmiyyah atau Qaṭr an-Nadā. Dua putaran pemeriksaan Fable; tinjauan pengajar dan uji pembelajar (OER-06) belum.
+- **OER-05 — 🟡 Audit:** [daftar butir per jenis klaim](../data/oer-claim-audit.md) untuk nisbah, maṣdar, isim fā‘il/maf‘ūl, ‘amal dan bacaan baru. Nisbah dan maṣdar diaudit per butir di sini untuk pertama kali.
 
 ## Sumber terbuka · OER-02b Isim fā‘il dan maf‘ūl (20 November 2026)
 

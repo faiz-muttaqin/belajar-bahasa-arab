@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { ajurrumiyyahUrl, qatrUrl } from './annotation-builders.js';
 import { clauseRules } from './clause-rules.js';
+import { formalLemmas, formalLemmaUrl, formalReadingGrammarUrls } from './formal-readings.js';
 import { clauseReferences } from './clause-sources.js';
 import { masdarGrammarSource } from './masdar-lessons.js';
 import { nisbahSources } from './nisbah-lessons.js';
@@ -23,6 +24,10 @@ const cited: [string, string][] = [
 	...Object.entries(nisbahSources).map(([id, s]) => [`nisbah:${id}`, s.href] as [string, string]),
 	['annotation:ajurrumiyyah', ajurrumiyyahUrl],
 	['annotation:qatr', qatrUrl],
+	...formalReadingGrammarUrls.map((url) => ['bacaan-dokumen:tata-bahasa', url] as [string, string]),
+	...Object.entries(formalLemmas).map(
+		([id, lemma]) => [`bacaan-dokumen:${id}`, formalLemmaUrl(lemma.page)] as [string, string]
+	),
 	...clauseRules.flatMap((rule) =>
 		rule.sources.map((ref) => [`klausa-rule:${rule.id}`, ref.url] as [string, string])
 	),

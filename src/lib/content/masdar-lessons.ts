@@ -204,7 +204,8 @@ export const masdarRules = [
 		id: 'masdar-vs-verb',
 		ruleId: 'g02.masdar-vs-fiil',
 		prerequisites: rulePrerequisites(['g02.tashrif-istilahi'], ['CB-15', 'CB-16']),
-		evidence: 'Konsep: Mohamed dan Issa, 5.2 Grammar (CC BY 4.0).',
+		evidence:
+			'Definisi maṣdar: Mohamed dan Issa, 5.2 Grammar (CC BY 4.0). Pernyataan tentang kala dan ketidakteraturan Form I adalah rumusan proyek, belum bersumber.',
 		title: 'Fi‘il menyatakan perbuatan; maṣdar menamai perbuatannya',
 		note: 'Maṣdar adalah isim yang menyatakan kegiatan atau keadaan yang berkaitan dengan fi‘il. Ia tidak membawa kala atau dhamir sebagaimana bentuk fi‘il yang dikonjugasikan.',
 		caution:
@@ -214,16 +215,18 @@ export const masdarRules = [
 		id: 'masdar-as-noun',
 		ruleId: 'g02.masdar-sebagai-isim',
 		prerequisites: rulePrerequisites(['g02.masdar-vs-fiil'], ['CR-03']),
-		evidence: 'Konsep: Mohamed dan Issa, 5.2 Grammar (CC BY 4.0).',
+		evidence:
+			'Mohamed dan Issa, 5.2 Grammar (CC BY 4.0) menyebut iḍāfah dan memberi contoh maṣdar sebagai objek dan sesudah لِـ. Peran mubtada’, fā‘il dan pemakaian sesudah ẓarf adalah rumusan proyek.',
 		title: 'Maṣdar tetap mengikuti kaidah isim',
-		note: 'Maṣdar dapat menjadi mubtada, maf‘ūl bih, dan berada dalam susunan iḍāfah atau sesudah kata depan. Akhir katanya dapat berubah karena kedudukannya dalam kalimat.',
+		note: 'Maṣdar dapat menjadi mubtada’, fā‘il, maf‘ūl bih, dan berada dalam susunan iḍāfah atau sesudah huruf jarr atau ẓarf. Akhir katanya dapat berubah karena kedudukannya dalam kalimat.',
 		caution: 'Maṣdar tidak selalu memakai ال; bentuk nakirah dan konstruksi iḍāfah juga wajar.'
 	},
 	{
 		id: 'masdar-document',
 		ruleId: 'g02.masdar-dalam-dokumen',
 		prerequisites: rulePrerequisites(['g02.masdar-sebagai-isim'], ['CB-21']),
-		evidence: 'Konsep: Mohamed dan Issa, 5.2 Grammar (CC BY 4.0).',
+		evidence:
+			'Pengamatan proyek pada bacaan dokumen; halaman Mohamed dan Issa 5.2 tidak membahas judul atau dokumen formal.',
 		title: 'Maṣdar banyak muncul dalam judul dan informasi formal',
 		note: 'Bacaan jadwal atau dokumen formal dapat menamai kegiatan sebagai nomina, misalnya penggunaan, pembacaan atau pertemuan, tanpa selalu menuliskan kalimat kerja lengkap.',
 		caution:
@@ -234,11 +237,11 @@ export const masdarRules = [
 		ruleId: 'g02.masdar-form-ii-iv',
 		prerequisites: rulePrerequisites(['g02.masdar-vs-fiil'], ['CR-01']),
 		evidence:
-			'Pasangan نَظَّمَ dan أَرْسَلَ diperiksa pada baris نظم-II-1 dan أرسل-IV-1 di data/wiktionary/verbs-mazid.json. Halaman konsep Mohamed dan Issa tidak memuat pola maṣdar bentuk turunan.',
+			'Pasangan نَظَّمَ dan أَرْسَلَ diperiksa pada baris نظم-II-1 dan أرسل-IV-1 di data/wiktionary/verbs-mazid.json. Halaman konsep Mohamed dan Issa tidak memuat pola maṣdar bentuk turunan. Contoh جَرَّبَ diperiksa pada baris جرب-II-1. Pernyataan umum tentang akar mu‘tal, mahmūz dan ṣaḥīḥ adalah rumusan proyek, belum dicek ke sumber tingkat bab.',
 		title: 'Form II dan Form IV: pola yang lebih teratur',
-		note: 'Verba Form II berpola فَعَّلَ mempunyai maṣdar تَفْعِيلٌ (نَظَّمَ menjadi تَنْظِيمٌ). Verba Form IV berpola أَفْعَلَ mempunyai maṣdar إِفْعَالٌ (أَرْسَلَ menjadi إِرْسَالٌ). Pola ini membantu menebak bentuk untuk akar ṣaḥīḥ, tidak untuk semua akar.',
+		note: 'Verba Form II berpola فَعَّلَ umumnya mempunyai maṣdar تَفْعِيلٌ (نَظَّمَ menjadi تَنْظِيمٌ). Verba Form IV berpola أَفْعَلَ umumnya mempunyai maṣdar إِفْعَالٌ (أَرْسَلَ menjadi إِرْسَالٌ). Pola ini membantu menebak bentuk untuk kebanyakan akar ṣaḥīḥ, tidak untuk semua akar.',
 		caution:
-			'Akar mu‘tal atau mahmūz dapat mengubah bentuk maṣdar Form II dan IV. Periksa entri kamus sebelum memakai pola ini pada akar lain.'
+			'Akar mu‘tal atau mahmūz dapat mengubah bentuk maṣdar Form II dan IV, dan sebagian akar ṣaḥīḥ pun mempunyai maṣdar berpola تَفْعِلَةٌ di samping تَفْعِيلٌ (misalnya جَرَّبَ: تَجْرِيبٌ dan تَجْرِبَةٌ). Periksa entri kamus sebelum memakai pola ini pada akar lain.'
 	}
 ] as const;
 
@@ -268,7 +271,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'كِتَابَةُ الرِّسَالَةِ مُهِمَّةٌ.',
 		question: 'Kata mana yang menamai kegiatan dan menjadi pokok kalimat?',
 		answer:
-			'كِتَابَةُ menamai kegiatan menulis dan di sini menjadi mubtada; الرِّسَالَةِ melengkapinya dalam iḍāfah.',
+			'كِتَابَةُ menamai kegiatan menulis dan di sini menjadi mubtada’; الرِّسَالَةِ melengkapinya dalam iḍāfah.',
 		lexemeId: 'kataba',
 		status: 'draft'
 	},
@@ -286,9 +289,9 @@ export const masdarTasks: readonly MasdarTask[] = [
 		id: 'm04',
 		kind: 'meaning',
 		arabic: 'تَحْتَاجُ الْكِتَابَةُ إِلَى تَدْرِيبٍ.',
-		question: 'Adakah maṣdar yang menjadi pelaku gramatikal, bukan tindakan berwaktu?',
+		question: 'Maṣdar mana yang menjadi fā‘il dalam kalimat ini?',
 		answer:
-			'الْكِتَابَةُ adalah maṣdar yang berfungsi sebagai fā‘il untuk تَحْتَاجُ: menulis membutuhkan latihan.',
+			'الْكِتَابَةُ adalah maṣdar yang berfungsi sebagai fā‘il untuk تَحْتَاجُ: menulis membutuhkan latihan. تَدْرِيبٍ juga maṣdar (Form II), majrūr setelah إِلَى.',
 		lexemeId: 'kataba',
 		status: 'draft'
 	},
@@ -306,9 +309,9 @@ export const masdarTasks: readonly MasdarTask[] = [
 		id: 'm06',
 		kind: 'nominal',
 		arabic: 'قِرَاءَةُ التَّقْرِيرِ مُفِيدَةٌ.',
-		question: 'Tentukan maṣdar yang menjadi subjek berita.',
+		question: 'Tentukan maṣdar yang menjadi pokok kalimat (mubtada’).',
 		answer:
-			'قِرَاءَةُ adalah maṣdar dan mubtada, sedangkan مُفِيدَةٌ adalah khabar feminin: membaca laporan itu bermanfaat.',
+			'قِرَاءَةُ adalah maṣdar dan mubtada’, sedangkan مُفِيدَةٌ adalah khabar mu’annath: membaca laporan itu bermanfaat.',
 		lexemeId: 'qaraa',
 		status: 'draft'
 	},
@@ -346,7 +349,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'دِرَاسَةُ اللُّغَةِ مُفِيدَةٌ.',
 		question: 'Mengapa دِرَاسَةُ tidak dapat dianggap fi‘il lampau?',
 		answer:
-			'دِرَاسَةُ adalah isim maṣdar yang menamai kegiatan mempelajari bahasa; pada kalimat ini ia berfungsi sebagai mubtada.',
+			'دِرَاسَةُ adalah maṣdar, yaitu isim: ia berakhiran tā’ marbūṭah, berharakat ḍammah sebagai tanda i‘rāb, dan menjadi muḍāf bagi اللُّغَةِ. Fi‘il māḍī-nya adalah دَرَسَ. Di sini دِرَاسَةُ menjadi mubtada’.',
 		lexemeId: 'darasa',
 		status: 'draft'
 	},
@@ -366,7 +369,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'دِرَاسَةٌ جَدِيدَةٌ',
 		question: 'Adakah kata kerja dalam frasa ini?',
 		answer:
-			'Tidak ada fi‘il. دِرَاسَةٌ adalah nomina dan جَدِيدَةٌ sifatnya; konteks dapat bermakna sebuah studi baru.',
+			'Tidak ada fi‘il. دِرَاسَةٌ adalah nomina dan جَدِيدَةٌ sifatnya; dalam konteks tertentu dapat berarti “sebuah studi baru”.',
 		lexemeId: 'darasa',
 		status: 'draft'
 	},
@@ -395,7 +398,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'بَعْدَ اِسْتِعْمَالِ الْحَاسُوبِ',
 		question: 'Mengapa tidak ada bentuk kala dari verba dalam frasa ini?',
 		answer:
-			"Frasa ini memakai maṣdar اِسْتِعْمَالِ untuk kegiatan 'penggunaan', bukan fi‘il yang menunjukkan suatu peristiwa dengan pelaku.",
+			"Frasa ini memakai maṣdar اِسْتِعْمَالِ untuk kegiatan 'penggunaan', bukan fi‘il, sehingga tidak ada penanda kala maupun pelaku.",
 		lexemeId: 'istaamala',
 		status: 'draft'
 	},
@@ -425,7 +428,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِجْتِمَاعُ الْفَرِيقِ قَصِيرٌ.',
 		question: 'Apa yang diterangkan oleh قَصِيرٌ?',
 		answer:
-			'اِجْتِمَاعُ الْفَرِيقِ adalah frasa isim sebagai mubtada: rapat tim. قَصِيرٌ adalah khabar: berlangsung singkat.',
+			'اِجْتِمَاعُ الْفَرِيقِ adalah frasa isim sebagai mubtada’: rapat tim. قَصِيرٌ adalah khabar: berlangsung singkat.',
 		lexemeId: 'ijtamaa',
 		status: 'draft'
 	},
@@ -465,7 +468,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'مُسَاعَدَةُ الْمَرِيضِ ضَرُورِيَّةٌ.',
 		question: 'Kata mana yang menamai kegiatan dan menjadi pokok kalimat?',
 		answer:
-			'مُسَاعَدَةُ adalah maṣdar Form III berpola مُفَاعَلَةٌ dan menjadi mubtada. الْمَرِيضِ adalah muḍāf ilaih, dan ضَرُورِيَّةٌ adalah khabar: membantu pasien itu perlu.',
+			'مُسَاعَدَةُ adalah maṣdar Form III berpola مُفَاعَلَةٌ dan menjadi mubtada’. الْمَرِيضِ adalah muḍāf ilaih, dan ضَرُورِيَّةٌ adalah khabar: membantu pasien itu perlu.',
 		lexemeId: 'saada',
 		status: 'draft'
 	},
@@ -484,7 +487,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		kind: 'meaning',
 		arabic: 'نَحْتَاجُ إِلَى مُسَاعَدَةٍ.',
 		question: 'Apakah مُسَاعَدَةٍ menyebut pelaku atau nama kegiatan?',
-		answer: 'Nama kegiatan. Maṣdar nakirah ini majrūr setelah إِلَى: kita memerlukan bantuan.',
+		answer: 'Nama kegiatan. Maṣdar nakirah ini majrūr setelah إِلَى: kami/kita memerlukan bantuan.',
 		lexemeId: 'saada',
 		status: 'draft'
 	},
@@ -504,7 +507,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'الْقِتَالُ خَطِيرٌ.',
 		question: 'Maṣdar apakah الْقِتَالُ dan apa fungsinya?',
 		answer:
-			'الْقِتَالُ adalah maṣdar Form III berpola فِعَالٌ (entri kamus juga mencatat مُقَاتَلَةٌ). Ia menjadi mubtada, dan خَطِيرٌ adalah khabar: pertempuran itu berbahaya.',
+			'الْقِتَالُ adalah maṣdar Form III berpola فِعَالٌ (entri kamus juga mencatat مُقَاتَلَةٌ). Ia menjadi mubtada’, dan خَطِيرٌ adalah khabar: pertempuran itu berbahaya.',
 		lexemeId: 'qatala',
 		status: 'draft'
 	},
@@ -542,9 +545,9 @@ export const masdarTasks: readonly MasdarTask[] = [
 		id: 'm30',
 		kind: 'nominal',
 		arabic: 'تَعَلُّمُ الْعَرَبِيَّةِ يَحْتَاجُ إِلَى صَبْرٍ.',
-		question: 'Kata mana yang menamai kegiatan dan menjadi mubtada?',
+		question: 'Kata mana yang menamai kegiatan dan menjadi mubtada’?',
 		answer:
-			'تَعَلُّمُ adalah maṣdar Form V berpola تَفَعُّلٌ dan menjadi mubtada. الْعَرَبِيَّةِ adalah muḍāf ilaih, dan klausa يَحْتَاجُ إِلَى صَبْرٍ adalah khabar.',
+			'تَعَلُّمُ adalah maṣdar Form V berpola تَفَعُّلٌ dan menjadi mubtada’. الْعَرَبِيَّةِ adalah muḍāf ilaih, dan klausa يَحْتَاجُ إِلَى صَبْرٍ adalah khabar.',
 		lexemeId: 'taallama',
 		status: 'draft'
 	},
@@ -584,7 +587,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'التَّعَاوُنُ مُهِمٌّ فِي الْعَمَلِ.',
 		question: 'Maṣdar mana yang menjadi pokok kalimat?',
 		answer:
-			'التَّعَاوُنُ adalah maṣdar Form VI berpola تَفَاعُلٌ dan menjadi mubtada. مُهِمٌّ adalah khabar: kerja sama itu penting dalam pekerjaan.',
+			'التَّعَاوُنُ adalah maṣdar Form VI berpola تَفَاعُلٌ dan menjadi mubtada’. مُهِمٌّ adalah khabar: kerja sama itu penting dalam pekerjaan.',
 		lexemeId: 'taawana',
 		status: 'draft'
 	},
@@ -614,7 +617,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِنْقَطَعَ الْمَاءُ صَبَاحًا.',
 		question: 'Bentuk fi‘il apakah اِنْقَطَعَ?',
 		answer:
-			'اِنْقَطَعَ adalah fi‘il māḍī Form VII. الْمَاءُ adalah fā‘il dan صَبَاحًا menyatakan waktu: air terputus pada pagi hari.',
+			'اِنْقَطَعَ adalah fi‘il māḍī Form VII. الْمَاءُ adalah fā‘il dan صَبَاحًا menyatakan waktu: aliran air terputus pada pagi hari.',
 		lexemeId: 'inqataa',
 		status: 'draft'
 	},
@@ -624,7 +627,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِنْقِطَاعُ الْمَاءِ مُزْعِجٌ.',
 		question: 'Kata mana yang menamai kejadian dan apa fungsinya?',
 		answer:
-			'اِنْقِطَاعُ adalah maṣdar Form VII berpola اِنْفِعَالٌ dan menjadi mubtada. الْمَاءِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: terputusnya air itu mengganggu.',
+			'اِنْقِطَاعُ adalah maṣdar Form VII berpola اِنْفِعَالٌ dan menjadi mubtada’. الْمَاءِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: terputusnya aliran air itu mengganggu.',
 		lexemeId: 'inqataa',
 		status: 'draft'
 	},
@@ -644,7 +647,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِنْقِطَاعٌ عَنِ الدِّرَاسَةِ',
 		question: 'Bagaimana memahami frasa ini?',
 		answer:
-			'Maṣdar اِنْقِطَاعٌ dilengkapi jar–majrūr عَنِ الدِّرَاسَةِ. Artinya berhenti dari kegiatan belajar. Frasa ini tidak menyebut pelaku.',
+			'Maṣdar اِنْقِطَاعٌ dilengkapi jar–majrūr عَنِ الدِّرَاسَةِ. Artinya terputus atau berhenti dari kegiatan belajar (misalnya putus sekolah). Frasa ini tidak menyebut pelaku.',
 		lexemeId: 'inqataa',
 		status: 'draft'
 	},
@@ -664,7 +667,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِحْمِرَارُ الْعَيْنِ مُزْعِجٌ.',
 		question: 'Kata mana yang menamai keadaan dan apa fungsinya?',
 		answer:
-			'اِحْمِرَارُ adalah maṣdar Form IX berpola اِفْعِلَالٌ dan menjadi mubtada. الْعَيْنِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: kemerahan pada mata itu mengganggu.',
+			'اِحْمِرَارُ adalah maṣdar Form IX berpola اِفْعِلَالٌ dan menjadi mubtada’. الْعَيْنِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: kemerahan pada mata itu mengganggu.',
 		lexemeId: 'ihmarra',
 		status: 'draft'
 	},
@@ -694,7 +697,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'نَظَّمَتِ الْمَدْرَسَةُ رِحْلَةً.',
 		question: 'Di mana fi‘il yang menyatakan perbuatan, dan siapa pelakunya?',
 		answer:
-			'نَظَّمَتْ adalah fi‘il māḍī Form II (ia menyelenggarakan) dengan tā’ ta’nīth, dibaca kasrah sebelum ال. الْمَدْرَسَةُ adalah fā‘il marfū‘ dan رِحْلَةً adalah maf‘ūl bih manṣūb: sekolah itu menyelenggarakan sebuah perjalanan.',
+			'نَظَّمَتْ adalah fi‘il māḍī Form II (ia menyelenggarakan) dengan tā’ ta’nīth, aslinya sukun dan diberi kasrah untuk menghindari pertemuan dua sukun sebelum ال. الْمَدْرَسَةُ adalah fā‘il marfū‘ dan رِحْلَةً adalah maf‘ūl bih manṣūb: sekolah itu menyelenggarakan sebuah perjalanan.',
 		lexemeId: 'nazama',
 		status: 'draft'
 	},
@@ -704,7 +707,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'تَنْظِيمُ الْمَكْتَبَةِ ضَرُورِيٌّ.',
 		question: 'Kata mana yang menamai kegiatan, dan apa polanya?',
 		answer:
-			'تَنْظِيمُ adalah maṣdar Form II berpola تَفْعِيلٌ dan menjadi mubtada. الْمَكْتَبَةِ adalah muḍāf ilaih, dan ضَرُورِيٌّ adalah khabar: penataan perpustakaan itu perlu.',
+			'تَنْظِيمُ adalah maṣdar Form II berpola تَفْعِيلٌ dan menjadi mubtada’. الْمَكْتَبَةِ adalah muḍāf ilaih, dan ضَرُورِيٌّ adalah khabar: penataan perpustakaan itu perlu.',
 		lexemeId: 'nazama',
 		status: 'draft'
 	},
@@ -724,7 +727,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'تَنْظِيمٌ دَقِيقٌ',
 		question: 'Adakah fi‘il dalam frasa ini, dan bagaimana kedua katanya berhubungan?',
 		answer:
-			'Tidak ada fi‘il. دَقِيقٌ adalah na‘at yang menerangkan maṣdar تَنْظِيمٌ; keduanya nakirah dan marfū‘ sebagai bentuk berdiri sendiri: penataan yang teliti.',
+			'Tidak ada fi‘il. دَقِيقٌ adalah na‘at yang menerangkan maṣdar تَنْظِيمٌ; keduanya nakirah dan ditulis dengan ḍammatain sebagai bentuk kutipan, tanpa kedudukan i‘rāb dalam kalimat: penataan yang teliti.',
 		lexemeId: 'nazama',
 		status: 'draft'
 	},
@@ -744,7 +747,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'إِرْسَالُ الْمِلَفِّ سَرِيعٌ.',
 		question: 'Kata mana yang menamai kegiatan, dan bagaimana ia berfungsi?',
 		answer:
-			'إِرْسَالُ adalah maṣdar Form IV berpola إِفْعَالٌ dan menjadi mubtada. الْمِلَفِّ adalah muḍāf ilaih, dan سَرِيعٌ adalah khabar: pengiriman berkas itu cepat.',
+			'إِرْسَالُ adalah maṣdar Form IV berpola إِفْعَالٌ dan menjadi mubtada’. الْمِلَفِّ adalah muḍāf ilaih, dan سَرِيعٌ adalah khabar: pengiriman berkas itu cepat.',
 		lexemeId: 'arsala',
 		status: 'draft'
 	},
