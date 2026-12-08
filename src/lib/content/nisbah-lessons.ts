@@ -6,13 +6,19 @@ export const nisbahSources = {
 		label: 'LibreTexts · Introduction to Arabic II, Grammar (1)',
 		href: 'https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)/01:_Myself_and_My_Family/1.06:_Grammar_(1)',
 		license: 'CC BY 4.0',
-		usage: 'Kaida nisbah dan ma‘rifah; tidak menyalin teks atau latihan'
+		usage: 'Kaidah nisbah dan ma‘rifah; tidak menyalin teks atau latihan'
 	},
 	agreement: {
 		label: 'Madinah Arabic · Lesson 9 Part 2',
 		href: 'https://madinaharabic.com/free-content/grammar/lesson-9/part-2',
 		license: 'View-only',
 		usage: 'Rujukan kesesuaian na‘at; contoh dibuat mandiri'
+	},
+	ajurrumiyyah: {
+		label: 'Al-Ājurrūmiyyah (Wikisource Arab) · bab mubtada’ wa-khabar dan bab na‘at',
+		href: 'https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A2%D8%AC%D8%B1%D9%88%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%86%D8%AD%D9%88',
+		license: 'CC BY-SA 4.0 (salinan digital); teks asli domain publik',
+		usage: 'Mubtada’ marfū‘; na‘at mengikuti dalam i‘rab dan ta‘rīf/tankīr; tidak menyalin contoh'
 	},
 	arabic: {
 		label: 'Wiktionary · عربي',
@@ -48,7 +54,7 @@ export const nisbahRules = [
 		title: 'Nisbah: sifat yang menyatakan hubungan',
 		arabic: 'نِسْبَةٌ',
 		explanation:
-			'Kata sifat nisbah biasa digunakan untuk menyatakan hubungan dengan bahasa, bidang, sifat resmi, atau sistem tertentu. Contoh bentuk maskulin berakhir dengan يّ (sering ditulis ـِيّ) dan feminin dengan ـِيَّة; tidak semua sifat atau kata modern harus dibentuk dengan menambahkan akhiran secara otomatis.',
+			'Kata sifat nisbah dibentuk dari sebuah kata benda untuk menyatakan hubungan dengannya, misalnya dengan bahasa, bidang atau sistem. Bentuk maskulin berakhir dengan ـِيّ dan bentuk feminin dengan ـِيَّة (عَرَبِيٌّ, عَرَبِيَّةٌ). Tidak setiap kata benda dapat dijadikan nisbah hanya dengan menambahkan akhiran ini; periksa kamus.',
 		sourceIds: ['grammar', 'arabic', 'official'] as const
 	},
 	{
@@ -56,16 +62,16 @@ export const nisbahRules = [
 		title: 'Sifat mengikuti kata benda yang diterangkan',
 		arabic: 'النَّعْتُ وَالْمَنْعُوتُ',
 		explanation:
-			'Pada frasa sifat sederhana, bentuk feminin dan ma‘rifah/nakirah disesuaikan dengan kata benda. Contoh: رِسَالَةٌ رَسْمِيَّةٌ adalah frasa “surat resmi”, sedangkan الرِّسَالَةُ الرَّسْمِيَّةُ adalah “surat resmi itu”. Akhiran i‘rab juga mengikuti fungsi frasa dalam kalimat.',
-		sourceIds: ['grammar', 'agreement', 'official'] as const
+			'Dalam frasa sifat, na‘at terletak sesudah kata benda dan mengikutinya dalam gender, jumlah, ma‘rifah atau nakirah, dan akhiran i‘rab. Contoh: رِسَالَةٌ رَسْمِيَّةٌ adalah frasa “sebuah surat resmi”, sedangkan الرِّسَالَةُ الرَّسْمِيَّةُ adalah “surat resmi itu”. Catatan: jamak benda tak berakal diikuti sifat feminin tunggal, misalnya مَعْلُومَاتٌ رَسْمِيَّةٌ; catatan ini belum dicek ke sumber tingkat bab.',
+		sourceIds: ['grammar', 'agreement', 'ajurrumiyyah', 'official'] as const
 	},
 	{
 		id: 'nisbah-predicate',
 		title: 'Bedakan sifat dalam frasa dan khabar',
 		arabic: 'الْمُبْتَدَأُ وَالْخَبَرُ',
 		explanation:
-			'الْمَوْقِعُ الرَّسْمِيُّ merupakan frasa “situs resmi itu”. Tetapi الْمَوْقِعُ رَسْمِيٌّ menjadi kalimat “situs itu resmi”: kata kedua adalah khabar, bukan na‘at. Jangan menyimpulkan setiap dua kata Arab merupakan kalimat lengkap.',
-		sourceIds: ['grammar', 'agreement', 'official'] as const
+			'الْمَوْقِعُ الرَّسْمِيُّ merupakan frasa “situs resmi itu”. Tetapi الْمَوْقِعُ رَسْمِيٌّ menjadi kalimat “situs itu resmi”: na‘at harus sama ma‘rifah atau nakirahnya dengan kata benda, sehingga sifat nakirah yang marfū‘ sesudah kata benda ma‘rifah di sini bukan na‘at, melainkan khabar bagi mubtada’. Ini simpulan dari kaidah na‘at, bukan kutipan sumber. Jangan menyimpulkan setiap dua kata Arab merupakan kalimat lengkap.',
+		sourceIds: ['ajurrumiyyah', 'official'] as const
 	}
 ] as const;
 
@@ -110,9 +116,9 @@ export const nisbahTasks: readonly NisbahTask[] = [
 	{
 		id: 'nis-04',
 		arabic: 'مَجَلَّةٌ طِبِّيَّةٌ',
-		question: 'Apakah طِبِّيَّةٌ di sini nama orang?',
+		question: 'Apakah طِبِّيَّةٌ di sini kata benda yang berdiri sendiri atau sifat?',
 		answer:
-			'Bukan. Kata ini sifat “medis” yang menerangkan majalah; bentuknya feminin mengikuti مَجَلَّةٌ.',
+			'Sifat. Kata ini berarti “medis” dan menerangkan مَجَلَّةٌ; bentuknya feminin mengikuti مَجَلَّةٌ.',
 		lexicalSource: 'medical',
 		ruleId: 'nisbah-agreement',
 		status: 'draft'
@@ -148,9 +154,9 @@ export const nisbahTasks: readonly NisbahTask[] = [
 	},
 	{
 		id: 'nis-08',
-		arabic: 'صَفْحَةٌ رَقْمِيَّةٌ',
-		question: 'Apa sifat yang menjelaskan halaman?',
-		answer: 'رَقْمِيَّةٌ berarti digital dan memakai bentuk feminin mengikuti صَفْحَةٌ.',
+		arabic: 'نُسْخَةٌ رَقْمِيَّةٌ',
+		question: 'Apa sifat yang menjelaskan salinan?',
+		answer: 'رَقْمِيَّةٌ berarti digital dan memakai bentuk feminin mengikuti نُسْخَةٌ: salinan digital.',
 		lexicalSource: 'digital',
 		ruleId: 'nisbah-agreement',
 		status: 'draft'
@@ -169,7 +175,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		arabic: 'مَعْلُومَاتٌ رَسْمِيَّةٌ',
 		question: 'Mengapa sifat berbentuk feminin tunggal meski kata pertama jamak?',
 		answer:
-			'Jamak benda tak berakal seperti مَعْلُومَاتٌ lazim diikuti sifat feminin tunggal: informasi resmi.',
+			'Dalam bahasa Arab baku modern, jamak benda tak berakal seperti مَعْلُومَاتٌ lazim diikuti sifat feminin tunggal: informasi resmi.',
 		lexicalSource: 'official',
 		ruleId: 'nisbah-agreement',
 		status: 'draft'
@@ -187,7 +193,8 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		id: 'nis-12',
 		arabic: 'الرِّسَالَةُ الرَّسْمِيَّةُ',
 		question: 'Bedakan bentuk ini dari رِسَالَةٌ رَسْمِيَّةٌ.',
-		answer: 'الْـ membuat frasa lebih tertentu: surat resmi itu, bukan sembarang surat resmi.',
+		answer:
+			'الـ pada kedua kata membuat frasa ini ma‘rifah (tertentu): surat resmi itu, bukan sembarang surat resmi.',
 		lexicalSource: 'official',
 		ruleId: 'nisbah-agreement',
 		status: 'draft'
@@ -197,7 +204,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		arabic: 'الْمَلَفُّ الرَّقْمِيُّ',
 		question: 'Apa tanda sifat ini termasuk bagian dari frasa benda yang sama?',
 		answer:
-			'Kata benda dan sifat sama-sama memakai الْـ dan marfū‘ pada bentuk contoh; artinya berkas digital itu.',
+			'Sifat ikut memakai الـ seperti kata bendanya (sama-sama ma‘rifah), dan gender serta akhiran i‘rabnya juga sama; artinya berkas digital itu. Bandingkan الْمَلَفُّ رَقْمِيٌّ, yang merupakan kalimat.',
 		lexicalSource: 'digital',
 		ruleId: 'nisbah-agreement',
 		status: 'draft'
@@ -214,9 +221,8 @@ export const nisbahTasks: readonly NisbahTask[] = [
 	{
 		id: 'nis-15',
 		arabic: 'الْمَوْقِعُ رَسْمِيٌّ',
-		question: 'Sifat kedua menjadi na‘at atau khabar?',
-		answer:
-			'رَسْمِيٌّ adalah khabar nakirah, memberikan informasi “situs itu resmi” terhadap mubtada ma‘rifah.',
+		question: 'Kata kedua menjadi na‘at atau khabar?',
+		answer: 'رَسْمِيٌّ adalah khabar yang nakirah bagi mubtada’ yang ma‘rifah: “situs itu resmi”.',
 		lexicalSource: 'official',
 		ruleId: 'nisbah-predicate',
 		status: 'draft'
@@ -226,7 +232,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		arabic: 'الرِّسَالَةُ رَسْمِيَّةٌ',
 		question: 'Apa berita utama dalam kalimat ini?',
 		answer:
-			'Bahwa surat tersebut resmi. رَسْمِيَّةٌ adalah khabar feminin, bukan na‘at yang memakai الْـ.',
+			'Bahwa surat tersebut resmi. رَسْمِيَّةٌ adalah khabar feminin; kalau na‘at, bentuknya الرَّسْمِيَّةُ.',
 		lexicalSource: 'official',
 		ruleId: 'nisbah-predicate',
 		status: 'draft'
@@ -235,7 +241,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		id: 'nis-17',
 		arabic: 'الْخِدْمَةُ رَقْمِيَّةٌ',
 		question: 'Terjemahkan makna kalimat, bukan hanya dua kata lepas.',
-		answer: 'Layanan itu bersifat digital. الْخِدْمَةُ mubtada, رَقْمِيَّةٌ khabar.',
+		answer: 'Layanan itu bersifat digital. الْخِدْمَةُ mubtada’, رَقْمِيَّةٌ khabar.',
 		lexicalSource: 'digital',
 		ruleId: 'nisbah-predicate',
 		status: 'draft'
@@ -255,7 +261,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		arabic: 'هَذَا مَلَفٌّ رَقْمِيٌّ',
 		question: 'Apa peran kata tunjuk هَذَا?',
 		answer:
-			'هَذَا menunjuk satu benda maskulin; مَلَفٌّ رَقْمِيٌّ menjelaskan bahwa ini sebuah berkas digital.',
+			'هَذَا adalah mubtada’ (kata tunjuk untuk benda maskulin tunggal yang dekat). مَلَفٌّ adalah khabar, dan رَقْمِيٌّ adalah na‘at bagi مَلَفٌّ, bukan khabar tersendiri: “Ini sebuah berkas digital.”',
 		lexicalSource: 'digital',
 		ruleId: 'nisbah-predicate',
 		status: 'draft'
@@ -265,7 +271,7 @@ export const nisbahTasks: readonly NisbahTask[] = [
 		arabic: 'هَذِهِ صَفْحَةٌ رَسْمِيَّةٌ',
 		question: 'Mengapa memilih هَذِهِ, bukan هَذَا?',
 		answer:
-			'صَفْحَةٌ termasuk feminin; هَذِهِ menunjuk benda feminin dan رَسْمِيَّةٌ menerangkan halaman resmi.',
+			'صَفْحَةٌ termasuk feminin, sehingga kata tunjuknya هَذِهِ. صَفْحَةٌ adalah khabar dan رَسْمِيَّةٌ adalah na‘at yang menerangkannya: “Ini sebuah halaman resmi.”',
 		lexicalSource: 'official',
 		ruleId: 'nisbah-predicate',
 		status: 'draft'
