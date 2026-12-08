@@ -57,7 +57,7 @@ const baytO: NounDef = ['الْبَيْتَ', 'rumah itu', 'msa-bayt', 'm sg def
 const baytS: NounDef = ['الْبَيْتُ', 'rumah itu', 'msa-bayt', 'm sg def', 'الْبَيْتِ'];
 const risalahO: NounDef = ['الرِّسَالَةَ', 'surat itu', 'msa-risalah', 'f sg def'];
 const darsO: NounDef = ['الدَّرْسَ', 'pelajaran itu', 'curr-dars', 'm sg def'];
-const darsS: NounDef = ['الدَّرْسُ', 'pelajaran itu', 'curr-dars', 'm sg def', 'الدَّرْسَ'];
+const darsS: NounDef = ['الدَّرْسُ', 'pelajaran itu', 'curr-dars', 'm sg def'];
 
 const basis = (note: string) =>
 	'Kalimat ditulis untuk proyek ini. Fi‘il disalin dari sel tabel konjugasi yang tercatat. ' + note;
@@ -172,7 +172,7 @@ const frames: SentenceFrame[] = [
 			object(kitabO)
 		],
 		'Aku telah menjual buku itu.',
-		'Pada بَاعَ (ajwaf yā’ī), huruf ‘illat tengah gugur bila ḍamīr rafa‘ berharakat (تُ, تَ, تِ, تُمْ, تُنَّ, نَا, نَ) membuat huruf akhir akar bersukūn, dan harakat awal menjadi kasra: بِعْتُ. Tidak demikian pada بَاعَتْ. Pada ajwaf wāwī seperti قَالَ harakat awalnya ḍamma (قُلْتُ). Bentuk ini tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.',
+		'Pada بَاعَ (ajwaf yā’ī), huruf ‘illat tengah gugur bila ḍamīr rafa‘ berharakat (تُ, تَ, تِ, تُمَا, تُمْ, تُنَّ, نَا, نَ) membuat huruf akhir akar bersukūn, dan harakat awal menjadi kasra: بِعْتُ. Tidak demikian pada بَاعَتْ. Pada ajwaf wāwī pola قَالَ – يَقُولُ harakat awalnya ḍamma (قُلْتُ), sedangkan sebagian ajwaf wāwī seperti خَافَ berkasra (خِفْتُ). Bentuk ini tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.',
 		basis('الْكِتَابَ adalah token contoh G-04.')
 	),
 	authored(

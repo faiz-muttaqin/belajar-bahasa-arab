@@ -47,6 +47,8 @@ export type FrameReason = { code: FrameReasonCode; message: string };
 export type FrameSlot = RelationWord & {
 	/** Visible ending sign printed on the card (ḍamma, tanwin fatḥ, sukūn ...). */
 	marker?: string;
+	/** True when the token is a cell of the recorded paradigm table: only then the wider sign list applies. */
+	paradigm?: boolean;
 	clitic?: 'وَ' | 'فَ';
 	stem?: string;
 };
@@ -67,9 +69,14 @@ const nounMarkers: Readonly<Record<IrabCase, readonly string[]>> = {
  * weak letter, and the feminine plural that does not change.
  */
 const moodMarkers: Readonly<Record<VerbMood, readonly string[]>> = {
+	indicative: ['ḍamma'],
+	jussive: ['sukūn'],
+	subjunctive: ['fatḥa']
+};
+const paradigmMoodMarkers: Readonly<Record<VerbMood, readonly string[]>> = {
 	indicative: ['ḍamma', 'ḍamma muqaddarah', 'thubūt nūn', 'mabnī (nūn an-niswah)'],
 	jussive: ['sukūn', 'ḥadhf nūn', 'ḥadhf ḥarf ‘illat', 'mabnī (nūn an-niswah)'],
-	subjunctive: ['fatḥa', 'ḥadhf nūn', 'mabnī (nūn an-niswah)']
+	subjunctive: ['fatḥa', 'fatḥa muqaddarah', 'ḥadhf nūn', 'mabnī (nūn an-niswah)']
 };
 
 export function reason(code: FrameReasonCode, message: string): FrameReason {
@@ -98,7 +105,9 @@ export function evaluateCaseMarker(slot: FrameSlot): FrameReason[] {
 			? [reason('case-marker', 'Penanda akhir dicantumkan tanpa kasus atau mood yang tercatat.')]
 			: [];
 	}
-	const allowed = irab ? nounMarkers[irab] : moodMarkers[mood!];
+	const allowed = irab
+		? nounMarkers[irab]
+		: (slot.paradigm ? paradigmMoodMarkers : moodMarkers)[mood!];
 	if (!slot.marker || !allowed.includes(slot.marker)) {
 		return [
 			reason(
@@ -267,12 +276,10 @@ export function evaluateVerbalPronounFrame(input: {
 	verb: FrameSlot | undefined;
 	object?: FrameSlot;
 	valency: VerbValency | undefined;
-	moods?: readonly VerbMood[];
 }): FrameReason[] {
 	const { verb, object, valency } = input;
 	const reasons = verbBasics(verb, {
 		aspects: ['perfect', 'imperfect'],
-		moods: input.moods,
 		voice: 'active',
 		person: verb?.features.person
 	});
@@ -644,8 +651,10 @@ export function evaluateCondition(input: {
 }
 
 /**
- * D-04 between clauses: the jawāb asy-syarṭ is majzūm like the fi‘l asy-syarṭ, and both name the
- * same doer (same person, gender and number), so the second clause needs no subject of its own.
+ * D-04 between clauses, as a limit of the curated set (not a rule of Arabic: a jawāb may have its
+ * own subject, and a māḍī condition may take a marfū‘ jawāb). Both verbs are majzūm and name the
+ * same doer. With the per-clause gate of `evaluateCondition` this adds a reason only when a frame
+ * is broken in more than one way; it is the guard for a future condition frame with other persons.
  */
 export function evaluateConditionRelation(
 	condition: FrameSlot | undefined,
@@ -659,14 +668,14 @@ export function evaluateConditionRelation(
 		reasons.push(
 			reason(
 				'mood-mismatch',
-				'Fi‘l asy-syarṭ dan jawābnya harus bermood sama (keduanya majzūm setelah إِنْ).'
+				'Bingkai syarat yang dikurasi hanya memakai dua muḍāri‘ yang sama-sama majzūm; pasangan lain belum dikurasi.'
 			)
 		);
 	if (a.person !== b.person || a.gender !== b.gender || a.number !== b.number)
 		reasons.push(
 			reason(
 				'subject-continuity',
-				'Jawāb asy-syarṭ harus memiliki pelaku yang sama dengan fi‘l asy-syarṭ (orang, gender dan jumlah sama), karena pelaku tidak ditulis ulang.'
+				'Bingkai syarat yang dikurasi memakai pelaku yang sama pada kedua fi‘il (orang, gender dan jumlah sama); pasangan dengan pelaku berbeda belum dikurasi.'
 			)
 		);
 	return reasons;

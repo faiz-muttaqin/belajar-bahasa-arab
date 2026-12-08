@@ -11,6 +11,7 @@ import { grammarRules } from '#lib/content/grammar-rules.js';
 import { phraseRules } from '#lib/content/phrase-rules.js';
 import { sentenceRules, type SentenceExample } from '#lib/content/sentence-rules.js';
 import { clauseFrames, clauseGaps, type ClauseFrame } from '#lib/content/clause-frames.js';
+import { paradigmCell } from '#lib/content/frame-authoring.js';
 import { paradigmClauseFrames } from '#lib/content/clause-frames-paradigm.js';
 import { paradigmSentenceFrames } from '#lib/content/sentence-frames-paradigm.js';
 import {
@@ -258,6 +259,20 @@ function attestation(meta: SlotMeta, token: FlatToken): FrameReason[] {
 					message: 'Fitur ' + key + ' fi‘il tidak sama dengan sel tabel yang tercatat.'
 				});
 		}
+		const expected = paradigmCell(
+			meta.lexemeId,
+			meta.paradigm.voice,
+			meta.paradigm.tense,
+			meta.paradigm.person
+		);
+		if ((token.marker ?? undefined) !== expected.marker)
+			reasons.push({
+				code: 'paradigm-cell',
+				message:
+					'Penanda akhir fi‘il tidak sama dengan penanda untuk sel ini (' +
+					(expected.marker ?? 'tanpa penanda') +
+					').'
+			});
 		return reasons;
 	}
 	if (meta.basis === 'authored-variant' && !meta.derivedFrom?.trim()) {
@@ -376,8 +391,7 @@ function checkTemplateGrammar(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]):
 					...evaluateVerbalPronounFrame({
 						verb: s[0],
 						object: s[1],
-						valency: valency(s[0]),
-						moods: s[0]?.features.mood ? [s[0].features.mood] : []
+						valency: valency(s[0])
 					})
 				];
 			case 'imperative':
@@ -658,6 +672,7 @@ export function assessFrame(kind: FrameKind, frame: AnyFrame): FrameChoice {
 				note: 'Bentuk contoh G-04/G-05; menunggu tashih pengajar.'
 			},
 			marker: token.marker,
+			paradigm: meta.basis === 'paradigm-form',
 			clitic: meta.clitic,
 			stem: meta.stem
 		});

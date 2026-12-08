@@ -206,23 +206,30 @@ describe('paradigm-backed G-04 and G-05 frames', () => {
 		for (const verb of paradigmVerbs) {
 			for (const tense of tenseKeys) {
 				if (tense === 'past' || tense === 'imperative') continue;
-				for (const person of personKeys) {
-					const cell = paradigmCell(verb.id, 'active', tense, person);
-					const slot = {
-						id: verb.id,
-						text: cell.arabic,
-						wordClass: 'verb' as const,
-						features: { ...cell.meta.features, mood: cell.mood },
-						evidence: {
-							kind: 'curated-example' as const,
-							reviewStatus: 'draft' as const,
-							sourceUrls: [],
-							note: ''
-						},
-						marker: cell.marker
-					};
-					expect(evaluateCaseMarker(slot), verb.id + tense + person).toEqual([]);
-				}
+				for (const person of personKeys)
+					for (const voice of verb.transitive
+						? (['active', 'passive'] as const)
+						: (['active'] as const)) {
+						const cell = paradigmCell(verb.id, voice, tense, person);
+						const slot = {
+							paradigm: true,
+							id: verb.id,
+							text: cell.arabic,
+							wordClass: 'verb' as const,
+							features: { ...cell.meta.features, mood: cell.mood },
+							evidence: {
+								kind: 'curated-example' as const,
+								reviewStatus: 'draft' as const,
+								sourceUrls: [],
+								note: ''
+							},
+							marker: cell.marker
+						};
+						expect(evaluateCaseMarker(slot), verb.id + voice + tense + person).toEqual([]);
+						// The same sign on a token that is not a table cell stays refused unless it is the classic one.
+						if (cell.marker !== 'ḍamma' && cell.marker !== 'sukūn' && cell.marker !== 'fatḥa')
+							expect(evaluateCaseMarker({ ...slot, paradigm: false }).length).toBe(1);
+					}
 			}
 		}
 		const wrong = {
@@ -244,5 +251,45 @@ describe('paradigm-backed G-04 and G-05 frames', () => {
 	it('throws for a cell that does not exist instead of writing one', () => {
 		expect(() => paradigmCell('wikt-jalasa', 'passive', 'past', '3ms')).toThrow();
 		expect(() => paradigmCell('fiil-kataba', 'active', 'imperative', '3ms')).toThrow();
+	});
+
+	it('refuses a verbal-pronoun frame whose verb is not indicative, and a marker that does not fit the cell', () => {
+		const cell = paradigmCell('fiil-kataba', 'active', 'jussive', '3mp');
+		const base = sentence('pd-they-write');
+		const example = base.example as SentenceExample;
+		const jussive: SentenceFrame = {
+			...base,
+			example: {
+				...example,
+				tokens: example.tokens.map((token, i) =>
+					i === 0 ? { ...token, arabic: cell.arabic, mood: cell.mood, marker: cell.marker } : token
+				)
+			},
+			slots: base.slots.map((meta, i) => (i === 0 ? cell.meta : meta))
+		};
+		const reasons = assessFrame('sentence', jussive).reasons;
+		expect(reasons.map((reason) => reason.code)).toContain('feature-mismatch');
+		expect(reasons.map((reason) => reason.message).join(' ')).toContain('muḍāri‘');
+
+		const defective = sentence('pd-you-f-build');
+		const example2 = defective.example as SentenceExample;
+		const wrongMarker: SentenceFrame = {
+			...defective,
+			example: {
+				...example2,
+				tokens: example2.tokens.map((token, i) => (i === 0 ? { ...token, marker: 'ḍamma' } : token))
+			}
+		};
+		const markerReasons = assessFrame('sentence', wrongMarker).reasons;
+		expect(markerReasons.map((reason) => reason.code)).toContain('paradigm-cell');
+		expect(markerReasons.map((reason) => reason.message).join(' ')).toContain('thubūt nūn');
+	});
+
+	it('labels the subjunctive of a defective passive as a fatḥa that does not show', () => {
+		expect(paradigmCell('wikt-bana', 'passive', 'subjunctive', '3ms').marker).toBe(
+			'fatḥa muqaddarah'
+		);
+		expect(paradigmCell('wikt-bana', 'active', 'subjunctive', '3ms').marker).toBe('fatḥa');
+		expect(paradigmCell('wikt-bana', 'passive', 'jussive', '3ms').marker).toBe('ḥadhf ḥarf ‘illat');
 	});
 });

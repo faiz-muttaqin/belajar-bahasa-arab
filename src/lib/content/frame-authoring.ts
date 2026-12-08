@@ -163,7 +163,7 @@ export function paradigmCell(
 	return {
 		arabic: result.form.text,
 		mood,
-		marker: mood ? endingMarker(mood, person, result.verb.verbClass) : undefined,
+		marker: mood ? endingMarker(mood, person, result.verb.verbClass, result.form.text) : undefined,
 		meta: {
 			lexemeId: verbId,
 			wordClass: 'verb',
@@ -176,7 +176,7 @@ export function paradigmCell(
 
 const nunNisa = 'mabnī (nūn an-niswah)';
 /** The sign at the end of an imperfect verb for a mood, by person and root class. */
-function endingMarker(mood: VerbMood, person: PersonKey, verbClass: string): string {
+function endingMarker(mood: VerbMood, person: PersonKey, verbClass: string, text: string): string {
 	if (person === '3fp' || person === '2fp') return nunNisa;
 	const keepsNun = ['3md', '3fd', '2d', '3mp', '2mp', '2fs'].includes(person);
 	if (mood === 'indicative') {
@@ -187,5 +187,7 @@ function endingMarker(mood: VerbMood, person: PersonKey, verbClass: string): str
 		if (keepsNun) return 'ḥadhf nūn';
 		return verbClass === 'defective' ? 'ḥadhf ḥarf ‘illat' : 'sukūn';
 	}
-	return keepsNun ? 'ḥadhf nūn' : 'fatḥa';
+	if (keepsNun) return 'ḥadhf nūn';
+	// An alif maqṣūrah (the passive of a defective verb) carries a fatḥa that does not show.
+	return verbClass === 'defective' && text.endsWith('ى') ? 'fatḥa muqaddarah' : 'fatḥa';
 }
