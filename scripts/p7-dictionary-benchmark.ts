@@ -1,17 +1,26 @@
 /**
  * P7.7: synthetic-only scale benchmark. No lexical claims, dictionary export,
  * or published entries are produced by this script.
+ *
+ * It builds the real schema-2 static assets in memory, then runs the real loader against them
+ * with a request-counting reader, so first-page cost and full-scan cost are measured on the same
+ * code that ships. Every full scan is also checked against the in-memory search result.
  */
 import { performance } from 'node:perf_hooks';
 import { brotliCompressSync, gzipSync } from 'node:zlib';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import {
-	buildDictionaryShards,
-	MAX_DICTIONARY_AUTO_FETCH_SHARDS,
-	selectDictionaryShards
+	buildDictionaryAssets,
+	createDictionaryLoader,
+	dictionaryAssetPaths,
+	dictionaryBucketPath,
+	dictionaryShardPath,
+	DICTIONARY_MANIFEST_PATH,
+	DICTIONARY_PAGE_SIZE,
+	MAX_DICTIONARY_SHARDS_PER_STEP
 } from '../src/lib/domain/dictionary/shards.js';
-import type { DictionaryEntry } from '../src/lib/domain/dictionary/senses.js';
+import { searchDictionary, type DictionaryEntry } from '../src/lib/domain/dictionary/senses.js';
 
 const digits = [...'ابتثجحخدذر'];
 const symbol = (index: number) => {
@@ -51,76 +60,165 @@ function fixtureEntries(count: number): DictionaryEntry[] {
 	}));
 }
 
-export function runBenchmark(sizes: readonly number[] = [10000, 25000, 50000]) {
-	const results = sizes.map((total) => {
+type Size = { raw: number; gzip: number; brotli: number };
+
+export const BENCHMARK_QUERIES = [
+	'ك',
+	'كا',
+	'كتب',
+	'كاااب',
+	'con',
+	'contoh',
+	'contohzz',
+	's1'
+] as const;
+
+export async function runBenchmark(sizes: readonly number[] = [10000, 25000, 50000]) {
+	const results = [];
+	for (const total of sizes) {
 		if (!Number.isSafeInteger(total) || total < 1 || total > 50000)
 			throw new Error('Invalid synthetic benchmark size');
 		const entries = fixtureEntries(total);
 		const start = performance.now();
-		const { manifest, shards } = buildDictionaryShards(entries, 'a'.repeat(24));
+		const assets = buildDictionaryAssets(entries, 'a'.repeat(24));
 		const buildMs = Math.round(performance.now() - start);
-		if (manifest.total !== total || manifest.shardCount !== Math.ceil(total / 128))
+		const { manifest } = assets;
+		if (manifest.total !== total || manifest.shardCount !== Math.ceil(total / manifest.shardSize))
 			throw new Error('Benchmark lost entries');
-		if (shards.some((shard) => shard.length === 0 || shard.length > 128))
+		if (assets.shards.some((shard) => shard.length === 0 || shard.length > manifest.shardSize))
 			throw new Error('Invalid shard size');
 
-		// Compress each independent static asset, not one concatenated archive.
-		const shardPayloads = shards.map((shard) => Buffer.from(JSON.stringify(shard), 'utf8'));
-		const manifestPayload = Buffer.from(JSON.stringify(manifest), 'utf8');
-		const shardBytes = shardPayloads.map((payload) => payload.byteLength);
-		const shardGzipBytes = shardPayloads.map((payload) => gzipSync(payload).byteLength);
-		const shardBrotliBytes = shardPayloads.map((payload) => brotliCompressSync(payload).byteLength);
-		const manifestBytes = manifestPayload.byteLength;
-		const manifestGzipBytes = gzipSync(manifestPayload).byteLength;
-		const manifestBrotliBytes = brotliCompressSync(manifestPayload).byteLength;
-		const queries = ['ك', 'كا', 'كتب', 'con', 'contoh', 's1'];
-		const fanout = Object.fromEntries(
-			queries.map((query) => {
-				const ids = selectDictionaryShards(manifest, query);
-				if (ids.some((id) => id < 0 || id >= manifest.shardCount))
-					throw new Error('Invalid shard locator');
-				return [
-					query,
-					{
-						shards: ids.length,
-						requiresQueryRefinement:
-							manifest.shardCount > MAX_DICTIONARY_AUTO_FETCH_SHARDS &&
-							ids.length > MAX_DICTIONARY_AUTO_FETCH_SHARDS,
-						percent: Math.round((ids.length / manifest.shardCount) * 10000) / 100,
-						approxTransferBytes: ids.reduce((sum, id) => sum + shardBytes[id], 0),
-						approxTransferGzipBytes: ids.reduce((sum, id) => sum + shardGzipBytes[id], 0),
-						approxTransferBrotliBytes: ids.reduce((sum, id) => sum + shardBrotliBytes[id], 0)
-					}
-				];
-			})
-		);
-		return {
-			syntheticLemmas: total,
-			shardCount: shards.length,
-			manifestBytes,
-			manifestGzipBytes,
-			manifestBrotliBytes,
-			totalShardBytes: shardBytes.reduce((sum, bytes) => sum + bytes, 0),
-			totalShardGzipBytes: shardGzipBytes.reduce((sum, bytes) => sum + bytes, 0),
-			totalShardBrotliBytes: shardBrotliBytes.reduce((sum, bytes) => sum + bytes, 0),
-			maxShardBytes: Math.max(...shardBytes),
-			maxShardGzipBytes: Math.max(...shardGzipBytes),
-			maxShardBrotliBytes: Math.max(...shardBrotliBytes),
-			buildMs,
-			fanout,
-			peakRssBytesObserved: process.memoryUsage().rss
+		const shardPaths = assets.shards.map((_, id) => dictionaryShardPath(manifest.revision, id));
+		const bucketPaths = assets.buckets.map((_, id) => dictionaryBucketPath(manifest.revision, id));
+		const payloads = new Map<string, unknown>([[DICTIONARY_MANIFEST_PATH, manifest]]);
+		assets.shards.forEach((shard, id) => payloads.set(shardPaths[id]!, shard));
+		assets.buckets.forEach((bucket, id) => payloads.set(bucketPaths[id]!, bucket));
+		if (dictionaryAssetPaths(manifest).some((path) => !payloads.has(path)))
+			throw new Error('Benchmark asset list is incomplete');
+
+		// Each static file is compressed on its own, not as one archive, like a static host would.
+		const sizeCache = new Map<string, Size>();
+		const sizeOf = (path: string): Size => {
+			let size = sizeCache.get(path);
+			if (!size) {
+				const buffer = Buffer.from(JSON.stringify(payloads.get(path)), 'utf8');
+				size = {
+					raw: buffer.byteLength,
+					gzip: gzipSync(buffer).byteLength,
+					brotli: brotliCompressSync(buffer).byteLength
+				};
+				sizeCache.set(path, size);
+			}
+			return size;
 		};
-	});
+		const sum = (paths: readonly string[]): Size => ({
+			raw: paths.reduce((acc, path) => acc + sizeOf(path).raw, 0),
+			gzip: paths.reduce((acc, path) => acc + sizeOf(path).gzip, 0),
+			brotli: paths.reduce((acc, path) => acc + sizeOf(path).brotli, 0)
+		});
+		const largest = (paths: readonly string[]): Size => ({
+			raw: Math.max(...paths.map((path) => sizeOf(path).raw)),
+			gzip: Math.max(...paths.map((path) => sizeOf(path).gzip)),
+			brotli: Math.max(...paths.map((path) => sizeOf(path).brotli))
+		});
+		const shardSet = new Set(shardPaths);
+		const bucketSet = new Set(bucketPaths);
+		const tally = (requested: readonly string[]) => {
+			const unique = [...new Set(requested)];
+			const transfer = sum(unique);
+			return {
+				requests: {
+					manifest: unique.filter((path) => path === DICTIONARY_MANIFEST_PATH).length,
+					buckets: unique.filter((path) => bucketSet.has(path)).length,
+					shards: unique.filter((path) => shardSet.has(path)).length
+				},
+				rawBytes: transfer.raw,
+				gzipBytes: transfer.gzip,
+				brotliBytes: transfer.brotli
+			};
+		};
+
+		const queries: Record<string, unknown> = {};
+		for (const query of BENCHMARK_QUERIES) {
+			const requested: string[] = [];
+			const loader = createDictionaryLoader(async (path) => {
+				requested.push(path);
+				return payloads.get(path);
+			});
+			const cursor = await loader.open(query);
+			const first = await cursor.next();
+			const firstPage = {
+				results: first.entries.length,
+				exhausted: first.exhausted,
+				budgetReached: first.budgetReached,
+				...tally(requested)
+			};
+			const foundIds = first.entries.map((entry) => entry.id);
+			let pages = 1;
+			for (let page = first; !page.exhausted; pages++) {
+				page = await cursor.next();
+				foundIds.push(...page.entries.map((entry) => entry.id));
+			}
+			// Same IDs in the same order, not just the same count.
+			const expectedIds = searchDictionary(entries, query).map((entry) => entry.id);
+			if (foundIds.length !== expectedIds.length || foundIds.some((id, i) => id !== expectedIds[i]))
+				throw new Error('Benchmark result differs from in-memory search for ' + query);
+			const found = foundIds.length;
+			const expected = expectedIds.length;
+			queries[query] = {
+				expectedMatches: expected,
+				candidates: cursor.candidates,
+				// Shards a design that reads every candidate shard up front would fetch.
+				candidateShards: cursor.candidateShards,
+				candidateShardPercent:
+					Math.round((cursor.candidateShards / manifest.shardCount) * 10000) / 100,
+				firstPage,
+				fullScan: { pages, results: found, ...tally(requested) }
+			};
+		}
+
+		const index = sum(bucketPaths);
+		const shards = sum(shardPaths);
+		const manifestSize = sizeOf(DICTIONARY_MANIFEST_PATH);
+		const maxBucket = largest(bucketPaths);
+		const maxShard = largest(shardPaths);
+		results.push({
+			syntheticLemmas: total,
+			shardCount: manifest.shardCount,
+			bucketCount: manifest.bucketCount,
+			manifestBytes: manifestSize.raw,
+			manifestGzipBytes: manifestSize.gzip,
+			manifestBrotliBytes: manifestSize.brotli,
+			totalBucketBytes: index.raw,
+			totalBucketGzipBytes: index.gzip,
+			totalBucketBrotliBytes: index.brotli,
+			maxBucketBytes: maxBucket.raw,
+			maxBucketGzipBytes: maxBucket.gzip,
+			maxBucketBrotliBytes: maxBucket.brotli,
+			totalShardBytes: shards.raw,
+			totalShardGzipBytes: shards.gzip,
+			totalShardBrotliBytes: shards.brotli,
+			maxShardBytes: maxShard.raw,
+			maxShardGzipBytes: maxShard.gzip,
+			maxShardBrotliBytes: maxShard.brotli,
+			buildMs,
+			queries,
+			peakRssBytesObserved: process.memoryUsage().rss
+		});
+	}
 	return {
-		schema: 1,
+		schema: 2,
 		syntheticOnly: true,
 		noLinguisticValidation: true,
 		benchmarkHardwareDependent: true,
+		pageSize: DICTIONARY_PAGE_SIZE,
+		maxShardsPerStep: MAX_DICTIONARY_SHARDS_PER_STEP,
 		notes: [
+			'Synthetic data only: fake tokens, one sense per lemma, extremely repetitive. Sizes, compression ratios and fan-out do not describe a real Arabic or Indonesian dictionary. Real-corpus measurement waits for issue #79.',
 			'Build timings are indicative, not stable CI assertions.',
-			'Single-character and shared gloss-prefix queries are adversarial fanout checks.',
-			'Queries exceeding 32 shards are explicitly rejected by the loader; selection metrics remain untruncated.',
-			'Gzip/Brotli estimates compress each manifest and shard separately with Node defaults; CDN headers, transport overhead, cache and mobile performance are not measured.',
+			'firstPage is a cold-cache first page; fullScan reads every page until the cursor is exhausted and is checked against the in-memory search result.',
+			'candidateShards is what a design without pagination would read for the same query (the old behaviour, which refused above 32).',
+			'Gzip/Brotli estimates compress each file separately with Node defaults; CDN headers, transport overhead, cache and mobile performance are not measured.',
 			'No synthetic entries or source text are persisted or published.'
 		],
 		results
@@ -131,7 +229,7 @@ const out = process.argv[2];
 if (out && import.meta.main) {
 	const path = resolve(out);
 	mkdirSync(dirname(path), { recursive: true });
-	const result = runBenchmark();
+	const result = await runBenchmark();
 	writeFileSync(path, JSON.stringify(result, null, 2) + '\n');
 	console.log(JSON.stringify(result));
 }

@@ -1,12 +1,12 @@
 # P7.7 — Benchmark indeks dan shard kamus statis
 
-Status: benchmark sintetis, bukan evaluasi kosakata terbit. Rujuk [rencana P7](../plans/p7-dictionary-expansion.md) dan implementasi `src/lib/domain/dictionary/shards.ts`.
+Status: benchmark sintetis, bukan evaluasi kosakata terbit. Rujuk [rencana P7](../plans/p7-dictionary-expansion.md) dan implementasi `src/lib/domain/dictionary/shards.ts`. Sejak 8 Desember 2026 benchmark mengukur indeks berhalaman skema 2; hasil skema 1 di bawah dipertahankan sebagai pembanding "sebelum".
 
 ## Scope
 
 Jalankan `bun scripts/p7-dictionary-benchmark.ts /tmp/p7-benchmark.json` di luar folder terbit, atau workflow `P7 static dictionary scale benchmark`. Alat ini membangun data **sintetis, bukan kata Arab terverifikasi** dengan jumlah 10.000 / 25.000 / 50.000 lema dan satu sense tiap lema. Aset sintetis tidak ditulis ke `static/` maupun diunggah; hanya ringkasan JSON.
 
-Ukur waktu membangun indeks, RSS teramati, ukuran manifest, total JSON shard, ukuran shard terbesar dan fan-out permintaan untuk prefix Arab satu–tiga karakter serta glos Indonesia yang banyak dipakai. Hitungan shard wajib sesuai `Math.ceil(n/128)`, berisi 1–128 entri. Gunakan rentang ini untuk mengidentifikasi kebutuhan indeks berbeda, pembatasan query pendek, caching dan target transfer seluler.
+Ukur waktu membangun indeks, RSS teramati, ukuran manifest, total bucket indeks, total JSON shard, ukuran bucket dan shard terbesar, serta biaya halaman pertama dan pemindaian penuh untuk delapan kueri (prefiks Arab satu sampai lima karakter dan glos Indonesia yang umum atau sempit). Benchmark menjalankan pemuat sungguhan terhadap aset dalam memori dan gagal bila pemindaian penuh berbeda dari hasil pencarian dalam memori. Hitungan shard wajib sesuai `Math.ceil(n/128)`, berisi 1–128 entri. Gunakan rentang ini untuk mengidentifikasi kebutuhan indeks berbeda, pembatasan query pendek, caching dan target transfer seluler.
 
 ## Keterbatasan dan gate
 
@@ -29,7 +29,9 @@ Catat hasil run dan keputusan di plan induk P7 saat CI selesai.
 
 Pada 50k sintetis, pencarian `ك` dan prefiks glos `con` memilih 391/391 shard. Ini skenario adversarial yang memang dirancang untuk mengekspos risiko indeks, bukan estimasi persentase query pengguna. Lanjutkan melalui [issue #74](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/74): tentukan strategi query pendek/paginasi, evaluasi ukuran transfer gzip/brotli, search completeness, dan pengujian perangkat nyata. Tidak ada perubahan algoritma produksi atau dataset yang dipublikasikan dalam PR benchmark.
 
-## Mitigasi awal fan-out (branch `feat/p7-search-fanout-guard`)
+## Mitigasi awal fan-out (branch `feat/p7-search-fanout-guard`) — digantikan
+
+> Digantikan oleh indeks berhalaman skema 2 (bagian terakhir dokumen ini). Pembatas 32 shard, `DictionaryQueryTooBroadError` dan `requiresQueryRefinement` sudah dihapus. Isi di bawah dipertahankan sebagai catatan sejarah.
 
 - Loader mengizinkan maksimal **32 shard** yang terpilih atau yang diperlukan setelah ekspansi keluarga akar, saat manifest lebih besar dari 32 shard. Jika melampaui batas, ia memberikan error eksplisit `DictionaryQueryTooBroadError` **sebelum** mengunduh shard pada tahap seleksi awal; tidak pernah memilih 32 shard pertama dan diam-diam kehilangan hasil.
 - Halaman kamus memberi instruksi mempersempit query, tanpa menyamarkan penolakan sebagai tidak ditemukannya lema; query lain dapat dicoba lagi tanpa me-reset manifest.
@@ -45,3 +47,34 @@ Kolom baru dalam JSON: `manifestGzipBytes`, `manifestBrotliBytes`, `totalShardGz
 Tes regresi menolak ID shard manifest di luar rentang **sebelum pengunduhan awal** serta sebelum pengambilan shard tambahan keluarga akar. Ini menutup sebagian kewajiban integritas pada issue #74, tetapi tidak menyelesaikan indeks untuk query luas.
 
 **Status:** PR lanjutan dibuka untuk verifikasi CI. Masukkan hasil kompresi aktual dari workflow dan run ID setelah CI berhasil; jangan menyalin angka sintetis awal sebagai angka kompresi baru. Gate distribusi data nyata, p50/p95 fan-out, uji Android, offline, no-JS dan aksesibilitas tetap terbuka.
+
+## Hasil indeks berhalaman (skema 2) — 8 Desember 2026
+
+**Data sintetis, bukan bukti untuk korpus nyata.** Token Arab palsu, satu sense per lema, sangat repetitif. Ukuran, rasio kompresi, fan-out dan kecepatan **tidak** boleh diekstrapolasi ke kamus Arab–Indonesia sungguhan; pengukuran korpus nyata menunggu [#79](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/79). Angka di bawah berasal dari satu run lokal (Bun 1.4.4, `bun scripts/p7-dictionary-benchmark.ts`); ID run CI dicatat di PR setelah workflow selesai.
+
+Ukuran aset (byte, tiap berkas dikompres sendiri dengan zlib/Brotli default Node):
+
+| Lema sintetis | Manifest mentah / gzip / br | Bucket indeks mentah / gzip / br (jumlah bucket) | Bucket terbesar mentah / gzip / br | Shard total mentah / gzip / br |
+| ------------: | --------------------------: | -----------------------------------------------: | ---------------------------------: | -----------------------------: |
+|        10.000 |              127 / 114 / 88 |               1.130.612 / 225.632 / 131.440 (64) |             61.233 / 3.980 / 2.223 |   5.857.637 / 152.175 / 69.976 |
+|        25.000 |              129 / 114 / 91 |              2.856.615 / 577.512 / 327.791 (128) |            120.348 / 5.454 / 2.827 | 14.662.754 / 380.306 / 174.101 |
+|        50.000 |              129 / 116 / 90 |            5.754.487 / 1.191.262 / 682.988 (256) |            128.954 / 5.657 / 3.031 | 29.341.293 / 760.009 / 348.030 |
+
+Sebelum (skema 1, run [44905689817](https://github.com/faiz-muttaqin/belajar-bahasa-arab/actions/runs/44905689817) dan #77): manifest 160.059 / 410.599 / 839.700 byte mentah pada 10k / 25k / 50k (50k: 125.606 gzip, 41.005 Brotli), diunduh utuh pada setiap pencarian. Total shard tidak berubah. Manifest skema 2 berukuran tetap, dan indeks hanya diunduh per bucket yang dipakai kueri.
+
+Biaya kueri pada 50.000 lema sintetis, cache dingin. "Skema 1" adalah jumlah shard yang dipilih prefiks tiga karakter pertama pada desain lama; kueri di atas 32 shard ditolak pembatas #76. Pada skema 2 kolom terakhir adalah seluruh shard yang dibaca sampai hasil habis:
+
+| Kueri      |  Hasil | Shard skema 1 | Halaman pertama: manifest + bucket + shard | Halaman pertama mentah / gzip (byte) | Pemindaian penuh: halaman, shard |
+| ---------- | -----: | ------------: | -----------------------------------------: | -----------------------------------: | -------------------------------: |
+| `ك`        | 50.000 | 391 (ditolak) |                                  1 + 5 + 1 |                     253.292 / 25.849 |                       2.500, 391 |
+| `كا`       | 10.000 |  79 (ditolak) |                                  1 + 5 + 1 |                     168.861 / 25.225 |                          500, 79 |
+| `كتب`      |  1.000 |             8 |                                  1 + 5 + 1 |                     170.474 / 25.648 |                            50, 8 |
+| `كاااب`    |     10 |             8 |                                  1 + 7 + 8 |                     819.992 / 49.080 |                             1, 8 |
+| `con`      | 50.000 | 391 (ditolak) |                                  1 + 5 + 1 |                     264.998 / 25.804 |                       2.500, 391 |
+| `contoh`   | 50.000 | 391 (ditolak) |                                  1 + 7 + 1 |                     700.368 / 38.176 |                       2.500, 391 |
+| `contohzz` |     37 | 391 (ditolak) |                                  1 + 8 + 3 |                     664.698 / 45.207 |                             2, 3 |
+| `s1`       |     74 |  40 (ditolak) |                                 1 + 5 + 20 |                   1.575.121 / 61.589 |                            4, 40 |
+
+Setiap pemindaian penuh menghasilkan daftar ID yang sama, dalam urutan yang sama, dengan pencarian dalam memori (benchmark gagal bila berbeda). Pada `s1` halaman pertama membaca 20 shard (satu shard per hasil) karena 74 hasilnya tersebar di 40 shard; ini masih di bawah batas 32 per langkah, tetapi menunjukkan bahwa biaya halaman pertama bergantung pada sebaran hasil, bukan hanya pada ukuran halaman.
+
+Keterbatasan: tidak ada pengukuran jaringan nyata, header `Content-Encoding`, cache CDN, waktu dekompresi atau perangkat Android; tidak ada distribusi kueri nyata (p50/p95); fan-out `كاااب` dan `contohzz` bergantung pada pola token sintetis. Waktu build dan RSS bergantung runner dan tidak dijadikan ambang lulus/gagal.
