@@ -42,3 +42,6 @@ db.sqlite
 
 # Generated dictionary search shards (recreated before dev/build)
 /static/data/dictionary-generated/
+
+# Synthetic wide dictionary index for e2e only (scripts/build-dictionary-e2e-fixture.ts)
+/tests/e2e/.generated/

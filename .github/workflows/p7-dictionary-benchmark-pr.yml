@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/p7-dictionary-benchmark.ts'
       - 'scripts/p7-dictionary-benchmark.spec.ts'
+      - 'src/lib/domain/dictionary/shards.ts'
       - '.github/workflows/p7-dictionary-benchmark-pr.yml'
   workflow_dispatch:
 
@@ -27,6 +28,8 @@ jobs:
       - name: Check formatter
         run: |
           bun run --silent prettier --check scripts/p7-dictionary-benchmark.ts scripts/p7-dictionary-benchmark.spec.ts
+      - name: Run benchmark spec (verifies every full scan against in-memory search)
+        run: bun test scripts/p7-dictionary-benchmark.spec.ts
       - name: Profile 10k, 25k and 50k synthetic lemmas
         run: |
           mkdir -p /tmp/p7-benchmark
