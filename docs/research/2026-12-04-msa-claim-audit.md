@@ -1,6 +1,6 @@
 # Audit klaim kosakata MSA (LM-02) — 4 Desember 2026
 
-**Cakupan:** semua 223 entri `msaVocabulary` (issue #13). **Hasil:** 220 entri punya bukti per kolom; 54 entri lolos ke `research_verified`; 166 tetap `partial`; 3 entri tanpa klaim yang didukung. Semua entri tetap `draft` dan belum ditinjau pengajar (ADR-005: `research_verified` bukan `human_approved`).
+**Cakupan:** semua 223 entri `msaVocabulary` (issue #13). **Hasil putaran 4 Desember:** 220 entri punya bukti per kolom; 54 entri lolos ke `research_verified`; 166 tetap `partial`; 3 entri tanpa klaim yang didukung. **Putaran 8 Desember** menambah saksi kedua untuk kolom arti ([bagian di bawah](#putaran-kedua-saksi-kedua-untuk-arti-8-desember-2026)): 117 entri `research_verified`, 103 `partial`, 3 tanpa klaim. Semua entri tetap `draft` dan belum ditinjau pengajar (ADR-005: `research_verified` bukan `human_approved`).
 
 ## Metode
 
@@ -17,16 +17,60 @@ Semua tahap dikerjakan model. Ini verifikasi riset menurut ADR-005, bukan tinjau
 
 ## Angka
 
-| Ukuran                          | Jumlah                                                       |
-| ------------------------------- | ------------------------------------------------------------ |
-| Klaim tercatat                  | 1.978 (1.687 mendukung, 7 bertentangan, 284 tidak ditemukan) |
-| Klaim yang dikirim ke situs     | 1.694 (`not_found` hanya di arsip)                           |
-| Entri tanpa leksem Wikidata     | 32 (sebagian besar serapan dan ungkapan)                     |
-| Entri `research_verified`       | 54                                                           |
-| Entri `partial`                 | 166                                                          |
-| Entri tanpa klaim yang didukung | 3 (مَوْقِع إِلِكْتْرُونِيّ, بَرِيد إِلِكْتْرُونِيّ, لَوْ سَمَحْتَ)                    |
+| Ukuran                          | Jumlah                                                                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Klaim tercatat                  | 1.978 (1.687 mendukung, 7 bertentangan, 284 tidak ditemukan)                                      |
+| Klaim yang dikirim ke situs     | 1.790 (1.694 pada 4 Desember dan 96 saksi kedua arti pada 8 Desember; `not_found` hanya di arsip) |
+| Entri tanpa leksem Wikidata     | 32 (sebagian besar serapan dan ungkapan)                                                          |
+| Entri `research_verified`       | 117 (54 + 63 pada putaran kedua)                                                                  |
+| Entri `partial`                 | 103                                                                                               |
+| Entri tanpa klaim yang didukung | 3 (مَوْقِع إِلِكْتْرُونِيّ, بَرِيد إِلِكْتْرُونِيّ, لَوْ سَمَحْتَ)                                                         |
 
-Alasan terbanyak sebuah entri tetap `partial`: kolom arti hanya punya satu saksi (138 entri), karena banyak leksem Wikidata hanya memuat bentuk tanpa arti. Berikutnya register (31), lema (29) dan kelas kata (28) dengan satu saksi, umumnya karena leksemnya tidak ada.
+Alasan terbanyak sebuah entri tetap `partial` pada 4 Desember: kolom arti hanya punya satu saksi (138 entri), karena banyak leksem Wikidata hanya memuat bentuk tanpa arti. Berikutnya register (31), lema (29) dan kelas kata (28) dengan satu saksi, umumnya karena leksemnya tidak ada. Setelah putaran kedua, 67 dari 103 entri `partial` masih punya satu saksi arti; sisanya (register 32, lema 29, kelas kata 32, jamak 17, pembentukan 10) tidak berubah.
+
+## Putaran kedua: saksi kedua untuk arti (8 Desember 2026)
+
+Untuk 92 entri yang hanya kekurangan saksi pada kolom arti (kecuali sembilan entri yang berubah setelah audit dan delapan entri yang menunggu keputusan pemilik), dicari saksi kedua dari dua sumber yang independen dari Wiktionary, Wikidata dan Hans Wehr:
+
+- **Lane, _An Arabic-English Lexicon_** (klasik; CC BY-SA 3.0 US; sudah terdaftar). Korpus Alpheios dikunci pada commit `7dd04e1182c13a4b0883978867d2a3b04616542a` dan 38 berkasnya dicocokkan dengan hash blob di `scripts/lane/lane-source-manifest.json`. Entri dicari menurut kerangka konsonan lema, lalu dinilai agen. URL klaim menunjuk baris entri pada commit itu. Lane tidak punya arti teknologi modern, sehingga untuk 26 entri tidak ada kandidat sama sekali.
+- **Kamus Majma‘ al-Lugha al-‘Arabiyyah, Kairo** (al-Mu‘jam al-Wasīṭ dan daftar istilah khusus; arab–arab, modern). Dipakai lewat URL pencarian tepat per lema, sehingga bisa dirujuk per entri. Status hak ciptanya belum jelas di `data/sources/registry.json` (`wasit`), jadi hanya dipakai sebagai bukti: tidak ada definisi yang disalin dan kalimat klaim ditulis sendiri.
+- **Tidak dipakai:** Almaany dan Arabic Ontology (terblokir), Living Arabic (tidak independen), tautan lintas bahasa Wikipedia (data tersimpan di Wikidata, jadi bukan saksi yang berdiri sendiri).
+
+Tahapan sama dengan putaran pertama: delapan pengumpul (Sonnet) menilai tiap sumber menurut bagian glos yang didukung; empat verifikator Fable menilai ulang secara independen dari teks sumber; empat pemeriksa tolak-ulang Fable mencari alasan menolak promosi. Aturan promosi: setiap bagian glos (dipisah koma) didukung dua sumber hulu, tanpa label kolokial, dialek, arkais atau bidang khusus pada makna yang dipakai, dan bukan rumusan keagamaan. Penulis menahan dua promosi yang lolos pemeriksa tolak-ulang (lihat bawah).
+
+| Tahap                                               | Hasil                                                                                                               |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Kandidat                                            | 92 entri                                                                                                            |
+| Dinilai pengumpul                                   | Lane: 36 mendukung, 30 tidak ditemukan, 26 tanpa kandidat. Academy: 67 mendukung, 17 tidak ditemukan, 8 tanpa hasil |
+| Dinilai verifikator Fable (klaim yang diverifikasi) | Lane: 34 dikonfirmasi, 2 belum jelas. Academy: 62 dikonfirmasi, 3 belum jelas, 1 ditolak                            |
+| Entri dengan saksi kedua yang dikonfirmasi          | 72 (96 klaim baru dikirim ke situs)                                                                                 |
+| Lolos pemeriksa tolak-ulang                         | 65 dari 72; 7 ditolak                                                                                               |
+| Dipromosikan ke `research_verified`                 | 63 (dua yang lolos ditahan penulis)                                                                                 |
+
+**Ditolak pemeriksa tolak-ulang** (tetap `partial`, glos tidak diubah; saran disimpan untuk keputusan pemilik):
+
+| Entri | Alasan                                                                                              | Saran glos                 |
+| ----- | --------------------------------------------------------------------------------------------------- | -------------------------- |
+| تِلْمِيذ | "sekolah" hanya didukung satu sumber                                                                | murid, siswa               |
+| وَظِيفَة | "pekerjaan" hanya di Wiktionary                                                                     | jabatan                    |
+| صَحِيح  | Lane memberi "benar" hanya sebagai makna kiasan; Wasit tidak menyebutnya; glos tidak memuat "sehat" | benar, sahih; sehat        |
+| تَطْبِيق | "aplikasi" hanya di Wiktionary                                                                      | penerapan                  |
+| هُوِيَّة  | satu-satunya arti Academy berlabel filsafat                                                         | identitas, kartu identitas |
+| مَوْعِد  | "jadwal janji" tidak didukung sumber kedua                                                          | waktu yang ditetapkan      |
+| رَاتِب  | "upah" hanya di Wiktionary                                                                          | gaji                       |
+
+**Ditahan penulis** meski lolos pemeriksa tolak-ulang:
+
+- **غَالٍ "mahal":** saksi Academy tidak tercatat dan diverifikasi dalam rantai klaim; pemeriksa menemukannya sendiri. Perlu dikumpulkan dan diverifikasi ulang.
+- **مُنَاخ "iklim":** Wasit memberi arti itu hanya di bawah frasa مُنَاخُ البِلَادِ, bukan sebagai makna lema tersendiri.
+
+**Klaim yang hanya mendukung sebagian glos:** lima klaim baru dikonfirmasi untuk sebagian bagian glos saja. Kalimat klaimnya menyebut bagian yang didukung, misalnya Lane untuk عُنْوَان hanya mendukung "judul"; "alamat" didukung Wiktionary dan Academy. Entri عُنْوَان tetap lolos karena setiap bagian glosnya punya dua sumber; تَطْبِيق، مَوْعِد dan رَاتِب (tiga lainnya) ditolak.
+
+**Catatan glos untuk pemilik** (tidak diubah): حِذَاء "sepatu" didefinisikan kedua sumber sebagai sandal (na‘l); شَارِع "jalan raya" didefinisikan sebagai jalan tanpa pembatas "raya"; دَرَّاجَة di Wasit juga mencakup sepeda motor; وَلَد dan خَاطِئ tetap menunggu keputusan pemilik seperti pada 4 Desember.
+
+**20 entri tanpa saksi kedua yang dikonfirmasi:** سَيِّدَة، مُوَظَّف، شَارِع، مَتْجَر، وَرَقَة، حِذَاء، مُفِيد، رَابِط، مُتَصَفِّح، تَأْشِيرَة، وَثِيقَة، طَلَب، مَنْهَج، مُحَاضَرَة، وَاجِب، مِيزَانِيَّة، عَمِيل، لِقَاح، اِنْتِخَاب، فَيْرُوس. Dua di antaranya (وَثِيقَة dan اِنْتِخَاب) dinilai mendukung oleh pengumpul tetapi tidak lolos verifikator: definisi Wasit lebih sempit atau lebih luas dari glos.
+
+Semua tahap tetap dikerjakan model, bukan tinjauan pengajar. Arsip putaran ini ada di blok `secondMeaningWitness` pada tiap entri dan di kunci `secondMeaningWitness` tingkat atas arsip JSON.
 
 ## Ditolak pada pemeriksaan tolak-ulang
 
@@ -77,6 +121,6 @@ Atas temuan verifikator dan sesuai sumber. Kesembilan entri ini tetap `partial` 
 
 ## Celah
 
-- Untuk 138 entri, arti hanya punya satu saksi. Saksi kedua bisa datang dari sumber modern yang bisa diakses dan independen dari Wehr, atau dari Lane untuk kata yang maknanya tidak berubah. Ini dikerjakan di putaran berikutnya.
+- Untuk 67 entri `partial`, arti masih hanya punya satu saksi (setelah putaran kedua), 24 di antaranya hanya kekurangan saksi arti. Kolom lain yang masih satu saksi: register, lema, kelas kata, jamak dan pembentukan (umumnya karena leksem Wikidata tidak ada).
 - Contoh frasa buatan proyek (مَدِينَةٌ كَبِيرَةٌ, كِتَابٌ جَدِيدٌ) tidak bisa divalidasi oleh kamus; perlu bab tata bahasa untuk kesesuaian na‘at–man‘ut.
 - Pemeriksaan dilakukan model. Tinjauan klaim oleh manusia tetap diperlukan sebelum `human_approved`.

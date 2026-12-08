@@ -4,7 +4,10 @@ import type { ResearchAudit, ResearchField } from '#lib/domain/research/evidence
  * LM-02 claim audit of every MSA vocabulary entry, checked on {CHECKED_ON}.
  *
  * Two independent upstreams per displayed field: English Wiktionary (CC BY-SA 4.0 / GFDL; kaikki.org
- * is the same upstream) and Wikidata Lexemes (CC0). A research agent recorded each claim from the
+ * is the same upstream) and Wikidata Lexemes (CC0). Where Wikidata has no sense, `meaning` takes a
+ * second witness from Lane's Lexicon (pinned Alpheios commit, CC BY-SA 3.0 US, rows `l`) or the Arabic
+ * Academy of Cairo dictionary (rows `a`), checked 2026-12-08 by the same collect, verify and refute
+ * passes; see docs/research/2026-12-04-msa-claim-audit.md. A research agent recorded each claim from the
  * fetched entry and a second, independent model pass (Claude Fable) re-fetched the source and
  * confirmed it; unconfirmed claims were dropped. Both passes are model checks, not a teacher review.
  * Only original Indonesian assertions are stored; no dictionary prose is copied. `not_found` results
@@ -20,12 +23,25 @@ const CHECKED_ON = '2026-12-04';
 
 type Row = readonly [
 	field: ResearchField,
-	source: 'w' | 'd',
+	source: 'w' | 'd' | 'l' | 'a',
 	outcome: 'supports' | 'conflicts',
 	section: string,
-	assertion: string
+	assertion: string,
+	/** Overrides CHECKED_ON for a row added in a later round. */
+	checkedOn?: string
 ];
-type Entry = { w: string; d?: string; verified?: true; rows: readonly Row[] };
+/**
+ * `l` is the full URL of one Lane entry in the pinned Alpheios corpus; `a` is the bare headword used
+ * in the Arabic Academy of Cairo dictionary search URL. Both are second witnesses for `meaning` only.
+ */
+type Entry = {
+	w: string;
+	d?: string;
+	l?: string;
+	a?: string;
+	verified?: true;
+	rows: readonly Row[];
+};
 
 const entries: Readonly<Record<string, Entry>> = {
 	'msa-shakhs': {
@@ -518,6 +534,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-jar': {
 		w: 'جار',
 		d: 'L1498713',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uj0.xml#L31194',
+		a: 'جار',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 3 > Noun', 'Lema جَار tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma جَار', 'Lema جَار tercatat di Wikidata.'],
@@ -555,12 +574,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais di Wikidata.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry جَارٌ (root جور), first sense [n6672]',
+				"Makna 'tetangga' tercatat sebagai arti pertama entri جَارٌ di Lane.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الجارُ (root جور), first sense',
+				"Al-Mu'jam al-Wasit mendefinisikan الجارُ sebagai orang yang berdekatan di tempat tinggal, yaitu tetangga.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-usrah': {
 		w: 'أسرة',
 		d: 'L1491270',
+		a: 'اسرة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1 > Noun', 'Lema أُسْرَة tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Etymology 1 > Noun', "Wiktionary mencatat makna 'keluarga'."],
@@ -592,6 +629,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Wikidata mencatatnya sebagai bahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الأُسْرة, second sense',
+				"Al-Mu'jam al-Wasit mencatat الأُسْرة sebagai keluarga seseorang beserta kerabat sukunya, dan juga kelompok yang terikat urusan bersama.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -801,6 +846,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-muhandis': {
 		w: 'مهندس',
 		d: 'L1502218',
+		a: 'مهندس',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مُهَنْدِس tercatat dengan harakat yang sama.'],
 			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab mencatat lema مُهَنْدِس.'],
@@ -832,6 +879,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المُهَنْدِسُ, senses 1 and 2',
+				"Al-Mu'jam al-Wasit mendefinisikan المُهَنْدِسُ sebagai orang yang menguasai atau menjalankan bidang keteknikan (هندسة), yaitu insinyur.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -875,6 +930,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-tilmidh': {
 		w: 'تلميذ',
 		d: 'L1688741',
+		a: 'تلميذ',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema تِلْمِيذ tercatat dengan harakat yang sama.'],
 			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab mencatat lema تِلْمِيذ.'],
@@ -906,6 +962,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل التِّلميذُ, senses 1 and 2',
+				"Al-Mu'jam al-Wasit mencatat التِّلميذُ sebagai penuntut ilmu dan sebagai pelajar pada jenjang pendidikan awal.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -965,6 +1029,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-manzil': {
 		w: 'منزل',
 		d: 'L1478412',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/un1.xml#L1887',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَنْزِل tercatat dengan harakat yang sama.'],
 			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab mencatat lema مَنْزِل.'],
@@ -996,6 +1062,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry مَنْزِلٌ (root نزل), first sense [n43932]',
+				'Lane mencatat مَنْزِلٌ sebagai tempat tinggal, kediaman, dan rumah sejenis دَارٌ.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -1036,6 +1110,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-qaryah': {
 		w: 'قرية',
 		d: 'L1479147',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq1.xml#L2022',
+		a: 'قرية',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema قَرْيَة tercatat dengan harakat yang sama.'],
 			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab mencatat lema قَرْيَة.'],
@@ -1067,6 +1144,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry قَرْيَةٌ (root قرى), sense 1 [n42653]',
+				'Lane mencatat قَرْيَةٌ sebagai kota kecil atau desa, lebih kecil dari مَدِينَة.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل القَرْيَةُ, second sense',
+				"Al-Mu'jam al-Wasit mencatat القَرْيَةُ sebagai permukiman di daerah pedesaan yang lebih kecil dari kota.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -1354,6 +1447,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-mustashfa': {
 		w: 'مستشفى',
 		d: 'L1502132',
+		a: 'مستشفى',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مُسْتَشْفًى tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Noun', "Makna 'rumah sakit' tercatat sebagai sense utama."],
@@ -1379,6 +1474,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المُسْتَشْفَى',
+				"Al-Mu'jam al-Wasit mendefinisikan المُسْتَشْفَى sebagai tempat perawatan yang dilengkapi dokter, perawat, obat, dan tempat tidur, yaitu rumah sakit.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -1500,6 +1603,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-matar': {
 		w: 'مطار',
 		d: 'L1498902',
+		a: 'مطار',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَطَار tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Noun', "Makna 'bandara' tercatat."],
@@ -1525,6 +1630,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَطارُ (root طير), first sense',
+				"Al-Mu'jam al-Wasit mendefinisikan المَطارُ sebagai tempat yang dilengkapi sarana teknis untuk lepas landas dan mendaratnya pesawat, yaitu bandara.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -1873,6 +1986,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-darrajah': {
 		w: 'دراجة',
 		d: 'L1501393',
+		a: 'دراجة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema دَرَّاجَة tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Noun', 'Arti sepeda tercatat.'],
@@ -1892,12 +2007,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem tercatat sebagai bahasa Arab tanpa anotasi dialek atau kuno.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الدَّرّاجةُ, third sense',
+				'Wasit mencatat makna kendaraan besi beroda dua yang digerakkan dengan kayuhan kaki atau bahan bakar.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-hafilah': {
 		w: 'حافلة',
 		d: 'L1495896',
+		a: 'حافلة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema حَافِلَة tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Noun', 'Arti bus tercatat.'],
@@ -1917,6 +2042,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem tercatat sebagai bahasa Arab tanpa anotasi dialek atau kuno.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الحافلةُ',
+				'Wasit mencatat makna kendaraan umum besar yang berjalan dengan bensin atau sejenisnya, yaitu bus.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -1950,6 +2083,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-kharitah': {
 		w: 'خريطة',
 		d: 'L1478940',
+		a: 'خريطة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema خَرِيطَة tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Noun', 'Arti peta tercatat sebagai arti pertama.'],
@@ -1963,12 +2098,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem tercatat sebagai bahasa Arab tanpa anotasi dialek atau kuno.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الخَريطةُ, second sense (geography)',
+				'Wasit mencatat makna gambar permukaan bumi pada bidang datar dengan skala tertentu, yaitu peta.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-jaridah': {
 		w: 'جريدة',
 		d: 'L1484620',
+		a: 'جريدة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema جَرِيدَة tercatat di Wiktionary.'],
 			[
@@ -2000,6 +2145,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الجَرِيدةُ, last sense (periodical)',
+				"Wasit mencatat makna terbitan berkala yang memuat berita dan artikel, yaitu surat kabar, dengan jamak jara'id.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -2166,6 +2319,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-khubz': {
 		w: 'خبز',
 		d: 'L1484696',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ux0.xml#L1648',
+		a: 'خبز',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema خُبْز tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma خُبْز', 'Leksem Arab dengan lema خُبْز tercatat di Wikidata.'],
@@ -2191,6 +2347,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry خُبْزٌ, sense 1 [n9913]',
+				"Makna 'roti' tercatat untuk entri ini sebagai makanan yang dimakan.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الخُبْزُ',
+				'Wasit mencatat makna adonan tepung yang dimasak matang dengan api, yaitu roti.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2308,6 +2480,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-fakihah': {
 		w: 'فاكهة',
 		d: 'L1499136',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uf0.xml#L28796',
+		a: 'فاكهة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema فَاكِهَة tercatat di Wiktionary.'],
 			[
@@ -2333,6 +2508,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry فَاكِهَةٌ, sense 1 [n34405]',
+				'Makna buah dari segala jenis tercatat untuk entri ini, dengan jamak fawakih berarti berbagai jenisnya.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الفاكِهَةُ',
+				'Wasit mencatat makna buah-buahan yang lezat untuk dinikmati, dengan jamak fawakih.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2360,6 +2551,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-mawz': {
 		w: 'موز',
 		d: 'L1702239',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/um0.xml#L14819',
+		a: 'موز',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَوْز tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Noun', "Wiktionary mencatat makna 'pisang'."],
@@ -2385,6 +2579,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry مَوْزٌ, sense 1 [n39042]',
+				'Makna pohon dan buah pisang yang dikenal luas tercatat untuk entri ini, dengan satuan mawzah.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَوْزُ',
+				'Wasit mencatat mawz sebagai tumbuhan herba besar penghasil buah manis dan juga buahnya, dengan satuan mawzah.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2502,6 +2712,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-shams': {
 		w: 'شمس',
 		d: 'L1499294',
+		a: 'شمس',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1 > Noun', 'Lema شَمْس tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Etymology 1 > Noun', 'Wiktionary mencatat arti matahari.'],
@@ -2527,6 +2739,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab baku tanpa catatan dialek.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الشَّمْسُ',
+				'Wasit mencatat makna bintang utama yang dikelilingi bumi dan planet lain dalam tata surya, yaitu matahari.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2617,6 +2837,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-sama': {
 		w: 'سماء',
 		d: 'L1314897',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L40030',
+		a: 'سماء',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema سَمَاء tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Noun', "Wiktionary mencatat arti 'langit' (sky) untuk سَمَاء."],
@@ -2642,6 +2865,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry سَمَآءٌ, sense 2 (predominant sense) [n20821]',
+				'Makna langit sebagai kubah bumi tercatat untuk entri ini sebagai arti yang paling umum.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل السَّماءُ, first and second senses',
+				'Wasit mencatat makna yang berhadapan dengan bumi dan orbit tempat benda langit beredar, yaitu langit.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2801,6 +3040,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-nahr': {
 		w: 'نهر',
 		d: 'L1479099',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/un0.xml#L27396',
+		a: 'نهر',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1 > Noun', 'Lema نَهْر tercatat di Wiktionary.'],
 			[
@@ -2838,6 +3080,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry نَهْرٌ, sense 1 [n40633]',
+				'Makna saluran air mengalir atau sungai tercatat untuk entri ini.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل النَّهْرُ | النَّهَرُ',
+				'Wasit mencatat makna air tawar yang melimpah dan mengalir serta alur airnya, yaitu sungai.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -2898,6 +3156,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-matar-rain': {
 		w: 'مطر',
 		d: 'L1496769',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/um0.xml#L9090',
+		a: 'مطر',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.2 > Noun', 'Lema مَطَر tercatat di Wiktionary.'],
 			[
@@ -2929,6 +3190,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry مَطَرٌ (root مطر), sole sense [n38699]',
+				"Lane mencatat makna 'hujan' untuk entri مَطَرٌ ini.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَطَرُ',
+				"Al-Mu'jam al-Wasit mendefinisikan المَطَرُ sebagai air yang turun dari awan, yaitu hujan.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -3377,6 +3654,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-lahzah': {
 		w: 'لحظة',
 		d: 'L1476436',
+		a: 'لحظة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema لَحْظَة tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma', 'Lema لَحْظَة tercatat di Wikidata.'],
@@ -3402,6 +3681,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل اللَّحْظةُ, second sense',
+				"Al-Mu'jam al-Wasit mencatat اللَّحْظةُ sebagai waktu singkat seukuran kedipan pandangan mata.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -3550,6 +3837,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-qadim': {
 		w: 'قديم',
 		d: 'L1490909',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq1.xml#L1109',
+		a: 'قديم',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema قَدِيم tercatat di Wiktionary.'],
 			[
@@ -3595,6 +3885,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form قَدِيمَةٌ (feminine)',
 				'Bentuk feminin قَدِيمَةٌ tercatat di Wikidata.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry قَدِيمٌ, sense 1 [n42578]',
+				"Lane mencatat makna 'kuno, lama' untuk قَدِيمٌ, yaitu sesuatu yang tidak ditetapkan awalnya.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل القَدِيمُ, sense 1',
+				"Al-Mu'jam al-Wasit mendefinisikan القَدِيمُ sebagai sesuatu yang sudah lama sekali berlalu sejak keberadaannya.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -3843,6 +4149,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-qasir': {
 		w: 'قصير',
 		d: 'L1490918',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L14549',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema قَصِير tercatat di bagian bahasa Arab.'],
 			['arabic', 'd', 'supports', 'lemma قَصِير', 'Leksem Arab dengan lema قَصِير tercatat.'],
@@ -3876,12 +4184,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form قَصِيرَةٌ (feminine)',
 				'Bentuk feminin tunggal قَصِيرَةٌ tercatat.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry قَصِيرٌ, sense 1 [n35781]',
+				"Lane mencatat makna 'pendek' (juga rendah) untuk قَصِيرٌ, lawan dari طَوِيلٌ.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-sari': {
 		w: 'سريع',
 		d: 'L1490946',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L18147',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema سَرِيع tercatat di bagian bahasa Arab.'],
 			['arabic', 'd', 'supports', 'lemma سَرِيع', 'Leksem Arab dengan lema سَرِيع tercatat.'],
@@ -3915,12 +4233,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form سَرِيعَةٌ (feminine)',
 				'Bentuk feminin tunggal سَرِيعَةٌ tercatat.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry سَرِيعٌ, sense 1 [n19593]',
+				"Lane mencatat makna 'cepat' untuk سَرِيعٌ, dengan beberapa sinonim seperti kilat dan gesit.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-bati': {
 		w: 'بطيء',
 		d: 'L1490943',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ub0.xml#L19619',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema بَطِيء tercatat di bagian bahasa Arab.'],
 			['arabic', 'd', 'supports', 'lemma بَطِيء', 'Leksem Arab dengan lema بَطِيء tercatat.'],
@@ -3946,12 +4274,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry بَطِىْءٌ, sense 1 [n2731]',
+				"Lane mencatat makna 'lambat' untuk بَطِىْءٌ, juga terlambat dan tertinggal.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-sahl': {
 		w: 'سهل',
 		d: 'L1477733',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L44801',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4003,12 +4341,29 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1 > Adjective, feminine',
 				'Feminin beraturan ditandai pada kepala entri.'
 			],
-			['feminine', 'd', 'supports', 'form سَهْلَةٌ (feminine)', 'Bentuk feminin tunggal سَهْلَةٌ tercatat.']
+			[
+				'feminine',
+				'd',
+				'supports',
+				'form سَهْلَةٌ (feminine)',
+				'Bentuk feminin tunggal سَهْلَةٌ tercatat.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				"entry سَهْلٌ, sense 2 ('Also Easy, or facile') [n21076]",
+				"Lane mencatat makna 'mudah' untuk سَهْلٌ sebagai makna kedua, lawan dari صَعْبٌ.",
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-sab': {
 		w: 'صعب',
 		d: 'L1491009',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_S0.xml#L12860',
+		a: 'صعب',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4060,12 +4415,37 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.2 > Adjective, feminine',
 				'Bentuk feminin صَعْبَة tercatat.'
 			],
-			['feminine', 'd', 'supports', 'form صَعْبَةٌ (feminine)', 'Bentuk feminin tunggal صَعْبَةٌ tercatat.']
+			[
+				'feminine',
+				'd',
+				'supports',
+				'form صَعْبَةٌ (feminine)',
+				'Bentuk feminin tunggal صَعْبَةٌ tercatat.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry صَعْبٌ, sense 1 [n24301]',
+				"Lane mencatat makna 'sulit, sukar' untuk صَعْبٌ, lawan dari سَهْلٌ.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الصَّعْبُ',
+				'Wasit menjelaskan الصَّعْبُ dengan sinonim العَسِرُ, yakni sulit, serta contoh jalan mendaki yang berat.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-jayyid': {
 		w: 'جيد',
 		d: 'L1513069',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uj0.xml#L30934',
+		a: 'جيد',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4109,12 +4489,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry جَيِّدٌ (root جود), sense 1 [n6658]',
+				"Lane mencatat makna 'baik, bagus, unggul' untuk جَيِّدٌ, lawan dari yang buruk.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الجَيِّدُ (root جود)',
+				'Wasit mendefinisikan الجَيِّدُ sebagai yang baik dan terbuat dengan cermat, dengan jamak جِيادٌ.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-sayyi': {
 		w: 'سيئ',
 		d: 'L1482520',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L46027',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema سَيِّئ tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Adjective', "Arti 'buruk' didukung oleh makna bad, evil."],
@@ -4140,6 +4538,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry سَيِّئٌ (root سوأ), sense 1 [n21133]',
+				"Lane mencatat makna 'buruk, jahat, jelek' untuk سَيِّئٌ, lawan dari حَسَنٌ.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -4193,6 +4599,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-qadhir': {
 		w: 'قذر',
 		d: 'L1479307',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L5531',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4224,12 +4632,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry قَذِرٌ (root قذر) [n35332]',
+				"Lane mencatat makna 'kotor, najis' untuk قَذِرٌ, yaitu benda yang tidak bersih.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-harr': {
 		w: 'حار',
 		d: 'L1513077',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_H0.xml#L11993',
+		a: 'حار',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4273,12 +4692,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry حَارٌّ (root حر), sense 1 [n7522]',
+				"Lane mencatat makna 'panas' untuk حَارٌّ, misalnya hari atau makanan yang sangat panas.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الحارُّ (root حرر)',
+				'Wasit mendefinisikan الحارُّ dengan sinonim الساخن, yaitu panas, dan juga pekerjaan yang berat.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-barid': {
 		w: 'بارد',
 		d: 'L1512267',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ub0.xml#L11369',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema بَارِد tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Adjective', "Arti 'dingin' didukung oleh makna cold."],
@@ -4304,12 +4741,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry بَارِدٌ, sense 1 [n2234]',
+				"Makna 'dingin' tercatat sebagai makna pertama entri ini.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-qarib': {
 		w: 'قريب',
 		d: 'L1512460',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L7596',
+		a: 'قريب',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema قَرِيب tercatat dengan harakat yang sama.'],
 			['meaning', 'w', 'supports', 'Adjective', "Arti 'dekat' didukung oleh makna near, close."],
@@ -4335,12 +4783,31 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab standar tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry قَرِيبٌ, sense 1 [n35405]',
+				"Makna 'dekat' dalam hal tempat tercatat untuk entri ini.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل القَرِيبُ',
+				'Wasit mendefinisikan kata ini sebagai yang dekat dalam tempat, waktu, atau kekerabatan.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-baid': {
 		w: 'بعيد',
 		d: 'L1490903',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ub0.xml#L22191',
+		a: 'بعيد',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4372,6 +4839,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry بَعِيدٌ, sense 1 [n2874]',
+				"Makna 'jauh' tercatat sebagai makna utama entri ini.",
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل البَعِيدُ',
+				'Wasit menjelaskan kata ini dengan sinonim yang berarti jauh, ditambah makna lain yang lebih sempit.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -4678,6 +5161,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-sahih': {
 		w: 'صحيح',
 		d: 'L1490899',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_S0.xml#L3632',
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema صَحِيح tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Adjective', "Wiktionary mencatat arti 'benar' dan 'sahih'."],
@@ -4709,6 +5193,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry صَحِيحٌ, senses 1 and tropical senses [n23764]',
+				"Makna 'benar' dan 'sahih' tercatat melalui rangkaian makna sah, benar, dan tepat.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -4834,6 +5326,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-ghali': {
 		w: 'غال',
 		d: 'L1477800',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ug0.xml#L17606',
 		rows: [
 			[
 				'arabic',
@@ -4871,6 +5364,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry غَالٍ (root غلو), sense 3 [n32331]',
+				'Makna harga tinggi atau berlebihan tercatat pada entri غَالٍ dari akar غلو.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -4922,6 +5423,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-hatif': {
 		w: 'هاتف',
 		d: 'L1498879',
+		a: 'هاتف',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -4959,6 +5462,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل الهاتِفُ, second sense',
+				"Wasit mencatat bahwa 'الهاتف' juga berarti telepon (التليفون).",
+				'2026-12-08'
 			]
 		]
 	},
@@ -4993,6 +5504,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-hasub': {
 		w: 'حاسوب',
 		d: 'L1498750',
+		a: 'حاسوب',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema حَاسُوب tercatat sebagai kepala entri nomina.'],
 			[
@@ -5060,6 +5573,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'root P5920 L12112',
 				'Leksem dikaitkan dengan akar Arab ح س ب sehingga termasuk kata turunan.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل الحاسُوبُ',
+				"Wasit mendefinisikan 'الحاسوب' sebagai pengitung elektronik, yaitu komputer.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -5094,6 +5615,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-shashah': {
 		w: 'شاشة',
 		d: 'L1501240',
+		a: 'شاشة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema شَاشَة tercatat sebagai kepala entri nomina.'],
 			['meaning', 'w', 'supports', 'Noun', "Wiktionary mencatat arti 'layar' untuk شَاشَة."],
@@ -5119,12 +5642,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل الشّاشةُ',
+				"Wasit mendefinisikan 'الشاشة' sebagai permukaan tempat gambar film, televisi, atau program komputer tampil.",
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-shabakah': {
 		w: 'شبكة',
 		d: 'L1491276',
+		a: 'شبكة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema شَبَكَة tercatat di bagian bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun', "Makna 'jaringan' tercatat."],
@@ -5138,6 +5671,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل الشَّبَكةُ, senses 2 to 4',
+				'Wasit mencatat makna jaringan: apa pun yang saling terhubung, serta jaringan listrik, komunikasi, dan komputer.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -5171,6 +5712,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-tatbiq': {
 		w: 'تطبيق',
 		d: 'L1476455',
+		a: 'تطبيق',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema تَطْبِيق tercatat di bagian bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun', "Makna 'aplikasi' dan 'penerapan' tercatat."],
@@ -5184,6 +5726,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل التَّطبِيقُ',
+				"Wasit mendefinisikan 'التطبيق' sebagai penundukan masalah pada kaidah ilmiah atau hukum, yaitu penerapan. Hanya bagian glos “penerapan” yang didukung.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -5230,6 +5780,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-milaff': {
 		w: 'ملف',
 		d: 'L1502099',
+		a: 'ملف',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مِلَفّ tercatat di bagian bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun', "Arti 'berkas' dan 'file' tercatat."],
@@ -5249,6 +5801,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل المِلَفُّ, senses 2 and 4',
+				'Wasit mencatat berkas kumpulan dokumen dan, dalam istilah komputer, ruang memori berisi informasi satu topik.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -5285,6 +5845,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-malumat': {
 		w: 'معلومات',
 		d: 'L1481813',
+		a: 'معلومات',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَعْلُومَات tercatat.'],
 			['meaning', 'w', 'supports', 'Noun', "Arti 'informasi' tercatat."],
@@ -5298,6 +5860,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المعلومات',
+				"Al-Mu'jam al-Wasit mendefinisikan kata ini sebagai segala sesuatu yang mengantar pada terungkapnya fakta dan jelasnya perkara, yaitu informasi.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -5335,6 +5905,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-safhah': {
 		w: 'صفحة',
 		d: 'L1484754',
+		a: 'صفحة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema صَفْحَة tercatat.'],
 			['meaning', 'w', 'supports', 'Noun', "Arti 'halaman' (page) tercatat."],
@@ -5348,6 +5920,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل صفحة الشيء, صفحة الورقة',
+				"Wasit mencatat 'sisi lembaran kertas' sebagai salah satu makna صفحة, setara dengan halaman.",
+				'2026-12-08'
 			]
 		]
 	},
@@ -5847,6 +6427,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-radio': {
 		w: 'راديو',
 		d: 'L1488770',
+		a: 'راديو',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -5886,6 +6468,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'derived from lexeme P5191 L13685',
 				"Wikidata mencatat kata ini berasal dari leksem Prancis 'radio'."
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل راديو',
+				'Wasit mencatat راديو sebagai istilah umum untuk komunikasi nirkabel gelombang elektromagnetik dan untuk pesawat penerimanya, yaitu radio.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -6099,6 +6689,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-shahadah': {
 		w: 'شهادة',
 		d: 'L1501017',
+		a: 'شهادة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema شَهَادَة tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Noun', 'Wiktionary mencatat arti sertifikat dan ijazah.'],
@@ -6120,12 +6712,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form شَهَادَاتٌ (plural)', 'Wikidata mencatat bentuk jamak شَهَادَاتٌ.']
+			['plural', 'd', 'supports', 'form شَهَادَاتٌ (plural)', 'Wikidata mencatat bentuk jamak شَهَادَاتٌ.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الشهادة, document sense',
+				'Wasit mencatat makna dokumen resmi yang menyatakan seseorang meraih tingkat atau gelar pendidikan atau keahlian, dengan contoh ijazah menengah dan sertifikat keahlian.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-tawqi': {
 		w: 'توقيع',
 		d: 'L1496261',
+		a: 'توقيع',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema تَوْقِيع tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Noun', "Wiktionary mencatat arti 'tanda tangan'."],
@@ -6153,12 +6755,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form تَوْقِيعَاتٌ (plural)',
 				'Wikidata mencatat bentuk jamak تَوْقِيعَاتٌ.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل التوقيع, sense 2',
+				'Wasit mencatat makna orang menulis sendiri namanya pada sebuah dokumen dengan cara yang biasa ia pakai untuk menyatakan persetujuan, yaitu tanda tangan.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-unwan': {
 		w: 'عنوان',
 		d: 'L1496310',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_E0.xml#L61798',
+		a: 'عنوان',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema عُنْوَان tercatat di bagian bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun', 'Arti alamat dan judul tercatat.'],
@@ -6180,7 +6793,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form عَنَاوِينُ (plural)', 'Bentuk jamak عَنَاوِينُ tercatat.']
+			['plural', 'd', 'supports', 'form عَنَاوِينُ (plural)', 'Bentuk jamak عَنَاوِينُ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry عُنْوَانٌ (root عنو), sense 1 [n30829]',
+				'Lane mencatat عُنْوَانٌ sebagai judul atau tulisan di sampul sebuah buku atau tulisan, dan menambahkan keterangan tentang alamat surat. Hanya bagian glos “judul” yang didukung.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل العنوان',
+				'Wasit mencatat العنوان sebagai petunjuk atas sesuatu, dengan contoh judul buku dan alamat tempat tinggal, serta judul berita.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-talab': {
@@ -6225,6 +6854,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-rukhsah': {
 		w: 'رخصة',
 		d: 'L1491838',
+		a: 'رخصة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema رُخْصَة tercatat di bagian bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun', 'Arti izin dan lisensi tercatat.'],
@@ -6246,12 +6877,21 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form رُخَصٌ (plural)', 'Bentuk jamak رُخَصٌ tercatat.']
+			['plural', 'd', 'supports', 'form رُخَصٌ (plural)', 'Bentuk jamak رُخَصٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الرخصة, government permit sense',
+				'Wasit mencatat makna izin yang diberikan pemerintah kepada pemegangnya untuk menjalankan suatu pekerjaan atau memakai sesuatu, misalnya izin membawa senjata dan izin mengemudi.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-huwiyyah': {
 		w: 'هوية',
 		d: 'L1496985',
+		a: 'هوية',
 		rows: [
 			[
 				'arabic',
@@ -6285,7 +6925,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form هُوِيَّاتٌ (plural)', 'Bentuk jamak هُوِيَّاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form هُوِيَّاتٌ (plural)', 'Bentuk jamak هُوِيَّاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الهُوِيّةُ (بضم الهاء)',
+				'Wasit mencatat makna hakikat yang membedakan sesuatu dari yang lain, dan juga kartu identitas.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-faturah': {
@@ -6516,6 +7164,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-sifarah': {
 		w: 'سفارة',
 		d: 'L1488462',
+		a: 'سفارة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema سِفَارَة tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma', 'Lema سِفَارَة tercatat di Wikidata.'],
@@ -6549,6 +7199,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form F10 سِفَارَاتٌ (plural)',
 				'Bentuk jamak سِفَارَاتٌ tercatat di Wikidata.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل السِّفارةُ (بكسر السين), sense 2',
+				'Wasit mencatat السِّفارةُ sebagai pekerjaan duta, dan juga tempat kedudukannya, yaitu kedutaan.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -6613,6 +7271,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-mawid': {
 		w: 'موعد',
 		d: 'L1477646',
+		a: 'موعد',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَوْعِد tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma', 'Lema مَوْعِد tercatat di Wikidata.'],
@@ -6644,6 +7303,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَوْعِدُ, sense 2',
+				'Wasit mencatat المَوْعِدُ sebagai waktu janji, di samping makna perjanjian dan tempat janji. Hanya bagian glos “waktu yang ditetapkan” yang didukung.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -6759,6 +7426,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-tijarah': {
 		w: 'تجارة',
 		d: 'L1499088',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ut0.xml#L1722',
+		a: 'تجارة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema تِجَارَة tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'lemma', 'Lema تِجَارَة tercatat di Wikidata.'],
@@ -6798,12 +7468,31 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'form F10 تِجَارَاتٌ (plural)',
 				'Bentuk jamak تِجَارَاتٌ tercatat di Wikidata.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry تِجَارَةٌ, sense 1 [n3782]',
+				'Lane mencatat تِجَارَةٌ sebagai perdagangan, jual beli untuk mencari laba.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل التِّجارةُ',
+				'Wasit mendefinisikan التِّجارةُ sebagai kumpulan kegiatan yang bertujuan memperdagangkan barang di dalam atau luar negeri.',
+				'2026-12-08'
 			]
 		]
 	},
 	'msa-sir': {
 		w: 'سعر',
 		d: 'L1484784',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L21643',
+		a: 'سعر',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -6843,7 +7532,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form أَسْعَارٌ (plural)', 'Bentuk jamak أَسْعَارٌ tercatat.']
+			['plural', 'd', 'supports', 'form أَسْعَارٌ (plural)', 'Bentuk jamak أَسْعَارٌ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry سِعْرٌ (n19802) [n19802]',
+				'Lane mencatat سِعْرٌ sebagai harga berlaku suatu barang saat dijual.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل السِّعْرُ (بكسر السين)',
+				'Wasit mencatat السِّعْرُ sebagai harga yang menjadi dasar transaksi suatu barang.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-ribh': {
@@ -6915,6 +7620,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-ratib': {
 		w: 'راتب',
 		d: 'L1502147',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ur0.xml#L8189',
+		a: 'راتب',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema رَاتِب tercatat dengan harakat yang sama.'],
 			[
@@ -6948,12 +7655,29 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form رَوَاتِبُ (plural)', 'Bentuk jamak رَوَاتِبُ tercatat.']
+			['plural', 'd', 'supports', 'form رَوَاتِبُ (plural)', 'Bentuk jamak رَوَاتِبُ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry رَاتِبٌ, sense b2 [n14669]',
+				'Lane mencatat pada bahasa modern bahwa رَاتِبٌ berarti pensiun tetap, gaji, dan tunjangan. Hanya bagian glos “gaji” yang didukung.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الراتِبُ',
+				'Wasit mendefinisikan الراتِبُ sebagai bayaran yang diterima karyawan atas pekerjaannya untuk jangka waktu tertentu.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-wazifah': {
 		w: 'وظيفة',
 		d: 'L1491087',
+		a: 'وظيفة',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema وَظِيفَة tercatat dengan harakat yang sama.'],
 			[
@@ -6987,12 +7711,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form وَظَائِفُ (plural)', 'Bentuk jamak وَظَائِفُ tercatat.']
+			['plural', 'd', 'supports', 'form وَظَائِفُ (plural)', 'Bentuk jamak وَظَائِفُ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الوَظِيفَةُ, sense 3',
+				'Wasit mencatat الوَظِيفَةُ juga bermakna jabatan dan tugas pelayanan yang ditentukan. Hanya bagian glos “jabatan” yang didukung.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-aqd': {
 		w: 'عقد',
 		d: 'L1496987',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_E0.xml#L43455',
+		a: 'عقد',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -7032,12 +7767,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form عُقُودٌ (plural)', 'Bentuk jamak عُقُودٌ tercatat.']
+			['plural', 'd', 'supports', 'form عُقُودٌ (plural)', 'Bentuk jamak عُقُودٌ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry عَقْدٌ, sense b4 [n29876]',
+				'Lane mencatat عَقْدٌ bermakna kontrak, perjanjian, kovenan, atau persetujuan.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل العَقْدُ',
+				'Wasit mencatat العَقْدُ sebagai perjanjian dan kesepakatan dua pihak yang mengikat, seperti akad jual beli dan nikah.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-istithmar': {
 		w: 'استثمار',
 		d: 'L1501176',
+		a: 'استثمار',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema اِسْتِثْمَار tercatat dengan harakat yang sama.'],
 			[
@@ -7077,7 +7830,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form اِسْتِثْمَارَاتٌ (plural)', 'Bentuk jamak اِسْتِثْمَارَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form اِسْتِثْمَارَاتٌ (plural)', 'Bentuk jamak اِسْتِثْمَارَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الاستثمارُ',
+				'Wasit mendefinisikan الاستثمارُ sebagai penggunaan dana dalam produksi, langsung atau lewat pembelian saham dan obligasi, yaitu investasi.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-mizaniyyah': {
@@ -7161,6 +7922,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-daribah': {
 		w: 'ضريبة',
 		d: 'L1478468',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_D0.xml#L5891',
+		a: 'ضريبة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema ضَرِيبَة tercatat dengan harakat yang sama.'],
 			[
@@ -7194,12 +7958,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form ضَرَائِبُ (plural)', 'Bentuk jamak ضَرَائِبُ tercatat.']
+			['plural', 'd', 'supports', 'form ضَرَائِبُ (plural)', 'Bentuk jamak ضَرَائِبُ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry ضَرِيبَةٌ, sense b4 [n25704]',
+				'Lane mencatat ضَرِيبَةٌ sebagai pungutan yang dikenakan, misalnya pajak kepala atau pajak tanah.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الضَّرِيبة',
+				'Wasit mencatat makna pungutan yang diwajibkan negara atas kekayaan, pekerjaan dan penghasilan, dengan contoh pajak penjualan dan pajak penghasilan.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-mihnah': {
 		w: 'مهنة',
 		d: 'L1488644',
+		a: 'مهنة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مِهْنَة tercatat dengan harakat yang sama.'],
 			[
@@ -7233,7 +8015,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab (Q13955) tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form مِهَنٌ (plural)', 'Bentuk jamak مِهَنٌ tercatat.']
+			['plural', 'd', 'supports', 'form مِهَنٌ (plural)', 'Bentuk jamak مِهَنٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المِهْنة',
+				'Wasit mencatat makna pekerjaan yang menuntut keahlian, keterampilan dan ketangkasan dalam menjalankannya.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-irad': {
@@ -7260,6 +8050,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-taklifah': {
 		w: 'تكلفة',
 		d: 'L1486677',
+		a: 'تكلفة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema تَكْلِفَة tercatat di bagian bahasa Arab.'],
 			[
@@ -7293,12 +8085,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form تَكْلِفَاتٌ (plural)', 'Bentuk jamak تَكْلِفَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form تَكْلِفَاتٌ (plural)', 'Bentuk jamak تَكْلِفَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل التَّكْلِفَة, sense 2',
+				"Wasit mencatat makna 'apa yang dikeluarkan untuk membuat atau mengerjakan sesuatu tanpa memperhitungkan laba', yaitu biaya pokok.",
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-masna': {
 		w: 'مصنع',
 		d: 'L1479011',
+		a: 'مصنع',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -7338,12 +8140,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form مَصَانِعُ (plural)', 'Bentuk jamak مَصَانِعُ tercatat.']
+			['plural', 'd', 'supports', 'form مَصَانِعُ (plural)', 'Bentuk jamak مَصَانِعُ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَصْنَع, sense 1',
+				'Wasit mencatat makna tempat yang digunakan untuk menjalankan satu atau berbagai industri, yaitu pabrik.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-marad': {
 		w: 'مرض',
 		d: 'L1478406',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/um0.xml#L5652',
+		a: 'مرض',
+		verified: true,
 		rows: [
 			[
 				'arabic',
@@ -7383,12 +8196,31 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form أَمْرَاضٌ (plural)', 'Bentuk jamak أَمْرَاضٌ tercatat.']
+			['plural', 'd', 'supports', 'form أَمْرَاضٌ (plural)', 'Bentuk jamak أَمْرَاضٌ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry مَرَضٌ, sense 1 [n38484]',
+				'Lane mencatat مَرَضٌ sebagai penyakit atau gangguan, lawan dari kesehatan.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَرَض',
+				'Wasit mencatat المَرَض sebagai segala hal yang membuat makhluk hidup keluar dari batas sehat dan seimbang, antara lain karena penyakit.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-dawa': {
 		w: 'دواء',
 		d: 'L1501788',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ud0.xml#L26865',
+		a: 'دواء',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema دَوَاء tercatat di bagian bahasa Arab.'],
 			[
@@ -7422,12 +8254,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form أَدْوِيَةٌ (plural)', 'Bentuk jamak أَدْوِيَةٌ tercatat.']
+			['plural', 'd', 'supports', 'form أَدْوِيَةٌ (plural)', 'Bentuk jamak أَدْوِيَةٌ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry دَوَآءٌ, sense 1 [n13518]',
+				'Lane mencatat دَوَآءٌ dengan makna obat atau penawar, dan menyebutnya bentuk yang paling umum dikenal.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الدَّواء',
+				'Wasit mendefinisikan الدَّواء sebagai sesuatu yang dipakai untuk berobat dan mengobati.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-saydaliyyah': {
 		w: 'صيدلية',
 		d: 'L1512878',
+		a: 'صيدلية',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema صَيْدَلِيَّة tercatat di bagian bahasa Arab.'],
 			[
@@ -7461,12 +8311,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form صَيْدَلِيَّاتٌ (plural)', 'Bentuk jamak صَيْدَلِيَّاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form صَيْدَلِيَّاتٌ (plural)', 'Bentuk jamak صَيْدَلِيَّاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الصَّيْدَلِية',
+				'Wasit mencatat makna tempat apoteker bekerja dan menyimpan obat serta bahan racikan, yaitu apotek.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-iyadah': {
 		w: 'عيادة',
 		d: 'L1501494',
+		a: 'عيادة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema عِيَادَة tercatat di bagian bahasa Arab.'],
 			[
@@ -7500,7 +8360,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form عِيَادَاتٌ (plural)', 'Bentuk jamak عِيَادَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form عِيَادَاتٌ (plural)', 'Bentuk jamak عِيَادَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل العِيادة',
+				'Wasit mencatat makna tempat yang disediakan dokter untuk memeriksa pasiennya, yaitu klinik.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-marid-patient': {
@@ -7641,6 +8509,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-rihlah': {
 		w: 'رحلة',
 		d: 'L1477583',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ur0.xml#L15637',
+		a: 'رحلة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1 > Noun', 'Lema رِحْلَة tercatat.'],
 			[
@@ -7668,12 +8539,30 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Lema berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form رِحْلَاتٌ (plural)', 'Bentuk jamak رِحْلَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form رِحْلَاتٌ (plural)', 'Bentuk jamak رِحْلَاتٌ tercatat.'],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry رِحْلَةٌ, sense b2 [n15054]',
+				'Lane mencatat رِحْلَةٌ (berkasrah) dengan makna kepergian atau perjalanan.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الرِّحلة (kasra form), sense 1',
+				'Wasit mencatat الرِّحلة berkasrah sebagai perpindahan dan perjalanan, serta buku catatan perjalanan seorang pengembara.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-markabah': {
 		w: 'مركبة',
 		d: 'L1479256',
+		a: 'مركبة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مَرْكَبَة tercatat.'],
 			['meaning', 'w', 'supports', 'Noun, sense 1', "Makna 'kendaraan' tercatat."],
@@ -7695,12 +8584,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Lema berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form مَرْكَبَاتٌ (plural)', 'Bentuk jamak مَرْكَبَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form مَرْكَبَاتٌ (plural)', 'Bentuk jamak مَرْكَبَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المَرْكبة',
+				"Makna 'kendaraan' tercatat untuk entri ini sebagai sesuatu yang disiapkan untuk ditunggangi, seperti mobil, bus, pesawat atau pesawat ruang angkasa.",
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-saiq': {
 		w: 'سائق',
 		d: 'L1507502',
+		a: 'سائق',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema سَائِق tercatat sebagai nomina bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun, sense 2', "Makna 'pengemudi' tercatat."],
@@ -7728,7 +8627,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form سَائِقُونَ (plural)', 'Bentuk jamak سَائِقُونَ tercatat.']
+			['plural', 'd', 'supports', 'form سَائِقُونَ (plural)', 'Bentuk jamak سَائِقُونَ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل السّائِقُ',
+				'Makna orang yang mengemudikan mobil atau kereta api tercatat untuk entri ini.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-rakib': {
@@ -7788,6 +8695,9 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-waqud': {
 		w: 'وقود',
 		d: 'L1484328',
+		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uw0.xml#L11932',
+		a: 'وقود',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema وَقُود tercatat sebagai nomina bahasa Arab.'],
 			['meaning', 'w', 'supports', 'Noun, sense 1', "Makna 'bahan bakar' tercatat."],
@@ -7813,6 +8723,22 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
+			],
+			[
+				'meaning',
+				'l',
+				'supports',
+				'entry وَقُودٌ, sense 1 [n42222]',
+				'Lane mencatat makna kayu bakar, dan menyebut juga makna bahan apa pun untuk menyalakan api.',
+				'2026-12-08'
+			],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل الوَقُودُ, sense 2',
+				'Makna bahan apa pun yang menghasilkan energi panas ketika dibakar tercatat untuk entri ini.',
+				'2026-12-08'
 			]
 		]
 	},
@@ -7912,6 +8838,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-biah': {
 		w: 'بيئة',
 		d: 'L1486119',
+		a: 'بيئة',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema بِيئَة tercatat di bagian bahasa Arab.'],
 			[
@@ -7945,7 +8873,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form بِيئَاتٌ (plural)', 'Bentuk jamak بِيئَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form بِيئَاتٌ (plural)', 'Bentuk jamak بِيئَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل البِيئةُ, sense 3',
+				'Makna segala sesuatu yang mengelilingi manusia dan memengaruhinya tercatat, termasuk lingkungan alam, sosial dan politik.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-talawwuth': {
@@ -7984,6 +8920,7 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-munakh': {
 		w: 'مناخ',
 		d: 'L1499155',
+		a: 'مناخ',
 		rows: [
 			[
 				'arabic',
@@ -8023,7 +8960,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form مُنَاخَاتٌ (plural)', 'Bentuk jamak مُنَاخَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form مُنَاخَاتٌ (plural)', 'Bentuk jamak مُنَاخَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المُناخُ, sense under مُناخُ البلادِ',
+				'Makna keadaan cuaca suatu negeri sepanjang tahun tercatat, yaitu iklim, lewat ungkapan muna al-bilad.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-tajribah': {
@@ -8074,6 +9019,8 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-mukhtabar': {
 		w: 'مختبر',
 		d: 'L1477387',
+		a: 'مختبر',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema مُخْتَبَر tercatat di bagian bahasa Arab.'],
 			[
@@ -8107,7 +9054,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
 			],
-			['plural', 'd', 'supports', 'form مُخْتَبَرَاتٌ (plural)', 'Bentuk jamak مُخْتَبَرَاتٌ tercatat.']
+			['plural', 'd', 'supports', 'form مُخْتَبَرَاتٌ (plural)', 'Bentuk jamak مُخْتَبَرَاتٌ tercatat.'],
+			[
+				'meaning',
+				'a',
+				'supports',
+				'المعجم الوسيط, مدخل المُخْتَبَرُ',
+				'Makna tempat dilakukannya percobaan ilmiah tercatat, serta tempat analisis medis dan pencitraan diagnostik.',
+				'2026-12-08'
+			]
 		]
 	},
 	'msa-fayrus': {
@@ -8159,6 +9114,27 @@ const entries: Readonly<Record<string, Entry>> = {
 
 const wiktionaryUrl = (title: string) => `https://en.wiktionary.org/wiki/${title}`;
 const wikidataUrl = (lexeme: string) => `https://www.wikidata.org/wiki/Lexeme:${lexeme}`;
+const academyUrl = (word: string) =>
+	`https://www.arabicacademy.gov.eg/ar/محرك-البحث/${word}?exact_search=true`;
+
+function claimUrl(entry: Entry, source: Row[1]): string {
+	switch (source) {
+		case 'w':
+			return wiktionaryUrl(entry.w);
+		case 'd':
+			return wikidataUrl(entry.d ?? '');
+		case 'l':
+			return entry.l ?? '';
+		case 'a':
+			return academyUrl(entry.a ?? '');
+	}
+}
+
+const SECTION_PREFIX = {
+	w: 'Arabic > ',
+	l: 'Lane > ',
+	a: 'Arabic Academy of Cairo > '
+};
 
 /** The claim-level audit for an MSA entry id such as `msa-kitab`, or undefined when none exists. */
 export function msaClaimAudit(id: string): ResearchAudit | undefined {
@@ -8167,12 +9143,12 @@ export function msaClaimAudit(id: string): ResearchAudit | undefined {
 	if (!entry?.rows.length) return undefined;
 	return {
 		status: entry.verified ? 'research_verified' : 'partial',
-		claims: entry.rows.map(([field, source, outcome, section, assertion]) => ({
+		claims: entry.rows.map(([field, source, outcome, section, assertion, checkedOn]) => ({
 			field,
 			assertion,
-			sourceUrl: source === 'w' ? wiktionaryUrl(entry.w) : wikidataUrl(entry.d ?? ''),
-			section: source === 'w' ? `Arabic > ${section}` : `Lexeme ${entry.d} > ${section}`,
-			checkedOn: CHECKED_ON,
+			sourceUrl: claimUrl(entry, source),
+			section: `${source === 'd' ? `Lexeme ${entry.d} > ` : SECTION_PREFIX[source]}${section}`,
+			checkedOn: checkedOn ?? CHECKED_ON,
 			outcome
 		}))
 	};
@@ -8182,5 +9158,9 @@ export function msaClaimAudit(id: string): ResearchAudit | undefined {
 export function msaClaimAuditSources(id: string): string[] {
 	const entry = entries[id];
 	if (!entry) return [];
-	return entry.d ? [wiktionaryUrl(entry.w), wikidataUrl(entry.d)] : [wiktionaryUrl(entry.w)];
+	const urls = entry.d ? [wiktionaryUrl(entry.w), wikidataUrl(entry.d)] : [wiktionaryUrl(entry.w)];
+	// A second meaning witness is listed only when a claim actually rests on it.
+	if (entry.l && entry.rows.some((row) => row[1] === 'l')) urls.push(entry.l);
+	if (entry.a && entry.rows.some((row) => row[1] === 'a')) urls.push(academyUrl(entry.a));
+	return urls;
 }

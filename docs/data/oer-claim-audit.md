@@ -93,7 +93,7 @@ bun scripts/gen-oer-claim-audit.ts && bunx prettier --write docs/data/oer-claim-
 ## Daftar butir
 
 <!-- oer-claim-audit:begin -->
-<!-- oer-claim-audit rows=713 fingerprint=f0e79960 -->
+<!-- oer-claim-audit rows=713 fingerprint=94534824 -->
 
 ### Ringkasan
 
@@ -115,7 +115,7 @@ bun scripts/gen-oer-claim-audit.ts && bunx prettier --write docs/data/oer-claim-
 | ‘Amal isim fā‘il dan maf‘ūl     | Contoh    |         0 |        0 |     6 |             1 |     0 |
 | ‘Amal isim fā‘il dan maf‘ūl     | Pedagogis |         0 |        0 |     7 |             0 |     0 |
 | Bacaan dokumen formal (OER-03)  | Kaidah    |        16 |       21 |     0 |             0 |     0 |
-| Bacaan dokumen formal (OER-03)  | Leksikal  |        34 |      134 |     0 |             0 |     0 |
+| Bacaan dokumen formal (OER-03)  | Leksikal  |        42 |      126 |     0 |             0 |     0 |
 | Bacaan dokumen formal (OER-03)  | Contoh    |         0 |        0 |    43 |             0 |     0 |
 | Bacaan dokumen formal (OER-03)  | Pedagogis |         0 |        0 |    34 |             0 |     0 |
 
@@ -660,11 +660,11 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `formulir-pendaftaran-kursus:gloss-الْكَامِلُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `formulir-pendaftaran-kursus:gloss-تَارِيخُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary) — Arti lain: sejarah.
 - `formulir-pendaftaran-kursus:gloss-الْمِيلَادِ` · Leksikal · **sebagian** · keluarga akar wld (keyakinan medium)
-- `formulir-pendaftaran-kursus:gloss-الْعُنْوَانُ` · Leksikal · **sebagian** · kosakata MSA msa-unwan (partial) — Kata ini juga berarti judul; di formulir artinya alamat.
+- `formulir-pendaftaran-kursus:gloss-الْعُنْوَانُ` · Leksikal · **bersumber** · kosakata MSA msa-unwan (research_verified) — Kata ini juga berarti judul; di formulir artinya alamat.
 - `formulir-pendaftaran-kursus:gloss-رَقْمُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
-- `formulir-pendaftaran-kursus:gloss-الْهَاتِفِ` · Leksikal · **sebagian** · kosakata MSA msa-hatif (partial)
+- `formulir-pendaftaran-kursus:gloss-الْهَاتِفِ` · Leksikal · **bersumber** · kosakata MSA msa-hatif (research_verified)
 - `formulir-pendaftaran-kursus:gloss-الْبَرِيدُ الْإِلِكْتْرُونِيُّ` · Leksikal · **sebagian** · kosakata MSA msa-barid-iliktruni (tanpa audit riset)
-- `formulir-pendaftaran-kursus:gloss-التَّوْقِيعُ` · Leksikal · **sebagian** · kosakata MSA msa-tawqi (partial)
+- `formulir-pendaftaran-kursus:gloss-التَّوْقِيعُ` · Leksikal · **bersumber** · kosakata MSA msa-tawqi (research_verified)
 - `formulir-pendaftaran-kursus:gloss-تُقْبَلُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `formulir-pendaftaran-kursus:gloss-النَّاقِصَةُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `formulir-pendaftaran-kursus:soal-q1` · Pedagogis · **model** · tinjauan Fable OER-05
@@ -690,8 +690,8 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `jadwal-kuliah:gloss-الِاقْتِصَادِ` · Leksikal · **sebagian** · kosakata MSA msa-iqtisad (partial)
 - `jadwal-kuliah:gloss-الْقَاعَةِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `jadwal-kuliah:gloss-دَرْسُ` · Leksikal · **bersumber** · keluarga akar drs (keyakinan high)
-- `jadwal-kuliah:gloss-الْحَاسُوبِ` · Leksikal · **sebagian** · kosakata MSA msa-hasub (partial)
-- `jadwal-kuliah:gloss-الْمُخْتَبَرِ` · Leksikal · **sebagian** · kosakata MSA msa-mukhtabar (partial)
+- `jadwal-kuliah:gloss-الْحَاسُوبِ` · Leksikal · **bersumber** · kosakata MSA msa-hasub (research_verified)
+- `jadwal-kuliah:gloss-الْمُخْتَبَرِ` · Leksikal · **bersumber** · kosakata MSA msa-mukhtabar (research_verified)
 - `jadwal-kuliah:gloss-تُوجَدُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary) — Bentuk pasif yang dipakai dengan arti “ada”.
 - `jadwal-kuliah:gloss-مَفْتُوحَةٌ` · Leksikal · **bersumber** · keluarga akar fth (keyakinan high)
 - `jadwal-kuliah:gloss-الْمَسَاءِ` · Leksikal · **sebagian** · kosakata MSA msa-masa (partial)
@@ -762,12 +762,12 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `berita-penutupan-jalan:gloss-بِسَبَبِ` · Leksikal · **sebagian** · keluarga akar sbb (keyakinan medium)
 - `berita-penutupan-jalan:gloss-أَعْمَالِ` · Leksikal · **bersumber** · keluarga akar aml (keyakinan high)
 - `berita-penutupan-jalan:gloss-الصِّيَانَةِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
-- `berita-penutupan-jalan:gloss-الْحَافِلَاتُ` · Leksikal · **sebagian** · kosakata MSA msa-hafilah (partial)
+- `berita-penutupan-jalan:gloss-الْحَافِلَاتُ` · Leksikal · **bersumber** · kosakata MSA msa-hafilah (research_verified)
 - `berita-penutupan-jalan:gloss-سَتَسْلُكُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `berita-penutupan-jalan:gloss-طُرُقًا` · Leksikal · **sebagian** · kosakata MSA msa-tariq (partial)
 - `berita-penutupan-jalan:gloss-أُخْرَى` · Leksikal · **sebagian** · keluarga akar akhr (keyakinan medium)
 - `berita-penutupan-jalan:gloss-نَصَحَتِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
-- `berita-penutupan-jalan:gloss-السَّائِقِينَ` · Leksikal · **sebagian** · kosakata MSA msa-saiq (partial)
+- `berita-penutupan-jalan:gloss-السَّائِقِينَ` · Leksikal · **bersumber** · kosakata MSA msa-saiq (research_verified)
 - `berita-penutupan-jalan:gloss-بِاسْتِخْدَامِ` · Leksikal · **bersumber** · keluarga akar khdm (keyakinan high)
 - `berita-penutupan-jalan:gloss-الْغَرْبِيِّ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `berita-penutupan-jalan:gloss-الْمُتَوَقَّعِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary) — Isim maf‘ūl dari تَوَقَّعَ “memperkirakan”; مِنَ الْمُتَوَقَّعِ berarti “diperkirakan”.
@@ -837,7 +837,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `lowongan-layanan-pelanggan:gloss-يُشْتَرَطُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `lowongan-layanan-pelanggan:gloss-طَالِبُ` · Leksikal · **bersumber** · keluarga akar tlb (keyakinan high) — Akar ط ل ب berarti meminta atau mencari: طَالِبُ الْوَظِيفَةِ adalah pencari kerja. Di tempat lain طَالِب berarti pelajar.
 - `lowongan-layanan-pelanggan:gloss-حَاصِلًا` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary) — Dengan عَلَى: حَاصِلٌ عَلَى “telah memperoleh”.
-- `lowongan-layanan-pelanggan:gloss-شَهَادَةٍ` · Leksikal · **sebagian** · kosakata MSA msa-shahadah (partial)
+- `lowongan-layanan-pelanggan:gloss-شَهَادَةٍ` · Leksikal · **bersumber** · kosakata MSA msa-shahadah (research_verified)
 - `lowongan-layanan-pelanggan:gloss-جَامِعَةٍ` · Leksikal · **sebagian** · kosakata MSA msa-jamiah (partial)
 - `lowongan-layanan-pelanggan:gloss-يُفَضَّلُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `lowongan-layanan-pelanggan:gloss-يُتْقِنُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)

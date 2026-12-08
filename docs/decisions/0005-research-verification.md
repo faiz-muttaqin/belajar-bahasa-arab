@@ -26,7 +26,7 @@ The same change adds `src/lib/domain/vocabulary/morphology.ts`. Plural classific
 
 ## Application: MSA claim audit (LM-02, 4 December 2026)
 
-All 223 MSA entries were audited against English Wiktionary and Wikidata Lexemes, then re-checked by an independent model pass; a third pass tried to refute each promotion. 54 entries are `research_verified`, 166 stay partial and 3 have no supported claim. These are model checks under this ADR, not teacher approval. Details: [MSA claim audit](../research/2026-12-04-msa-claim-audit.md).
+All 223 MSA entries were audited against English Wiktionary and Wikidata Lexemes, then re-checked by an independent model pass; a third pass tried to refute each promotion. 54 entries were `research_verified` on 4 December; a second round on 8 December added a second meaning witness from Lane's Lexicon or the Arabic Academy of Cairo dictionary, and 117 entries are now `research_verified`, 103 stay partial and 3 have no supported claim. These are model checks under this ADR, not teacher approval. Details: [MSA claim audit](../research/2026-12-04-msa-claim-audit.md).
 
 ## Source usage / licensing
 
