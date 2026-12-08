@@ -81,6 +81,10 @@ export const verbValency: Readonly<Record<string, VerbValency>> = {
 	'fiil-fataha': { kind: 'transitive', objectIds: ['bab', 'msa-kitab'] },
 	// First-person verb of the G-05 card `number-tamyiz` (اشْتَرَيْتُ). It is a curriculum token, not a recorded form.
 	'curr-ishtara': { kind: 'transitive', objectIds: ['msa-kitab'] },
+	// Paradigm verbs (verb-paradigms.ts): object ids are meaning-checked sample collocations.
+	'wikt-baa': { kind: 'transitive', objectIds: ['msa-kitab', 'msa-bayt'] },
+	'wikt-bana': { kind: 'transitive', objectIds: ['msa-bayt', 'msa-madrasah'] },
+	'wikt-wajada': { kind: 'transitive', objectIds: ['msa-kitab', 'msa-risalah'] },
 	'wikt-jalasa': { kind: 'intransitive' },
 	'wikt-ghaba': { kind: 'intransitive' },
 	'wikt-dakhala': { kind: 'intransitive' },

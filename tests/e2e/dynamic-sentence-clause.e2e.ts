@@ -98,7 +98,7 @@ test('D-05b lists unrecorded D-03 forms as disabled options with the reason', as
 	await modal.getByRole('button', { name: 'Tutup' }).click();
 });
 
-test('D-05b explains why the dual and passive-of-mu‘tal options are unavailable', async ({
+test('D-05b explains why the dual option is unavailable and offers the recorded mu‘tal passive', async ({
 	page
 }) => {
 	await page.goto('/kaidah/kalimat/');
@@ -111,7 +111,8 @@ test('D-05b explains why the dual and passive-of-mu‘tal options are unavailabl
 
 	const passive = page.locator('figure[data-inline-example="passive-writing"]');
 	await passive.getByRole('button', { name: 'Ganti Fi‘il' }).click();
-	await expect(modal.locator('[data-inline-blocked="gap-passive-mutal"]')).toBeDisabled();
+	await expect(modal.locator('[data-inline-blocked="gap-passive-mutal"]')).toHaveCount(0);
+	await expect(modal.locator('[data-inline-choice="pd-passive-sell"]')).toBeEnabled();
 	await expect(modal.locator('[data-inline-choice="passive-letter"]')).toBeEnabled();
 	await modal.locator('[data-inline-choice="passive-letter"]').click();
 	await expectArabic(passive.locator('[data-role="deputy"]'), 'الرِّسَالَةُ');

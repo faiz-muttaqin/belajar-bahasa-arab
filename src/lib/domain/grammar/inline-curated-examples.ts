@@ -33,7 +33,60 @@ export type InlineFrameSpec = {
 	/** Curator-supplied, scoped morphology; not parsed from the example spelling. */
 	features: readonly MorphFeatures[];
 	pluralAnimacy?: 'human' | 'nonhuman';
+	/**
+	 * D-05 extension: an example written for this project, for a phrase card that has no second
+	 * curriculum example. Its id equals `exampleId` and its tokens equal `arabic`. Every form that
+	 * the curriculum does not print is listed in `variantOf` with the printed form it comes from.
+	 */
+	authored?: PhraseExample;
+	variantOf?: readonly (string | undefined)[];
 };
+
+/**
+ * An iḍāfah phrase written for this project. Muḍāf: raf (one context), no tanwin, no article;
+ * muḍāf ilaih: definite and jarr. Forms the curriculum does not print name their source form.
+ */
+function idafaAuthored(
+	key: string,
+	arabic: readonly [string, string],
+	lexemeIds: readonly [string, string],
+	glosses: readonly [string, string],
+	translation: string,
+	variantOf: readonly (string | undefined)[]
+): InlineFrameSpec {
+	const exampleId = 'idafah-door-' + key;
+	return {
+		source: 'phrase',
+		ruleId: 'idafah-jar',
+		exampleId,
+		family: 'g03-idafa-door',
+		kind: 'idafa',
+		arabic,
+		lexemeIds,
+		classes: ['noun', 'noun'],
+		features: [
+			{ number: 'singular', case: 'raf' },
+			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
+		],
+		variantOf,
+		authored: {
+			id: exampleId,
+			tokens: [
+				{ arabic: arabic[0], gloss: glosses[0], role: 'Muḍāf', irab: 'raf', marker: 'ḍamma' },
+				{
+					arabic: arabic[1],
+					gloss: glosses[1],
+					role: 'Muḍāf ilaih',
+					irab: 'jarr',
+					marker: 'kasra'
+				}
+			],
+			translation,
+			explanation:
+				'Muḍāf ilaih majrūr; muḍāf tidak bertanwin dan tidak ber-ال. Susunan ini frasa, bukan kalimat lengkap. Frasa ini disusun untuk proyek dari kata-kata contoh yang sudah dipakai di kartu lain.'
+		}
+	};
+}
 
 /**
  * Only complete, recorded examples. Definite and indefinite adjective phrases
@@ -228,7 +281,54 @@ const frames: readonly InlineFrameSpec[] = [
 			{ number: 'singular', case: 'jarr' },
 			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
 		]
-	}
+	},
+	// ---- G-03 iḍāfah-door: the original card and four authored iḍāfah phrases -------------------
+	{
+		source: 'phrase',
+		ruleId: 'idafah-jar',
+		exampleId: 'idafah-door',
+		family: 'g03-idafa-door',
+		kind: 'idafa',
+		arabic: ['بَابُ', 'الْبَيْتِ'],
+		lexemeIds: ['bab', 'msa-bayt'],
+		classes: ['noun', 'noun'],
+		features: [
+			{ number: 'singular', case: 'raf' },
+			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
+		]
+	},
+	idafaAuthored(
+		'school',
+		['بَابُ', 'الْمَدْرَسَةِ'],
+		['bab', 'msa-madrasah'],
+		['pintu', 'sekolah itu'],
+		'Pintu sekolah itu.',
+		[undefined, 'الْمَدْرَسَةُ']
+	),
+	idafaAuthored(
+		'book-teacher',
+		['كِتَابُ', 'الْأُسْتَاذِ'],
+		['msa-kitab', 'msa-ustadh'],
+		['buku', 'guru itu'],
+		'Buku guru itu.',
+		[undefined, 'الْأُسْتَاذُ']
+	),
+	idafaAuthored(
+		'house-boy',
+		['بَيْتُ', 'الْوَلَدِ'],
+		['msa-bayt', 'msa-walad'],
+		['rumah', 'anak laki-laki itu'],
+		'Rumah anak laki-laki itu.',
+		['الْبَيْتِ', 'الْوَلَدُ']
+	),
+	idafaAuthored(
+		'letter-student',
+		['رِسَالَةُ', 'الطَّالِبِ'],
+		['msa-risalah', 'msa-talib'],
+		['surat', 'murid itu'],
+		'Surat murid itu.',
+		['الرِّسَالَةُ', undefined]
+	)
 ];
 
 function findGrammarExample(frame: InlineFrameSpec): GrammarExample | undefined {
@@ -238,6 +338,7 @@ function findGrammarExample(frame: InlineFrameSpec): GrammarExample | undefined 
 }
 
 function findPhraseExample(frame: InlineFrameSpec): PhraseExample | undefined {
+	if (frame.authored) return frame.authored;
 	return phraseRules
 		.find((rule) => rule.id === frame.ruleId)
 		?.examples.find((example) => example.id === frame.exampleId);
@@ -250,6 +351,7 @@ function sourced(frame: InlineFrameSpec) {
 		frame.source === 'phrase' ? phraseRules.find((rule) => rule.id === frame.ruleId) : undefined;
 	const example =
 		grammar?.examples.find((item) => item.id === frame.exampleId) ??
+		frame.authored ??
 		phrase?.examples.find((item) => item.id === frame.exampleId);
 	const sources =
 		grammar?.sources.map((item) => item.url) ?? phrase?.sources.map((item) => item.url) ?? [];

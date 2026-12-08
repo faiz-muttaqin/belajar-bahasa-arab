@@ -11,6 +11,8 @@ import { grammarRules } from '#lib/content/grammar-rules.js';
 import { phraseRules } from '#lib/content/phrase-rules.js';
 import { sentenceRules, type SentenceExample } from '#lib/content/sentence-rules.js';
 import { clauseFrames, clauseGaps, type ClauseFrame } from '#lib/content/clause-frames.js';
+import { paradigmClauseFrames } from '#lib/content/clause-frames-paradigm.js';
+import { paradigmSentenceFrames } from '#lib/content/sentence-frames-paradigm.js';
 import {
 	sentenceFrames,
 	sentenceGapVerbs,
@@ -37,6 +39,7 @@ import {
 	evaluateQuestionParticle,
 	evaluateRelativeFrame,
 	evaluateVerbalFrame,
+	evaluateVerbalPronounFrame,
 	negationMoodOf,
 	type FrameReason,
 	type FrameSlot
@@ -51,6 +54,19 @@ import {
 	evaluateReasonPrepositional
 } from './clause-card-constraints.js';
 import { resolveVerbFrame, verbFrameIds, verbFrameLabels } from './verb-frames.js';
+import { evaluateAgentMeaning, evaluateObjectMeaning, verbSense } from './semantic-constraints.js';
+import {
+	paradigmVerb,
+	paradigmVerbs,
+	personKeys,
+	resolveParadigmForm,
+	tenseKeys
+} from './verb-paradigms.js';
+
+const allFrames = {
+	sentence: [...sentenceFrames, ...paradigmSentenceFrames] as readonly SentenceFrame[],
+	clause: [...clauseFrames, ...paradigmClauseFrames] as readonly ClauseFrame[]
+};
 
 export type FrameKind = 'sentence' | 'clause';
 type AnyFrame = SentenceFrame | ClauseFrame;
@@ -83,7 +99,7 @@ export type FrameChoice = {
 const nfc = (text: string) => text.normalize('NFC');
 
 function framesOf(kind: FrameKind): readonly AnyFrame[] {
-	return kind === 'sentence' ? sentenceFrames : clauseFrames;
+	return allFrames[kind];
 }
 
 function ruleOf(kind: FrameKind, ruleId: string) {
@@ -132,6 +148,14 @@ function attestedSurfaces(): Set<string> {
 	for (const verb of recordedVerbs) {
 		set.add(nfc(verb.past));
 		set.add(nfc(verb.present));
+	}
+	for (const verb of paradigmVerbs) {
+		for (const voice of ['active', 'passive'] as const)
+			for (const tense of tenseKeys)
+				for (const person of personKeys) {
+					const cell = resolveParadigmForm({ verbId: verb.id, voice, tense, person });
+					if (cell.ok) set.add(nfc(cell.form.text));
+				}
 	}
 	return set;
 }
@@ -210,6 +234,32 @@ function attestation(meta: SlotMeta, token: FlatToken): FrameReason[] {
 					}
 				];
 	}
+	if (meta.basis === 'paradigm-form') {
+		if (!meta.paradigm || !paradigmVerb(meta.lexemeId))
+			return [
+				{
+					code: 'paradigm-cell',
+					message: 'Sel tabel tashrif untuk fi‘il ini belum disebut atau belum tercatat.'
+				}
+			];
+		const cell = resolveParadigmForm({ verbId: meta.lexemeId, ...meta.paradigm });
+		if (!cell.ok) return [{ code: 'paradigm-cell', message: cell.reason }];
+		const reasons: FrameReason[] = [];
+		if (nfc(cell.form.text) !== text)
+			reasons.push({
+				code: 'paradigm-cell',
+				message: 'Ejaan fi‘il berbeda dari sel tabel yang tercatat (' + cell.form.text + ').'
+			});
+		const given = { ...meta.features, mood: token.mood };
+		for (const key of ['aspect', 'voice', 'person', 'gender', 'number', 'mood'] as const) {
+			if (cell.form.features[key] !== given[key])
+				reasons.push({
+					code: 'paradigm-cell',
+					message: 'Fitur ' + key + ' fi‘il tidak sama dengan sel tabel yang tercatat.'
+				});
+		}
+		return reasons;
+	}
 	if (meta.basis === 'authored-variant' && !meta.derivedFrom?.trim()) {
 		return [
 			{
@@ -229,7 +279,7 @@ function shapeReason(count: number, min: number, max: number): FrameReason[] {
 
 function relativeFramesOf(family: string): CuratedRelativeFrame[] {
 	const result: CuratedRelativeFrame[] = [];
-	for (const frame of clauseFrames) {
+	for (const frame of allFrames.clause) {
 		if (frame.family !== family || frame.template !== 'relative') continue;
 		const example = frameExample('clause', frame);
 		if (!example) continue;
@@ -246,7 +296,41 @@ function relativeFramesOf(family: string): CuratedRelativeFrame[] {
 	return result;
 }
 
+/**
+ * D-04 meaning check for the verbs that have a curated sense: the object (or the nā’ib al-fā‘il)
+ * must fit the verb and the doer must be a person. Other verbs are not judged here.
+ */
+function meaningReasons(frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
+	const sentence = frame as SentenceFrame;
+	const place: Partial<Record<string, [number, number | undefined, number | undefined]>> = {
+		verbal: [0, 1, 2],
+		'nominal-verbal': [1, 0, 2],
+		negation: [1, 2, 3],
+		'question-verbal': [1, 2, 3],
+		'verbal-pronoun': [0, undefined, 1],
+		passive: [0, undefined, 1],
+		imperative: [0, undefined, 1]
+	};
+	const where = place[sentence.template];
+	if (!where) return [];
+	const verb = s[where[0]];
+	if (!verb || !verbSense(verb.id)) return [];
+	const results = [];
+	if (where[1] !== undefined && s[where[1]])
+		results.push(evaluateAgentMeaning(verb.id, s[where[1]]!.id));
+	if (where[2] !== undefined && s[where[2]])
+		results.push(evaluateObjectMeaning(verb.id, s[where[2]]!.id));
+	return results.flatMap((result) =>
+		result.reasons.map((item) => ({ code: 'semantic-meaning' as const, message: item.message }))
+	);
+}
+
 function checkTemplate(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
+	const grammar = checkTemplateGrammar(kind, frame, s);
+	return kind === 'sentence' ? [...grammar, ...meaningReasons(frame, s)] : grammar;
+}
+
+function checkTemplateGrammar(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
 	const valency = (slot: FrameSlot | undefined) => (slot ? verbValency[slot.id] : undefined);
 	if (kind === 'sentence') {
 		const sentence = frame as SentenceFrame;
@@ -284,6 +368,16 @@ function checkTemplate(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameR
 						agent: s[1],
 						object: s[2],
 						valency: valency(s[0])
+					})
+				];
+			case 'verbal-pronoun':
+				return [
+					...shapeReason(s.length, 1, 2),
+					...evaluateVerbalPronounFrame({
+						verb: s[0],
+						object: s[1],
+						valency: valency(s[0]),
+						moods: s[0]?.features.mood ? [s[0].features.mood] : []
 					})
 				];
 			case 'imperative':

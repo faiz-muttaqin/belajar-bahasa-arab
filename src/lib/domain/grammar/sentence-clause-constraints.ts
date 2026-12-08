@@ -35,7 +35,11 @@ export type FrameReasonCode =
 	| 'clitic-token'
 	| 'template-shape'
 	| 'sandhi'
-	| 'unrecorded-form';
+	| 'unrecorded-form'
+	| 'mood-mismatch'
+	| 'subject-continuity'
+	| 'semantic-meaning'
+	| 'paradigm-cell';
 
 export type FrameReason = { code: FrameReasonCode; message: string };
 
@@ -57,10 +61,15 @@ const nounMarkers: Readonly<Record<IrabCase, readonly string[]>> = {
 	nasb: ['fatḥa', 'tanwin fatḥ', 'yā’', 'alif'],
 	jarr: ['kasra', 'tanwin kasr', 'yā’']
 };
+/**
+ * The visible ending sign of an imperfect verb for each mood. The extra signs belong to the
+ * recorded paradigm cells: a kept or dropped nūn, a hidden vowel of a defective verb, a dropped
+ * weak letter, and the feminine plural that does not change.
+ */
 const moodMarkers: Readonly<Record<VerbMood, readonly string[]>> = {
-	indicative: ['ḍamma'],
-	jussive: ['sukūn'],
-	subjunctive: ['fatḥa']
+	indicative: ['ḍamma', 'ḍamma muqaddarah', 'thubūt nūn', 'mabnī (nūn an-niswah)'],
+	jussive: ['sukūn', 'ḥadhf nūn', 'ḥadhf ḥarf ‘illat', 'mabnī (nūn an-niswah)'],
+	subjunctive: ['fatḥa', 'ḥadhf nūn', 'mabnī (nūn an-niswah)']
 };
 
 export function reason(code: FrameReasonCode, message: string): FrameReason {
@@ -250,6 +259,34 @@ export function evaluateVerbalFrame(input: {
 	return reasons;
 }
 
+/**
+ * Fi‘il whose doer is a pronoun inside or on the verb (no fā‘il noun), plus an optional object.
+ * The verb carries its own person, gender and number, taken from the recorded cell.
+ */
+export function evaluateVerbalPronounFrame(input: {
+	verb: FrameSlot | undefined;
+	object?: FrameSlot;
+	valency: VerbValency | undefined;
+	moods?: readonly VerbMood[];
+}): FrameReason[] {
+	const { verb, object, valency } = input;
+	const reasons = verbBasics(verb, {
+		aspects: ['perfect', 'imperfect'],
+		moods: input.moods,
+		voice: 'active',
+		person: verb?.features.person
+	});
+	if (verb) {
+		for (const key of ['person', 'gender', 'number'] as const) {
+			if (key !== 'gender' && verb.features[key] === undefined)
+				reasons.push(reason('missing-feature', 'Fitur ' + key + ' fi‘il belum dicatat.'));
+		}
+		reasons.push(...checkValency(verb, object, valency));
+	}
+	if (object) reasons.push(...evaluateCaseMarker(object));
+	return reasons;
+}
+
 /** Amr: the second-person subject is implied, so no explicit fā‘il token exists. */
 export function evaluateImperativeFrame(input: {
 	verb: FrameSlot | undefined;
@@ -276,7 +313,7 @@ export function evaluatePassiveFrame(input: {
 	active?: { verbId: string; objectId: string };
 }): FrameReason[] {
 	const { verb, deputy, active } = input;
-	const reasons = verbBasics(verb, { aspects: ['perfect'], voice: 'passive' });
+	const reasons = verbBasics(verb, { aspects: ['perfect', 'imperfect'], voice: 'passive' });
 	reasons.push(...noun(deputy, 'raf', 'Nā’ib al-fā‘il'));
 	if (verb && deputy) {
 		reasons.push(...agreeGender(verb, deputy, 'nā’ib al-fā‘il'));
@@ -602,6 +639,36 @@ export function evaluateCondition(input: {
 			);
 		reasons.push(...evaluateCaseMarker(verb));
 	}
+	reasons.push(...evaluateConditionRelation(condition, result));
+	return reasons;
+}
+
+/**
+ * D-04 between clauses: the jawāb asy-syarṭ is majzūm like the fi‘l asy-syarṭ, and both name the
+ * same doer (same person, gender and number), so the second clause needs no subject of its own.
+ */
+export function evaluateConditionRelation(
+	condition: FrameSlot | undefined,
+	result: FrameSlot | undefined
+): FrameReason[] {
+	if (!condition || !result) return [];
+	const a = condition.features;
+	const b = result.features;
+	const reasons: FrameReason[] = [];
+	if (a.mood !== b.mood)
+		reasons.push(
+			reason(
+				'mood-mismatch',
+				'Fi‘l asy-syarṭ dan jawābnya harus bermood sama (keduanya majzūm setelah إِنْ).'
+			)
+		);
+	if (a.person !== b.person || a.gender !== b.gender || a.number !== b.number)
+		reasons.push(
+			reason(
+				'subject-continuity',
+				'Jawāb asy-syarṭ harus memiliki pelaku yang sama dengan fi‘l asy-syarṭ (orang, gender dan jumlah sama), karena pelaku tidak ditulis ulang.'
+			)
+		);
 	return reasons;
 }
 

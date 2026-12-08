@@ -537,9 +537,12 @@ describe('D-05b/c search', () => {
 			'if-read',
 			'if-study-understand',
 			'if-read-succeed',
+			'pd-if-sit-read',
+			'pd-if-read-find',
+			'pd-if-build-sell',
 			'gap-condition-other'
 		]);
-		expect(rows.filter((row) => row.allowed)).toHaveLength(4);
+		expect(rows.filter((row) => row.allowed)).toHaveLength(7);
 	});
 });
 
@@ -633,7 +636,8 @@ describe('D-05b/c lineage: forms come from recorded data', () => {
 		// D-05b/c frames are listed in the D-05 audit; the frames added for issue #18 in the G-05 audit.
 		const audit =
 			readFileSync('docs/data/dynamic-clauses-d05bc-audit.md', 'utf8') +
-			readFileSync('docs/data/g05-static-card-frames-audit.md', 'utf8');
+			readFileSync('docs/data/g05-static-card-frames-audit.md', 'utf8') +
+			readFileSync('docs/data/dynamic-paradigm-frames-audit.md', 'utf8');
 		for (const kind of ['sentence', 'clause'] as const)
 			for (const frame of frameRegistry(kind))
 				expect(audit, frame.id).toContain('`' + frame.id + '`');

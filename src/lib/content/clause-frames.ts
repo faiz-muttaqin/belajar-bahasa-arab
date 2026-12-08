@@ -18,7 +18,7 @@ import { d03, slot, sourcesFor } from './frame-authoring.js';
 
 export type ClauseFrame = FrameDef<ClauseExample, ClauseTemplate>;
 
-type Part = { token: ClauseToken; slot: SlotMeta };
+export type Part = { token: ClauseToken; slot: SlotMeta };
 
 const noun = (
 	arabic: string,
@@ -47,7 +47,7 @@ const adjective = (
 	slot: slot(lexemeId, 'adjective', features)
 });
 
-const verbPart = (
+export const verbPart = (
 	arabic: string,
 	gloss: string,
 	role: string,
@@ -74,19 +74,19 @@ const variantVerb = (
 		options.marker
 	);
 
-const word = (arabic: string, gloss: string, role: string, lexemeId: string): Part => ({
+export const word = (arabic: string, gloss: string, role: string, lexemeId: string): Part => ({
 	token: { arabic, gloss, role },
 	slot: slot(lexemeId, 'particle', '')
 });
 
-function span(id: string, kind: ClauseSpanKind, note: string, parts: readonly Part[]) {
+export function span(id: string, kind: ClauseSpanKind, note: string, parts: readonly Part[]) {
 	return { id, kind, note, parts };
 }
 type SpanSpec = ReturnType<typeof span>;
 
 type Extra = { pluralAnimacy?: 'human' | 'nonhuman' };
 
-function authored(
+export function authored(
 	id: string,
 	family: string,
 	ruleId: string,
@@ -137,10 +137,10 @@ function original(
 	};
 }
 
-const own = (note: string) =>
+export const own = (note: string) =>
 	'Kalimat ditulis untuk proyek ini dari bentuk yang sudah tercatat. ' + note;
 
-const FAM = {
+export const FAM = {
 	actions: 'c-athaf-actions',
 	then: 'c-athaf-then',
 	subjects: 'c-athaf-subjects',
