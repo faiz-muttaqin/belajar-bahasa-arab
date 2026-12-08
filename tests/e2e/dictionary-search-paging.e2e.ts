@@ -9,13 +9,15 @@ const fixtureDir = 'tests/e2e/.generated/dictionary-wide';
 
 async function serveWideIndex(
 	page: Page,
-	state: { failing: boolean; requests: string[] },
+	state: { failing: boolean; missing?: boolean; requests: string[] },
 	dir = fixtureDir
 ) {
 	await page.route('**/data/dictionary-generated/**', async (route: Route) => {
 		const name = new URL(route.request().url()).pathname.split('/').pop()!;
 		state.requests.push(name);
 		if (state.failing) return route.abort('internetdisconnected');
+		if (state.missing && /-\d+\.json$/.test(name) && !name.includes('-ix-'))
+			return route.fulfill({ status: 404, body: '' });
 		await route.fulfill({
 			contentType: 'application/json',
 			body: await readFile(dir + '/' + name, 'utf8')
@@ -175,4 +177,71 @@ test('a search paused at the shard limit with no result yet never says nothing m
 	await expect(page.getByRole('heading', { name: '1 lema', exact: true })).toBeVisible();
 	await expect(page.getByRole('article')).toHaveCount(1);
 	await expect(page.locator('#dictionary-status')).toContainText('Semua hasil');
+});
+
+test('a missing file after a redeploy offers a restart from the first page', async ({ page }) => {
+	const state = { failing: false, missing: false, requests: [] as string[] };
+	await serveWideIndex(page, state);
+	await page.goto('/sharaf/kamus/');
+	await page.getByRole('searchbox').fill('ك');
+	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
+
+	state.missing = true;
+	await page.getByRole('button', { name: 'Muat hasil berikutnya' }).click();
+	await expect(page.locator('#dictionary-status')).toContainText(
+		'karena kamus baru saja diperbarui'
+	);
+	await expect(page.locator('#dictionary-status')).toContainText('Tekan “Coba lagi”');
+	await expect(page.locator('#dictionary-status')).not.toContainText('tetap ada');
+	await expect(page.locator('#dictionary-status')).not.toContainText('Tunggu sebentar');
+
+	state.missing = false;
+	await page.getByRole('button', { name: 'Coba lagi' }).click();
+	// The search restarted: 20 results again, not 40, and the manifest was read a second time.
+	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
+	await expect(page.getByRole('article')).toHaveCount(20);
+	expect(state.requests.filter((name) => name === 'manifest-v2.json').length).toBeGreaterThan(1);
+	await expect(page.getByRole('button', { name: 'Muat hasil berikutnya' })).toBeVisible();
+});
+
+test('a failed continuation with no results yet does not claim results stayed', async ({
+	page
+}) => {
+	const state = { failing: false, requests: [] as string[] };
+	await serveWideIndex(page, state, 'tests/e2e/.generated/dictionary-crowded');
+	await page.goto('/sharaf/kamus/');
+	await page.getByRole('searchbox').fill('antor');
+	await expect(page.getByRole('heading', { name: 'Belum ada lema yang ditemukan' })).toBeVisible();
+	state.failing = true;
+	await page.getByRole('button', { name: 'Lanjutkan pencarian' }).click();
+	await expect(page.locator('#dictionary-status')).toContainText('belum bisa dimuat');
+	await expect(page.locator('#dictionary-status')).not.toContainText('tetap ada');
+	await expect(page.getByRole('button', { name: 'Coba lagi' })).toBeVisible();
+});
+
+test('changing the query cancels the shard downloads of the superseded search', async ({
+	page
+}) => {
+	const held: string[] = [];
+	const cancelled: string[] = [];
+	page.on('requestfailed', (request) => {
+		if (/-\d+\.json$/.test(request.url()) && !request.url().includes('-ix-'))
+			cancelled.push(request.url());
+	});
+	await page.route('**/data/dictionary-generated/**', async (route) => {
+		const name = new URL(route.request().url()).pathname.split('/').pop()!;
+		if (/-\d+\.json$/.test(name) && !name.includes('-ix-')) {
+			held.push(name); // never answered: the browser must abort it
+			return;
+		}
+		await route.fulfill({
+			contentType: 'application/json',
+			body: await readFile('tests/e2e/.generated/dictionary-crowded/' + name, 'utf8')
+		});
+	});
+	await page.goto('/sharaf/kamus/');
+	await page.getByRole('searchbox').fill('antor');
+	await expect.poll(() => held.length).toBeGreaterThan(0);
+	await page.getByRole('searchbox').fill('zzz');
+	await expect.poll(() => cancelled.length).toBe(held.length);
 });

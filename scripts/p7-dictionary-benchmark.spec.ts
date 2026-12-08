@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { runBenchmark } from './p7-dictionary-benchmark.js';
+import {
+	BENCHMARK_BUDGETS,
+	benchmarkBudgetViolations,
+	runBenchmark
+} from './p7-dictionary-benchmark.js';
 
 describe('P7.7 paginated index benchmark', () => {
 	it('reports index, shard and per-query costs and verifies every full scan', async () => {
@@ -26,4 +30,13 @@ describe('P7.7 paginated index benchmark', () => {
 		expect(broad.firstPage.exhausted).toBe(false);
 		expect(broad.firstPage.requests.shards).toBeLessThan(broad.fullScan.requests.shards);
 	});
+
+	it('keeps every size within the regression budgets, and the guard can fail', async () => {
+		const sample = await runBenchmark([1300, 2600]);
+		expect(sample.results.flatMap(benchmarkBudgetViolations)).toEqual([]);
+		const tampered = { ...sample.results[0]!, manifestBytes: BENCHMARK_BUDGETS.manifestBytes + 1 };
+		expect(benchmarkBudgetViolations(tampered)).toEqual([
+			'1300 lemmas: manifest ' + tampered.manifestBytes + ' B'
+		]);
+	}, 60_000);
 });

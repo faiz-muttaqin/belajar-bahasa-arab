@@ -73,6 +73,42 @@ export const BENCHMARK_QUERIES = [
 	's1'
 ] as const;
 
+/**
+ * Regression guards for the static index, checked against the synthetic benchmark in CI. They stop
+ * the format from growing by accident; they are not claims about a real corpus, whose limits are
+ * decided after issue #79.
+ */
+export const BENCHMARK_BUDGETS = {
+	manifestBytes: 256,
+	maxBucketBytes: 256 * 1024,
+	firstPageShards: MAX_DICTIONARY_SHARDS_PER_STEP,
+	firstPageBuckets: 8,
+	firstPageGzipBytes: 200 * 1024
+} as const;
+
+type BudgetedResult = Awaited<ReturnType<typeof runBenchmark>>['results'][number];
+
+export function benchmarkBudgetViolations(result: BudgetedResult): string[] {
+	const found: string[] = [];
+	const at = result.syntheticLemmas + ' lemmas: ';
+	if (result.manifestBytes > BENCHMARK_BUDGETS.manifestBytes)
+		found.push(at + 'manifest ' + result.manifestBytes + ' B');
+	if (result.maxBucketBytes > BENCHMARK_BUDGETS.maxBucketBytes)
+		found.push(at + 'largest bucket ' + result.maxBucketBytes + ' B');
+	for (const [query, raw] of Object.entries(result.queries)) {
+		const { firstPage } = raw as {
+			firstPage: { requests: { shards: number; buckets: number }; gzipBytes: number };
+		};
+		if (firstPage.requests.shards > BENCHMARK_BUDGETS.firstPageShards)
+			found.push(at + query + ' first page reads ' + firstPage.requests.shards + ' shards');
+		if (firstPage.requests.buckets > BENCHMARK_BUDGETS.firstPageBuckets)
+			found.push(at + query + ' first page reads ' + firstPage.requests.buckets + ' buckets');
+		if (firstPage.gzipBytes > BENCHMARK_BUDGETS.firstPageGzipBytes)
+			found.push(at + query + ' first page is ' + firstPage.gzipBytes + ' B gzip');
+	}
+	return found;
+}
+
 export async function runBenchmark(sizes: readonly number[] = [10000, 25000, 50000]) {
 	const results = [];
 	for (const total of sizes) {
@@ -230,6 +266,8 @@ if (out && import.meta.main) {
 	const path = resolve(out);
 	mkdirSync(dirname(path), { recursive: true });
 	const result = await runBenchmark();
+	const violations = result.results.flatMap(benchmarkBudgetViolations);
+	if (violations.length) throw new Error('Index budget exceeded:\n' + violations.join('\n'));
 	writeFileSync(path, JSON.stringify(result, null, 2) + '\n');
 	console.log(JSON.stringify(result));
 }
