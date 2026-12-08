@@ -126,7 +126,7 @@ describe('Tashrif dinamis card', () => {
 		expect(composeParadigmExample(sit).translation).toBe('Murid itu telah duduk.');
 		const passive = previewChange(sit, 'voice', 'passive');
 		expect(passive.allowed).toBe(false);
-		if (!passive.allowed) expect(passive.reasons.join(' ')).toContain('lazim');
+		if (!passive.allowed) expect(passive.reasons.join(' ')).toContain('lāzim');
 		// Back to a transitive verb: the object is chosen again.
 		expect(apply(sit, ['verb', 'fiil-qaraa']).object).toBe('msa-risalah');
 	});
@@ -280,7 +280,7 @@ describe('Tashrif dinamis card', () => {
 		const hidden = composeParadigmExample(apply(initialParadigmState, ['agent', '']));
 		expect(hidden.tokens[0]!.marker).toContain('tersirat di dalam fi‘il');
 		const attached = composeParadigmExample(apply(initialParadigmState, ['person', '3mp']));
-		expect(attached.tokens[0]!.marker).toContain('bersambung pada fi‘il (setara هُمْ');
+		expect(attached.tokens[0]!.marker).toContain('bersambung pada fi‘il, setara هُمْ');
 		const passive = apply(
 			initialParadigmState,
 			['verb', 'wikt-wajada'],
@@ -352,5 +352,29 @@ describe('Tashrif dinamis card', () => {
 			expect(noun.sources.length).toBeGreaterThan(0);
 		}
 		expect(nouns.find((noun) => noun.id === 'curr-talibah')!.sources[0]).toMatch(/wiktionary\.org/);
+	});
+
+	it('keeps the notes true for the form on the card (passive, mabnī, amr of a defective verb)', () => {
+		const sell = apply(
+			initialParadigmState,
+			['verb', 'wikt-baa'],
+			['voice', 'passive'],
+			['object', 'msa-kitab']
+		);
+		const note = composeParadigmExample(sell).explanation;
+		expect(note).toContain('bentuk pasif tercatat: māḍī بِيعَ');
+		expect(note).not.toContain('sebagai alif (بَاعَ)');
+		const build = apply(initialParadigmState, ['verb', 'wikt-bana'], ['tense', 'jussive']);
+		const women = composeParadigmExample(apply(build, ['person', '3fp'])).explanation;
+		expect(women).toContain('mabnī: nūn an-niswah tidak gugur');
+		expect(women).not.toContain('gugurnya nūn');
+		const fem = apply(build, ['voice', 'passive'], ['object', 'msa-madrasah']);
+		expect(fem.person).toBe('3fs');
+		expect(composeParadigmExample(fem).explanation).toContain('لَمْ تُبْنَ');
+		const lan = apply(fem, ['tense', 'subjunctive']);
+		expect(composeParadigmExample(lan).explanation).toContain('fatḥah muqaddarah');
+		const imperative = composeParadigmExample(apply(build, ['tense', 'imperative']));
+		expect(imperative.explanation).toContain('kasrah-nya asli');
+		expect(imperative.tokens[0]!.arabic).toBe('اِبْنِ');
 	});
 });

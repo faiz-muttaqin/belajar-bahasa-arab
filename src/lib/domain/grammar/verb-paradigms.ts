@@ -370,7 +370,7 @@ export function resolveParadigmForm(query: FormQuery): FormResult {
 			ok: false,
 			code: 'passive-intransitive',
 			reason:
-				'Fi‘il lazim tidak memiliki objek yang dapat naik menjadi nā’ib al-fā‘il, jadi pasif tidak ditawarkan di kartu ini.'
+				'Fi‘il lāzim (intransitif) tidak memiliki objek yang dapat naik menjadi nā’ib al-fā‘il, jadi pasif tidak ditawarkan di kartu ini.'
 		};
 	}
 	if (tense === 'imperative' && voice === 'passive') {

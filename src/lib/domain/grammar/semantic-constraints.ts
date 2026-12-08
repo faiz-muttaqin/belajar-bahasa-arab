@@ -154,7 +154,7 @@ export function evaluateObjectMeaning(verbId: string, objectId: string): Semanti
 	if (!sense.objectTrait) {
 		return refuse(
 			'semantic-no-object',
-			'Fi‘il ' + verbName(verbId) + ' lazim: ia tidak diikuti objek langsung.'
+			'Fi‘il ' + verbName(verbId) + ' lāzim (intransitif): ia tidak diikuti objek langsung.'
 		);
 	}
 	if (!noun.traits.includes(sense.objectTrait)) {
@@ -205,20 +205,20 @@ export function evaluatePassivePerson(verbId: string, person: PersonKey): Semant
 	if (info.person === 3) {
 		return refuse(
 			'semantic-passive-person',
-			'Bentuk pasif ' +
+			'Bentuk pasif untuk ' +
 				info.gloss +
-				' sah bila nā’ib al-fā‘il-nya ḍamīr yang merujuk kepada yang sudah disebut sebelumnya. Pada contoh ini nā’ib al-fā‘il selalu isim tunggal sesudah fi‘il, sehingga fi‘il tetap tunggal; bentuk ini belum dikurasi.'
+				' sah bila nā’ib al-fā‘il-nya ḍamīr yang merujuk kepada isim yang sudah disebut sebelumnya. Pada contoh ini nā’ib al-fā‘il selalu isim tunggal sesudah fi‘il, sehingga fi‘il tetap tunggal; bentuk ini belum dikurasi.'
 		);
 	}
 	return refuse(
 		'semantic-passive-person',
 		'Pasif untuk ' +
 			info.gloss +
-			' berarti orang yang mengalami fi‘il ' +
+			' berarti yang bersangkutan sendiri yang mengalami fi‘il ' +
 			verbName(verbId) +
 			' (' +
 			passive +
-			'); maknanya tidak lazim, jadi tidak ditawarkan.'
+			'); makna itu tidak lazim, jadi tidak ditawarkan.'
 	);
 }
 

@@ -517,17 +517,25 @@ function classNote(state: ParadigmState): string {
 				') dicatat apa adanya dari tabel.'
 			);
 		case 'hollow':
-			return (
-				'Pada fi‘il ini (ajwaf), huruf ‘illat tengah tampil sebagai alif (' +
-				sample('3ms') +
-				'), sebagai huruf mad pada muḍāri‘ (' +
-				cell('active', 'present', '3ms') +
-				') atau gugur (' +
-				sample('1s') +
-				', لَمْ ' +
-				cell('active', 'jussive', '3ms') +
-				'), sehingga bentuknya tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.'
-			);
+			return state.voice === 'passive'
+				? 'Pada fi‘il ini (ajwaf), bentuk pasif tercatat: māḍī ' +
+						cell('passive', 'past', '3ms') +
+						', muḍāri‘ ' +
+						cell('passive', 'present', '3ms') +
+						', dan bentuk dengan huruf ‘illat gugur (' +
+						cell('passive', 'past', '1s') +
+						', لَمْ ' +
+						cell('passive', 'jussive', '3ms') +
+						'); ikuti bentuk tercatat.'
+				: 'Pada fi‘il ini (ajwaf), huruf ‘illat tengah tampil sebagai alif (' +
+						sample('3ms') +
+						'), sebagai huruf mad pada muḍāri‘ (' +
+						cell('active', 'present', '3ms') +
+						') atau gugur (' +
+						sample('1s') +
+						', لَمْ ' +
+						cell('active', 'jussive', '3ms') +
+						'), sehingga bentuknya tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.';
 		case 'defective':
 			return (
 				'Pada fi‘il ini (nāqiṣ), huruf ‘illat akhir berubah menurut ḍamīr (tercatat ' +
@@ -539,16 +547,28 @@ function classNote(state: ParadigmState): string {
 				'), sehingga bentuknya tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.' +
 				(state.tense === 'jussive' && pronounKind('jussive', state.person) === 'hidden'
 					? ' Pada bentuk tanpa ḍamīr bersambung (هُوَ, هِيَ, أَنْتَ, أَنَا, نَحْنُ), tanda jazm adalah gugurnya huruf ‘illat akhir (لَمْ ' +
-						cell(state.voice, 'jussive', '3ms') +
+						cell(state.voice, 'jussive', state.person) +
 						'), bukan sukūn.'
 					: '') +
-				(state.tense === 'jussive' && pronounKind('jussive', state.person) === 'attached'
-					? ' Pada bentuk dengan ḍamīr bersambung, jazm ditandai gugurnya nūn (kecuali jamak feminin yang mabnī).'
+				(state.tense === 'jussive' &&
+				pronounKind('jussive', state.person) === 'attached' &&
+				!isFemininePluralImperfect(state)
+					? ' Pada bentuk dengan ḍamīr bersambung, jazm ditandai gugurnya nūn.'
 					: '') +
-				(state.tense === 'subjunctive' && state.voice === 'passive'
+				(state.tense === 'jussive' && isFemininePluralImperfect(state)
+					? ' Bentuk ini mabnī: nūn an-niswah tidak gugur, sehingga sama dengan bentuk marfū‘-nya.'
+					: '') +
+				(state.tense === 'subjunctive' &&
+				state.voice === 'passive' &&
+				pronounKind('subjunctive', state.person) === 'hidden'
 					? ' لَنْ ' +
-						cell('passive', 'subjunctive', '3ms') +
-						' tampak sama dengan marfū‘ karena fatḥa pada alif maqṣūrah tidak tampak.'
+						cell('passive', 'subjunctive', state.person) +
+						' tampak sama dengan marfū‘ karena fatḥah pada alif maqṣūrah tidak tampak (fatḥah muqaddarah).'
+					: '') +
+				(state.tense === 'imperative'
+					? ' Amr ' +
+						cell('active', 'imperative', '2ms') +
+						' dibentuk dengan gugurnya huruf ‘illat akhir; kasrah-nya asli, bukan harakat penghubung.'
 					: '')
 			);
 		case 'assimilated':
@@ -559,7 +579,7 @@ function classNote(state: ParadigmState): string {
 				cell('active', 'imperative', '2ms') +
 				'), tetapi tetap ada pada pasif (' +
 				cell('passive', 'present', '3ms') +
-				'). Tidak semua fi‘il mithāl begitu: وَجِلَ tetap يَوْجَلُ.' +
+				'). Tidak semua fi‘il mithāl begitu (misalnya وَجِلَ tetap يَوْجَلُ; fi‘il itu tidak ada di tabel ini).' +
 				(state.voice === 'passive' && state.tense === 'present' && state.person === '3ms'
 					? ' ' +
 						cell('passive', 'present', '3ms') +
@@ -625,7 +645,7 @@ export function composeParadigmExample(state: ParadigmState): ParadigmExample {
 				? (passive ? 'nā’ib al-fā‘il berupa ḍamīr ' : 'pelaku berupa ḍamīr ') +
 					(pronounKind(state.tense, state.person) === 'hidden'
 						? info.pronoun + ' = ' + info.gloss + ', tersirat di dalam fi‘il'
-						: 'bersambung pada fi‘il (setara ' + info.pronoun + ' = ' + info.gloss + ')')
+						: 'bersambung pada fi‘il, setara ' + info.pronoun + ' = ' + info.gloss)
 				: 'mengikuti gender ' + (info.gender === 'feminine' ? 'muannats' : 'mudzakkar'))
 	});
 
@@ -703,7 +723,7 @@ export function composeParadigmExample(state: ParadigmState): ParadigmExample {
 					tableForm +
 					' ditulis dengan harakat penghubung: ' +
 					verbToken.arabic +
-					'.'
+					' (ḍamma pada mīm jamak dan wāw jamā‘ah, selain itu kasra).'
 				: ' Bentuk fi‘il disalin dari tabel yang tercatat.'),
 		evidence
 	};
