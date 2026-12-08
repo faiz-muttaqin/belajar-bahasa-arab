@@ -168,6 +168,7 @@
 		item.allowed ? item.label : item.label + ' · belum tersedia';
 </script>
 
+<!-- eslint-disable svelte/no-navigation-without-resolve -- external lexical source URLs -->
 <section
 	class="min-w-0 space-y-4 rounded-2xl border bg-card p-4 sm:p-6"
 	aria-label="Tashrif interaktif: pelaku, bentuk dan aktif atau pasif"
@@ -292,9 +293,7 @@
 				Sumber bentuk fi‘il: sel tabel konjugasi Wiktionary (lisensi CC BY-SA 4.0 dan GFDL), diambil
 				lewat MediaWiki API. Kata benda: kata contoh proyek. Semua masih draf.
 				{#each sources as url, index (url)}
-					{index === 0
-						? ''
-						: ' · '}<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
+					{index === 0 ? '' : ' · '}
 					<a
 						href={url}
 						target="_blank"
@@ -374,7 +373,6 @@
 							/>
 						</p>
 						<p class="px-2 text-xs text-muted-foreground">
-							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
 							<a
 								href={item.evidence.sourceUrls[0]}
 								target="_blank"
@@ -383,7 +381,6 @@
 							>
 						</p>
 						<p class="px-2 text-xs text-muted-foreground">
-							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
 							<a
 								href={item.evidence.sourceUrls[0]}
 								target="_blank"
@@ -413,3 +410,4 @@
 		</div>
 	</dialog>
 </section>
+<!-- eslint-enable svelte/no-navigation-without-resolve -->
