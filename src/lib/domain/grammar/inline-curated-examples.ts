@@ -86,7 +86,7 @@ function idafaAuthored(
 			],
 			translation,
 			explanation:
-				'Muḍāf ilaih majrūr; muḍāf tidak bertanwin dan tidak ber-ال. Muḍāf ditulis marfū‘ sebagai bentuk lepas; dalam kalimat, i‘rabnya mengikuti kedudukannya. Susunan ini frasa, bukan kalimat lengkap. Frasa ini disusun untuk proyek dari kata-kata contoh yang sudah dipakai di kartu lain.'
+				'Muḍāf ilaih majrūr; muḍāf tidak bertanwin dan tidak ber-ال. Muḍāf ditulis marfū‘ sebagai bentuk lepas; dalam kalimat, i‘rābnya mengikuti kedudukannya. Susunan ini frasa, bukan kalimat lengkap. Frasa ini disusun untuk proyek dari kata-kata contoh yang sudah dipakai di kartu lain.'
 		}
 	};
 }
@@ -535,9 +535,13 @@ export function assessInlineFrame(frame: InlineFrameSpec): InlineExampleAssessme
 function describeAuthored(frame: InlineFrameSpec): string {
 	const parts = frame.arabic.map((text, index) => {
 		const from = frame.variantOf?.[index];
-		return from ? text + ' disusun dari ' + from : text + ' tercetak di kurikulum';
+		return from ? text + ' diturunkan dari ' + from : text + ' tercetak di kurikulum';
 	});
-	return 'Frasa tulisan penulis, bukan contoh kurikulum: ' + parts.join('; ') + '. Masih draf.';
+	return (
+		'Frasa susunan proyek, bukan contoh kurikulum. Kata penyusunnya: ' +
+		parts.join('; ') +
+		'. Masih draf.'
+	);
 }
 
 const nfc = (text: string) => text.normalize('NFC');

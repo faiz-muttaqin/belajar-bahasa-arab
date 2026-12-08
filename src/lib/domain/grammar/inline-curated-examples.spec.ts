@@ -292,8 +292,8 @@ describe('D-05 G-03 idafah-door: the original card and four authored iḍāfah p
 		const row = searchInlineExampleChoices('phrase', 'idafah-door', 0, '').find(
 			(item) => item.id === 'idafah-door-house-boy'
 		)!;
-		expect(row.provenance).toContain('Frasa tulisan penulis, bukan contoh kurikulum');
-		expect(row.provenance).toContain('disusun dari');
+		expect(row.provenance).toContain('Frasa susunan proyek, bukan contoh kurikulum');
+		expect(row.provenance).toContain('diturunkan dari');
 		const original = searchInlineExampleChoices('phrase', 'idafah-door', 0, '').find(
 			(item) => item.id === 'idafah-door'
 		)!;

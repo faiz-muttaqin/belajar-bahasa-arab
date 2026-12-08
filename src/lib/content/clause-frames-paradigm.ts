@@ -64,7 +64,7 @@ export const paradigmClauseFrames: readonly ClauseFrame[] = [
 		['wikt-bana', 'kamu membangun'],
 		['wikt-baa', 'kamu menjual'],
 		'Jika kamu membangun, kamu akan menjual.',
-		'Setelah إِنْ, تَبْنِي menjadi تَبْنِ: pada fi‘il nāqiṣ, bentuk tanpa akhiran ḍamīr, tanda jazm adalah gugurnya huruf ‘illat akhir (yā’). Setelah إِنْ, تَبِيعُ menjadi تَبِعْ: tanda jazm tetap sukūn, dan huruf ‘illat tengah gugur sebagai akibatnya. Satu kalimat membandingkan dua cara jazm tampil. Ejaan yang sama juga dipakai untuk هِيَ.',
+		'Setelah إِنْ, تَبْنِي menjadi تَبْنِ: pada fi‘il nāqiṣ dalam bentuk tanpa akhiran ḍamīr, tanda jazm adalah gugurnya huruf ‘illat akhir (yā’). Setelah إِنْ, تَبِيعُ menjadi تَبِعْ: tanda jazm tetap sukūn, dan huruf ‘illat tengah gugur sebagai akibatnya. Kalimat ini memperlihatkan dua wujud tanda jazm. Ejaan yang sama juga dipakai untuk هِيَ.',
 		'Pasangan minimal untuk membandingkan jazm fi‘il nāqiṣ dan ajwaf; bukan ungkapan baku.'
 	)
 ];

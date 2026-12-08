@@ -172,7 +172,7 @@ const frames: SentenceFrame[] = [
 			object(kitabO)
 		],
 		'Aku telah menjual buku itu.',
-		'Pada بَاعَ (ajwaf yā’ī), huruf ‘illat tengah gugur bila ḍamīr rafa‘ berharakat (تُ, تَ, تِ, تُمَا, تُمْ, تُنَّ, نَا, نَ) membuat huruf akhir akar bersukūn, dan harakat awal menjadi kasra: بِعْتُ. Tidak demikian pada بَاعَتْ. Pada ajwaf wāwī pola قَالَ – يَقُولُ harakat awalnya ḍamma (قُلْتُ), sedangkan sebagian ajwaf wāwī seperti خَافَ berkasra (خِفْتُ). Bentuk ini tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.',
+		'Pada بَاعَ (ajwaf yā’ī), huruf ‘illat tengah gugur bila ḍamīr raf‘ berharakat (تُ, تَ, تِ, تُمَا, تُمْ, تُنَّ, نَا, نَ) membuat huruf akhir akar bersukūn, dan harakat awal menjadi kasra: بِعْتُ. Tidak demikian pada bentuk lain, misalnya بَاعَتْ (tā’ ta’nīth bersukūn, bukan ḍamīr). Pada ajwaf wāwī pola قَالَ – يَقُولُ harakat awalnya ḍamma (قُلْتُ), sedangkan sebagian ajwaf wāwī seperti خَافَ berkasra (خِفْتُ). Bentuk ini tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.',
 		basis('الْكِتَابَ adalah token contoh G-04.')
 	),
 	authored(
@@ -192,7 +192,7 @@ const frames: SentenceFrame[] = [
 			object(baytO)
 		],
 		'Kamu (pr) membangun rumah itu (konteks nonlampau).',
-		'Yā’ pada تَبْنِينَ adalah yā’ mukhāṭabah (pelaku, kamu perempuan); huruf ‘illat akhir fi‘il gugur di depannya, dan nūn adalah tanda raf‘ (thubūt nūn). Ejaan yang sama juga bentuk kalian perempuan (أَنْتُنَّ), tetapi di sana yā’ adalah huruf akar dan nūn adalah nūn an-niswah.',
+		'Yā’ pada تَبْنِينَ adalah yā’ mukhāṭabah (pelaku, kamu perempuan); huruf ‘illat akhir fi‘il gugur di depannya, dan nūn adalah tanda raf‘ (thubūt nūn). Ejaan yang sama juga merupakan bentuk kalian perempuan (أَنْتُنَّ), tetapi di sana yā’ adalah huruf akar dan nūn adalah nūn an-niswah.',
 		basis('الْبَيْتَ disusun dari الْبَيْتِ (contoh G-03).')
 	),
 	authored(
@@ -212,7 +212,7 @@ const frames: SentenceFrame[] = [
 			object(kitabO)
 		],
 		'Kalian (lk) telah menemukan buku itu.',
-		'Akhiran تُمْ menandai kalian laki-laki (juga kelompok campuran). Sukūn pada mīm dicetak seperti di tabel; dalam bacaan bersambung sebelum الْ ia dibaca (dan dalam teks berharakat ditulis) dengan ḍamma: وَجَدْتُمُ الْكِتَابَ.',
+		'Akhiran تُمْ menandai kalian laki-laki (juga kelompok campuran). Sukūn pada mīm dicetak seperti di tabel; dalam bacaan bersambung sebelum ال ia dibaca (dan dalam teks berharakat ditulis) dengan ḍamma: وَجَدْتُمُ الْكِتَابَ.',
 		basis('الْكِتَابَ adalah token contoh G-04.')
 	),
 	authored(
@@ -239,7 +239,7 @@ const frames: SentenceFrame[] = [
 			object(kitabO)
 		],
 		'Murid itu tidak menjual buku itu (pada waktu lampau).',
-		'Setelah لَمْ, يَبِيعُ menjadi يَبِعْ: huruf ‘illat tengah gugur karena bertemu sukūn jazm. Ini bentuk tercatat, bukan sekadar mengganti ḍamma dengan sukūn. Sukūn dicetak seperti di tabel; dalam bacaan bersambung sebelum الْ ia dibaca (dan dalam teks berharakat ditulis) dengan kasra: يَبِعِ الطَّالِبُ.',
+		'Setelah لَمْ, يَبِيعُ menjadi يَبِعْ: huruf ‘illat tengah gugur karena bertemu sukūn jazm. Ini bentuk tercatat, bukan sekadar mengganti ḍamma dengan sukūn. Sukūn dicetak seperti di tabel; dalam bacaan bersambung sebelum ال ia dibaca (dan dalam teks berharakat ditulis) dengan kasra: يَبِعِ الطَّالِبُ.',
 		basis('الطَّالِبُ dan الْكِتَابَ adalah token contoh G-04.')
 	),
 	authored(
@@ -269,7 +269,7 @@ const frames: SentenceFrame[] = [
 			object(kitabO)
 		],
 		'Anak laki-laki itu tidak menemukan buku itu (pada waktu lampau).',
-		'يَجِدْ adalah muḍāri‘ majzūm; huruf و awal sudah gugur sejak muḍāri‘ (يَجِدُ), jadi pada jazm sukūn menggantikan ḍamma. Sukūn dicetak seperti di tabel; dalam bacaan bersambung sebelum الْ ia dibaca (dan dalam teks berharakat ditulis) dengan kasra: يَجِدِ الْوَلَدُ.',
+		'يَجِدْ adalah muḍāri‘ majzūm; huruf و awal sudah gugur sejak muḍāri‘ (يَجِدُ), jadi pada jazm sukūn menggantikan ḍamma. Sukūn dicetak seperti di tabel; dalam bacaan bersambung sebelum ال ia dibaca (dan dalam teks berharakat ditulis) dengan kasra: يَجِدِ الْوَلَدُ.',
 		basis('Fā‘il dan objek adalah token contoh G-04.')
 	),
 

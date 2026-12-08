@@ -675,7 +675,7 @@ export function evaluateConditionRelation(
 		reasons.push(
 			reason(
 				'subject-continuity',
-				'Bingkai syarat yang dikurasi memakai pelaku yang sama pada kedua fi‘il (orang, gender dan jumlah sama); pasangan dengan pelaku berbeda belum dikurasi.'
+				'Bingkai syarat yang dikurasi memakai pelaku yang sama pada kedua fi‘il (persona, gender dan jumlah sama); pasangan dengan pelaku berbeda belum dikurasi.'
 			)
 		);
 	return reasons;

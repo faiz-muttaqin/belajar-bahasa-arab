@@ -11,15 +11,15 @@
 
 ## Validator dan alasan yang ditampilkan
 
-| Aturan                              | Fungsi                                                                                                                                                                                | Kode alasan                           |
-| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Sel tabel (`paradigm-form`)         | Ejaan, orang, gender, jumlah, aspek, voice dan mood fi‘il harus sama persis dengan sel tabel yang disebut; sel yang tidak ada ditolak                                                 | `paradigm-cell`                       |
-| Templat `verbal-pronoun`            | Fi‘il dengan pelaku di dalam atau pada fi‘il; orang, gender dan jumlah diambil dari sel; valensi diperiksa                                                                            | `verb-person`, `valency`              |
-| Penanda akhir muḍāri‘               | Tanda yang diterima bertambah menurut sel: `ḍamma muqaddarah`, `thubūt nūn`, `ḥadhf nūn`, `ḥadhf ḥarf ‘illat`, `mabnī (nūn an-niswah)`; tanda yang salah untuk mood-nya tetap ditolak | `case-marker`                         |
-| Syarat dan jawab (D-04 antarklausa) | `evaluateConditionRelation`: fi‘l asy-syarṭ dan jawāb bermood sama (majzūm), dan keduanya menyebut pelaku yang sama (orang, gender, jumlah) karena pelaku tidak ditulis ulang         | `mood-mismatch`, `subject-continuity` |
-| Makna (D-04)                        | Untuk fi‘il yang punya sifat makna (`semantic-constraints.ts`): objek atau nā’ib harus punya sifat yang dibutuhkan fi‘il, pelaku harus orang                                          | `semantic-meaning`                    |
-| Pasif                               | Templat pasif menerima māḍī dan muḍāri‘ marfū‘; nā’ib berasal dari objek bingkai aktif berpasangan yang sama                                                                          | `passive-pair`                        |
-| Iḍāfah G-03                         | `evaluateIdafa` (D-04b): muḍāf tanpa tanwin dan tanpa ال, muḍāf ilaih ma‘rifah dan jarr; pasangan kata terdaftar per bingkai                                                          | kode D-04b                            |
+| Aturan                              | Fungsi                                                                                                                                                                                                                                                                                                                                                                          | Kode alasan                                  |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| Sel tabel (`paradigm-form`)         | Ejaan, orang, gender, jumlah, aspek, voice dan mood fi‘il harus sama persis dengan sel tabel yang disebut; sel yang tidak ada ditolak                                                                                                                                                                                                                                           | `paradigm-cell`                              |
+| Templat `verbal-pronoun`            | Fi‘il dengan pelaku di dalam atau pada fi‘il; hanya muḍāri‘ marfū‘ atau māḍī; orang, gender dan jumlah diambil dari sel; valensi diperiksa                                                                                                                                                                                                                                      | `verb-person`, `feature-mismatch`, `valency` |
+| Penanda akhir muḍāri‘               | Token biasa hanya menerima tanda klasik (`ḍamma`, `sukūn`, `fatḥa`). Token berbasis sel tabel boleh memakai tanda lain (`ḍamma muqaddarah`, `fatḥa muqaddarah`, `thubūt nūn`, `ḥadhf nūn`, `ḥadhf ḥarf ‘illat`, `mabnī (nūn an-niswah)`) dan tandanya harus sama dengan tanda yang dihitung untuk sel itu                                                                       | `case-marker`, `paradigm-cell`               |
+| Syarat dan jawab (D-04 antarklausa) | `evaluateConditionRelation`, sebagai batas himpunan terkurasi (bukan kaidah Arab): kedua fi‘il sama-sama majzūm dan menyebut pelaku yang sama. Bersama `evaluateCondition` (yang sudah mewajibkan jazm dan orang kedua maskulin tunggal) ia kini pagar tambahan: baru menambah alasan bila bingkai rusak di lebih dari satu hal atau kelak ada bingkai syarat dengan orang lain | `mood-mismatch`, `subject-continuity`        |
+| Makna (D-04)                        | Untuk fi‘il yang punya sifat makna (`semantic-constraints.ts`): objek atau nā’ib harus punya sifat yang dibutuhkan fi‘il, pelaku harus orang                                                                                                                                                                                                                                    | `semantic-meaning`                           |
+| Pasif                               | Templat pasif menerima māḍī dan muḍāri‘ marfū‘; nā’ib berasal dari objek bingkai aktif berpasangan yang sama                                                                                                                                                                                                                                                                    | `passive-pair`                               |
+| Iḍāfah G-03                         | `evaluateIdafa` (D-04b): muḍāf tanpa tanwin dan tanpa ال, muḍāf ilaih ma‘rifah dan jarr; pasangan kata terdaftar per bingkai. `variantProblems` memeriksa `variantOf`: tiap token tercetak di kurikulum atau diturunkan dari bentuk tercetak atau bentuk kamus kosakata, dan asal bentuk tampil di pemilih                                                                      | kode D-04b, `variantProblems`                |
 
 Semua gagal tertutup. Alasan menyebut bahwa pasangan itu _belum dikurasi_, bukan bahwa bahasa Arabnya salah. Fi‘il yang tidak ada di registri makna tidak dinilai maknanya; bingkai asli kurikulum lolos validator makna yang sama (diuji).
 
@@ -73,7 +73,40 @@ Arab fi‘il pada G-04 dan G-05 dibaca dari sel tabel oleh `paradigmCell` (tidak
 
 ## Pemeriksaan bahasa oleh Fable
 
-**FABLE**
+Bahan pemeriksaan: seluruh bingkai di atas (token, glos, peran, penanda akhir, terjemahan, penjelasan, pasangan aktif–pasif) dan frasa G-03.
+
+**Catatan koreksi:** pada versi pertama PR ini, bagian ini hanya berisi penanda kosong (`**FABLE**`) karena pengganti teks gagal berjalan diam-diam setelah pemformat mengubah penandanya. Peninjau sesi utama menemukannya; ringkasan di bawah ditulis sesudahnya dari catatan dua putaran yang memang sudah dijalankan.
+
+**Putaran 1.** Tidak ada kesalahan kesesuaian, kasus atau bentuk fi‘il. Temuan ada pada teks tulisan penulis: 1 penjelasan salah, 5 menyesatkan, beberapa catatan kecil.
+
+- **Salah:** `pd-you-f-build` menyebut huruf ‘illat akhir "muncul kembali sebelum yā’" padahal yā’ pada تَبْنِينَ adalah yā’ mukhāṭabah dan huruf akar justru gugur. Penjelasan ditulis ulang (yā’ mukhāṭabah, nūn tanda raf‘, ejaan yang sama untuk kalian perempuan).
+- Sukūn sebelum الْ pada `pd-neg-sell`, `pd-neg-find` dan `pd-you-all-find` tanpa penjelasan: penjelasan kini menyebut bacaan bersambung dan ejaan berharakat (`يَبِعِ الطَّالِبُ`, `يَجِدِ الْوَلَدُ`, `وَجَدْتُمُ الْكِتَابَ`).
+- `pd-they-write` ("tidak ada fā‘il yang ditulis" padahal wāw jamā‘ah adalah fā‘il) dan `pd-two-women-read` ("تَا" menggabungkan dua morfem) ditulis ulang; `pd-i-sell` terlalu sempit atau terlalu kuat (ditulis ulang pada putaran 2).
+- Dua pasangan syarat terlalu janggal (`إِنْ تَبِعْ تَجِدْ`, `إِنْ تَبْنِ تَقْرَأْ`): diganti `إِنْ تَقْرَأْ تَجِدْ` dan `إِنْ تَبْنِ تَبِعْ`; `pd-if-sit-read` dipertahankan.
+- Catatan kecil (kalian laki-laki juga kelompok campuran, نَا kami atau kita, penjelasan `pd-write-present`, "alif berganti yā’" pada بِيعَ, "jazm hanya menambah sukūn") diubah.
+
+**Putaran 2** (dump baru). Semua perbaikan putaran 1 benar; tidak ada kesalahan bentuk, kesesuaian atau kasus. Temuan: 3 penjelasan menyesatkan (terlalu umum) dan beberapa catatan kecil, semuanya diperbaiki.
+
+- `pd-i-sell`: "sebelum akhiran berkonsonan" keliru (tā’ ta’nīth juga konsonan tetapi alif tetap pada بَاعَتْ); pemicunya ḍamīr rafa‘ berharakat yang membuat huruf akhir akar bersukūn. "Pada fi‘il ajwaf harakat awal menjadi kasra" dibatasi pada بَاعَ.
+- `pd-if-sit-read`: "pelaku yang sama tidak ditulis ulang" menjadi "pelaku أَنْتَ tersimpan di dalam kedua fi‘il (ḍamīr mustatir) dan tidak ditulis".
+- Catatan kecil: `pd-find` ("verba ini"), jazm nāqiṣ ("bentuk tanpa akhiran ḍamīr"; pada تَبِعْ tanda jazm tetap sukūn), `pd-write-present`, glos fi‘il dengan pelaku, penulisan "ber-ḍamma" dan "thubūt", "Pelaku tidak disebut" pada `pd-passive-build`, ejaan yang sama dengan هِيَ pada ketiga syarat, kalimat G-03.
+
+**Tinjauan sesi utama** (peninjau kode dan Fable, sesudah PR dibuka), butir yang diperbaiki di PR ini:
+
+- Bagian ini sendiri masih penanda kosong: ditulis ulang di atas.
+- `pd-i-sell`: aturan "ajwaf wāwī memakai ḍamma" salah untuk tipe خَافَ / نَامَ (خِفْتُ): dibatasi pada pola قَالَ – يَقُولُ dengan catatan خِفْتُ; daftar ḍamīr diberi تُمَا.
+- Templat `verbal-pronoun` menerima mood apa pun: kini hanya muḍāri‘ marfū‘ (default `verbBasics`); ada kasus uji negatif.
+- Alasan antarklausa menyatakan batas kurasi sebagai kaidah Arab: dua pesan ditulis ulang sebagai batas himpunan terkurasi. `evaluateConditionRelation` pada bingkai sekarang hanya menjadi pagar tambahan: validator per klausa (`evaluateCondition`) sudah mewajibkan jazm dan orang kedua maskulin tunggal, sehingga relasi ini baru menambah alasan bila bingkai rusak di lebih dari satu hal atau bila kelak ada bingkai syarat dengan orang lain.
+- Frasa iḍāfah G-03: `variantOf` kini divalidasi terhadap bentuk yang tercetak di kurikulum atau bentuk kamus kosakata terbit (`variantProblems`), ditampilkan di pemilih sebagai baris asal bentuk ("Frasa tulisan penulis, bukan contoh kurikulum ..."), dan catatan bukti tidak lagi menyebut "dari teks kurikulum" untuk frasa tulisan penulis. Penjelasan menyebut bahwa i‘rab muḍāf mengikuti kedudukannya. Penanda "varian dari" pada `الدَّرْسُ` dicabut (bentuk itu sudah tercetak).
+- Penanda akhir muḍāri‘: daftar tanda yang diperluas hanya berlaku untuk token yang adalah sel tabel (`paradigm: true`), dan atestasi sel kini membandingkan penanda token dengan penanda yang dihitung untuk sel itu. `fatḥa muqaddarah` ditambahkan untuk subjunctive pasif fi‘il nāqiṣ (يُبْنَى).
+
+**Putaran 3** (satu putaran Fable atas butir yang diubah setelah tinjauan sesi utama). Tidak ada kesalahan Arab atau klaim kaidah yang salah. Temuan dan penanganannya:
+
+- Baris asal bentuk di pemilih G-03 ("bukan contoh kurikulum: ... tercetak di kurikulum ... disusun dari") terbaca kontradiktif: diganti "Frasa susunan proyek, bukan contoh kurikulum. Kata penyusunnya: ... tercetak di kurikulum; ... diturunkan dari ...".
+- Catatan kecil yang diubah: "sebelum ال" (bukan الْ) pada contoh dengan الطَّالِبُ, "raf‘" seragam, `بَاعَتْ` hanya satu contoh dari bentuk lain, "juga merupakan bentuk kalian perempuan", "persona, gender dan jumlah sama", "i‘rābnya", dan dua kalimat penjelasan `pd-if-build-sell`.
+- Dipertahankan: terjemahan G-03 diakhiri titik seperti kartu kurikulum asli; label "Latihan bentuk" tidak ditambahkan karena penjelasan ketiga syarat sudah menyebut bahwa itu contoh bentuk.
+
+**Keterbatasan:** perbaikan sesudah putaran 3 diperiksa oleh uji unit dan E2E, bukan putaran Fable berikutnya. Fable adalah model bahasa, bukan penutur atau guru bahasa Arab; hasilnya pemeriksaan bahasa tahap awal, bukan tashih.
 
 ## Uji
 
