@@ -249,12 +249,15 @@ test('D-06 verb picker searches the full dictionary lazily, read-only, with a wi
 	await modal.getByRole('searchbox').fill('است');
 	await expect(bulk.locator('[data-bulk-verb]').first()).toBeVisible({ timeout: 30_000 });
 	await expect(bulk.locator('[data-bulk-status]')).toContainText(/\d+ verba ditemukan/);
-	const total = Number(
-		(await bulk.locator('[data-bulk-status]').textContent())
-			?.match(/([\d.]+) verba/)?.[1]
-			?.replace(/\./g, '')
-	);
-	expect(total).toBeGreaterThan(200);
+	// The count passes through a transient "1 verba" before the full lexicon is merged: wait for it.
+	const readTotal = async () =>
+		Number(
+			(await bulk.locator('[data-bulk-status]').textContent())
+				?.match(/([\d.]+) verba/)?.[1]
+				?.replace(/\./g, '')
+		);
+	await expect.poll(readTotal, { timeout: 30_000 }).toBeGreaterThan(200);
+	const total = await readTotal();
 	// Windowed: far fewer DOM rows than matches, and none of them can be chosen.
 	expect(await bulk.locator('[data-bulk-verb]').count()).toBeLessThan(Math.min(total, 60));
 	await expect(bulk.getByRole('button')).toHaveCount(0);

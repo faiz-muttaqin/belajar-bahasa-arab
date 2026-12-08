@@ -3,6 +3,7 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import DynamicSentenceExample from '#lib/components/learning/DynamicSentenceExample.svelte';
+	import DynamicParadigmExample from '#lib/components/learning/DynamicParadigmExample.svelte';
 	import ClauseGloss from '#lib/components/learning/ClauseGloss.svelte';
 	import SelfAssessment from '#lib/components/learning/SelfAssessment.svelte';
 	import {
@@ -93,6 +94,28 @@
 		<a href={resolve('sharaf/')} class="text-primary underline">Cari akar dan wazan</a>
 		<a href={resolve('rujukan/fiil/')} class="text-primary underline">Tabel 22 wazan</a>
 	</nav>
+</section>
+
+<section class="mt-14 max-w-5xl space-y-5" aria-labelledby="paradigm-title">
+	<div>
+		<h2 id="paradigm-title" class="text-2xl font-semibold">
+			Tashrif dinamis: pelaku, bentuk fi‘il dan pasif
+		</h2>
+		<p class="mt-2 max-w-3xl text-muted-foreground">
+			Ganti ḍamīr, bentuk waktu atau voice, lalu lihat bentuk fi‘il yang tercatat. Delapan fi‘il,
+			termasuk fi‘il mu‘tal (ajwaf, nāqiṣ dan mithāl), memakai tabel konjugasi Wiktionary; bentuk
+			yang tidak ada di tabel tidak dibuat. Pilihan yang belum tersedia tetap terlihat dengan
+			alasannya.
+		</p>
+	</div>
+	<div class="max-w-3xl">
+		<DynamicParadigmExample />
+	</div>
+	<p class="text-sm text-muted-foreground">
+		Sumber bentuk, batas cakupan dan hasil pemeriksaan bahasa ada di
+		<code>docs/data/dynamic-example-paradigm-audit.md</code>. Semua bentuk masih draf dan menunggu
+		tinjauan guru bahasa Arab.
+	</p>
 </section>
 
 <section class="mt-14 max-w-5xl space-y-5" aria-labelledby="reading-title">
