@@ -380,14 +380,6 @@
 								class="underline hover:text-foreground">Rujukan</a
 							>
 						</p>
-						<p class="px-2 text-xs text-muted-foreground">
-							<a
-								href={item.evidence.sourceUrls[0]}
-								target="_blank"
-								rel="noopener noreferrer"
-								class="underline hover:text-foreground">Rujukan</a
-							>
-						</p>
 						<p class="px-2 pb-1 text-xs text-muted-foreground">
 							Bentuk contoh · draft (belum ditashih guru bahasa Arab)
 						</p>
