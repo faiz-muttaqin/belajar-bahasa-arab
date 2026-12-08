@@ -4,7 +4,7 @@ const OVERFLOW = () => document.documentElement.scrollWidth - document.documentE
 const PAGE = '/kaidah/praktik/';
 
 const card = (page: Page) => page.locator('[data-paradigm-card]');
-const arabic = (scope: Locator) => scope.locator('[data-slot] [lang="ar"]').allTextContents();
+const arabic = (scope: Locator) => scope.locator('[data-slot] > span[lang="ar"]').allTextContents();
 const translation = (scope: Locator) => scope.locator('[data-translation]');
 
 const progressDb = 'belajar-bahasa-arab-progres';
@@ -96,7 +96,7 @@ test.describe('tashrif dinamis', () => {
 	}) => {
 		const scope = card(page);
 		await pick(scope, 'Pelaku (ḍamīr)', '3fs');
-		expect(await arabic(scope)).toEqual(['كَتَبَتْ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
+		expect(await arabic(scope)).toEqual(['كَتَبَتِ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
 		await pick(scope, 'Pelaku (ḍamīr)', '3md');
 		expect(await arabic(scope)).toEqual(['كَتَبَا', 'الرِّسَالَةَ']);
 		await expect(scope.locator('[data-slot="verb"]')).toContainText(
@@ -111,10 +111,27 @@ test.describe('tashrif dinamis', () => {
 		await expect(translation(scope)).toHaveText('Kami / kita telah menulis surat itu.');
 	});
 
+	test('shows the table form next to a verb that takes a linking vowel, and the sources', async ({
+		page
+	}) => {
+		const scope = card(page);
+		await pick(scope, 'Pelaku (ḍamīr)', '3fs');
+		await expect(scope.locator('[data-slot="verb"] [data-table-form]')).toContainText('كَتَبَتْ');
+		await expect(scope).toContainText('harakat penghubung');
+		await pick(scope, 'Pelaku (ḍamīr)', '3mp');
+		await expect(scope.locator('[data-table-form]')).toHaveCount(0);
+		const sources = scope.locator('[data-sources]');
+		await expect(sources).toContainText('Wiktionary');
+		await expect(sources).toContainText('CC BY-SA 4.0');
+		await expect(
+			sources.locator('a[href^="https://en.wiktionary.org/wiki/"]').first()
+		).toBeVisible();
+	});
+
 	test('negation uses لَمْ and لَنْ with the recorded forms', async ({ page }) => {
 		const scope = card(page);
 		await pick(scope, 'Bentuk fi‘il', 'jussive');
-		expect(await arabic(scope)).toEqual(['لَمْ', 'يَكْتُبْ', 'الطَّالِبُ', 'الرِّسَالَةَ']);
+		expect(await arabic(scope)).toEqual(['لَمْ', 'يَكْتُبِ', 'الطَّالِبُ', 'الرِّسَالَةَ']);
 		await pick(scope, 'Pelaku (ḍamīr)', '3mp');
 		await pick(scope, 'Bentuk fi‘il', 'subjunctive');
 		expect(await arabic(scope)).toEqual(['لَنْ', 'يَكْتُبُوا', 'الرِّسَالَةَ']);
@@ -133,12 +150,12 @@ test.describe('tashrif dinamis', () => {
 		await scope.getByRole('button', { name: /Ganti Fi‘il/ }).click();
 		await dialog.locator('[data-choice="wikt-bana"]').click();
 		await pick(scope, 'Pelaku (ḍamīr)', '3mp');
-		expect((await arabic(scope))[0]).toBe('بَنَوْا');
+		expect((await arabic(scope))[0]).toBe('بَنَوُا');
 		await scope.getByRole('button', { name: /Ganti Fi‘il/ }).click();
 		await dialog.locator('[data-choice="wikt-wajada"]').click();
 		await pick(scope, 'Pelaku (ḍamīr)', '2ms');
 		await pick(scope, 'Bentuk fi‘il', 'imperative');
-		expect((await arabic(scope))[0]).toBe('جِدْ');
+		expect((await arabic(scope))[0]).toBe('جِدِ');
 	});
 
 	test('passive drops the doer, agrees with the nā’ib and refuses unnatural persons', async ({
@@ -157,7 +174,7 @@ test.describe('tashrif dinamis', () => {
 		await scope.getByRole('button', { name: /Ganti Objek/ }).click();
 		const dialog = page.getByRole('dialog', { name: 'Cari pengganti kata' });
 		await dialog.locator('[data-choice="msa-risalah"]').click();
-		expect(await arabic(scope)).toEqual(['كُتِبَتْ', 'الرِّسَالَةُ']);
+		expect(await arabic(scope)).toEqual(['كُتِبَتِ', 'الرِّسَالَةُ']);
 		await expect(scope.getByLabel('Pelaku (ḍamīr)', { exact: true })).toHaveValue('3fs');
 	});
 

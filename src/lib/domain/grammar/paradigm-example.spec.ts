@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+	connectBeforeArticle,
 	agentToggle,
 	composeParadigmExample,
 	initialParadigmState,
@@ -43,7 +44,7 @@ describe('Tashrif dinamis card', () => {
 				return [person, arabic(state)];
 			})
 		);
-		expect(forms['3fs']).toEqual(['كَتَبَتْ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
+		expect(forms['3fs']).toEqual(['كَتَبَتِ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
 		expect(forms['3md']).toEqual(['كَتَبَا', 'الرِّسَالَةَ']);
 		expect(forms['3mp']).toEqual(['كَتَبُوا', 'الرِّسَالَةَ']);
 		expect(forms['3fp']).toEqual(['كَتَبْنَ', 'الرِّسَالَةَ']);
@@ -56,7 +57,7 @@ describe('Tashrif dinamis card', () => {
 
 	it('shows negation with لَمْ and لَنْ and the recorded majzūm and manṣūb forms', () => {
 		const lam = apply(initialParadigmState, ['tense', 'jussive']);
-		expect(arabic(lam)).toEqual(['لَمْ', 'يَكْتُبْ', 'الطَّالِبُ', 'الرِّسَالَةَ']);
+		expect(arabic(lam)).toEqual(['لَمْ', 'يَكْتُبِ', 'الطَّالِبُ', 'الرِّسَالَةَ']);
 		expect(composeParadigmExample(lam).translation).toBe(
 			'Murid itu tidak menulis surat itu (pada waktu lampau).'
 		);
@@ -71,7 +72,7 @@ describe('Tashrif dinamis card', () => {
 		const sell = apply(initialParadigmState, ['verb', 'wikt-baa'], ['object', 'msa-kitab']);
 		expect(arabic(sell)).toEqual(['بَاعَ', 'الطَّالِبُ', 'الْكِتَابَ']);
 		expect(arabic(apply(sell, ['person', '1s']))).toEqual(['بِعْتُ', 'الْكِتَابَ']);
-		expect(arabic(apply(sell, ['tense', 'jussive']))).toEqual(['لَمْ', 'يَبِعْ', 'الطَّالِبُ', 'الْكِتَابَ']);
+		expect(arabic(apply(sell, ['tense', 'jussive']))).toEqual(['لَمْ', 'يَبِعِ', 'الطَّالِبُ', 'الْكِتَابَ']);
 		const note = composeParadigmExample(apply(sell, ['person', '1s'])).explanation;
 		expect(note).toContain('ajwaf');
 		expect(note).toContain('بِعْتُ');
@@ -80,9 +81,9 @@ describe('Tashrif dinamis card', () => {
 	it('covers defective (nāqiṣ) and assimilated (mithāl) verbs', () => {
 		const build = apply(initialParadigmState, ['verb', 'wikt-bana']);
 		expect(build.object).toBe('msa-bayt');
-		expect(arabic(apply(build, ['person', '3mp']))).toEqual(['بَنَوْا', 'الْبَيْتَ']);
+		expect(arabic(apply(build, ['person', '3mp']))).toEqual(['بَنَوُا', 'الْبَيْتَ']);
 		const found = apply(initialParadigmState, ['verb', 'wikt-wajada'], ['tense', 'imperative']);
-		expect(arabic(found)).toEqual(['جِدْ', 'الرِّسَالَةَ']);
+		expect(arabic(found)).toEqual(['جِدِ', 'الرِّسَالَةَ']);
 		expect(composeParadigmExample(found).translation).toBe(
 			'Temukanlah surat itu! (kepada kamu, lk)'
 		);
@@ -96,7 +97,7 @@ describe('Tashrif dinamis card', () => {
 		expect(composeParadigmExample(passive).translation).toBe('Buku itu telah ditulis.');
 		const feminine = apply(passive, ['object', 'msa-risalah']);
 		expect(feminine.person).toBe('3fs');
-		expect(arabic(feminine)).toEqual(['كُتِبَتْ', 'الرِّسَالَةُ']);
+		expect(arabic(feminine)).toEqual(['كُتِبَتِ', 'الرِّسَالَةُ']);
 		expect(composeParadigmExample(feminine).tokens.map((t) => t.role)).toEqual([
 			'Pasif · Fi‘il māḍī',
 			'Nā’ib al-fā‘il'
@@ -178,7 +179,7 @@ describe('Tashrif dinamis card', () => {
 		expect(named.allowed && named.state.agent).toBe('msa-talib');
 		const fem = apply(initialParadigmState, ['agent', 'curr-talibah']);
 		expect(fem.person).toBe('3fs');
-		expect(arabic(fem)).toEqual(['كَتَبَتْ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
+		expect(arabic(fem)).toEqual(['كَتَبَتِ', 'الطَّالِبَةُ', 'الرِّسَالَةَ']);
 	});
 
 	it('lists every option with a reason when it is not available', () => {
@@ -265,15 +266,15 @@ describe('Tashrif dinamis card', () => {
 		expect(composeParadigmExample(lam).tokens[1]!.marker).toContain('jazm setelah لَمْ');
 
 		const build = apply(initialParadigmState, ['verb', 'wikt-bana'], ['person', '3mp']);
-		expect(arabic(build)).toEqual(['بَنَوْا', 'الْبَيْتَ']);
-		expect(composeParadigmExample(build).explanation).toContain('wāw jamā‘ah');
+		expect(arabic(build)).toEqual(['بَنَوُا', 'الْبَيْتَ']);
+		expect(composeParadigmExample(build).explanation).toContain('harakat penghubung: بَنَوُا');
 		const lamBuild = apply(initialParadigmState, ['verb', 'wikt-bana'], ['tense', 'jussive']);
 		expect(composeParadigmExample(lamBuild).explanation).toContain('gugurnya huruf ‘illat akhir');
 
 		const sell = apply(initialParadigmState, ['verb', 'wikt-baa'], ['tense', 'present']);
 		const note = composeParadigmExample(sell).explanation;
 		expect(note).toContain('alif (بَاعَ)');
-		expect(note).toContain('yā’ (يَبِيعُ)');
+		expect(note).toContain('huruf mad pada muḍāri‘ (يَبِيعُ)');
 		expect(note).toContain('لَمْ يَبِعْ');
 
 		const hidden = composeParadigmExample(apply(initialParadigmState, ['agent', '']));
@@ -289,5 +290,67 @@ describe('Tashrif dinamis card', () => {
 		expect(composeParadigmExample(passive).tokens[0]!.marker).toContain(
 			'nā’ib al-fā‘il berupa ḍamīr'
 		);
+	});
+
+	it('writes the linking vowel before الْ, and leaves a long ū and other endings alone', () => {
+		expect(connectBeforeArticle('كَتَبَتْ')).toBe('كَتَبَتِ');
+		expect(connectBeforeArticle('يَكْتُبْ')).toBe('يَكْتُبِ');
+		expect(connectBeforeArticle('كَتَبْتُمْ')).toBe('كَتَبْتُمُ');
+		expect(connectBeforeArticle('بَنَوْا')).toBe('بَنَوُا');
+		expect(connectBeforeArticle('كَتَبُوا')).toBe('كَتَبُوا');
+		expect(connectBeforeArticle('كَتَبَ')).toBe('كَتَبَ');
+		expect(connectBeforeArticle('أَبْنِ')).toBe('أَبْنِ');
+
+		const long = apply(initialParadigmState, ['person', '3mp']);
+		const plain = composeParadigmExample(long);
+		expect(plain.tokens[0]!.tableForm).toBeUndefined();
+		expect(plain.explanation).not.toContain('harakat penghubung');
+		const connected = composeParadigmExample(apply(initialParadigmState, ['person', '3fs']));
+		expect(connected.tokens[0]!.tableForm).toBe('كَتَبَتْ');
+		expect(connected.explanation).toContain('harakat penghubung: كَتَبَتِ');
+		// No noun follows: nothing to connect to, the table form is printed.
+		const alone = composeParadigmExample(
+			apply(initialParadigmState, ['verb', 'wikt-jalasa'], ['person', '3fs'], ['agent', ''])
+		);
+		expect(alone.tokens[0]!.arabic).toBe('جَلَسَتْ');
+		expect(alone.tokens[0]!.tableForm).toBeUndefined();
+	});
+
+	it('scopes the class notes to the recorded verb and names the right cell', () => {
+		const sell = composeParadigmExample(
+			apply(initialParadigmState, ['verb', 'wikt-baa'], ['tense', 'present'])
+		);
+		expect(sell.explanation).toContain('Pada fi‘il ini (ajwaf)');
+		expect(sell.explanation).not.toContain('yā’ (');
+		const wajada = composeParadigmExample(apply(initialParadigmState, ['verb', 'wikt-wajada']));
+		expect(wajada.explanation).toContain('Pada fi‘il ini (mithāl)');
+		expect(wajada.explanation).toContain('وَجِلَ');
+		const build = apply(initialParadigmState, ['verb', 'wikt-bana'], ['tense', 'jussive']);
+		expect(composeParadigmExample(build).explanation).toContain('هُوَ, هِيَ, أَنْتَ, أَنَا, نَحْنُ');
+		const you = apply(build, ['person', '2fs']);
+		const note = composeParadigmExample(you).explanation;
+		expect(note).not.toContain('gugurnya huruf ‘illat akhir');
+		expect(note).toContain('gugurnya nūn');
+		const passiveJussive = apply(build, ['voice', 'passive'], ['object', 'msa-bayt']);
+		expect(composeParadigmExample(passiveJussive).explanation).toContain('يُبْنَ');
+		const found = apply(
+			initialParadigmState,
+			['verb', 'wikt-wajada'],
+			['voice', 'passive'],
+			['tense', 'present'],
+			['object', 'msa-kitab']
+		);
+		expect(composeParadigmExample(found).explanation).toContain('“ada”');
+		const foundPast = apply(found, ['tense', 'past']);
+		expect(composeParadigmExample(foundPast).explanation).not.toContain('“ada”');
+		const foundWe = apply(found, ['person', '3mp']);
+		expect(composeParadigmExample(foundWe).explanation).not.toContain('“ada”');
+	});
+
+	it('gives every noun a recorded source (vocabulary item or explicit entry), never a fallback', () => {
+		for (const noun of nouns) {
+			expect(noun.sources.length).toBeGreaterThan(0);
+		}
+		expect(nouns.find((noun) => noun.id === 'curr-talibah')!.sources[0]).toMatch(/wiktionary\.org/);
 	});
 });

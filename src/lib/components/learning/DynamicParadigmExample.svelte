@@ -1,5 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import ArabicText from './ArabicText.svelte';
+	import MixedText from './MixedText.svelte';
 	import {
 		agentToggle,
 		composeParadigmExample,
@@ -15,7 +17,7 @@
 		type ParadigmSlot,
 		type ParadigmState
 	} from '#lib/domain/grammar/paradigm-example.js';
-	import { paradigmVerbs } from '#lib/domain/grammar/verb-paradigms.js';
+	import { paradigmVerbs, personKeys, tenseKeys } from '#lib/domain/grammar/verb-paradigms.js';
 	import { normalizeArabicSearch } from '#lib/domain/sharaf/lexicon.js';
 	import { choiceNotes, contentRevisionOf } from '#lib/progress/dynamic-choices.js';
 	import { choiceStorage, useSlotChoice } from '#lib/progress/dynamic-choices.svelte.js';
@@ -35,6 +37,15 @@
 	let previousTrigger: HTMLButtonElement | undefined;
 
 	let example = $derived(composeParadigmExample(selection));
+	let sources = $derived([...new Set(example.evidence.flatMap((item) => item.sourceUrls))]);
+	const sourceLabel = (url: string) => {
+		try {
+			const page = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '');
+			return new URL(url).hostname + ': ' + page;
+		} catch {
+			return url;
+		}
+	};
 	let persons = $derived(personOptions(selection));
 	let tenses = $derived(tenseOptions(selection));
 	let voices = $derived(voiceOptions(selection));
@@ -77,8 +88,19 @@
 		if (Object.keys(stored).some((key) => !storedKeys.includes(key as never))) return undefined;
 		const candidate = { ...initialParadigmState, ...stored } as Record<string, string>;
 		if (candidate.agent === 'none') candidate.agent = '';
+		// Check every axis before validating: a hand-edited or newer record must not throw.
+		if (
+			!['active', 'passive'].includes(candidate.voice ?? '') ||
+			!(tenseKeys as readonly string[]).includes(candidate.tense ?? '') ||
+			!(personKeys as readonly string[]).includes(candidate.person ?? '')
+		)
+			return undefined;
 		const state = candidate as unknown as ParadigmState;
-		return validateParadigmState(state).valid ? state : undefined;
+		try {
+			return validateParadigmState(state).valid ? state : undefined;
+		} catch {
+			return undefined;
+		}
 	}
 
 	onMount(() => {
@@ -148,12 +170,12 @@
 
 <section
 	class="min-w-0 space-y-4 rounded-2xl border bg-card p-4 sm:p-6"
-	aria-label="Tashrif interaktif: pelaku, bentuk dan voice"
+	aria-label="Tashrif interaktif: pelaku, bentuk dan aktif atau pasif"
 	data-paradigm-card
 >
 	<div class="flex flex-wrap items-center justify-between gap-3">
 		<div>
-			<h3 class="font-semibold">Kalimat verbal · pelaku, bentuk fi‘il dan voice</h3>
+			<h3 class="font-semibold">Kalimat verbal · pelaku, bentuk fi‘il dan aktif atau pasif</h3>
 			<p class="text-sm text-muted-foreground">
 				Bentuk fi‘il diambil dari tabel konjugasi yang tercatat untuk tiap ḍamīr, termasuk fi‘il
 				mu‘tal dan pasif.
@@ -198,7 +220,9 @@
 				{selection.agent ? 'Pakai ḍamīr saja' : 'Sebut pelaku sebagai isim'}
 			</button>
 			{#if !toggle.allowed}
-				<span class="text-xs text-muted-foreground" data-agent-reason>{toggle.reasons[0]}</span>
+				<span class="text-xs text-muted-foreground" data-agent-reason
+					><MixedText text={toggle.reasons[0] ?? ''} /></span
+				>
 			{/if}
 		</div>
 		<details class="rounded-xl border bg-background p-3 text-sm" data-refusals>
@@ -206,15 +230,17 @@
 				Mengapa sebagian pilihan belum tersedia
 			</summary>
 			<p class="mt-2 text-xs text-muted-foreground">
-				Pilihan nonaktif tidak berarti salah dalam bahasa Arab: bentuknya belum tercatat atau
-				pasangannya belum dikurasi untuk contoh ini.
+				Sebagian pilihan nonaktif karena kaidah (alasannya disebut), sebagian lagi hanya karena
+				bentuknya belum tercatat atau pasangannya belum dikurasi untuk contoh ini.
 			</p>
 			{#each refused as group (group.title)}
 				<h4 class="mt-3 font-semibold">{group.title}</h4>
 				<ul class="mt-1 list-disc space-y-1 ps-5">
 					{#each group.options as item (item.value)}
 						<li data-refused={item.value}>
-							<span class="font-medium">{item.label}</span>: {item.reasons[0]}
+							<span class="font-medium"><MixedText text={item.label} /></span>: <MixedText
+								text={item.reasons[0] ?? ''}
+							/>
 						</li>
 					{/each}
 				</ul>
@@ -239,8 +265,13 @@
 					<span lang="id" dir="ltr" class="text-sm font-semibold">{token.gloss}</span>
 					<span lang="id" dir="ltr" class="text-xs text-muted-foreground">{token.role}</span>
 					<span lang="id" dir="ltr" class="max-w-52 text-xs break-words text-muted-foreground"
-						>{token.marker}</span
+						><MixedText text={token.marker} /></span
 					>
+					{#if token.tableForm}
+						<span lang="id" dir="ltr" class="text-xs text-muted-foreground" data-table-form
+							>Bentuk tabel: <ArabicText text={token.tableForm} /></span
+						>
+					{/if}
 					{#if hydrated && token.slot !== 'operator'}
 						<button
 							type="button"
@@ -256,12 +287,29 @@
 		</div>
 		<figcaption class="border-t pt-3">
 			<p class="font-semibold" data-translation>{example.translation}</p>
-			<p class="mt-2 text-sm text-muted-foreground">{example.explanation}</p>
+			<p class="mt-2 text-sm text-muted-foreground"><MixedText text={example.explanation} /></p>
+			<p class="mt-2 text-xs text-muted-foreground" data-sources>
+				Sumber bentuk fi‘il: sel tabel konjugasi Wiktionary (lisensi CC BY-SA 4.0 dan GFDL), diambil
+				lewat MediaWiki API. Kata benda: kata contoh proyek. Semua masih draf.
+				{#each sources as url, index (url)}
+					{index === 0
+						? ''
+						: ' · '}<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
+					<a
+						href={url}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="underline hover:text-foreground">{sourceLabel(url)}</a
+					>
+				{/each}
+			</p>
 		</figcaption>
 	</figure>
 
 	{#if hydrated}
-		<p aria-live="polite" class="min-h-5 text-sm text-muted-foreground" data-notice>{notice}</p>
+		<p aria-live="polite" class="min-h-5 text-sm text-muted-foreground" data-notice>
+			<MixedText text={notice} />
+		</p>
 	{:else}
 		<p class="text-xs text-muted-foreground">
 			Contoh awal: māḍī, orang ketiga laki-laki, aktif. Pemilih muncul setelah halaman siap.
@@ -319,9 +367,29 @@
 							<span class="max-w-44 text-xs text-muted-foreground">{item.detail}</span>
 						</button>
 						<p class="px-2 text-xs" data-reason={item.id}>
-							{item.allowed
-								? 'Bisa digunakan pada contoh ini.'
-								: 'Belum bisa dipilih: ' + item.reasons.join(' ')}
+							<MixedText
+								text={item.allowed
+									? 'Bisa digunakan pada contoh ini.'
+									: 'Belum bisa dipilih: ' + item.reasons.join(' ')}
+							/>
+						</p>
+						<p class="px-2 text-xs text-muted-foreground">
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
+							<a
+								href={item.evidence.sourceUrls[0]}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="underline hover:text-foreground">Rujukan</a
+							>
+						</p>
+						<p class="px-2 text-xs text-muted-foreground">
+							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external lexical source -->
+							<a
+								href={item.evidence.sourceUrls[0]}
+								target="_blank"
+								rel="noopener noreferrer"
+								class="underline hover:text-foreground">Rujukan</a
+							>
 						</p>
 						<p class="px-2 pb-1 text-xs text-muted-foreground">
 							Bentuk contoh · draft (belum ditashih guru bahasa Arab)

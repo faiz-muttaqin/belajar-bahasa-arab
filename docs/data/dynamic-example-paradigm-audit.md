@@ -6,7 +6,7 @@
 
 | Bagian | Isi                                                                                                                                                                                                                                                                                                                           |
 | ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| D-03   | `verb-paradigms.ts`: bentuk fi‘il untuk 13 ḍamīr, māḍī, muḍāri‘ marfū‘, majzūm, manṣūb, amr (lima orang kedua), aktif dan pasif, untuk delapan fi‘il Form I termasuk empat jenis mu‘tal. Pembaca tabel, bukan konjugator.                                                                                                     |
+| D-03   | `verb-paradigms.ts`: bentuk fi‘il untuk 13 ḍamīr, māḍī, muḍāri‘ marfū‘, majzūm, manṣūb, amr (lima orang kedua), aktif dan pasif, untuk delapan fi‘il Form I termasuk tiga jenis mu‘tal (ajwaf, nāqiṣ, mithāl) dan satu mahmūz. Pembaca tabel, bukan konjugator.                                                               |
 | D-02   | `wazan-lexemes.ts`: 22 baris tabel wazan menjadi `PatternRecord` (pola simbolik, tidak pernah menjadi kata kalimat) dan adapter `lexemeFromWiktionaryVerb` untuk Form I sampai XV. `checkWazanShape` memeriksa bentuk māḍī dan non-past terhadap baris wazan. `lexemeFromParadigm` mengadaptasi tabel D-03 ke `LexemeRecord`. |
 | D-04   | `semantic-constraints.ts`: validasi makna (objek, pelaku, pasif untuk orang selain ketiga tunggal, perintah) dengan alasan yang ditampilkan. `paradigm-example.ts` menambah validasi gender fi‘il dan isim serta ketergantungan antar slot.                                                                                   |
 | D-05   | Kartu baru `DynamicParadigmExample.svelte` di `/kaidah/praktik/`: pilih ḍamīr, bentuk waktu dan voice, ganti fi‘il, pelaku isim dan objek. Contoh awal sama dengan kartu verbal G-06 (`كَتَبَ الطَّالِبُ الرِّسَالَةَ`), tampil tanpa JavaScript, ada Reset, Escape menutup dialog, dan diuji di lebar 375 px.                            |
@@ -30,6 +30,18 @@ Semua bentuk fi‘il berasal dari sel tabel konjugasi halaman Wiktionary berbaha
 
 Jenis akar, bab, transitivitas dan arti Indonesia ditulis penulis (bukan dari Wiktionary) dan diuji: lema harus sama dengan bentuk aktif 3 laki-laki tunggal, bab harus sama dengan data Form I proyek dan entri sharaf, dan tiga fi‘il lama harus menghasilkan bentuk yang persis sama dengan registri D-03 (`verb-frames.ts`). Pasif tidak dicatat untuk fi‘il lazim: tabel hanya memuat pasif impersonal 3 tunggal, dan itu tidak dipakai.
 
+## Putaran tinjauan kode dan bahasa sesudah PR dibuka (8 Desember 2026)
+
+Tinjauan oleh sesi utama (peninjau kode dan Fable) tidak menemukan yang memblokir. Temuan yang diperbaiki di PR ini:
+
+- Catatan harakat penghubung salah untuk bentuk berakhiran wāw panjang (`كَتَبُوا`): kini hanya berlaku untuk sukūn dan `وْا`, dan kalimat ditulis dengan harakat penghubung (bentuk tabel ditampilkan terpisah).
+- Catatan jazm nāqiṣ kini hanya untuk bentuk tanpa ḍamīr bersambung dan menyebut gugurnya nūn untuk bentuk lain; catatan mithāl dan ajwaf dibatasi pada fi‘il yang tercatat ("Pada fi‘il ini ...").
+- Kalimat pengantar penolakan tidak lagi menyatakan bahwa semua pilihan nonaktif sekadar belum dikurasi; sebagian karena kaidah.
+- Kartu menampilkan sumber dan atribusi Wiktionary; kata benda tanpa sumber tercatat gagal (tidak ada lagi URL cadangan), `curr-talibah` memakai entri Wiktionary طالبة.
+- `lexemeFromWiktionaryVerb` tidak lagi mengarang akar dari ID entri.
+- Pemulihan nilai tersimpan di luar rentang gagal tertutup; Arab di dalam teks Indonesia memakai `lang="ar" dir="rtl"`; "voice" menjadi "aktif atau pasif"; tracker konten diperbarui.
+- Deskripsi sumber `wiktionary` di `data/sources/registry.json` masih menyebut ekstrak kaikki.org; berkas itu di luar batas PR ini dan perlu diperbarui terpisah untuk menyebut pembacaan tabel lewat MediaWiki API.
+
 ## Aturan dan alasan yang ditampilkan
 
 Semua gagal tertutup. Pilihan nonaktif tetap terlihat di pemilih dengan satu alasan; daftar lengkapnya ada di bagian "Mengapa sebagian pilihan belum tersedia". Alasan menyebut bahwa pilihan _belum dikurasi atau belum tercatat_, bukan bahwa bahasa Arabnya pasti salah.
@@ -50,7 +62,7 @@ Kartu tidak mengisi objek untuk fi‘il lazim (`جَلَسَ`, `غَابَ`) dan
 - Hanya delapan fi‘il Form I. Fi‘il muḍā‘af (doubled), lafīf, mahmūz awal atau tengah, dan bentuk mazid belum memiliki tabel tercatat di proyek ini.
 - Pelaku isim hanya mufrad (tunggal) orang ketiga. Isim mutsanna dan jamak sebagai fā‘il atau nā’ib belum tercatat, jadi ḍamīr dual dan jamak selalu tersirat.
 - Terjemahan Indonesia memakai pola tetap (`telah`, `konteks nonlampau`, `pada waktu lampau`, `tidak akan`); itu bantuan membaca, bukan terjemahan semua konteks.
-- Bentuk fi‘il dicetak persis seperti di tabel. Harakat penghubung sebelum الْ (misalnya kasra setelah sukūn pada `كَتَبَتْ`) tidak ditambahkan di kartu ini; kartu G-04/G-05 yang memakai fi‘il feminin menerapkannya lewat validator `sandhi` yang terpisah.
+- Harakat penghubung: sebelum الْ, kalimat dicetak seperti dalam teks berharakat bersambung (sukūn menjadi kasra, mīm jamak `تُمْ` menjadi ḍamma, `وْا` menjadi `وُا`: `كَتَبَتِ`, `بَنَوُا`), dan bentuk tabel ditampilkan terpisah ("Bentuk tabel"). Aturan itu aturan tulis yang diterapkan pada sel tercatat (`connectBeforeArticle`); wāw panjang seperti `كَتَبُوا` tidak diubah. Bentuk tabel tetap menjadi bukti dan sama dengan data.
 - Sifat makna (`writable`, `buildable`, dan seterusnya) adalah penilaian penulis untuk kalimat contoh situs ini, bukan klaim tentang semua pemakaian fi‘il.
 - 22 baris tabel wazan: `checkWazanShape` hanya menilai bentuk, tanpa memperbaiki. Pada data Wiktionary proyek, sekitar 62% verba Form I dan 77% verba mazid yang bab-nya diketahui punya bentuk māḍī dan non-past yang cocok dengan polanya; sisanya adalah akar mu‘tal, mahmūz atau muḍā‘af yang bentuknya berubah, dan bentuk itu tetap disimpan apa adanya.
 - Pilihan kartu disimpan di IndexedDB (store `dynamicChoices`, kartu `g06-paradigm`), sama seperti kartu lain; tidak ikut ekspor progres.
@@ -91,7 +103,7 @@ Dua pilihan penulis dipertahankan: "murid itu" di samping "siswi itu" (gloss yan
 
 ## Uji
 
-- Unit: `verb-paradigms.spec.ts`, `wazan-lexemes.spec.ts`, `semantic-constraints.spec.ts`, `paradigm-example.spec.ts` (termasuk penelusuran seluruh ruang keadaan: setiap keadaan valid dapat dirangkai, setiap keadaan tidak valid ditolak dengan alasan, dan setiap perubahan yang diizinkan berakhir pada keadaan valid).
+- Unit: `verb-paradigms.spec.ts`, `wazan-lexemes.spec.ts`, `semantic-constraints.spec.ts`, `paradigm-example.spec.ts` (termasuk penelusuran irisan representatif ruang keadaan: setiap keadaan valid dapat dirangkai, keadaan tidak valid ditolak dengan alasan, dan setiap perubahan yang diizinkan berakhir pada keadaan valid; peninjau kode menelusuri seluruh keadaan yang dapat dicapai tanpa kegagalan).
 - E2E: `tests/e2e/dynamic-paradigm.e2e.ts` (lintas gender dan jumlah, negasi, mu‘tal, pasif, transitif dan lazim, Escape dan fokus, Reset, pemulihan setelah muat ulang, tanpa JavaScript, lebar 375 px).
 
 Hijau pada uji berarti implementasi sesuai kontrak, bukan bahwa konten telah ditashih. Tracker G-06 tidak diubah menjadi `linguist-reviewed`.

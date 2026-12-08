@@ -370,7 +370,7 @@ export function resolveParadigmForm(query: FormQuery): FormResult {
 			ok: false,
 			code: 'passive-intransitive',
 			reason:
-				'Fi‘il lazim tidak memiliki objek yang dapat naik menjadi nā’ib al-fā‘il, jadi pasif tidak ditawarkan.'
+				'Fi‘il lazim tidak memiliki objek yang dapat naik menjadi nā’ib al-fā‘il, jadi pasif tidak ditawarkan di kartu ini.'
 		};
 	}
 	if (tense === 'imperative' && voice === 'passive') {
@@ -384,7 +384,8 @@ export function resolveParadigmForm(query: FormQuery): FormResult {
 		return {
 			ok: false,
 			code: 'imperative-person',
-			reason: 'Amr hanya ada untuk orang kedua (أَنْتَ, أَنْتِ, أَنْتُمَا, أَنْتُمْ, أَنْتُنَّ).'
+			reason:
+				'Fi‘il amr hanya ada untuk orang kedua (أَنْتَ, أَنْتِ, أَنْتُمَا, أَنْتُمْ, أَنْتُنَّ). Perintah untuk orang lain memakai لِـ + muḍāri‘ majzūm, yang belum dicakup di kartu ini.'
 		};
 	}
 	const cells = source[voice][tense]?.[person];

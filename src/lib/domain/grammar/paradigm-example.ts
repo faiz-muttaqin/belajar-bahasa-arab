@@ -59,10 +59,16 @@ export const initialParadigmState: ParadigmState = {
 
 type Noun = { id: string; raf: string; nasb: string; gloss: string; sources: readonly string[] };
 
-const madinah = 'https://madinaharabic.com/free-content/grammar';
 const vocabulary = [...publishedVocabulary('msa'), ...publishedVocabulary('harian')];
-const nounSources = (id: string): readonly string[] =>
-	vocabulary.find((item) => item.id === id)?.sources ?? [madinah];
+/** Nouns that are not vocabulary items need their own recorded source; there is no generic fallback. */
+const extraNounSources: Readonly<Record<string, readonly string[]>> = {
+	'curr-talibah': ['https://en.wiktionary.org/wiki/%D8%B7%D8%A7%D9%84%D8%A8%D8%A9']
+};
+const nounSources = (id: string): readonly string[] => {
+	const found = vocabulary.find((item) => item.id === id)?.sources ?? extraNounSources[id];
+	if (!found?.length) throw new Error('Noun without a recorded source: ' + id);
+	return found;
+};
 
 const nounList: readonly Omit<Noun, 'sources'>[] = [
 	{ id: 'msa-talib', raf: 'الطَّالِبُ', nasb: 'الطَّالِبَ', gloss: 'murid itu' },
@@ -412,6 +418,8 @@ export type ParadigmToken = {
 	gloss: string;
 	role: string;
 	marker: string;
+	/** The verb as the table records it, when the printed form takes a linking vowel. */
+	tableForm?: string;
 };
 
 export type ParadigmExample = {
@@ -452,6 +460,18 @@ export function pronounKind(tense: ParadigmTense, person: PersonKey): 'hidden' |
 	if (tense === 'past') return person === '3ms' || person === '3fs' ? 'hidden' : 'attached';
 	if (tense === 'imperative') return person === '2ms' ? 'hidden' : 'attached';
 	return ['3ms', '3fs', '2ms', '1s', '1p'].includes(person) ? 'hidden' : 'attached';
+}
+
+/**
+ * Orthographic linking vowel before الْ (hamzat al-waṣl): a final sukūn takes kasra (ḍamma after
+ * the plural mīm of تُمْ), and wāw jamā‘ah with sukūn takes ḍamma (بَنَوْا to بَنَوُا). This is a rule
+ * of writing, applied to a recorded cell; a long ū (كَتَبُوا) is left as it is.
+ */
+export function connectBeforeArticle(text: string): string {
+	if (text.endsWith('وْا')) return text.slice(0, -3) + 'وُا';
+	if (!text.endsWith(sukun)) return text;
+	const stem = text.slice(0, -1);
+	return stem + (stem.endsWith('\u064F\u0645') ? '\u064F' : '\u0650');
 }
 
 const imperativeAudience = (gloss: string) => gloss.replace(/ \((lk|pr)\)/, ', $1');
@@ -498,29 +518,32 @@ function classNote(state: ParadigmState): string {
 			);
 		case 'hollow':
 			return (
-				'Akar mu‘tal ajwaf: huruf ‘illat tengah tampil sebagai alif (' +
+				'Pada fi‘il ini (ajwaf), huruf ‘illat tengah tampil sebagai alif (' +
 				sample('3ms') +
-				'), yā’ (' +
+				'), sebagai huruf mad pada muḍāri‘ (' +
 				cell('active', 'present', '3ms') +
 				') atau gugur (' +
 				sample('1s') +
 				', لَمْ ' +
 				cell('active', 'jussive', '3ms') +
-				'), sehingga bentuknya tidak dapat ditebak dari pola ṣaḥīḥ.'
+				'), sehingga bentuknya tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.'
 			);
 		case 'defective':
 			return (
-				'Akar mu‘tal nāqiṣ: huruf ‘illat akhir berubah menurut ḍamīr (tercatat ' +
+				'Pada fi‘il ini (nāqiṣ), huruf ‘illat akhir berubah menurut ḍamīr (tercatat ' +
 				sample('3ms') +
 				', ' +
 				sample('3mp') +
 				' dan ' +
 				sample('1s') +
-				'), sehingga bentuknya tidak dapat ditebak dari pola ṣaḥīḥ.' +
-				(state.tense === 'jussive'
-					? ' Tanda jazm pada bentuk tunggal adalah gugurnya huruf ‘illat akhir (لَمْ ' +
-						cell('active', 'jussive', '3ms') +
+				'), sehingga bentuknya tidak mengikuti pola ṣaḥīḥ; ikuti bentuk tercatat.' +
+				(state.tense === 'jussive' && pronounKind('jussive', state.person) === 'hidden'
+					? ' Pada bentuk tanpa ḍamīr bersambung (هُوَ, هِيَ, أَنْتَ, أَنَا, نَحْنُ), tanda jazm adalah gugurnya huruf ‘illat akhir (لَمْ ' +
+						cell(state.voice, 'jussive', '3ms') +
 						'), bukan sukūn.'
+					: '') +
+				(state.tense === 'jussive' && pronounKind('jussive', state.person) === 'attached'
+					? ' Pada bentuk dengan ḍamīr bersambung, jazm ditandai gugurnya nūn (kecuali jamak feminin yang mabnī).'
 					: '') +
 				(state.tense === 'subjunctive' && state.voice === 'passive'
 					? ' لَنْ ' +
@@ -530,14 +553,14 @@ function classNote(state: ParadigmState): string {
 			);
 		case 'assimilated':
 			return (
-				'Akar mu‘tal mithāl: huruf ‘illat awal (و) gugur pada muḍāri‘ aktif dan amr (tercatat ' +
+				'Pada fi‘il ini (mithāl), huruf ‘illat awal (و) gugur pada muḍāri‘ aktif dan amr (tercatat ' +
 				cell('active', 'present', '3ms') +
 				' dan ' +
 				cell('active', 'imperative', '2ms') +
 				'), tetapi tetap ada pada pasif (' +
 				cell('passive', 'present', '3ms') +
-				').' +
-				(state.voice === 'passive' && state.tense === 'present'
+				'). Tidak semua fi‘il mithāl begitu: وَجِلَ tetap يَوْجَلُ.' +
+				(state.voice === 'passive' && state.tense === 'present' && state.person === '3ms'
 					? ' ' +
 						cell('passive', 'present', '3ms') +
 						' juga lazim berarti “ada” atau “terdapat”, di samping “ditemukan”.'
@@ -601,8 +624,8 @@ export function composeParadigmExample(state: ParadigmState): ParadigmExample {
 			(implicit
 				? (passive ? 'nā’ib al-fā‘il berupa ḍamīr ' : 'pelaku berupa ḍamīr ') +
 					(pronounKind(state.tense, state.person) === 'hidden'
-						? info.pronoun + ' (' + info.gloss + '), tersirat di dalam fi‘il'
-						: 'bersambung pada fi‘il (setara ' + info.pronoun + ', ' + info.gloss + ')')
+						? info.pronoun + ' = ' + info.gloss + ', tersirat di dalam fi‘il'
+						: 'bersambung pada fi‘il (setara ' + info.pronoun + ' = ' + info.gloss + ')')
 				: 'mengikuti gender ' + (info.gender === 'feminine' ? 'muannats' : 'mudzakkar'))
 	});
 
@@ -646,6 +669,19 @@ export function composeParadigmExample(state: ParadigmState): ParadigmExample {
 		: (nounById(state.agent)?.gloss ?? info.gloss);
 	const translation = translate(state, subject, object, verbGloss);
 
+	// Linking vowel: the verb is printed as it is written in connected, vocalised text.
+	const verbToken = tokens.find((token) => token.slot === 'verb')!;
+	const next = tokens[tokens.indexOf(verbToken) + 1];
+	let tableForm: string | undefined;
+	if (next && next.arabic.startsWith('ال')) {
+		const connected = connectBeforeArticle(verbToken.arabic);
+		if (connected !== verbToken.arabic) {
+			tableForm = verbToken.arabic;
+			verbToken.arabic = connected;
+			verbToken.tableForm = tableForm;
+		}
+	}
+
 	return {
 		tokens,
 		translation,
@@ -657,17 +693,17 @@ export function composeParadigmExample(state: ParadigmState): ParadigmExample {
 				: tenseLabels[state.tense]) +
 			(passive ? ', bentuk pasif' : ', bentuk aktif') +
 			(implicit
-				? ' untuk ' + info.pronoun + ' (' + info.gloss + '). '
+				? ' untuk ' + info.pronoun + ' = ' + info.gloss + '. '
 				: ' orang ketiga tunggal ' +
 					(info.gender === 'feminine' ? 'muannats' : 'mudzakkar') +
 					', mengikuti isim yang disebut sesudahnya. ') +
 			classNote(state) +
-			((form.form.text.endsWith(sukun) ||
-				form.form.text.endsWith('وا') ||
-				form.form.text.endsWith('وْا')) &&
-			tokens.length > 1 &&
-			tokens[tokens.length - 1]!.slot !== 'verb'
-				? ' Bentuk fi‘il dicetak seperti di tabel. Sebelum الْ, akhiran sukūn biasanya dibaca dengan harakat penghubung (kasra, ḍamma setelah mīm jamak, atau ḍamma setelah wāw jamā‘ah), tetapi kartu ini tidak menambahkannya.'
+			(tableForm
+				? ' Sebelum الْ, bentuk tabel ' +
+					tableForm +
+					' ditulis dengan harakat penghubung: ' +
+					verbToken.arabic +
+					'.'
 				: ' Bentuk fi‘il disalin dari tabel yang tercatat.'),
 		evidence
 	};

@@ -112,9 +112,9 @@
 		<DynamicParadigmExample />
 	</div>
 	<p class="text-sm text-muted-foreground">
-		Sumber bentuk, batas cakupan dan hasil pemeriksaan bahasa ada di
-		<code>docs/data/dynamic-example-paradigm-audit.md</code>. Semua bentuk masih draf dan menunggu
-		tinjauan guru bahasa Arab.
+		Sumber bentuk tampil di bawah contoh. Batas cakupan dan hasil pemeriksaan bahasa dicatat dalam
+		dokumen audit di repositori proyek (<code>docs/data</code>). Semua bentuk masih draf dan
+		menunggu tinjauan guru bahasa Arab.
 	</p>
 </section>
 

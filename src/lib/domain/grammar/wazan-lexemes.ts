@@ -166,7 +166,8 @@ export function lexemeFromWiktionaryVerb(verb: WiktionaryVerb): LexemeRecord {
 		meaning: verb.en[0] ?? '',
 		register: 'unknown',
 		lexicon: 'wiktionary-verb',
-		root: verb.form ? undefined : verb.id.split('-')[0],
+		// No root: the extract has no root field, and the entry id is a page title, not a root.
+		root: undefined,
 		bab: verb.form ? undefined : verb.bab || undefined,
 		wazan: verb.bab || undefined,
 		lemmaEvidence,
