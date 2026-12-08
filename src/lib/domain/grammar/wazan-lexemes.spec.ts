@@ -52,7 +52,8 @@ describe('D-02 the 22-row tashrif table in the lexeme contract', () => {
 	it('adapts Form I and mazid Wiktionary verbs to valid lexemes that know their row', () => {
 		const kataba = lexemeFromWiktionaryVerb(find(formI, 'كتب-1'));
 		expect(validateLexemeRecord(kataba)).toEqual([]);
-		expect(kataba).toMatchObject({ wazan: 1, bab: 1, root: 'كتب', lexicon: 'wiktionary-verb' });
+		expect(kataba).toMatchObject({ wazan: 1, bab: 1, lexicon: 'wiktionary-verb' });
+		expect(kataba.root).toBeUndefined();
 		expect(kataba.valency).toEqual({ kind: 'unknown' });
 		expect(kataba.forms.find((form) => form.id === 'non-past')?.text).toBe('يَكْتُبُ');
 		expect(checkWazanShape(kataba.wazan, kataba.lemma, 'يَكْتُبُ')).toBe('conforms');
@@ -63,6 +64,15 @@ describe('D-02 the 22-row tashrif table in the lexeme contract', () => {
 		expect(lexeme.wazan).toBe(15);
 		expect(lexeme.bab).toBeUndefined();
 		expect(lexeme.root).toBeUndefined();
+	});
+
+	it('never invents a root from the entry id, also for hollow, defective and doubled verbs', () => {
+		for (const id of ['باع-1', 'بنى-1', 'قال-1', 'دعا-1', 'أب-1']) {
+			const verb = formI.find((item) => item.id === id);
+			if (!verb) continue;
+			expect(lexemeFromWiktionaryVerb(verb).root, id).toBeUndefined();
+		}
+		expect(formI.some((item) => item.id === 'باع-1')).toBe(true);
 	});
 
 	it('keeps group 0 as "unknown" and never invents a row', () => {
