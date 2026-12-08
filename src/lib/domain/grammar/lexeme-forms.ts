@@ -64,10 +64,13 @@ export type LexemeRecord = {
 	lemma: string;
 	meaning: string;
 	register: 'msa' | 'classical' | 'unknown';
-	lexicon: 'vocabulary' | 'sharaf';
+	/** `paradigm`: a verb whose forms are the recorded cells of a full conjugation table. */
+	lexicon: 'vocabulary' | 'sharaf' | 'paradigm' | 'wiktionary-verb';
 	collection?: VocabularyItem['collection'];
 	root?: string;
 	bab?: number;
+	/** Row 1 to 22 of the tashrif table (patternCatalog); equal to `bab` for Form I. */
+	wazan?: number;
 	lemmaEvidence: SurfaceEvidence;
 	forms: readonly WordSurface[];
 	valency: LexemeValency;
