@@ -41,6 +41,12 @@
 	>
 		Bedah isim, fi‘il, dan harf
 	</a>
+	<a
+		href={resolve('belajar/bacaan-dokumen/')}
+		class="inline-flex min-h-11 items-center font-medium text-primary underline"
+	>
+		Bacaan dokumen formal: pengumuman, surat, jadwal, formulir, berita
+	</a>
 </aside>
 
 <a
