@@ -216,9 +216,9 @@ export const masdarRules = [
 		ruleId: 'g02.masdar-sebagai-isim',
 		prerequisites: rulePrerequisites(['g02.masdar-vs-fiil'], ['CR-03']),
 		evidence:
-			'Mohamed dan Issa, 5.2 Grammar (CC BY 4.0) menyebut iḍāfah dan memberi contoh maṣdar sebagai objek dan sesudah لِـ. Peran mubtada, fā‘il dan pemakaian sesudah ẓarf adalah rumusan proyek.',
+			'Mohamed dan Issa, 5.2 Grammar (CC BY 4.0) menyebut iḍāfah dan memberi contoh maṣdar sebagai objek dan sesudah لِـ. Peran mubtada’, fā‘il dan pemakaian sesudah ẓarf adalah rumusan proyek.',
 		title: 'Maṣdar tetap mengikuti kaidah isim',
-		note: 'Maṣdar dapat menjadi mubtada, fā‘il, maf‘ūl bih, dan berada dalam susunan iḍāfah atau sesudah huruf jarr atau ẓarf. Akhir katanya dapat berubah karena kedudukannya dalam kalimat.',
+		note: 'Maṣdar dapat menjadi mubtada’, fā‘il, maf‘ūl bih, dan berada dalam susunan iḍāfah atau sesudah huruf jarr atau ẓarf. Akhir katanya dapat berubah karena kedudukannya dalam kalimat.',
 		caution: 'Maṣdar tidak selalu memakai ال; bentuk nakirah dan konstruksi iḍāfah juga wajar.'
 	},
 	{
@@ -271,7 +271,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'كِتَابَةُ الرِّسَالَةِ مُهِمَّةٌ.',
 		question: 'Kata mana yang menamai kegiatan dan menjadi pokok kalimat?',
 		answer:
-			'كِتَابَةُ menamai kegiatan menulis dan di sini menjadi mubtada; الرِّسَالَةِ melengkapinya dalam iḍāfah.',
+			'كِتَابَةُ menamai kegiatan menulis dan di sini menjadi mubtada’; الرِّسَالَةِ melengkapinya dalam iḍāfah.',
 		lexemeId: 'kataba',
 		status: 'draft'
 	},
@@ -309,9 +309,9 @@ export const masdarTasks: readonly MasdarTask[] = [
 		id: 'm06',
 		kind: 'nominal',
 		arabic: 'قِرَاءَةُ التَّقْرِيرِ مُفِيدَةٌ.',
-		question: 'Tentukan maṣdar yang menjadi pokok kalimat (mubtada).',
+		question: 'Tentukan maṣdar yang menjadi pokok kalimat (mubtada’).',
 		answer:
-			'قِرَاءَةُ adalah maṣdar dan mubtada, sedangkan مُفِيدَةٌ adalah khabar mu’annath: membaca laporan itu bermanfaat.',
+			'قِرَاءَةُ adalah maṣdar dan mubtada’, sedangkan مُفِيدَةٌ adalah khabar mu’annath: membaca laporan itu bermanfaat.',
 		lexemeId: 'qaraa',
 		status: 'draft'
 	},
@@ -349,7 +349,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'دِرَاسَةُ اللُّغَةِ مُفِيدَةٌ.',
 		question: 'Mengapa دِرَاسَةُ tidak dapat dianggap fi‘il lampau?',
 		answer:
-			'دِرَاسَةُ adalah maṣdar, yaitu isim: ia berakhiran tā’ marbūṭah, berharakat ḍammah sebagai tanda i‘rāb, dan menjadi muḍāf bagi اللُّغَةِ. Fi‘il māḍī-nya adalah دَرَسَ. Di sini دِرَاسَةُ menjadi mubtada.',
+			'دِرَاسَةُ adalah maṣdar, yaitu isim: ia berakhiran tā’ marbūṭah, berharakat ḍammah sebagai tanda i‘rāb, dan menjadi muḍāf bagi اللُّغَةِ. Fi‘il māḍī-nya adalah دَرَسَ. Di sini دِرَاسَةُ menjadi mubtada’.',
 		lexemeId: 'darasa',
 		status: 'draft'
 	},
@@ -428,7 +428,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِجْتِمَاعُ الْفَرِيقِ قَصِيرٌ.',
 		question: 'Apa yang diterangkan oleh قَصِيرٌ?',
 		answer:
-			'اِجْتِمَاعُ الْفَرِيقِ adalah frasa isim sebagai mubtada: rapat tim. قَصِيرٌ adalah khabar: berlangsung singkat.',
+			'اِجْتِمَاعُ الْفَرِيقِ adalah frasa isim sebagai mubtada’: rapat tim. قَصِيرٌ adalah khabar: berlangsung singkat.',
 		lexemeId: 'ijtamaa',
 		status: 'draft'
 	},
@@ -468,7 +468,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'مُسَاعَدَةُ الْمَرِيضِ ضَرُورِيَّةٌ.',
 		question: 'Kata mana yang menamai kegiatan dan menjadi pokok kalimat?',
 		answer:
-			'مُسَاعَدَةُ adalah maṣdar Form III berpola مُفَاعَلَةٌ dan menjadi mubtada. الْمَرِيضِ adalah muḍāf ilaih, dan ضَرُورِيَّةٌ adalah khabar: membantu pasien itu perlu.',
+			'مُسَاعَدَةُ adalah maṣdar Form III berpola مُفَاعَلَةٌ dan menjadi mubtada’. الْمَرِيضِ adalah muḍāf ilaih, dan ضَرُورِيَّةٌ adalah khabar: membantu pasien itu perlu.',
 		lexemeId: 'saada',
 		status: 'draft'
 	},
@@ -507,7 +507,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'الْقِتَالُ خَطِيرٌ.',
 		question: 'Maṣdar apakah الْقِتَالُ dan apa fungsinya?',
 		answer:
-			'الْقِتَالُ adalah maṣdar Form III berpola فِعَالٌ (entri kamus juga mencatat مُقَاتَلَةٌ). Ia menjadi mubtada, dan خَطِيرٌ adalah khabar: pertempuran itu berbahaya.',
+			'الْقِتَالُ adalah maṣdar Form III berpola فِعَالٌ (entri kamus juga mencatat مُقَاتَلَةٌ). Ia menjadi mubtada’, dan خَطِيرٌ adalah khabar: pertempuran itu berbahaya.',
 		lexemeId: 'qatala',
 		status: 'draft'
 	},
@@ -545,9 +545,9 @@ export const masdarTasks: readonly MasdarTask[] = [
 		id: 'm30',
 		kind: 'nominal',
 		arabic: 'تَعَلُّمُ الْعَرَبِيَّةِ يَحْتَاجُ إِلَى صَبْرٍ.',
-		question: 'Kata mana yang menamai kegiatan dan menjadi mubtada?',
+		question: 'Kata mana yang menamai kegiatan dan menjadi mubtada’?',
 		answer:
-			'تَعَلُّمُ adalah maṣdar Form V berpola تَفَعُّلٌ dan menjadi mubtada. الْعَرَبِيَّةِ adalah muḍāf ilaih, dan klausa يَحْتَاجُ إِلَى صَبْرٍ adalah khabar.',
+			'تَعَلُّمُ adalah maṣdar Form V berpola تَفَعُّلٌ dan menjadi mubtada’. الْعَرَبِيَّةِ adalah muḍāf ilaih, dan klausa يَحْتَاجُ إِلَى صَبْرٍ adalah khabar.',
 		lexemeId: 'taallama',
 		status: 'draft'
 	},
@@ -587,7 +587,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'التَّعَاوُنُ مُهِمٌّ فِي الْعَمَلِ.',
 		question: 'Maṣdar mana yang menjadi pokok kalimat?',
 		answer:
-			'التَّعَاوُنُ adalah maṣdar Form VI berpola تَفَاعُلٌ dan menjadi mubtada. مُهِمٌّ adalah khabar: kerja sama itu penting dalam pekerjaan.',
+			'التَّعَاوُنُ adalah maṣdar Form VI berpola تَفَاعُلٌ dan menjadi mubtada’. مُهِمٌّ adalah khabar: kerja sama itu penting dalam pekerjaan.',
 		lexemeId: 'taawana',
 		status: 'draft'
 	},
@@ -627,7 +627,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِنْقِطَاعُ الْمَاءِ مُزْعِجٌ.',
 		question: 'Kata mana yang menamai kejadian dan apa fungsinya?',
 		answer:
-			'اِنْقِطَاعُ adalah maṣdar Form VII berpola اِنْفِعَالٌ dan menjadi mubtada. الْمَاءِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: terputusnya aliran air itu mengganggu.',
+			'اِنْقِطَاعُ adalah maṣdar Form VII berpola اِنْفِعَالٌ dan menjadi mubtada’. الْمَاءِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: terputusnya aliran air itu mengganggu.',
 		lexemeId: 'inqataa',
 		status: 'draft'
 	},
@@ -667,7 +667,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'اِحْمِرَارُ الْعَيْنِ مُزْعِجٌ.',
 		question: 'Kata mana yang menamai keadaan dan apa fungsinya?',
 		answer:
-			'اِحْمِرَارُ adalah maṣdar Form IX berpola اِفْعِلَالٌ dan menjadi mubtada. الْعَيْنِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: kemerahan pada mata itu mengganggu.',
+			'اِحْمِرَارُ adalah maṣdar Form IX berpola اِفْعِلَالٌ dan menjadi mubtada’. الْعَيْنِ adalah muḍāf ilaih, dan مُزْعِجٌ adalah khabar: kemerahan pada mata itu mengganggu.',
 		lexemeId: 'ihmarra',
 		status: 'draft'
 	},
@@ -707,7 +707,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'تَنْظِيمُ الْمَكْتَبَةِ ضَرُورِيٌّ.',
 		question: 'Kata mana yang menamai kegiatan, dan apa polanya?',
 		answer:
-			'تَنْظِيمُ adalah maṣdar Form II berpola تَفْعِيلٌ dan menjadi mubtada. الْمَكْتَبَةِ adalah muḍāf ilaih, dan ضَرُورِيٌّ adalah khabar: penataan perpustakaan itu perlu.',
+			'تَنْظِيمُ adalah maṣdar Form II berpola تَفْعِيلٌ dan menjadi mubtada’. الْمَكْتَبَةِ adalah muḍāf ilaih, dan ضَرُورِيٌّ adalah khabar: penataan perpustakaan itu perlu.',
 		lexemeId: 'nazama',
 		status: 'draft'
 	},
@@ -747,7 +747,7 @@ export const masdarTasks: readonly MasdarTask[] = [
 		arabic: 'إِرْسَالُ الْمِلَفِّ سَرِيعٌ.',
 		question: 'Kata mana yang menamai kegiatan, dan bagaimana ia berfungsi?',
 		answer:
-			'إِرْسَالُ adalah maṣdar Form IV berpola إِفْعَالٌ dan menjadi mubtada. الْمِلَفِّ adalah muḍāf ilaih, dan سَرِيعٌ adalah khabar: pengiriman berkas itu cepat.',
+			'إِرْسَالُ adalah maṣdar Form IV berpola إِفْعَالٌ dan menjadi mubtada’. الْمِلَفِّ adalah muḍāf ilaih, dan سَرِيعٌ adalah khabar: pengiriman berkas itu cepat.',
 		lexemeId: 'arsala',
 		status: 'draft'
 	},

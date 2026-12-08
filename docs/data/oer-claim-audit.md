@@ -32,7 +32,7 @@ Status `model` tidak berarti terverifikasi oleh penutur Arab atau ustadz. Status
 - **Pemeriksa.** Fable (model independen dari penulis) lewat Agent tool, dalam sesi read-only: tidak boleh mengubah berkas. Pemeriksa membaca file konten dan diminta memeriksa harakat, i‘rāb, kewajaran MSA, terjemahan dan soal Indonesia, serta titik kritis seperti istilah keagamaan dan ambiguitas. Pemeriksa tidak diberi kesimpulan penulis.
 - **Sumber yang dibuka penulis.** Teks Ājurrūmiyyah dan Qaṭr an-Nadā di Wikisource Arab diunduh dan setiap klaim i‘rāb pada bacaan baru dicocokkan dengan bab yang dikutip; Syarḥ Ibn ‘Aqīl (bab al-mawṣūl) untuk مَنْ. Setiap lema baru dicek di halaman Wiktionary-nya pada 8 Desember 2026 dan dicatat di `data/sources/registry.json`.
 - **Bukan sumber kaidah.** Madinah Arabic hanya dipakai untuk urutan topik, sesuai aturan lisensi proyek. LibreTexts memberi kerangka nisbah dan maṣdar; tidak ada halaman LibreTexts yang dikutip untuk bacaan baru.
-- **Cakupan pemeriksa Fable di PR ini.** Delapan bacaan baru (dua putaran). Nisbah (3 kaidah, 20 latihan) dan maṣdar (13 lema, 4 kaidah, 52 latihan) belum punya audit kalimat per butir sebelum PR ini (audit 17 November 2026 menyatakannya), jadi keduanya diperiksa di sini. Isim fā‘il dan maf‘ūl serta ‘amal sudah diaudit per butir pada 20 dan 25 November 2026 ([audit partisip](../research/2026-11-20-participle-source-audit.md), [audit Form III–IX](../research/2026-11-25-g02-forms-iii-ix-audit.md), [audit lanjutan](../research/2026-11-25-g02-continuation-audit.md)); butir itu tidak diperiksa ulang dan statusnya mengacu pada audit tersebut.
+- **Cakupan pemeriksa Fable di PR ini.** Delapan bacaan baru (dua putaran) dan, satu putaran lalu satu putaran ulang pada butir yang berubah, seluruh nisbah (3 kaidah, 20 latihan) dan maṣdar (13 lema, 4 kaidah, 52 latihan). Audit 17 November 2026 menyatakan latihan maṣdar m01–m20 dan lima lema pertama belum diaudit per kalimat; m21–m52 dan lema lainnya sudah diaudit pada 25 November 2026 (Form III–IX dan lanjutan) dan diperiksa lagi di sini, sehingga kolom bukti menyebut keduanya. Nisbah belum pernah diaudit sebelumnya. Isim fā‘il dan maf‘ūl serta ‘amal sudah diaudit per butir pada 20 dan 25 November 2026 ([audit partisip](../research/2026-11-20-participle-source-audit.md), [audit Form III–IX](../research/2026-11-25-g02-forms-iii-ix-audit.md), [audit lanjutan](../research/2026-11-25-g02-continuation-audit.md)); butir itu tidak diperiksa ulang dan statusnya mengacu pada audit tersebut.
 
 ## Hasil
 
@@ -67,14 +67,14 @@ Keputusan penulis, dan Fable menyatakan semuanya tetap dapat dipertahankan:
 
 - أَحْضِرِ tetap, tidak diganti أَبْرِزِ.
 - الْقَادِمِ, الرَّئِيسِيِّ, أَعْلَنَ عَنْ dan يُمْكِنُ لِـ tetap; dua yang terakhir ditandai di catatan bacaan pengumuman.
-- `شَهَادَةٍ مِنْ جَامِعَةٍ` tetap: Wiktionary tidak memuat entri sifat nisbah جَامِعِيّ, sehingga bentuk yang lebih lazim `شَهَادَةٍ جَامِعِيَّةٍ` tidak dipakai.
+- `شَهَادَةٍ مِنْ جَامِعَةٍ` tetap: Wiktionary tidak memuat entri sifat nisbah جَامِعِيّ, sehingga bentuk yang lebih lazim di iklan lowongan, `شَهَادَةٍ جَامِعِيَّةٍ`, tidak dipakai. Ini batas sumber, bukan alasan kebahasaan; tinjau ulang pada tinjauan pengajar.
 - Ejaan الْإِلِكْتْرُونِيّ mengikuti daftar kosakata proyek.
 - id `qatala` dan `nazama`, pengulangan predikat pada latihan maṣdar, kasrah pada hamzat al-waṣl di tengah frasa (m15, m19, m39, m43), istilah “Form X” dalam teks Indonesia, serta label `preposition` pada latihan yang memakai ẓarf.
 - Catatan kecil pada m03, m17, m29, m31, m33, m49 dan m52 (penjelasan tambahan atau pilihan kata) tidak diterapkan.
 
 ## Celah yang tetap terbuka
 
-- **Tinjauan ustadz atau pengajar** atas semua materi, termasuk delapan bacaan baru. Semua butir berstatus `draft`.
+- **Tinjauan ustadz atau pengajar** atas semua materi, termasuk delapan bacaan baru. Semua butir berstatus `draft`. Daftar khusus untuk ustadz: nuansa keagamaan kata التَّوْفِيق (bacaan pemberitahuan) dan pilihan شَهَادَةٍ مِنْ جَامِعَةٍ.
 - **Uji pembelajar (OER-06)** pada bacaan baru, bersama [#52](https://github.com/faiz-muttaqin/belajar-bahasa-arab/issues/52).
 - **Cek harakat bertumpuk di ponsel nyata.** E2E hanya menguji tanpa JavaScript, RTL dan lebar 375 px di peramban desktop.
 - **Leksikal bacaan baru.** Lema baru memakai satu entri Wiktionary (status `sebagian`); aturan ADR-005 untuk status terverifikasi meminta dua sumber hulu independen. Kosakata MSA proyek yang sudah dua sumber ditandai `bersumber`.
@@ -93,7 +93,7 @@ bun scripts/gen-oer-claim-audit.ts && bunx prettier --write docs/data/oer-claim-
 ## Daftar butir
 
 <!-- oer-claim-audit:begin -->
-<!-- oer-claim-audit rows=713 fingerprint=336a8f1f -->
+<!-- oer-claim-audit rows=713 fingerprint=f0e79960 -->
 
 ### Ringkasan
 
@@ -184,14 +184,14 @@ Halaman: `/kaidah/masdar/` · 121 butir klaim.
 - `darasa` · Leksikal · **sebagian** · Wiktionary درس-1; tinjauan Fable OER-05
 - `istaamala` · Leksikal · **sebagian** · Wiktionary استعمل-X-1; tinjauan Fable OER-05
 - `ijtamaa` · Leksikal · **sebagian** · Wiktionary اجتمع-VIII-1; tinjauan Fable OER-05
-- `saada` · Leksikal · **sebagian** · Wiktionary ساعد-III-1; audit 25 Nov 2026 (Form III–IX)
-- `qatala` · Leksikal · **sebagian** · Wiktionary قاتل-III-1; audit 25 Nov 2026 (Form III–IX)
-- `taallama` · Leksikal · **sebagian** · Wiktionary تعلم-V-1; audit 25 Nov 2026 (Form III–IX)
-- `taawana` · Leksikal · **sebagian** · Wiktionary تعاون-VI-1; audit 25 Nov 2026 (Form III–IX)
-- `inqataa` · Leksikal · **sebagian** · Wiktionary انقطع-VII-1; audit 25 Nov 2026 (Form III–IX)
-- `ihmarra` · Leksikal · **sebagian** · Wiktionary احمر-IX-1; audit 25 Nov 2026 (Form III–IX)
-- `nazama` · Leksikal · **sebagian** · Wiktionary نظم-II-1; audit 25 Nov 2026 (Form III–IX)
-- `arsala` · Leksikal · **sebagian** · Wiktionary أرسل-IV-1; audit 25 Nov 2026 (lanjutan)
+- `saada` · Leksikal · **sebagian** · Wiktionary ساعد-III-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `qatala` · Leksikal · **sebagian** · Wiktionary قاتل-III-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `taallama` · Leksikal · **sebagian** · Wiktionary تعلم-V-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `taawana` · Leksikal · **sebagian** · Wiktionary تعاون-VI-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `inqataa` · Leksikal · **sebagian** · Wiktionary انقطع-VII-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `ihmarra` · Leksikal · **sebagian** · Wiktionary احمر-IX-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `nazama` · Leksikal · **sebagian** · Wiktionary نظم-II-1; audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `arsala` · Leksikal · **sebagian** · Wiktionary أرسل-IV-1; audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
 - `m01` · Contoh · **model** · tinjauan Fable OER-05
 - `m01` · Pedagogis · **model** · tinjauan Fable OER-05
 - `m02` · Contoh · **model** · tinjauan Fable OER-05
@@ -232,70 +232,70 @@ Halaman: `/kaidah/masdar/` · 121 butir klaim.
 - `m19` · Pedagogis · **model** · tinjauan Fable OER-05
 - `m20` · Contoh · **model** · tinjauan Fable OER-05
 - `m20` · Pedagogis · **model** · tinjauan Fable OER-05
-- `m21` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m21` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m22` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m22` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m23` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m23` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m24` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m24` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m25` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m25` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m26` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m26` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m27` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m27` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m28` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m28` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m29` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m29` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m30` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m30` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m31` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m31` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m32` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m32` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m33` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m33` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m34` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m34` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m35` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m35` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m36` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m36` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m37` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m37` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m38` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m38` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1
-- `m39` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m39` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m40` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1, disunting putaran 2
-- `m40` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); disunting putaran 1, disunting putaran 2
-- `m41` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m41` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m42` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m42` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m43` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m43` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m44` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m44` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX)
-- `m45` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); disunting putaran 1
-- `m45` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); disunting putaran 1
-- `m46` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m46` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
-- `m47` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m47` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
-- `m48` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); disunting putaran 1
-- `m48` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); disunting putaran 1
-- `m49` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m49` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
-- `m50` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m50` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
-- `m51` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m51` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
-- `m52` · Contoh · **model** · audit 25 Nov 2026 (lanjutan)
-- `m52` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan)
+- `m21` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m21` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m22` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m22` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m23` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m23` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m24` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m24` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m25` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m25` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m26` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m26` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m27` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m27` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m28` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m28` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m29` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m29` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m30` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m30` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m31` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m31` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m32` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m32` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m33` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m33` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m34` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m34` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m35` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m35` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m36` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m36` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m37` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m37` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m38` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m38` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1
+- `m39` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m39` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m40` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1, disunting putaran 2
+- `m40` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05; disunting putaran 1, disunting putaran 2
+- `m41` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m41` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m42` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m42` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m43` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m43` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m44` · Contoh · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m44` · Pedagogis · **model** · audit 25 Nov 2026 (Form III–IX); tinjauan Fable OER-05
+- `m45` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05; disunting putaran 1
+- `m45` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05; disunting putaran 1
+- `m46` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m46` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m47` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m47` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m48` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05; disunting putaran 1
+- `m48` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05; disunting putaran 1
+- `m49` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m49` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m50` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m50` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m51` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m51` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m52` · Contoh · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
+- `m52` · Pedagogis · **model** · audit 25 Nov 2026 (lanjutan); tinjauan Fable OER-05
 
 ### Isim fā‘il dan maf‘ūl (OER-02b)
 
@@ -581,7 +581,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `pengumuman-perpustakaan:baris-5` · Contoh · **model** · tinjauan Fable OER-05
 - `pengumuman-perpustakaan:irab-n1` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah
 - `pengumuman-perpustakaan:irab-n2` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah
-- `pengumuman-perpustakaan:irab-n3` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1 — Menganalisis اسْتِعَارَةُ sebagai fā‘il adalah penerapan penulis atas bab fā‘il. Bab itu tidak membahas jār–majrūr yang menyela antara fi‘il dan fā‘il.
+- `pengumuman-perpustakaan:irab-n3` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1 — Menganalisis اسْتِعَارَةُ sebagai fā‘il adalah penerapan penulis atas bab fā‘il. Bab itu tidak membahas jar–majrūr yang menyela antara fi‘il dan fā‘il.
 - `pengumuman-perpustakaan:irab-n4` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; disunting putaran 1
 - `pengumuman-perpustakaan:gloss-تُعْلِنُ` · Leksikal · **bersumber** · keluarga akar aln (keyakinan high)
 - `pengumuman-perpustakaan:gloss-إِدَارَةُ` · Leksikal · **sebagian** · keluarga akar dwr (keyakinan medium)
@@ -607,7 +607,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `petunjuk-perpustakaan:baris-2` · Contoh · **model** · tinjauan Fable OER-05
 - `petunjuk-perpustakaan:baris-3` · Contoh · **model** · tinjauan Fable OER-05; disunting putaran 1
 - `petunjuk-perpustakaan:baris-4` · Contoh · **model** · tinjauan Fable OER-05
-- `petunjuk-perpustakaan:irab-n1` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1 — Sebab munculnya kasrah (menghindari dua sukun berurutan) adalah keterangan penulis, bukan isi bab sumber. Istilah majzūm mengikuti Ājurrūmiyyah; banyak ahli menyebut fi‘il amr mabnī ‘alā as-sukūn.
+- `petunjuk-perpustakaan:irab-n1` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1, disunting tinjauan PR — Sebab munculnya kasrah (menghindari dua sukun berurutan) adalah keterangan penulis, bukan isi bab sumber. Istilah majzūm mengikuti Ājurrūmiyyah; label mabnī ‘alā as-sukūn adalah rumusan yang umum dalam buku nahwu (mazhab Baṣrah) dan dicantumkan tanpa sumber tingkat bab.
 - `petunjuk-perpustakaan:irab-n2` · Kaidah · **bersumber** · Al-Ājurrūmiyyah
 - `petunjuk-perpustakaan:irab-n3` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā
 - `petunjuk-perpustakaan:irab-n4` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1 — قَبْلَ tidak tercantum di antara contoh ẓarf pada bab sumber (yang ditutup dengan “dan sejenisnya”).
@@ -645,13 +645,13 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `formulir-pendaftaran-kursus:irab-n1` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1 — Urutan khabar mendahului mubtada’ tidak diuraikan pada bab sumber; penulis menerapkan kaidah umum nahwu.
 - `formulir-pendaftaran-kursus:irab-n2` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah
 - `formulir-pendaftaran-kursus:irab-n3` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1 — Label bidang formulir bukan kalimat lengkap. Analisis sebagai mubtada’ adalah pilihan penulis; label juga dapat dibaca sebagai khabar bagi mubtada’ yang dihilangkan.
-- `formulir-pendaftaran-kursus:irab-n4` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1, disunting putaran 2 — Na‘t berbentuk feminin tunggal untuk jamak benda tak berakal belum dicek ke sumber tingkat bab; perlu tinjauan pengajar.
+- `formulir-pendaftaran-kursus:irab-n4` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1, disunting putaran 2 — Na‘at berbentuk feminin tunggal untuk jamak benda tak berakal belum dicek ke sumber tingkat bab; perlu tinjauan pengajar.
 - `formulir-pendaftaran-kursus:gloss-اِسْتِمَارَةُ` · Leksikal · **sebagian** · kosakata MSA msa-istimarah (partial)
 - `formulir-pendaftaran-kursus:gloss-التَّسْجِيلِ` · Leksikal · **bersumber** · keluarga akar sjl (keyakinan high)
 - `formulir-pendaftaran-kursus:gloss-دَوْرَةِ` · Leksikal · **sebagian** · keluarga akar dwr (keyakinan medium)
 - `formulir-pendaftaran-kursus:gloss-اللُّغَةِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `formulir-pendaftaran-kursus:gloss-الْعَرَبِيَّةِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
-- `formulir-pendaftaran-kursus:gloss-الطَّالِبِ` · Leksikal · **sebagian** · kosakata MSA msa-talib (partial) — Pada formulir bisa juga dibaca “pendaftar”: yang meminta tempat.
+- `formulir-pendaftaran-kursus:gloss-الطَّالِبِ` · Leksikal · **sebagian** · kosakata MSA msa-talib (partial); disunting tinjauan PR — Arti dasar: yang meminta atau mencari (lihat طَالِبُ الْوَظِيفَةِ pada bacaan lowongan); di sini: pelajar, peserta.
 - `formulir-pendaftaran-kursus:gloss-مَلْءُ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
 - `formulir-pendaftaran-kursus:gloss-الْحُقُولِ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary) — Jamak dari حَقْل; arti dasarnya ladang.
 - `formulir-pendaftaran-kursus:gloss-بِخَطٍّ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
@@ -698,7 +698,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `jadwal-kuliah:gloss-يَجِبُ` · Leksikal · **bersumber** · keluarga akar wjb (keyakinan high)
 - `jadwal-kuliah:gloss-الْحُضُورُ` · Leksikal · **bersumber** · keluarga akar hdr (keyakinan high)
 - `jadwal-kuliah:gloss-الْمَوْعِدِ` · Leksikal · **sebagian** · kosakata MSA msa-mawid (partial)
-- `jadwal-kuliah:soal-q1` · Pedagogis · **model** · tinjauan Fable OER-05
+- `jadwal-kuliah:soal-q1` · Pedagogis · **model** · tinjauan Fable OER-05; disunting tinjauan PR
 - `jadwal-kuliah:soal-q2` · Pedagogis · **model** · tinjauan Fable OER-05
 - `jadwal-kuliah:soal-q3` · Pedagogis · **model** · tinjauan Fable OER-05
 - `jadwal-kuliah:soal-q4` · Pedagogis · **model** · tinjauan Fable OER-05; disunting putaran 1
@@ -744,7 +744,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `berita-penutupan-jalan:baris-4` · Contoh · **model** · tinjauan Fable OER-05
 - `berita-penutupan-jalan:baris-5` · Contoh · **model** · tinjauan Fable OER-05
 - `berita-penutupan-jalan:irab-n1` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1, disunting putaran 2 — Uraian tā’ ta’nīth dan kasrah penghubung adalah keterangan penulis; bab sumber hanya menyatakan fi‘il māḍī berakhir fatḥah.
-- `berita-penutupan-jalan:irab-n2` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1 — Bilangan yang menggantikan ẓarf zamān karena di-iḍāfah-kan kepada isim waktu adalah penerapan penulis; bab ẓarf pada sumber hanya mencantumkan kata waktu.
+- `berita-penutupan-jalan:irab-n2` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 1, disunting tinjauan PR — Hanya aturan lawan jenis yang dikutip dari bab al-‘adad. Bahwa yang dihitung berupa jamak yang majrūr, dan bahwa bilangan yang di-iḍāfah-kan kepada isim waktu menggantikan ẓarf zamān, adalah penerapan penulis; bab ẓarf pada sumber hanya mencantumkan kata waktu.
 - `berita-penutupan-jalan:irab-n3` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā; Qaṭr an-Nadā; disunting putaran 1, disunting putaran 2 — Sebab mamnū‘ min aṣ-ṣarf (alif ta’nīth maqṣūrah) adalah keterangan penulis; bagian sumber yang dirujuk hanya menyatakan hukum isim yang tidak bertanwin.
 - `berita-penutupan-jalan:irab-n4` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah
 - `berita-penutupan-jalan:irab-n5` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Qaṭr an-Nadā; Al-Ājurrūmiyyah — Kedudukan مِنَ الْمُتَوَقَّعِ sebagai khabar yang didahulukan dan أَنْ ... sebagai mubtada’ muakhkhar adalah analisis umum nahwu yang diterapkan penulis; tidak ada bab sumber khusus untuk itu.
@@ -823,7 +823,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `lowongan-layanan-pelanggan:irab-n1` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; disunting putaran 1 — Penyebutan klausa أَنْ ... sebagai pengganti pelaku (nā’ib al-fā‘il) adalah penerapan penulis; bab sumber tidak membahas klausa maṣdar.
 - `lowongan-layanan-pelanggan:irab-n2` · Kaidah · **sebagian** · Syarḥ Ibn ‘Aqīl; Al-Ājurrūmiyyah — Sumber hanya menyatakan مَنْ sebagai isim mawṣūl; kedudukannya sebagai nā’ib al-fā‘il adalah penerapan penulis.
 - `lowongan-layanan-pelanggan:irab-n3` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; Qaṭr an-Nadā; disunting putaran 2
-- `lowongan-layanan-pelanggan:irab-n4` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā — Penggunaan gender sebagai penentu rujukan adalah penjelasan penulis. Sumber hanya menyatakan na‘t mengikuti man‘ūt dalam gender bila me-rafa‘-kan ḍamīr mustatir.
+- `lowongan-layanan-pelanggan:irab-n4` · Kaidah · **sebagian** · Al-Ājurrūmiyyah; Al-Ājurrūmiyyah; Qaṭr an-Nadā — Penggunaan gender sebagai penentu rujukan adalah penjelasan penulis. Sumber hanya menyatakan na‘at mengikuti man‘ūt dalam gender bila me-rafa‘-kan ḍamīr mustatir.
 - `lowongan-layanan-pelanggan:irab-n5` · Kaidah · **bersumber** · Al-Ājurrūmiyyah; disunting putaran 2
 - `lowongan-layanan-pelanggan:gloss-إِعْلَانُ` · Leksikal · **bersumber** · keluarga akar aln (keyakinan high)
 - `lowongan-layanan-pelanggan:gloss-وَظِيفَةٍ` · Leksikal · **sebagian** · kosakata MSA msa-wazifah (partial)
@@ -845,7 +845,7 @@ Halaman: `/belajar/bacaan-dokumen/` · 282 butir klaim.
 - `lowongan-layanan-pelanggan:gloss-يَبْدَأُ` · Leksikal · **bersumber** · keluarga akar bda (keyakinan high)
 - `lowongan-layanan-pelanggan:gloss-بِدَايَةِ` · Leksikal · **sebagian** · keluarga akar bda (keyakinan medium)
 - `lowongan-layanan-pelanggan:gloss-الرَّاتِبُ` · Leksikal · **sebagian** · kosakata MSA msa-ratib (partial)
-- `lowongan-layanan-pelanggan:gloss-حَسَبَ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary)
+- `lowongan-layanan-pelanggan:gloss-حَسَبَ` · Leksikal · **sebagian** · entri kamus tunggal (Wiktionary); disunting tinjauan PR — Di sini حَسَبَ berakhir fatḥah dan berfungsi sebagai muḍāf bagi الْخِبْرَةِ (majrūr).
 - `lowongan-layanan-pelanggan:gloss-الْخِبْرَةِ` · Leksikal · **bersumber** · keluarga akar khbr (keyakinan high)
 - `lowongan-layanan-pelanggan:gloss-تُقَدَّمُ` · Leksikal · **bersumber** · keluarga akar qdm (keyakinan high)
 - `lowongan-layanan-pelanggan:gloss-الطَّلَبَاتُ` · Leksikal · **sebagian** · kosakata MSA msa-talab (partial)

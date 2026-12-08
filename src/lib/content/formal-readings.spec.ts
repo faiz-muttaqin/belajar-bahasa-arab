@@ -6,9 +6,9 @@ import {
 	formalReadings,
 	READING_KINDS,
 	REQUIRED_READING_KINDS,
-	unvoweledTokens,
-	validateFormalReadings
+	unvoweledTokens
 } from './formal-readings.js';
+import { validateFormalReadings } from './formal-readings-validate.js';
 
 describe('OER-03 formal readings', () => {
 	it('passes the structural validator', () => {

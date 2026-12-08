@@ -15,7 +15,7 @@ export const irabSources = {
 	kanaInna: ajurrumiyyah(
 		'Bāb al-‘awāmil ad-dākhilah ‘alā al-mubtada’ wa-l-khabar: kāna wa-akhawātuhā, inna wa-akhawātuhā'
 	),
-	naat: ajurrumiyyah('Bāb an-na‘t'),
+	naat: ajurrumiyyah('Bāb an-na‘at'),
 	atf: ajurrumiyyah('Bāb al-‘aṭf: ma‘ṭūf mengikuti rafa‘, naṣab, khafḍ dan jazm ma‘ṭūf ‘alaih'),
 	mafulBih: ajurrumiyyah('Bāb al-maf‘ūl bih'),
 	masdar: ajurrumiyyah('Bāb al-maṣdar'),
@@ -42,7 +42,7 @@ export const irabSources = {
 	qatrNaat: chapter(
 		'Qaṭr an-Nadā (Wikisource Arab)',
 		qatrUrl,
-		'Bab at-tawābi‘, an-na‘t: mengikuti man‘ūt dalam i‘rāb, ta‘rīf/tankīr, dan tadhkīr/ta’nīth bila me-rafa‘-kan ḍamīr mustatir'
+		'Bab at-tawābi‘, an-na‘at: mengikuti man‘ūt dalam i‘rāb, ta‘rīf/tankīr, dan tadhkīr/ta’nīth bila me-rafa‘-kan ḍamīr mustatir'
 	),
 	qatrKhafd: chapter(
 		'Qaṭr an-Nadā (Wikisource Arab)',
@@ -62,7 +62,7 @@ export const irabSources = {
 	qatrAdad: chapter(
 		'Qaṭr an-Nadā (Wikisource Arab)',
 		qatrUrl,
-		'Bab al-‘adad: tiga sampai sepuluh diikuti jamak yang majrūr, contoh سَبْعَ لَيَالٍ وَثَمَانِيَةَ أَيَّامٍ'
+		'Bab al-‘adad: tiga sampai sembilan, dan sepuluh bila tidak majemuk, berlawanan jenis dengan yang dihitung (bertā’ marbūṭah bersama kata maskulin)'
 	),
 	aqilMawsul: chapter(
 		'Syarḥ Ibn ‘Aqīl (Wikisource Arab)',

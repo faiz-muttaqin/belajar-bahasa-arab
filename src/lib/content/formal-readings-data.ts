@@ -299,21 +299,21 @@ const readings: FormalReading[] = [
 				id: 'n3',
 				lineIndex: 2,
 				phrase: 'يُمْكِنُ لِلطُّلَّابِ وَالْمُوَظَّفِينَ اسْتِعَارَةُ الْكُتُبِ',
-				note: 'يُمْكِنُ adalah fi‘il. لِلطُّلَّابِ adalah jār–majrūr; الْمُوَظَّفِينَ di-‘aṭaf-kan sehingga ikut majrūr, dengan tanda yā’ (jamak mudhakkar sālim; nūn menggantikan tanwin). اسْتِعَارَةُ adalah fā‘il bagi يُمْكِنُ yang marfū‘ dan muḍāf; الْكُتُبِ adalah muḍāf ilaih.',
+				note: 'يُمْكِنُ adalah fi‘il. لِلطُّلَّابِ adalah jar–majrūr; الْمُوَظَّفِينَ di-‘aṭaf-kan sehingga ikut majrūr, dengan tanda yā’ (jamak mudhakkar sālim; nūn menggantikan tanwin). اسْتِعَارَةُ adalah fā‘il bagi يُمْكِنُ yang marfū‘ dan muḍāf; الْكُتُبِ adalah muḍāf ilaih.',
 				sources: [s.fail, s.atf, s.qatrTypes],
 				caveat:
-					'Menganalisis اسْتِعَارَةُ sebagai fā‘il adalah penerapan penulis atas bab fā‘il. Bab itu tidak membahas jār–majrūr yang menyela antara fi‘il dan fā‘il.'
+					'Menganalisis اسْتِعَارَةُ sebagai fā‘il adalah penerapan penulis atas bab fā‘il. Bab itu tidak membahas jar–majrūr yang menyela antara fi‘il dan fā‘il.'
 			},
 			{
 				id: 'n4',
 				lineIndex: 3,
 				phrase: 'الْمَكْتَبَةُ مَفْتُوحَةٌ لِلْجَمِيعِ',
-				note: 'Kalimat nominal: الْمَكْتَبَةُ adalah mubtada’ marfū‘ dan مَفْتُوحَةٌ adalah khabar marfū‘ yang sesuai gendernya. لِلْجَمِيعِ adalah jār–majrūr yang melengkapi khabar.',
+				note: 'Kalimat nominal: الْمَكْتَبَةُ adalah mubtada’ marfū‘ dan مَفْتُوحَةٌ adalah khabar marfū‘ yang sesuai gendernya. لِلْجَمِيعِ adalah jar–majrūr yang melengkapi khabar.',
 				sources: [s.mubtada]
 			}
 		],
 		criticalNote:
-			'اسْتِعَارَة di perpustakaan berarti meminjam; kata yang sama dalam ilmu balaghah berarti metafora. Teks tidak menyebut biaya, jumlah buku atau lama peminjaman. Bentuk أَعْلَنَ عَنْ dan يُمْكِنُ لِـ lazim dalam bahasa resmi modern, tetapi sebagian pedoman bahasa lebih memilih أَعْلَنَ افْتِتَاحَ dan يُمْكِنُ الطُّلَّابَ.',
+			'اسْتِعَارَة di perpustakaan berarti meminjam; kata yang sama dalam ilmu balaghah berarti metafora. Teks tidak menyebut biaya, jumlah buku atau lama peminjaman. Bentuk أَعْلَنَ عَنْ dan يُمْكِنُ لِـ lazim dalam bahasa resmi modern; bentuk tanpa عَنْ dan tanpa لِـ (أَعْلَنَ افْتِتَاحَ, يُمْكِنُ الطُّلَّابَ) juga benar dan terasa lebih klasik. Ini catatan proyek, tanpa sumber.',
 		status: 'draft'
 	},
 	{
@@ -464,8 +464,7 @@ const readings: FormalReading[] = [
 					'Surat permohonan cuti'
 				],
 				correct: 1,
-				reason:
-					'Judul menyebut جَدْوَلُ الْمُحَاضَرَاتِ dan tiap baris berisi hari, kegiatan, tempat dan jam.'
+				reason: 'Judul menyebut جَدْوَلُ الْمُحَاضَرَاتِ dan empat baris pertama diawali nama hari.'
 			},
 			{
 				id: 'q2',
@@ -506,7 +505,7 @@ const readings: FormalReading[] = [
 				id: 'n1',
 				lineIndex: 0,
 				phrase: 'مُحَاضَرَةُ الِاقْتِصَادِ فِي الْقَاعَةِ الْأُولَى',
-				note: 'Sesudah titik dua terdapat kalimat nominal: مُحَاضَرَةُ adalah mubtada’ marfū‘ dan muḍāf, الِاقْتِصَادِ adalah muḍāf ilaih yang majrūr, dan فِي الْقَاعَةِ adalah khabar berupa jār–majrūr. الْأُولَى adalah na‘t bagi الْقَاعَةِ yang majrūr; kasrahnya tidak tampak karena kata itu berakhir alif maqṣūrah.',
+				note: 'Sesudah titik dua terdapat kalimat nominal: مُحَاضَرَةُ adalah mubtada’ marfū‘ dan muḍāf, الِاقْتِصَادِ adalah muḍāf ilaih yang majrūr, dan فِي الْقَاعَةِ adalah khabar berupa jar–majrūr. الْأُولَى adalah na‘at bagi الْقَاعَةِ yang majrūr; kasrahnya tidak tampak karena kata itu berakhir alif maqṣūrah.',
 				sources: [s.mubtada, s.naat, s.qatrTaqdir],
 				caveat:
 					'Kata يَوْمُ الْأَحَدِ sebelum titik dua adalah penanda baris jadwal dan tidak dianalisis sebagai bagian kalimat; sebagai judul baris ia dibaca rafa‘, sedangkan di dalam kalimat (يَوْمَ الْأَحَدِ pada bacaan pengumuman) ia manṣūb sebagai ẓarf.'
@@ -529,7 +528,7 @@ const readings: FormalReading[] = [
 				id: 'n4',
 				lineIndex: 4,
 				phrase: 'يَجِبُ عَلَى الطُّلَّابِ الْحُضُورُ',
-				note: 'الْحُضُورُ adalah fā‘il bagi يَجِبُ yang marfū‘. عَلَى الطُّلَّابِ adalah jār–majrūr, bukan fā‘il, sehingga tidak menentukan akhiran الْحُضُورُ.',
+				note: 'الْحُضُورُ adalah fā‘il bagi يَجِبُ yang marfū‘. عَلَى الطُّلَّابِ adalah jar–majrūr, bukan fā‘il, sehingga tidak menentukan akhiran الْحُضُورُ.',
 				sources: [s.fail, s.qatrFail, s.makhfudat]
 			}
 		],
@@ -706,10 +705,10 @@ const readings: FormalReading[] = [
 				id: 'n1',
 				lineIndex: 0,
 				phrase: 'أَحْضِرِ الْهُوِيَّةَ',
-				note: 'أَحْضِرِ adalah fi‘il amr. Bentuk dasarnya أَحْضِرْ dengan sukūn, sesuai keterangan bahwa fi‘il amr itu majzūm; kasrah pada ر muncul karena kata sesudahnya berawalan hamzah waṣl pada ال. Fā‘il-nya ḍamīr mustatir (أَنْتَ). الْهُوِيَّةَ adalah maf‘ūl bih yang manṣūb.',
+				note: 'أَحْضِرِ adalah fi‘il amr. Bentuk dasarnya أَحْضِرْ dengan sukūn, mabnī ‘alā as-sukūn (Ājurrūmiyyah menyebutnya majzūm); kasrah pada ر muncul karena kata sesudahnya berawalan hamzah waṣl pada ال. Fā‘il-nya ḍamīr mustatir (أَنْتَ). الْهُوِيَّةَ adalah maf‘ūl bih yang manṣūb.',
 				sources: [s.af_al, s.mafulBih],
 				caveat:
-					'Sebab munculnya kasrah (menghindari dua sukun berurutan) adalah keterangan penulis, bukan isi bab sumber. Istilah majzūm mengikuti Ājurrūmiyyah; banyak ahli menyebut fi‘il amr mabnī ‘alā as-sukūn.'
+					'Sebab munculnya kasrah (menghindari dua sukun berurutan) adalah keterangan penulis, bukan isi bab sumber. Istilah majzūm mengikuti Ājurrūmiyyah; label mabnī ‘alā as-sukūn adalah rumusan yang umum dalam buku nahwu (mazhab Baṣrah) dan dicantumkan tanpa sumber tingkat bab.'
 			},
 			{
 				id: 'n2',
@@ -722,14 +721,14 @@ const readings: FormalReading[] = [
 				id: 'n3',
 				lineIndex: 1,
 				phrase: 'بِصَوْتٍ عَالٍ',
-				note: 'صَوْتٍ majrūr oleh huruf بِ (kasrah dan tanwin). عَالٍ adalah na‘t bagi صَوْتٍ; keduanya nakirah. Ia isim manqūṣ: kasrah majrūr-nya tersembunyi dan yā’ tidak ditulis karena tanwin.',
+				note: 'صَوْتٍ majrūr oleh huruf بِ (kasrah dan tanwin). عَالٍ adalah na‘at bagi صَوْتٍ; keduanya nakirah. Ia isim manqūṣ: kasrah majrūr-nya tersembunyi dan yā’ tidak ditulis karena tanwin.',
 				sources: [s.makhfudat, s.naat, s.qatrTaqdir]
 			},
 			{
 				id: 'n4',
 				lineIndex: 2,
 				phrase: 'قَبْلَ انْتِهَاءِ الْأُسْبُوعِ الثَّانِي',
-				note: 'قَبْلَ adalah keterangan waktu yang manṣūb dan muḍāf. انْتِهَاءِ adalah muḍāf ilaih yang majrūr dan sekaligus muḍāf bagi الْأُسْبُوعِ. الثَّانِي adalah na‘t bagi الْأُسْبُوعِ; ia manqūṣ, sehingga tanda majrūr-nya diperkirakan (kasrah muqaddarah).',
+				note: 'قَبْلَ adalah keterangan waktu yang manṣūb dan muḍāf. انْتِهَاءِ adalah muḍāf ilaih yang majrūr dan sekaligus muḍāf bagi الْأُسْبُوعِ. الثَّانِي adalah na‘at bagi الْأُسْبُوعِ; ia manqūṣ, sehingga tanda majrūr-nya diperkirakan (kasrah muqaddarah).',
 				sources: [s.zharf, s.makhfudat, s.naat, s.qatrTaqdir],
 				caveat:
 					'قَبْلَ tidak tercantum di antara contoh ẓarf pada bab sumber (yang ditutup dengan “dan sejenisnya”).'
@@ -802,7 +801,7 @@ const readings: FormalReading[] = [
 				lemma: 'طَالِب',
 				meaning: 'pelajar, peserta',
 				link: { kind: 'kosakata', id: 'msa-talib' },
-				note: 'Pada formulir bisa juga dibaca “pendaftar”: yang meminta tempat.'
+				note: 'Arti dasar: yang meminta atau mencari (lihat طَالِبُ الْوَظِيفَةِ pada bacaan lowongan); di sini: pelajar, peserta.'
 			},
 			{ form: 'مَلْءُ', lemma: 'مَلْء', meaning: 'pengisian', link: { kind: 'lemma', id: 'mal' } },
 			{
@@ -913,7 +912,7 @@ const readings: FormalReading[] = [
 				id: 'n1',
 				lineIndex: 0,
 				phrase: 'عَلَى الطَّالِبِ مَلْءُ جَمِيعِ الْحُقُولِ',
-				note: 'عَلَى الطَّالِبِ adalah khabar berupa jār–majrūr yang didahulukan. مَلْءُ adalah mubtada’ yang marfū‘ dan muḍāf. جَمِيعِ adalah muḍāf ilaih dan sekaligus muḍāf bagi الْحُقُولِ.',
+				note: 'عَلَى الطَّالِبِ adalah khabar berupa jar–majrūr yang didahulukan. مَلْءُ adalah mubtada’ yang marfū‘ dan muḍāf. جَمِيعِ adalah muḍāf ilaih dan sekaligus muḍāf bagi الْحُقُولِ.',
 				sources: [s.mubtada, s.makhfudat],
 				caveat:
 					'Urutan khabar mendahului mubtada’ tidak diuraikan pada bab sumber; penulis menerapkan kaidah umum nahwu.'
@@ -922,14 +921,14 @@ const readings: FormalReading[] = [
 				id: 'n2',
 				lineIndex: 0,
 				phrase: 'بِخَطٍّ وَاضِحٍ',
-				note: 'خَطٍّ majrūr oleh huruf بِ (kasrah dan tanwin). وَاضِحٍ adalah na‘t bagi خَطٍّ; keduanya nakirah dan majrūr.',
+				note: 'خَطٍّ majrūr oleh huruf بِ (kasrah dan tanwin). وَاضِحٍ adalah na‘at bagi خَطٍّ; keduanya nakirah dan majrūr.',
 				sources: [s.makhfudat, s.naat]
 			},
 			{
 				id: 'n3',
 				lineIndex: 1,
 				phrase: 'الِاسْمُ الْكَامِلُ',
-				note: 'الِاسْمُ adalah mubtada’ yang marfū‘ dan الْكَامِلُ adalah na‘t-nya; keduanya ma‘rifah dan marfū‘. Khabar tidak ditulis karena akan diisi oleh pengisi formulir.',
+				note: 'الِاسْمُ adalah mubtada’ yang marfū‘ dan الْكَامِلُ adalah na‘at-nya; keduanya ma‘rifah dan marfū‘. Khabar tidak ditulis karena akan diisi oleh pengisi formulir.',
 				sources: [s.mubtada, s.naat],
 				caveat:
 					'Label bidang formulir bukan kalimat lengkap. Analisis sebagai mubtada’ adalah pilihan penulis; label juga dapat dibaca sebagai khabar bagi mubtada’ yang dihilangkan.'
@@ -938,10 +937,10 @@ const readings: FormalReading[] = [
 				id: 'n4',
 				lineIndex: 7,
 				phrase: 'لَا تُقْبَلُ الِاسْتِمَارَاتُ النَّاقِصَةُ',
-				note: 'لَا adalah penafian dan tidak beramal, sehingga تُقْبَلُ tetap marfū‘. تُقْبَلُ adalah fi‘il muḍāri‘ mabnī lil-majhūl (awalnya diḍammahkan, huruf sebelum akhir difatḥahkan). الِاسْتِمَارَاتُ adalah nā’ib al-fā‘il yang marfū‘, dan النَّاقِصَةُ adalah na‘t-nya yang marfū‘.',
+				note: 'لَا adalah penafian dan tidak beramal, sehingga تُقْبَلُ tetap marfū‘. تُقْبَلُ adalah fi‘il muḍāri‘ mabnī lil-majhūl (awalnya diḍammahkan, huruf sebelum akhir difatḥahkan). الِاسْتِمَارَاتُ adalah nā’ib al-fā‘il yang marfū‘, dan النَّاقِصَةُ adalah na‘at-nya yang marfū‘.',
 				sources: [s.naibFail, s.naat, s.qatrNaat],
 				caveat:
-					'Na‘t berbentuk feminin tunggal untuk jamak benda tak berakal belum dicek ke sumber tingkat bab; perlu tinjauan pengajar.'
+					'Na‘at berbentuk feminin tunggal untuk jamak benda tak berakal belum dicek ke sumber tingkat bab; perlu tinjauan pengajar.'
 			}
 		],
 		criticalNote:

@@ -77,8 +77,8 @@
 			{/each}
 		</ol>
 		<p class="mt-3 text-sm text-muted-foreground">
-			Terjemahan disusun untuk proyek ini dan menjaga susunan kalimat Arab; rumus tetap
-			diterjemahkan sebagai satu kesatuan.
+			Terjemahan mengikuti makna per kalimat, bukan urutan kata Arab; rumus tetap diterjemahkan
+			sebagai satu kesatuan.
 		</p>
 	</details>
 

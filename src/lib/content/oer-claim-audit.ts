@@ -90,7 +90,7 @@ const participleTaskAudit = (id: string) => {
 };
 const masdarTaskAudit = (id: string) => {
 	const n = number(id);
-	return n <= 20 ? OER05 : n <= 44 ? AUDIT_NOV25_B : AUDIT_NOV25_C;
+	return n <= 20 ? OER05 : `${n <= 44 ? AUDIT_NOV25_B : AUDIT_NOV25_C}; ${OER05}`;
 };
 const pairAudit = (index: number) =>
 	index < 6 ? AUDIT_NOV20 : index < 15 ? AUDIT_NOV25_B : AUDIT_NOV25_C;
@@ -153,7 +153,7 @@ export function buildOerClaimAudit(): AuditRow[] {
 			material: 'masdar',
 			id: rule.id,
 			claim: 'kaidah',
-			status: audited(key, rule.id === 'masdar-form-ii-iv' ? 'sebagian' : 'sebagian'),
+			status: audited(key, 'sebagian'),
 			evidence: withChange(
 				key,
 				'LibreTexts Elementary Arabic 5.2 (konsep) dan baris tabel verba Wiktionary'
@@ -167,7 +167,7 @@ export function buildOerClaimAudit(): AuditRow[] {
 			id: lexeme.id,
 			claim: 'leksikal',
 			status: 'sebagian',
-			evidence: `Wiktionary ${lexeme.dataId}; ${index < 5 ? OER05 : index < 12 ? AUDIT_NOV25_B : AUDIT_NOV25_C}`
+			evidence: `Wiktionary ${lexeme.dataId}; ${index < 5 ? OER05 : `${index < 12 ? AUDIT_NOV25_B : AUDIT_NOV25_C}; ${OER05}`}`
 		});
 	});
 	for (const task of masdarTasks) {

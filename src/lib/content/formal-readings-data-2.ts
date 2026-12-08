@@ -217,7 +217,7 @@ const readings: FormalReading[] = [
 				id: 'n1',
 				lineIndex: 0,
 				phrase: 'السَّيِّدُ الْمُدِيرُ الْمُحْتَرَمُ',
-				note: 'Ketiga kata berakhir ḍammah dan ma‘rifah. الْمُحْتَرَمُ adalah na‘t yang mengikuti yang diterangkannya dalam rafa‘ dan ta‘rīf.',
+				note: 'Ketiga kata berakhir ḍammah dan ma‘rifah. الْمُحْتَرَمُ adalah na‘at yang mengikuti yang diterangkannya dalam rafa‘ dan ta‘rīf.',
 				sources: [s.naat],
 				caveat:
 					'Kedudukan sapaan pembuka surat dan kedudukan الْمُدِيرُ tidak dianalisis di sini; bab sumber tidak membahas sapaan surat.'
@@ -226,7 +226,7 @@ const readings: FormalReading[] = [
 				id: 'n2',
 				lineIndex: 1,
 				phrase: 'تَحِيَّةً طَيِّبَةً',
-				note: 'تَحِيَّةً manṣūb (fatḥah dan tanwin) dan طَيِّبَةً adalah na‘t-nya yang juga manṣūb. Sumber menggolongkan maṣdar yang manṣūb sebagai maf‘ūl muṭlaq.',
+				note: 'تَحِيَّةً manṣūb (fatḥah dan tanwin) dan طَيِّبَةً adalah na‘at-nya yang juga manṣūb. Sumber menggolongkan maṣdar yang manṣūb sebagai maf‘ūl muṭlaq.',
 				sources: [s.masdar, s.naat],
 				caveat:
 					'Anggapan bahwa ada fi‘il yang dihilangkan (seperti أُحَيِّيكُمْ) adalah tafsir lazim yang diterapkan penulis; bab sumber tidak membahas rumus surat.'
@@ -486,7 +486,7 @@ const readings: FormalReading[] = [
 				id: 'n1',
 				lineIndex: 0,
 				phrase: 'أَعْلَنَتِ الْبَلَدِيَّةُ أَمْسِ إِغْلَاقَ الشَّارِعِ الرَّئِيسِيِّ',
-				note: 'أَعْلَنَ adalah fi‘il māḍī yang mabnī pada fatḥah (pada huruf nūn); sumber menyatakan fi‘il māḍī selalu berakhir fatḥah. تْ adalah tā’ ta’nīth yang aslinya sukun; ia diberi kasrah karena bertemu lām bersukun pada الْ sesudahnya (hamzah waṣl tidak dilafalkan ketika bersambung). الْبَلَدِيَّةُ adalah fā‘il yang marfū‘. إِغْلَاقَ adalah maf‘ūl bih yang manṣūb dan muḍāf; الشَّارِعِ adalah muḍāf ilaih yang majrūr, dan الرَّئِيسِيِّ adalah na‘t-nya yang majrūr.',
+				note: 'أَعْلَنَ adalah fi‘il māḍī yang mabnī pada fatḥah (pada huruf nūn); sumber menyatakan fi‘il māḍī selalu berakhir fatḥah. تْ adalah tā’ ta’nīth yang aslinya sukun; ia diberi kasrah karena bertemu lām bersukun pada الْ sesudahnya (hamzah waṣl tidak dilafalkan ketika bersambung). الْبَلَدِيَّةُ adalah fā‘il yang marfū‘. إِغْلَاقَ adalah maf‘ūl bih yang manṣūb dan muḍāf; الشَّارِعِ adalah muḍāf ilaih yang majrūr, dan الرَّئِيسِيِّ adalah na‘at-nya yang majrūr.',
 				sources: [s.fail, s.mafulBih, s.naat, s.af_al],
 				caveat:
 					'Uraian tā’ ta’nīth dan kasrah penghubung adalah keterangan penulis; bab sumber hanya menyatakan fi‘il māḍī berakhir fatḥah.'
@@ -495,16 +495,16 @@ const readings: FormalReading[] = [
 				id: 'n2',
 				lineIndex: 1,
 				phrase: 'ثَلَاثَةَ أَيَّامٍ',
-				note: 'ثَلَاثَةَ menempati kedudukan keterangan waktu sehingga manṣūb, dan ia muḍāf. أَيَّامٍ adalah muḍāf ilaih yang majrūr: bilangan tiga sampai sepuluh diikuti jamak yang majrūr.',
+				note: 'ثَلَاثَةَ menempati kedudukan keterangan waktu sehingga manṣūb, dan ia muḍāf. Ia bertā’ marbūṭah karena yang dihitung (يَوْم) maskulin: bilangan tiga sampai sembilan berlawanan jenis dengan yang dihitung. أَيَّامٍ adalah muḍāf ilaih yang majrūr.',
 				sources: [s.zharf, s.qatrAdad],
 				caveat:
-					'Bilangan yang menggantikan ẓarf zamān karena di-iḍāfah-kan kepada isim waktu adalah penerapan penulis; bab ẓarf pada sumber hanya mencantumkan kata waktu.'
+					'Hanya aturan lawan jenis yang dikutip dari bab al-‘adad. Bahwa yang dihitung berupa jamak yang majrūr, dan bahwa bilangan yang di-iḍāfah-kan kepada isim waktu menggantikan ẓarf zamān, adalah penerapan penulis; bab ẓarf pada sumber hanya mencantumkan kata waktu.'
 			},
 			{
 				id: 'n3',
 				lineIndex: 2,
 				phrase: 'سَتَسْلُكُ الْحَافِلَاتُ طُرُقًا أُخْرَى',
-				note: 'الْحَافِلَاتُ adalah fā‘il yang marfū‘ dan طُرُقًا adalah maf‘ūl bih yang manṣūb (fatḥah dan tanwin). أُخْرَى adalah na‘t bagi طُرُقًا dan juga manṣūb; ia isim maqṣūr, sehingga fatḥah-nya tidak tampak. Ia juga tidak bertanwin karena mamnū‘ min aṣ-ṣarf (berakhir alif ta’nīth maqṣūrah).',
+				note: 'الْحَافِلَاتُ adalah fā‘il yang marfū‘ dan طُرُقًا adalah maf‘ūl bih yang manṣūb (fatḥah dan tanwin). أُخْرَى adalah na‘at bagi طُرُقًا dan juga manṣūb; ia isim maqṣūr, sehingga fatḥah-nya tidak tampak. Ia juga tidak bertanwin karena mamnū‘ min aṣ-ṣarf (berakhir alif ta’nīth maqṣūrah).',
 				sources: [s.fail, s.mafulBih, s.naat, s.qatrTaqdir, s.qatrMamnu],
 				caveat:
 					'Sebab mamnū‘ min aṣ-ṣarf (alif ta’nīth maqṣūrah) adalah keterangan penulis; bagian sumber yang dirujuk hanya menyatakan hukum isim yang tidak bertanwin.'
@@ -513,7 +513,7 @@ const readings: FormalReading[] = [
 				id: 'n4',
 				lineIndex: 3,
 				phrase: 'بِاسْتِخْدَامِ الطَّرِيقِ الْغَرْبِيِّ',
-				note: 'بِ adalah ḥarf jarr, sehingga اسْتِخْدَامِ majrūr dan muḍāf. الطَّرِيقِ adalah muḍāf ilaih, dan الْغَرْبِيِّ adalah na‘t-nya yang majrūr dan ma‘rifah.',
+				note: 'بِ adalah ḥarf jarr, sehingga اسْتِخْدَامِ majrūr dan muḍāf. الطَّرِيقِ adalah muḍāf ilaih, dan الْغَرْبِيِّ adalah na‘at-nya yang majrūr dan ma‘rifah.',
 				sources: [s.makhfudat, s.naat]
 			},
 			{
@@ -691,8 +691,7 @@ const readings: FormalReading[] = [
 			{
 				form: 'التَّوْفِيقَ',
 				lemma: 'تَوْفِيق',
-				meaning:
-					'keberhasilan (diserap ke bahasa Indonesia sebagai taufik: keberhasilan atas pertolongan Allah)',
+				meaning: 'keberhasilan; bandingkan kata serapan taufik',
 				link: { kind: 'lemma', id: 'tawfiq' }
 			}
 		],
@@ -789,7 +788,7 @@ const readings: FormalReading[] = [
 			}
 		],
 		criticalNote:
-			'Pemberitahuan tidak memberi alasan pemindahan. التَّوْفِيق dalam ucapan penutup adalah ungkapan harapan keberhasilan yang lazim di teks resmi; kata itu juga dipakai dalam konteks keagamaan, jadi terjemahan mengikuti konteks.',
+			'Pemberitahuan tidak memberi alasan pemindahan. التَّوْفِيق dalam ucapan penutup adalah ungkapan harapan keberhasilan yang lazim di teks resmi; kata itu juga dipakai dalam konteks keagamaan, jadi terjemahan mengikuti konteks. Nuansa keagamaannya masuk daftar tinjauan ustadz.',
 		status: 'draft'
 	},
 	{
@@ -944,7 +943,8 @@ const readings: FormalReading[] = [
 				form: 'حَسَبَ',
 				lemma: 'حَسَب',
 				meaning: 'sesuai dengan',
-				link: { kind: 'lemma', id: 'hasab' }
+				link: { kind: 'lemma', id: 'hasab' },
+				note: 'Di sini حَسَبَ berakhir fatḥah dan berfungsi sebagai muḍāf bagi الْخِبْرَةِ (majrūr).'
 			},
 			{
 				form: 'الْخِبْرَةِ',
@@ -1072,10 +1072,10 @@ const readings: FormalReading[] = [
 				id: 'n4',
 				lineIndex: 4,
 				phrase: 'مَوْقِعِ الشَّرِكَةِ الْإِلِكْتْرُونِيِّ',
-				note: 'مَوْقِعِ adalah muḍāf, الشَّرِكَةِ adalah muḍāf ilaih, dan الْإِلِكْتْرُونِيِّ adalah na‘t. Karena الشَّرِكَةِ feminin sedangkan الْإِلِكْتْرُونِيِّ maskulin, na‘t itu menerangkan مَوْقِعِ (maskulin), bukan الشَّرِكَةِ.',
+				note: 'مَوْقِعِ adalah muḍāf, الشَّرِكَةِ adalah muḍāf ilaih, dan الْإِلِكْتْرُونِيِّ adalah na‘at. Karena الشَّرِكَةِ feminin sedangkan الْإِلِكْتْرُونِيِّ maskulin, na‘at itu menerangkan مَوْقِعِ (maskulin), bukan الشَّرِكَةِ.',
 				sources: [s.makhfudat, s.naat, s.qatrNaat],
 				caveat:
-					'Penggunaan gender sebagai penentu rujukan adalah penjelasan penulis. Sumber hanya menyatakan na‘t mengikuti man‘ūt dalam gender bila me-rafa‘-kan ḍamīr mustatir.'
+					'Penggunaan gender sebagai penentu rujukan adalah penjelasan penulis. Sumber hanya menyatakan na‘at mengikuti man‘ūt dalam gender bila me-rafa‘-kan ḍamīr mustatir.'
 			},
 			{
 				id: 'n5',

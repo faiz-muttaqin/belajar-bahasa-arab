@@ -15,7 +15,7 @@ export const nisbahSources = {
 		usage: 'Rujukan kesesuaian na‘at; contoh dibuat mandiri'
 	},
 	ajurrumiyyah: {
-		label: 'Al-Ājurrūmiyyah (Wikisource Arab) · bab mubtada’ wa-khabar dan bab na‘t',
+		label: 'Al-Ājurrūmiyyah (Wikisource Arab) · bab mubtada’ wa-khabar dan bab na‘at',
 		href: 'https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A2%D8%AC%D8%B1%D9%88%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%86%D8%AD%D9%88',
 		license: 'CC BY-SA 4.0 (salinan digital); teks asli domain publik',
 		usage: 'Mubtada’ marfū‘; na‘at mengikuti dalam i‘rab dan ta‘rīf/tankīr; tidak menyalin contoh'

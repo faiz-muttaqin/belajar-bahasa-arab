@@ -96,6 +96,16 @@ export const oerReviewLedger: {
 				'masdar:masdar-form-ii-iv',
 				'masdar:m40'
 			]
+		},
+		{
+			round: 'tinjauan PR',
+			keys: [
+				...reading('jadwal-kuliah', 'soal-q1'),
+				...reading('petunjuk-perpustakaan', 'irab-n1'),
+				...reading('formulir-pendaftaran-kursus', 'gloss-الطَّالِبِ'),
+				...reading('berita-penutupan-jalan', 'irab-n2'),
+				...reading('lowongan-layanan-pelanggan', 'gloss-حَسَبَ')
+			]
 		}
 	],
 	flagged: ['participle:part-103'],
