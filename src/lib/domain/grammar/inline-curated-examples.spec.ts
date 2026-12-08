@@ -9,7 +9,8 @@ import {
 	resolveInlineGrammarExample,
 	resolveInlinePhraseExample,
 	searchInlineExampleChoices,
-	validateInlineFrameRegistry
+	validateInlineFrameRegistry,
+	variantProblems
 } from './inline-curated-examples.js';
 
 describe('D-05a inline edit registry — source and morphology', () => {
@@ -206,5 +207,96 @@ describe('D-05a G-03 source-linked phrase and case contracts', () => {
 		expect(first.map((item) => item.id)).toEqual(['preposition-house', 'preposition-idafah']);
 		const third = searchInlineExampleChoices('phrase', 'preposition-idafah', 2, '');
 		expect(third.map((item) => item.id)).toEqual(['preposition-idafah']);
+	});
+});
+
+describe('D-05 G-03 idafah-door: the original card and four authored iḍāfah phrases', () => {
+	const ids = [
+		'idafah-door-school',
+		'idafah-door-book-teacher',
+		'idafah-door-house-boy',
+		'idafah-door-letter-student'
+	];
+
+	it('makes the static card interactive at both positions', () => {
+		expect(validateInlineFrameRegistry()).toEqual([]);
+		expect(canEditInlineExample('phrase', 'idafah-door')).toBe(true);
+		expect(canEditInlineSlot('phrase', 'idafah-door', 0)).toBe(true);
+		expect(canEditInlineSlot('phrase', 'idafah-door', 1)).toBe(true);
+		const rows = searchInlineExampleChoices('phrase', 'idafah-door', 0, '');
+		expect(rows.map((row) => row.id)).toEqual(['idafah-door', ...ids]);
+		expect(rows.every((row) => row.allowed)).toBe(true);
+	});
+
+	it('replaces the whole phrase with its glosses and translation, and nothing else', () => {
+		const chosen = resolveInlinePhraseExample('idafah-door', 'idafah-door-school')!;
+		expect(chosen.tokens.map((token) => token.arabic)).toEqual(['بَابُ', 'الْمَدْرَسَةِ']);
+		expect(chosen.tokens.map((token) => token.irab)).toEqual(['raf', 'jarr']);
+		expect(chosen.translation).toBe('Pintu sekolah itu.');
+		expect(
+			resolveInlinePhraseExample('idafah-door', 'idafah-door-letter-student')!.translation
+		).toBe('Surat murid itu.');
+		// Another family or an unknown id is never accepted.
+		expect(resolveInlinePhraseExample('idafah-door', 'preposition-house')).toBeUndefined();
+		expect(resolveInlinePhraseExample('idafah-door', 'idafah-door-nope')).toBeUndefined();
+	});
+
+	it('keeps the muḍāf without tanwin or article and the muḍāf ilaih definite and jarr', () => {
+		for (const id of ids) {
+			const frame = curatedInlineFrame('phrase', id)!;
+			const result = assessInlineFrame(frame);
+			expect(result.allowed, id).toBe(true);
+			expect(frame.features[0]).toMatchObject({ case: 'raf' });
+			expect(frame.features[1]).toMatchObject({ case: 'jarr', definiteness: 'definite' });
+			expect(frame.arabic[0]).not.toMatch(/[ً-ٍ]|^ال/u);
+			expect(frame.arabic[1]!.startsWith('الْ') || frame.arabic[1]!.startsWith('الطَّ')).toBe(true);
+			expect(frame.variantOf).toBeDefined();
+		}
+	});
+
+	it('refuses an authored phrase whose spelling or metadata no longer match, with a reason', () => {
+		const frame = curatedInlineFrame('phrase', 'idafah-door-school')!;
+		const respelled = { ...frame, arabic: ['بَابٌ', 'الْمَدْرَسَةِ'] };
+		const refused = assessInlineFrame(respelled);
+		expect(refused.allowed).toBe(false);
+		expect(refused.reasons.length).toBeGreaterThan(0);
+		const nominativeIlaih = {
+			...frame,
+			features: [
+				frame.features[0]!,
+				{ number: 'singular' as const, case: 'raf' as const, definiteness: 'definite' as const }
+			]
+		};
+		expect(assessInlineFrame(nominativeIlaih).allowed).toBe(false);
+	});
+
+	it('checks the provenance of every authored phrase and shows it in the picker', () => {
+		const frame = curatedInlineFrame('phrase', 'idafah-door-house-boy')!;
+		expect(variantProblems(frame)).toEqual([]);
+		// An unrecorded muḍāf that claims to be printed in the curriculum is refused.
+		expect(
+			variantProblems({
+				...frame,
+				arabic: ['قَلَمُ', frame.arabic[1]!],
+				variantOf: [undefined, 'وَلَدٌ']
+			}).join(' ')
+		).toContain('not printed');
+		// A source form that is not printed anywhere is refused too.
+		expect(variantProblems({ ...frame, variantOf: ['زُرَافَةٌ', 'وَلَدٌ'] }).join(' ')).toContain(
+			'variant source'
+		);
+		expect(variantProblems({ ...frame, variantOf: [frame.arabic[0]!, 'وَلَدٌ'] }).join(' ')).toContain(
+			'variant source'
+		);
+		expect(variantProblems({ ...frame, variantOf: ['الْبَيْتِ'] }).join(' ')).toContain('every token');
+		const row = searchInlineExampleChoices('phrase', 'idafah-door', 0, '').find(
+			(item) => item.id === 'idafah-door-house-boy'
+		)!;
+		expect(row.provenance).toContain('Frasa susunan proyek, bukan contoh kurikulum');
+		expect(row.provenance).toContain('diturunkan dari');
+		const original = searchInlineExampleChoices('phrase', 'idafah-door', 0, '').find(
+			(item) => item.id === 'idafah-door'
+		)!;
+		expect(original.provenance).toBeUndefined();
 	});
 });

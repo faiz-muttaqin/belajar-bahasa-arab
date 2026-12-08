@@ -8,6 +8,7 @@
 import type { MorphFeatures, WordClass } from './lexeme-forms.js';
 import type { PluralAnimacy } from './grammar-constraints.js';
 import type { VerbFrameId } from './verb-frames.js';
+import type { ParadigmTense, ParadigmVoice, PersonKey } from './verb-paradigms.js';
 
 /**
  * Where the exact Arabic surface of one slot comes from.
@@ -15,10 +16,13 @@ import type { VerbFrameId } from './verb-frames.js';
  *   G-06 pilot data (checked against those data in unit tests).
  * - verb-frame: an exact D-03 `resolveVerbFrame` form (checked at run time).
  * - wiktionary-form: a madhi/mudhari form listed in data/wiktionary/verbs-form-i.json.
+ * - paradigm-form: one cell of the recorded conjugation table (verb-paradigms.ts),
+ *   named by `paradigm`. The Arabic must equal that cell, nothing else is accepted.
  * - authored-variant: a case, gender or clitic variant written by the author from
  *   the attested surface named in `derivedFrom`. Always flagged for teacher review.
  */
-export type SlotBasis = 'project-surface' | 'verb-frame' | 'wiktionary-form' | 'authored-variant';
+export type SlotBasis =
+	'project-surface' | 'verb-frame' | 'wiktionary-form' | 'paradigm-form' | 'authored-variant';
 
 export type SlotMeta = {
 	lexemeId: string;
@@ -28,6 +32,8 @@ export type SlotMeta = {
 	basis: SlotBasis;
 	/** D-03 frame for `verb-frame`; 'past' or 'present' for `wiktionary-form`. */
 	verbFrame?: VerbFrameId;
+	/** Required for `paradigm-form`: the recorded cell this token is copied from. */
+	paradigm?: { voice: ParadigmVoice; tense: ParadigmTense; person: PersonKey };
 	/** Required for `authored-variant`: the attested surface this variant was written from. */
 	derivedFrom?: string;
 	/** A prefixed conjunction written as one orthographic token, for example وَكَتَبَ. */
@@ -41,6 +47,8 @@ export type SentenceTemplate =
 	| 'nominal-prepositional'
 	| 'nominal-verbal'
 	| 'verbal'
+	/** Verb with its doer inside the verb (a pronoun), plus an optional object. */
+	| 'verbal-pronoun'
 	| 'imperative'
 	| 'passive'
 	| 'negation'

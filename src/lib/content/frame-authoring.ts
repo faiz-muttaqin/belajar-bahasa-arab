@@ -16,6 +16,14 @@ import type {
 } from '#lib/domain/grammar/lexeme-forms.js';
 import type { SlotBasis, SlotMeta } from '#lib/domain/grammar/frame-types.js';
 import type { VerbFrameId } from '#lib/domain/grammar/verb-frames.js';
+import {
+	paradigmVerb,
+	resolveParadigmForm,
+	type ParadigmTense,
+	type ParadigmVoice,
+	type PersonKey
+} from '#lib/domain/grammar/verb-paradigms.js';
+import type { VerbMood } from './sentence-rules.js';
 import { wiktionaryPage } from './frame-verbs.js';
 
 const genders: Record<string, Gender> = { m: 'masculine', f: 'feminine' };
@@ -69,6 +77,10 @@ export function sourcesFor(slots: readonly SlotMeta[]): string[] {
 	for (const slot of slots) {
 		const url = lexemeSource[slot.lexemeId] ?? wiktionaryPage(slot.lexemeId);
 		if (url) urls.add(url);
+		if (slot.basis === 'paradigm-form') {
+			const page = paradigmVerb(slot.lexemeId)?.page;
+			if (page) urls.add(page);
+		}
 	}
 	return [...urls];
 }
@@ -115,4 +127,67 @@ export function recorded(lexemeId: string, form: 'past' | 'present'): SlotMeta {
 		basis: 'wiktionary-form',
 		verbFrame: form
 	});
+}
+
+/** A token copied from one cell of the recorded conjugation table. */
+export type ParadigmCell = {
+	arabic: string;
+	meta: SlotMeta;
+	mood?: VerbMood;
+	/** The visible ending sign, decided by person, tense and verb class (a rule of the mood, not a form). */
+	marker?: string;
+};
+
+/**
+ * Name the table cell a frame token comes from. The Arabic is read from the table; a cell that
+ * does not exist throws, so a frame can never carry a spelling that nobody recorded.
+ */
+export function paradigmCell(
+	verbId: string,
+	voice: ParadigmVoice,
+	tense: ParadigmTense,
+	person: PersonKey
+): ParadigmCell {
+	const result = resolveParadigmForm({ verbId, voice, tense, person });
+	if (!result.ok)
+		throw new Error('No recorded cell: ' + verbId + '/' + voice + '/' + tense + '/' + person);
+	const { aspect, person: personNumber, gender, number } = result.form.features;
+	const mood: VerbMood | undefined =
+		tense === 'present'
+			? 'indicative'
+			: tense === 'jussive'
+				? 'jussive'
+				: tense === 'subjunctive'
+					? 'subjunctive'
+					: undefined;
+	return {
+		arabic: result.form.text,
+		mood,
+		marker: mood ? endingMarker(mood, person, result.verb.verbClass, result.form.text) : undefined,
+		meta: {
+			lexemeId: verbId,
+			wordClass: 'verb',
+			features: { aspect, voice, person: personNumber, gender, number },
+			basis: 'paradigm-form',
+			paradigm: { voice, tense, person }
+		}
+	};
+}
+
+const nunNisa = 'mabnī (nūn an-niswah)';
+/** The sign at the end of an imperfect verb for a mood, by person and root class. */
+function endingMarker(mood: VerbMood, person: PersonKey, verbClass: string, text: string): string {
+	if (person === '3fp' || person === '2fp') return nunNisa;
+	const keepsNun = ['3md', '3fd', '2d', '3mp', '2mp', '2fs'].includes(person);
+	if (mood === 'indicative') {
+		if (keepsNun) return 'thubūt nūn';
+		return verbClass === 'defective' ? 'ḍamma muqaddarah' : 'ḍamma';
+	}
+	if (mood === 'jussive') {
+		if (keepsNun) return 'ḥadhf nūn';
+		return verbClass === 'defective' ? 'ḥadhf ḥarf ‘illat' : 'sukūn';
+	}
+	if (keepsNun) return 'ḥadhf nūn';
+	// An alif maqṣūrah (the passive of a defective verb) carries a fatḥa that does not show.
+	return verbClass === 'defective' && text.endsWith('ى') ? 'fatḥa muqaddarah' : 'fatḥa';
 }

@@ -21,7 +21,7 @@ import { d03, recorded, slot, sourcesFor } from './frame-authoring.js';
 
 export type SentenceFrame = FrameDef<SentenceExample, SentenceTemplate>;
 
-type Part = { token: SentenceToken; slot: SlotMeta };
+export type Part = { token: SentenceToken; slot: SlotMeta };
 
 function nominal(
 	wordClass: 'noun' | 'adjective',
@@ -42,7 +42,7 @@ function nominal(
 }
 
 /** Noun with a case ending. */
-const n = (
+export const n = (
 	arabic: string,
 	gloss: string,
 	role: SentenceRole,
@@ -112,7 +112,7 @@ function plainVerb(
 	return { token: { arabic, gloss, role: 'verb', detail, mood, marker }, slot: meta };
 }
 
-const particle = (
+export const particle = (
 	arabic: string,
 	gloss: string,
 	detail: string,
@@ -125,7 +125,7 @@ const particle = (
 
 type Extra = { pluralAnimacy?: 'human' | 'nonhuman'; pairedActiveId?: string };
 
-function authored(
+export function authored(
 	id: string,
 	family: string,
 	ruleId: string,
@@ -179,10 +179,10 @@ const kitabDef = slot('msa-kitab', 'noun', 'm sg def');
 const jadid = slot('msa-jadid', 'adjective', 'm sg indef');
 const HARF = (id: string) => slot(id, 'particle', '');
 
-const own = (note: string) =>
+export const own = (note: string) =>
 	'Kalimat ditulis untuk proyek ini dari bentuk yang sudah tercatat. ' + note;
 
-const FAM = {
+export const FAM = {
 	adj: 's-nominal-adjective',
 	prep: 's-nominal-prepositional',
 	verbal: 's-nominal-verbal',
@@ -1125,21 +1125,6 @@ export const sentenceGaps: readonly FrameGap[] = [
 		surfaces: [],
 		reason:
 			'Bentuk mutsanna beserta khabarnya belum tercatat pada data contoh; engine tidak membuatnya dari pola.'
-	},
-	{
-		id: 'gap-passive-mutal',
-		family: FAM.passive,
-		label: 'Pasif dari fi‘il mu‘tal',
-		surfaces: ['قَالَ'],
-		reason:
-			'Bentuk pasif fi‘il mu‘tal (misalnya dari قَالَ) belum tercatat; materi pasif dibatasi pada fi‘il shahih Form I.'
-	},
-	{
-		id: 'gap-passive-present',
-		family: FAM.passive,
-		label: 'Pasif muḍāri‘',
-		surfaces: [],
-		reason: 'Pasif muḍāri‘ belum tercatat pada data contoh; contoh pasif hanya māḍī.'
 	}
 ];
 

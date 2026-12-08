@@ -8,6 +8,9 @@
  */
 import { grammarRules, type GrammarExample } from '#lib/content/grammar-rules.js';
 import { phraseRules, type PhraseExample } from '#lib/content/phrase-rules.js';
+import { sentenceRules } from '#lib/content/sentence-rules.js';
+import { clauseRules } from '#lib/content/clause-rules.js';
+import { publishedVocabulary } from '#lib/content/vocabulary.js';
 import { normalizeArabicSearch } from '#lib/domain/sharaf/lexicon.js';
 import { evaluateAdjectiveAgreement, evaluateSlotCandidate } from './grammar-constraints.js';
 import {
@@ -33,7 +36,60 @@ export type InlineFrameSpec = {
 	/** Curator-supplied, scoped morphology; not parsed from the example spelling. */
 	features: readonly MorphFeatures[];
 	pluralAnimacy?: 'human' | 'nonhuman';
+	/**
+	 * D-05 extension: an example written for this project, for a phrase card that has no second
+	 * curriculum example. Its id equals `exampleId` and its tokens equal `arabic`. Every form that
+	 * the curriculum does not print is listed in `variantOf` with the printed form it comes from.
+	 */
+	authored?: PhraseExample;
+	variantOf?: readonly (string | undefined)[];
 };
+
+/**
+ * An iḍāfah phrase written for this project. Muḍāf: raf (one context), no tanwin, no article;
+ * muḍāf ilaih: definite and jarr. Forms the curriculum does not print name their source form.
+ */
+function idafaAuthored(
+	key: string,
+	arabic: readonly [string, string],
+	lexemeIds: readonly [string, string],
+	glosses: readonly [string, string],
+	translation: string,
+	variantOf: readonly (string | undefined)[]
+): InlineFrameSpec {
+	const exampleId = 'idafah-door-' + key;
+	return {
+		source: 'phrase',
+		ruleId: 'idafah-jar',
+		exampleId,
+		family: 'g03-idafa-door',
+		kind: 'idafa',
+		arabic,
+		lexemeIds,
+		classes: ['noun', 'noun'],
+		features: [
+			{ number: 'singular', case: 'raf' },
+			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
+		],
+		variantOf,
+		authored: {
+			id: exampleId,
+			tokens: [
+				{ arabic: arabic[0], gloss: glosses[0], role: 'Muḍāf', irab: 'raf', marker: 'ḍamma' },
+				{
+					arabic: arabic[1],
+					gloss: glosses[1],
+					role: 'Muḍāf ilaih',
+					irab: 'jarr',
+					marker: 'kasra'
+				}
+			],
+			translation,
+			explanation:
+				'Muḍāf ilaih majrūr; muḍāf tidak bertanwin dan tidak ber-ال. Muḍāf ditulis marfū‘ sebagai bentuk lepas; dalam kalimat, i‘rābnya mengikuti kedudukannya. Susunan ini frasa, bukan kalimat lengkap. Frasa ini disusun untuk proyek dari kata-kata contoh yang sudah dipakai di kartu lain.'
+		}
+	};
+}
 
 /**
  * Only complete, recorded examples. Definite and indefinite adjective phrases
@@ -228,7 +284,54 @@ const frames: readonly InlineFrameSpec[] = [
 			{ number: 'singular', case: 'jarr' },
 			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
 		]
-	}
+	},
+	// ---- G-03 iḍāfah-door: the original card and four authored iḍāfah phrases -------------------
+	{
+		source: 'phrase',
+		ruleId: 'idafah-jar',
+		exampleId: 'idafah-door',
+		family: 'g03-idafa-door',
+		kind: 'idafa',
+		arabic: ['بَابُ', 'الْبَيْتِ'],
+		lexemeIds: ['bab', 'msa-bayt'],
+		classes: ['noun', 'noun'],
+		features: [
+			{ number: 'singular', case: 'raf' },
+			{ number: 'singular', case: 'jarr', definiteness: 'definite' }
+		]
+	},
+	idafaAuthored(
+		'school',
+		['بَابُ', 'الْمَدْرَسَةِ'],
+		['bab', 'msa-madrasah'],
+		['pintu', 'sekolah itu'],
+		'Pintu sekolah itu.',
+		[undefined, 'الْمَدْرَسَةُ']
+	),
+	idafaAuthored(
+		'book-teacher',
+		['كِتَابُ', 'الْأُسْتَاذِ'],
+		['msa-kitab', 'msa-ustadh'],
+		['buku', 'guru itu'],
+		'Buku guru itu.',
+		[undefined, 'أُسْتَاذٌ']
+	),
+	idafaAuthored(
+		'house-boy',
+		['بَيْتُ', 'الْوَلَدِ'],
+		['msa-bayt', 'msa-walad'],
+		['rumah', 'anak laki-laki itu'],
+		'Rumah anak laki-laki itu.',
+		['الْبَيْتِ', 'وَلَدٌ']
+	),
+	idafaAuthored(
+		'letter-student',
+		['رِسَالَةُ', 'الطَّالِبِ'],
+		['msa-risalah', 'msa-talib'],
+		['surat', 'murid itu'],
+		'Surat murid itu.',
+		['رِسَالَةٌ', undefined]
+	)
 ];
 
 function findGrammarExample(frame: InlineFrameSpec): GrammarExample | undefined {
@@ -238,6 +341,7 @@ function findGrammarExample(frame: InlineFrameSpec): GrammarExample | undefined 
 }
 
 function findPhraseExample(frame: InlineFrameSpec): PhraseExample | undefined {
+	if (frame.authored) return frame.authored;
 	return phraseRules
 		.find((rule) => rule.id === frame.ruleId)
 		?.examples.find((example) => example.id === frame.exampleId);
@@ -250,6 +354,7 @@ function sourced(frame: InlineFrameSpec) {
 		frame.source === 'phrase' ? phraseRules.find((rule) => rule.id === frame.ruleId) : undefined;
 	const example =
 		grammar?.examples.find((item) => item.id === frame.exampleId) ??
+		frame.authored ??
 		phrase?.examples.find((item) => item.id === frame.exampleId);
 	const sources =
 		grammar?.sources.map((item) => item.url) ?? phrase?.sources.map((item) => item.url) ?? [];
@@ -266,7 +371,9 @@ function word(frame: InlineFrameSpec, index: number, sourceUrls: readonly string
 			kind: 'curated-example',
 			reviewStatus: 'draft',
 			sourceUrls,
-			note: 'Bentuk contoh dari teks kurikulum saat ini; menunggu tashih pengajar.'
+			note: frame.authored
+				? 'Bentuk contoh tulisan penulis dari kata contoh proyek; menunggu tashih pengajar.'
+				: 'Bentuk contoh dari teks kurikulum saat ini; menunggu tashih pengajar.'
 		}
 	};
 }
@@ -281,6 +388,8 @@ export type InlineExampleAssessment = {
 	sourceUrls: readonly string[];
 	/** Relation-specific summary, not approval of a new synthetic phrase. */
 	explanation: string;
+	/** For an authored phrase: what comes from the curriculum and what the author wrote. */
+	provenance?: string;
 };
 
 /** Fail closed if any current example spelling or metadata differs from the curator contract. */
@@ -418,8 +527,46 @@ export function assessInlineFrame(frame: InlineFrameSpec): InlineExampleAssessme
 		allowed: reasons.length === 0,
 		reasons,
 		sourceUrls: sources,
-		explanation
+		explanation,
+		provenance: frame.authored ? describeAuthored(frame) : undefined
 	};
+}
+
+function describeAuthored(frame: InlineFrameSpec): string {
+	const parts = frame.arabic.map((text, index) => {
+		const from = frame.variantOf?.[index];
+		return from ? text + ' diturunkan dari ' + from : text + ' tercetak di kurikulum';
+	});
+	return (
+		'Frasa susunan proyek, bukan contoh kurikulum. Kata penyusunnya: ' +
+		parts.join('; ') +
+		'. Masih draf.'
+	);
+}
+
+const nfc = (text: string) => text.normalize('NFC');
+
+/** Every Arabic surface the curriculum prints in G-01 to G-05 examples, and the dictionary form of each published vocabulary word. */
+function printedSurfaces(): Set<string> {
+	const set = new Set<string>();
+	for (const rule of grammarRules)
+		for (const example of rule.examples)
+			for (const token of example.tokens) set.add(nfc(token.arabic));
+	for (const rule of phraseRules)
+		for (const example of rule.examples)
+			for (const token of example.tokens) {
+				if (example.id.startsWith('idafah-door-')) continue;
+				set.add(nfc(token.arabic));
+			}
+	for (const rule of sentenceRules)
+		for (const example of rule.examples)
+			for (const token of example.tokens) set.add(nfc(token.arabic));
+	for (const rule of clauseRules)
+		for (const example of rule.examples)
+			for (const span of example.spans) for (const token of span.tokens) set.add(nfc(token.arabic));
+	for (const item of [...publishedVocabulary('msa'), ...publishedVocabulary('harian')])
+		set.add(nfc(item.arabic));
+	return set;
 }
 
 /** Stable registry lookup for audit and regression checks. */
@@ -496,6 +643,26 @@ export function resolveInlinePhraseExample(
 	return frame ? findPhraseExample(frame) : undefined;
 }
 
+/** Provenance of an authored phrase: every token is printed, or names a different printed or dictionary form. */
+export function variantProblems(frame: InlineFrameSpec): string[] {
+	if (!frame.authored) return [];
+	const printed = printedSurfaces();
+	const errors: string[] = [];
+	const key = frame.source + ':' + frame.exampleId;
+	if (frame.variantOf?.length !== frame.arabic.length)
+		errors.push(key + ': variantOf must name every token');
+	frame.arabic.forEach((text, index) => {
+		const from = frame.variantOf?.[index];
+		if (from === undefined) {
+			if (!printed.has(nfc(text)))
+				errors.push(key + ': token is not printed in the curriculum: ' + text);
+		} else if (!printed.has(nfc(from)) || nfc(from) === nfc(text)) {
+			errors.push(key + ': variant source is not a different printed form: ' + from);
+		}
+	});
+	return errors;
+}
+
 export function validateInlineFrameRegistry(): string[] {
 	const errors: string[] = [];
 	const keys = new Set<string>();
@@ -507,6 +674,7 @@ export function validateInlineFrameRegistry(): string[] {
 		for (const reason of result.reasons)
 			errors.push(key + ': ' + reason.code + ' — ' + reason.message);
 	}
+	for (const frame of frames) errors.push(...variantProblems(frame));
 	for (const frame of frames) {
 		if (framesFor(frame.source, frame.exampleId).length < 2)
 			errors.push('Singleton interactive family: ' + frame.source + '/' + frame.exampleId);
