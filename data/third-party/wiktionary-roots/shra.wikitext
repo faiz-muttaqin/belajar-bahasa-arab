@@ -1,0 +1,27 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|he|שׂרע}}.
+
+===Root===
+{{ar-root-head}}
+
+# forms words related to [[law]] and [[legislation]]
+# forms words related to [[way]], [[route]]
+
+====Derived terms====
+{{ar-verb forms|ش|ر|ع|a|I=+|I-pp=+|I-ap=+|II=+|II-vn=+|IV=+|IV-ap=+|VIII=+|VIII-ap=+|VIII-vn=+}}
+* {{l|ar|شَرْع}}
+** {{l|ar|شَرْعِيّ}}
+* {{l|ar|شَرْعَة}}
+* {{l|ar|شِرْعَة}}
+* {{l|ar|شِرَاع}}
+** {{l|ar|شِرَاعِيّ}}
+* {{l|ar|شَرَّاعَة}}
+* {{l|ar|شُرُوع}}
+* {{l|ar|شَرْعِيَّة}}
+* {{l|ar|شَرِيعَة}}
+* {{l|ar|تَشْرِيعِيّ}}
+* {{l|ar|مَشْرَعَة}}
+* {{l|ar|مَشْرُوعِيَّة}}

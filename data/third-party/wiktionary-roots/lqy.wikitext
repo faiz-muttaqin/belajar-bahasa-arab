@@ -1,0 +1,33 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words relating to meetings, encounters
+
+====Derived terms====
+{{ar-verb forms|ل|ق|ي|i|I=+
+|III=+
+|IV=+
+|V=+
+|VI=+
+|VIII=+
+|X=+}}
+* {{l|ar|لَقًى||[[offal]]}}, {{lb|ar|in the plural}} {{l|ar|أَلْقَاء}}
+* {{l|ar|لُقْيَة||[[encounter]]}}
+* {{l|ar|لُقْيَا||[[encounter]]}}
+* {{l|ar|لِقَايَة||[[encounter]]}}
+* {{l|ar|أُلْقِيَّة||[[riddle]]}}
+* {{l|ar|تِلْقَاءَ}}
+* {{l|ar|تِلْقَائِيّ}}
+* {{l|ar|مَلْقًى}}, {{l|ar|مَلَاقٍ}}
+* {{l|ar|لِقَاء}}, {{l|ar|لِقَاءَات}}
+* {{l|ar|مُلَاقَاة}}
+* {{l|ar|إِلْقَاء}}
+* {{l|ar|تَلَقٍّ}}
+* {{l|ar|تَلَاقٍ}}
+* {{l|ar|اِلْتِقَاء}}
+* {{l|ar|مُلْقٍ}}, {{l|ar|مُلْقِيَات}}
+* {{l|ar|مُلْقًى}}
+* {{l|ar|مُلْتَقًى}}, {{l|ar|مُلْتَقَيَات}}

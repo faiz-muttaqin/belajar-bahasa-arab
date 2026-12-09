@@ -1,0 +1,14 @@
+==Arabic==
+{{ar-rootbox|ط ف ل}}
+{{ety|ar|id=childhood|:root|ط ف ل<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|طُفُولَة}}
+
+===Noun===
+{{ar-noun|طُفُولَة|f}}
+
+# [[childhood]]
+
+====Declension====
+{{ar-decl-noun|طُفُولَة}}

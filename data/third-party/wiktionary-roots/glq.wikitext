@@ -1,0 +1,22 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[closure]]
+
+====Derived terms====
+{{ar-verb forms|a|I=+|I-vn-head=غَلْق|I2-pv=i|I2=+|I2-vn-head=غَلَق|II=+|III=+|IV=+|VI=-|VI-pp=-|VII=+|X=+}}
+
+* {{l|ar|غَلِق|t=closed, locked; difficult to grasp}}
+* {{l|ar|مِغْلَق|t=lock, closure}}
+* {{l|ar|مِغْلاق|t=lock, closure}}
+* {{l|ar|إِغْلِيق|t=key}}
+* {{l|ar|غَلْقَة|t=[[swallow-wort]]}}, {{l|ar|غِلْقَة|t=[[swallow-wort]]}}, {{l|ar|غَلْقَى|t=[[swallow-wort]]}}
+
+===References===
+* {{R:ar:Freytag|volume=3|pages=290–291}}
+* {{R:ar:Kazimirski|volume=2|pages=495–496}}
+* {{R:ar:Lane|page=2284–2286}}
+* {{R:ar:Wehr-5-de|pages=924–925}}

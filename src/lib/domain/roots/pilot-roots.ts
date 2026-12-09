@@ -117,11 +117,56 @@ export const KA05_WAVE2_ROOTS: readonly ListedRoot[] = [
 	{ root: 'قرر', slug: 'qrr' }
 ];
 
-/** Every root with curated content: pilot, wave 1, wave 2. */
+/**
+ * KA-05 wave 3: the next roots of the ranking in `data/roots/ka05-candidates.json`, chosen by hand
+ * because the ranking misreads some roots (it lists فيد as `أفاد`, ندو as `نادى`, لقي as `لاقى`,
+ * and so on). A final weak radical is written as Wiktionary writes it; Lane writes it as ى (`lane`).
+ * The audit of wave 3 records which source each root rests on.
+ */
+export const KA05_WAVE3_ROOTS: readonly ListedRoot[] = [
+	{ root: 'غلق', slug: 'glq' },
+	{
+		root: 'فيد',
+		slug: 'fyd',
+		appendix: false,
+		lemmas: ['مفيد', 'فائدة', 'أفاد', 'إفادة']
+	},
+	{ root: 'وحد', slug: 'whd' },
+	{ root: 'سمو', slug: 'smw' },
+	{ root: 'لقي', slug: 'lqy', lane: 'لقى' },
+	{ root: 'وقع', slug: 'wqa', appendix: false, lemmas: ['موقع', 'توقيع', 'وقع'] },
+	{ root: 'ندو', slug: 'ndw', lane: 'ندى' },
+	{ root: 'هتف', slug: 'htf' },
+	{ root: 'قبل', slug: 'qbl' },
+	{ root: 'بني', slug: 'bny', lane: 'بنى' },
+	{ root: 'سعد', slug: 'sad' },
+	{ root: 'شرع', slug: 'shra' },
+	{ root: 'مكن', slug: 'mkn' },
+	{ root: 'جرب', slug: 'jrb' },
+	{ root: 'وجد', slug: 'wjd' },
+	{ root: 'تجر', slug: 'tjr', appendix: false, lemmas: ['تجارة', 'تاجر', 'متجر', 'تجر'] },
+	{ root: 'شهد', slug: 'shd' },
+	{ root: 'عطو', slug: 'ata' },
+	{ root: 'طفل', slug: 'tfl', appendix: false, lemmas: ['طفل', 'طفولة'] },
+	{ root: 'مرر', slug: 'mrr', lane: 'مر' },
+	{ root: 'نقص', slug: 'nqs' },
+	{ root: 'نزل', slug: 'nzl' },
+	{ root: 'ملء', slug: 'mla', lane: 'ملأ' },
+	{ root: 'لفف', slug: 'lff', lane: 'لف' },
+	{ root: 'فضل', slug: 'fdl' },
+	{ root: 'وفق', slug: 'wfq' },
+	{ root: 'خير', slug: 'khyr' },
+	{ root: 'غير', slug: 'ghyr' },
+	{ root: 'ثلج', slug: 'thlj', lemmas: ['ثلاجة'] },
+	{ root: 'قضي', slug: 'qdy', lane: 'قضى' }
+];
+
+/** Every root with curated content: pilot, wave 1, wave 2, wave 3. */
 export const ALL_ROOTS: readonly ListedRoot[] = [
 	...PILOT_ROOTS,
 	...KA05_WAVE1_ROOTS,
-	...KA05_WAVE2_ROOTS
+	...KA05_WAVE2_ROOTS,
+	...KA05_WAVE3_ROOTS
 ];
 
 /** The roots whose Wiktionary appendix page is fetched and stored. */

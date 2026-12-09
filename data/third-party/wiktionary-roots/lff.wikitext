@@ -1,0 +1,29 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare {{ar-root|ل ف ت|nocat=1}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[turning]] [[around]]
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[coil]], to [[curl]], to [[convolute]], to [[spool]], to [[twirl]]; to [[wrap]], to [[envelop]], to [[surround]]; to [[turn around]], to [[circumgyrate]], to make a [[roundabout]], to [[be around]]|II=to [[wrap]], to [[envelop]], to [[surround]]|IV=to [[roll up]], to [[involve]]|V=to be wrapped, to wrap oneself
+|VIII=to squirm, to [[wind]] oneself; to [[wind]], to [[bend]], to [[inflect]]|V-pp=-|I-vn-head=لَفّ}}
+
+* {{l|ar|لِفَافَة|t=swaddling, wrap}}
+* {{l|ar|لَفِيفَة|t=swaddling, wrap}}
+* {{l|ar|لُوف|t=fibre, sponge}}
+* {{l|ar|لِيف|t=fibre, sponge}}
+* {{l|ar|مِلَفّ|t=file}}
+* {{l|ar|مِلَفَّة|t=file, chart}}
+* {{l|ar|مِلْفَاف|t=covering, wrapping}}
+* {{l|ar|مَلْفُوف|t=[[cabbage]]}}
+* {{l|ar|لَفِيف|t=collected; group}}
+* {{l|ar|أَلَفّ|t=grave in stature, of a lingering figure, gross}}
+
+===References===
+* {{R:ar:Freytag|volume=4|pages=114–115}}
+* {{R:ar:Wehr-5-de|pages=1158–1159}}

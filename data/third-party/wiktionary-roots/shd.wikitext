@@ -1,0 +1,45 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[witnessing]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|i|I=to [[witness]]
+ |I-ap=[[witness]], [[eye witness]]
+ |I-pp=[[witnessed]]
+ |I-vn-head=شُهُود،مَشْهَد|I-vn=+
+|I2=to bear [[witness]]|I2-pv=i
+ |I2-ap=[[witness]], [[eye witness]]
+ |I2-pp=+
+ |I2-vn-head=شَهَادَة|I2-vn=[[witness]], [[testimony]]
+|II=to dictate the [[shahada]]
+|II-vn=The act of dictating the [[shahada]]
+|III=to [[watch]], to [[see]]
+ |III-vn-head=مُشاهَدَة
+ |III-ap-head=مُشاهِد|III-ap=[[viewer]]
+|IV=to [[testify]] someone; to make someone testify
+|V=+
+|VI=+
+|X=to [[cite]]
+ |X-vn-head=اِسْتِشْهَاد|X-vn=+
+ |X-ap=+
+ |X-pp=+
+
+|X2=to become a [[martyr]] to
+ |X2-head=اُسْتُشْهِدَ
+ |X2-vn-head=اِسْتِشْهَاد|X2-vn=+
+ |X2-ap=-
+ |X2-pp=+}}
+
+; Nouns and adjectives
+* {{l|ar|مَشْهَدٌ|pos=common noun|g=f|t=[[scene]]}}
+* {{l|ar|شَهادَة|g=f|t=[[certificate]], [[diploma]]; [[martyrdom]]}}
+* {{l|ar|مَشْهَد|g=f|pos=proper noun|t=[[Mashhad]]}}
+* {{l|ar|شَهْد|شُهْد|t=[[honey]], [[nectar]], sweet}}
+
+===References===
+{{R:ar:Wehr-4|كتب}}

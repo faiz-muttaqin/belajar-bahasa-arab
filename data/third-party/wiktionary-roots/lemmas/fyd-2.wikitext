@@ -1,0 +1,52 @@
+{{also|فائده|فائدہ|فایده|فایدہ|فايدة}}
+==Arabic==
+{{ar-rootbox|ف ي د}}
+
+===Etymology===
+{{etymon|ar|id=usefulness|فَادَ<id:>}}
+Derived from the feminine form of {{ar-active participle|noderived=1}} of the verb {{m|ar|فَادَ}}.
+
+===Pronunciation===
+{{ar-pr|فَائِدَة}}
+
+===Noun===
+{{ar-noun|فَائِدَة|f|pl=فَوَائِد}}
+
+# [[usefulness]], [[profit]], [[advantage]], [[benefit]]
+#: {{ux|ar|تَعْتَمِدُ فَائِدَةُ أَيِّ سِمَةٍ عَلَى الْبِيئَةِ، وَلَا يُؤَدِّي الِانْتِقَاءُ الطَّبِيعِيُّ بِالضَّرُورَةِ إِلَى تَرَاكُمِ الصِّفَاتِ النَّافِعَةِ فِي كُلِّ جَمَاعَةٍ إِحْيَائِيَّةٍ أَوْ عَلَى مَدَى كُلِّ فَتْرَةٍ زَمَنِيَّةٍ.|The benefit of any trait depends on the environment, and natural selection does not necessarily lead to the accumulation of beneficial traits in every biological population or over every period of time.}}
+#* {{quote-book|ar|year=a. 965|author=w:Al-Mutanabbi|passage=مَصَائِبُ قَوْمٍ عِنْدَ قَوْمٍ '''فَوَائِدُ'''|t=The misfortunes of some people are '''advantages''' to others.}}
+# [[gain]]
+# {{lb|ar|commerce}} [[interest]]
+# [[profitable]] [[saying]], [[moral]], [[useful]] [[remark]], [[note]], [[annotation]]
+# [[sign]]
+
+====Declension====
+{{ar-decl-noun|فَائِدَة|pl=فَوَائِدُ}}
+
+====Synonyms====
+* {{l|ar|مَنْفَعَة}}
+* {{l|ar|نَفْع}} {{qualifier|uncountable}}
+
+====Antonyms====
+* {{l|ar|مَضَرَّة}}
+* {{l|ar|ضَرَر}}
+
+====Derived terms====
+* {{l|ar|مَصَائِبُ قَوْمٍ عِنْدَ قَوْمٍ فَوَائِدُ|pos=proverb}}
+
+====Descendants====
+{{top2}}
+* {{desc|mt|fejda}}
+* {{desc|ary|فايدة|tr=fāyda}}
+* {{desc|hy|ֆայդա|bor=1}}
+* {{desc|az|fayda|bor=1}}
+* {{desctree|fa-cls|فَایِدَه|noalts=1|bor=1}}
+* {{desctree|ms|faedah|bor=1}}
+* {{desctree|ota|فائده|tr=faʼide|bor=1}}
+* {{desc|so|faa'ido|bor=1}}
+* {{desc|alt|байда|bor=1}}
+* {{desc|sw|faida|bor=1}}
+{{bottom}}
+
+====References====
+* {{R:ar:Steingass}}

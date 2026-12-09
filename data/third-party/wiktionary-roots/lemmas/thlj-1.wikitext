@@ -1,0 +1,31 @@
+==Arabic==
+{{ar-rootbox|ث ل ج}}
+
+===Etymology===
+{{ety|ar|id=refrigerator|:root|ث ل ج<id:root>|tree=1}}
+{{ar-tool noun}} from the root {{ar-root|ث ل ج}}.
+
+===Pronunciation===
+{{ar-pr|ثَلَّاجَة}}
+
+===Noun===
+{{ar-noun|ثَلَّاجَة|f|pl=+}}
+
+# [[refrigerator]]
+
+====Declension====
+{{ar-decl-noun|ثَلَّاجَة|pl=sfp}}
+
+==Hijazi Arabic==
+{{acw-root|ث ل ج}}
+
+===Etymology===
+{{ety|acw|:inh|ar:ثَلَّاجَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/tal.laː.d͡ʒa/|/θal.laː.d͡ʒa/}}
+
+===Noun===
+{{acw-noun|g=f|tr=tallāja, ṯallāja|cons=ثلاجةْ|constr=tallājat, ṯallājat|pl=ثلاجات|pltr=tallājāt, ṯallājāt}}
+
+# [[refrigerator]]

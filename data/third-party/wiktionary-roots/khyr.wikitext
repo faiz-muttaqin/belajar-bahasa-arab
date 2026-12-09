@@ -1,0 +1,35 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|forms words related to [[goodness#English|goodness]]}}
+# {{non-gloss|forms words related to [[choice]] or [[selection]]}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+
+|II=+
+|III=+
+|V=+
+|VIII=+
+|VII-vn-head=اِخْتِيَار,خِيَار,خِيرَة
+|X=+
+}}
+
+; Nouns
+* {{l|ar|خَيْر}}
+** {{l|ar|خَيْرَة}}
+** {{l|ar|خَيْرِيّ}}
+** {{l|ar|خَيْرِيَّة}}
+* {{l|ar|خَيِّر}}
+* {{l|ar|أَخْيَر}}
+* {{l|ar|خِيرَة}}, {{l|ar|خِيَرَة}}
+** {{l|ar|خِيرِيّ}}
+* {{l|ar|خِيَارِيّ}}
+* {{l|ar|اِخْتِيَارِيّ}}
+
+===References===
+{{R:ar:Wehr-4|خار (خير)}}

@@ -559,6 +559,240 @@
 			"revisionId": 93158469,
 			"fetchedOn": "2026-12-04",
 			"sha256": "bd3eb58bf25e4a1bc1c488cb8c07e5698981cdc68757ffb7f38a387b97d560a8"
+		},
+		"glq": {
+			"root": "غلق",
+			"slug": "glq",
+			"title": "Appendix:Arabic roots/غ ل ق",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%BA_%D9%84_%D9%82",
+			"revisionId": 93158328,
+			"fetchedOn": "2026-12-08",
+			"sha256": "a7768f74c1685d6456628047397c95a108147a05cda7680893cf2c5271273a7b"
+		},
+		"whd": {
+			"root": "وحد",
+			"slug": "whd",
+			"title": "Appendix:Arabic roots/و ح د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%88_%D8%AD_%D8%AF",
+			"revisionId": 93158823,
+			"fetchedOn": "2026-12-08",
+			"sha256": "de761d05d4ff749d767c48c052b712245dc73d99de18bc63a0edb0a4d9e362b9"
+		},
+		"smw": {
+			"root": "سمو",
+			"slug": "smw",
+			"title": "Appendix:Arabic roots/س م و",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D9%85_%D9%88",
+			"revisionId": 93157906,
+			"fetchedOn": "2026-12-08",
+			"sha256": "2cdb6bb3f7933bf61ff998094b71939868fd467583653b932a2f2b85e24ae2ca"
+		},
+		"lqy": {
+			"root": "لقي",
+			"slug": "lqy",
+			"title": "Appendix:Arabic roots/ل ق ي",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%84_%D9%82_%D9%8A",
+			"revisionId": 93158600,
+			"fetchedOn": "2026-12-08",
+			"sha256": "7d5419bce12986e4059080daafc79915ef423ffa7e011e8ab8553fd432edada7"
+		},
+		"ndw": {
+			"root": "ندو",
+			"slug": "ndw",
+			"title": "Appendix:Arabic roots/ن د و",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%AF_%D9%88",
+			"revisionId": 93158686,
+			"fetchedOn": "2026-12-08",
+			"sha256": "551062ef49fff398afa4883bed34c3b7e13164bb1efa17878c21f959b07cfe30"
+		},
+		"htf": {
+			"root": "هتف",
+			"slug": "htf",
+			"title": "Appendix:Arabic roots/ه ت ف",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%87_%D8%AA_%D9%81",
+			"revisionId": 93158770,
+			"fetchedOn": "2026-12-08",
+			"sha256": "0ce487bc076b0dc507a644a2d3fdf3fc9750dc0277e963f726c784d11dc4cd8c"
+		},
+		"qbl": {
+			"root": "قبل",
+			"slug": "qbl",
+			"title": "Appendix:Arabic roots/ق ب ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%A8_%D9%84",
+			"revisionId": 93158416,
+			"fetchedOn": "2026-12-08",
+			"sha256": "b8d1e88ba6617f759bb59acfed074c3776ea8487e21a18583ab8d0771a9f597e"
+		},
+		"bny": {
+			"root": "بني",
+			"slug": "bny",
+			"title": "Appendix:Arabic roots/ب ن ي",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A8_%D9%86_%D9%8A",
+			"revisionId": 93158929,
+			"fetchedOn": "2026-12-08",
+			"sha256": "072fabd235b41dd1bbce3a4b3a2d11c6306c802040172dbe695fb9d7f0d5b147"
+		},
+		"sad": {
+			"root": "سعد",
+			"slug": "sad",
+			"title": "Appendix:Arabic roots/س ع د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D8%B9_%D8%AF",
+			"revisionId": 93157880,
+			"fetchedOn": "2026-12-08",
+			"sha256": "4538a3a1f19e731120847f30a885e8c5df0f4d66dc71efc209e8b0be9c43f97e"
+		},
+		"shra": {
+			"root": "شرع",
+			"slug": "shra",
+			"title": "Appendix:Arabic roots/ش ر ع",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D8%B1_%D8%B9",
+			"revisionId": 96192564,
+			"fetchedOn": "2026-12-08",
+			"sha256": "0905216e6c00662bbb19788761ed750920a8d1994129f56a025db1b9bb89d77c"
+		},
+		"mkn": {
+			"root": "مكن",
+			"slug": "mkn",
+			"title": "Appendix:Arabic roots/م ك ن",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D9%83_%D9%86",
+			"revisionId": 93158640,
+			"fetchedOn": "2026-12-08",
+			"sha256": "f4309edf40a5536806d60dc9f26b8dc49cc4d10bdace86353e280b57fe0995e7"
+		},
+		"jrb": {
+			"root": "جرب",
+			"slug": "jrb",
+			"title": "Appendix:Arabic roots/ج ر ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AC_%D8%B1_%D8%A8",
+			"revisionId": 93158969,
+			"fetchedOn": "2026-12-08",
+			"sha256": "d3bde3f65000eee3b84ce8adaec502f1604479160c8e653511e1ceaefb7b3d9a"
+		},
+		"wjd": {
+			"root": "وجد",
+			"slug": "wjd",
+			"title": "Appendix:Arabic roots/و ج د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%88_%D8%AC_%D8%AF",
+			"revisionId": 93158818,
+			"fetchedOn": "2026-12-08",
+			"sha256": "323bb0058dc7dd9e1cb86b9f6df2ebcb4f11c3754358861bd7253bedece8a2ce"
+		},
+		"shd": {
+			"root": "شهد",
+			"slug": "shd",
+			"title": "Appendix:Arabic roots/ش ه د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D9%87_%D8%AF",
+			"revisionId": 93157974,
+			"fetchedOn": "2026-12-08",
+			"sha256": "5287682fbd64dda76bb3989552447def94873a3e6c6bc3ee3ecece45cd6e1417"
+		},
+		"ata": {
+			"root": "عطو",
+			"slug": "ata",
+			"title": "Appendix:Arabic roots/ع ط و",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D8%B7_%D9%88",
+			"revisionId": 93158253,
+			"fetchedOn": "2026-12-08",
+			"sha256": "4480612d5ddd46124cade08774c1de6bd623e7a76f6a8dc88e1af546fa26df32"
+		},
+		"mrr": {
+			"root": "مرر",
+			"slug": "mrr",
+			"title": "Appendix:Arabic roots/م ر ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D8%B1_%D8%B1",
+			"revisionId": 93158622,
+			"fetchedOn": "2026-12-08",
+			"sha256": "b6595b467672d582135f3b76f4e72383d45ad93df5ef7ad1aff1cb4b0c62e480"
+		},
+		"nqs": {
+			"root": "نقص",
+			"slug": "nqs",
+			"title": "Appendix:Arabic roots/ن ق ص",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D9%82_%D8%B5",
+			"revisionId": 93316493,
+			"fetchedOn": "2026-12-08",
+			"sha256": "033c65cd21585b0d743b7304fb750207ec822e53560791cf0cacd1f8352ab322"
+		},
+		"nzl": {
+			"root": "نزل",
+			"slug": "nzl",
+			"title": "Appendix:Arabic roots/ن ز ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%B2_%D9%84",
+			"revisionId": 93158690,
+			"fetchedOn": "2026-12-08",
+			"sha256": "100cacc2bf12dec27597bf8582fc763df5a3e6d35abaeaa12350f317e30df45e"
+		},
+		"mla": {
+			"root": "ملء",
+			"slug": "mla",
+			"title": "Appendix:Arabic roots/م ل ء",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D9%84_%D8%A1",
+			"revisionId": 93158641,
+			"fetchedOn": "2026-12-08",
+			"sha256": "4024c69053aa82ca00863bb715ca8804f38f3a3069d3f7a1a9c1efc0724c9cb9"
+		},
+		"lff": {
+			"root": "لفف",
+			"slug": "lff",
+			"title": "Appendix:Arabic roots/ل ف ف",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%84_%D9%81_%D9%81",
+			"revisionId": 93158583,
+			"fetchedOn": "2026-12-08",
+			"sha256": "9a2c08f9b0308b625ac9fa3d109382021c54c7fc1faae93e6043b324989857a9"
+		},
+		"fdl": {
+			"root": "فضل",
+			"slug": "fdl",
+			"title": "Appendix:Arabic roots/ف ض ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%81_%D8%B6_%D9%84",
+			"revisionId": 93158382,
+			"fetchedOn": "2026-12-08",
+			"sha256": "02581702c1f8b99478aa2f3c86a8fb4178dd075c2ce823fa82b76759772eb724"
+		},
+		"wfq": {
+			"root": "وفق",
+			"slug": "wfq",
+			"title": "Appendix:Arabic roots/و ف ق",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%88_%D9%81_%D9%82",
+			"revisionId": 93158854,
+			"fetchedOn": "2026-12-08",
+			"sha256": "48ef4b3e2f251043420b9dfbc83cb00461666e802fe7a1ed60fa1e98172022f3"
+		},
+		"khyr": {
+			"root": "خير",
+			"slug": "khyr",
+			"title": "Appendix:Arabic roots/خ ي ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AE_%D9%8A_%D8%B1",
+			"revisionId": 93157694,
+			"fetchedOn": "2026-12-08",
+			"sha256": "b35f5f7d48e986f36ac8f1b734317657701e3a8866db551d36ce77a44b8d00b1"
+		},
+		"ghyr": {
+			"root": "غير",
+			"slug": "ghyr",
+			"title": "Appendix:Arabic roots/غ ي ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%BA_%D9%8A_%D8%B1",
+			"revisionId": 93158349,
+			"fetchedOn": "2026-12-08",
+			"sha256": "830d3924d9bd135fce217348d6a651380a8b6f005ad558e66f1e6851043d55e7"
+		},
+		"thlj": {
+			"root": "ثلج",
+			"slug": "thlj",
+			"title": "Appendix:Arabic roots/ث ل ج",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AB_%D9%84_%D8%AC",
+			"revisionId": 93158963,
+			"fetchedOn": "2026-12-08",
+			"sha256": "6a968d95930d9b41851ca25ee1a658a36981854f8cf587eb4cb8312309a6816d"
+		},
+		"qdy": {
+			"root": "قضي",
+			"slug": "qdy",
+			"title": "Appendix:Arabic roots/ق ض ي",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%B6_%D9%8A",
+			"revisionId": 93158498,
+			"fetchedOn": "2026-12-08",
+			"sha256": "3b7bf0adec284f7bdde60d13c5a63a5afaabeb737e320d25b8d53e307d98b19a"
 		}
 	},
 	"lemmas": {
@@ -680,6 +914,128 @@
 				"revisionId": 88978122,
 				"fetchedOn": "2026-12-04",
 				"sha256": "5c806d9d577b0144e0254008b817cdacaf9773c7a344847baa1953ea72813886"
+			}
+		],
+		"fyd": [
+			{
+				"title": "مفيد",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%81%D9%8A%D8%AF",
+				"file": "lemmas/fyd-1.wikitext",
+				"revisionId": 93331789,
+				"fetchedOn": "2026-12-08",
+				"sha256": "53106e0083e9bd25b29f8f26d321d25f04698c56b26b7af62eb98b6f4b047f08"
+			},
+			{
+				"title": "فائدة",
+				"url": "https://en.wiktionary.org/wiki/%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
+				"file": "lemmas/fyd-2.wikitext",
+				"revisionId": 95375028,
+				"fetchedOn": "2026-12-08",
+				"sha256": "36564fd1b2e18431f5f04223cf4a544cb3ff59aec1eec47579b42899076ba7be"
+			},
+			{
+				"title": "أفاد",
+				"url": "https://en.wiktionary.org/wiki/%D8%A3%D9%81%D8%A7%D8%AF",
+				"file": "lemmas/fyd-3.wikitext",
+				"revisionId": 95873901,
+				"fetchedOn": "2026-12-08",
+				"sha256": "e6f19cc8cee7bf9005acd2cb02b57f3312fba088ee1e38a96ad04f080802a707"
+			},
+			{
+				"title": "إفادة",
+				"url": "https://en.wiktionary.org/wiki/%D8%A5%D9%81%D8%A7%D8%AF%D8%A9",
+				"file": "lemmas/fyd-4.wikitext",
+				"revisionId": 93320373,
+				"fetchedOn": "2026-12-08",
+				"sha256": "ae36f21eced40706d6f8eac8d153350cd71f33f841db70eaa692122ee55d1a45"
+			}
+		],
+		"wqa": [
+			{
+				"title": "موقع",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%88%D9%82%D8%B9",
+				"file": "lemmas/wqa-1.wikitext",
+				"revisionId": 95809544,
+				"fetchedOn": "2026-12-08",
+				"sha256": "0f6c0c6ee2f34a508e4f8df15d9cb6960ad1d90f1d1085f999490c8eabaf808c"
+			},
+			{
+				"title": "توقيع",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D9%82%D9%8A%D8%B9",
+				"file": "lemmas/wqa-2.wikitext",
+				"revisionId": 93324168,
+				"fetchedOn": "2026-12-08",
+				"sha256": "42b691aacbf11ee3dc3da4b35088b8838e05c88ee1bef3958cb3b0020996ab2f"
+			},
+			{
+				"title": "وقع",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D9%82%D8%B9",
+				"file": "lemmas/wqa-3.wikitext",
+				"revisionId": 95942515,
+				"fetchedOn": "2026-12-08",
+				"sha256": "761fa3e456f2dd4a98e2aee9d182469d41a8be2de8223feff7a4906b470eaaa8"
+			}
+		],
+		"tjr": [
+			{
+				"title": "تجارة",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9",
+				"file": "lemmas/tjr-1.wikitext",
+				"revisionId": 95942824,
+				"fetchedOn": "2026-12-08",
+				"sha256": "aa8352934adbb759eb657ebf3f1f4eb49b08032f5cabd54fe74a1372261b3f26"
+			},
+			{
+				"title": "تاجر",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%AC%D8%B1",
+				"file": "lemmas/tjr-2.wikitext",
+				"revisionId": 92961467,
+				"fetchedOn": "2026-12-08",
+				"sha256": "af10a750fdcbc509be9d39698bb4549150de1613e2bfc2c4c3d78e5f3c9915c9"
+			},
+			{
+				"title": "متجر",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D8%AC%D8%B1",
+				"file": "lemmas/tjr-3.wikitext",
+				"revisionId": 93330460,
+				"fetchedOn": "2026-12-08",
+				"sha256": "0cae7502b8e8f7bc93f696a26c3eead15a754f277e05d774d0459a0bcc539ff3"
+			},
+			{
+				"title": "تجر",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D8%AC%D8%B1",
+				"file": "lemmas/tjr-4.wikitext",
+				"revisionId": 92915959,
+				"fetchedOn": "2026-12-08",
+				"sha256": "1c01f421b1f0d008f55e18582b39e60247ac603b97571ac798e938b86c7eed3b"
+			}
+		],
+		"tfl": [
+			{
+				"title": "طفل",
+				"url": "https://en.wiktionary.org/wiki/%D8%B7%D9%81%D9%84",
+				"file": "lemmas/tfl-1.wikitext",
+				"revisionId": 95942595,
+				"fetchedOn": "2026-12-08",
+				"sha256": "d9f02db9df4b1e045af50cfac008b269a65dd001f42622880a4f50759179a776"
+			},
+			{
+				"title": "طفولة",
+				"url": "https://en.wiktionary.org/wiki/%D8%B7%D9%81%D9%88%D9%84%D8%A9",
+				"file": "lemmas/tfl-2.wikitext",
+				"revisionId": 93327845,
+				"fetchedOn": "2026-12-08",
+				"sha256": "c39cd8f9bf9ba6523ee9edc4b6543855f242941e113f7db7042ada9b955c5118"
+			}
+		],
+		"thlj": [
+			{
+				"title": "ثلاجة",
+				"url": "https://en.wiktionary.org/wiki/%D8%AB%D9%84%D8%A7%D8%AC%D8%A9",
+				"file": "lemmas/thlj-1.wikitext",
+				"revisionId": 93324261,
+				"fetchedOn": "2026-12-09",
+				"sha256": "b9067936cc4fbf523c26f8626c680447f01599d009e3551b6d7659d54dc1e383"
 			}
 		]
 	}

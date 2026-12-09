@@ -1,0 +1,26 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[decrement]]
+
+====Antonyms====
+* {{l|ar|ز ي د|pos=root}}
+* {{l|ar|ك م ل|pos=root}}
+* {{l|ar|ت م م|pos=root}}
+
+====Derived terms====
+'''Verbs:'''
+{{ar-verb forms|ن|ق|ص|a|I-vn-head=نَقْص,نُقْصَان|I=to [[decrease]]|II=+|III=to invite bids|IV=+|V=+|VI=to [[decrease]] gradually|VIII=+|X=+}}
+
+* {{l|ar|نَقِيصَة|t=shortcoming, defect, imperfection}}
+* {{l|ar|نُقَاصَة|t=missing quantity, imperfection}}
+* {{l|ar|مَنْقَصَة|t=state of defect}}
+* {{l|ar|نَقِيص|t=of sweet or agreeable taste}}
+
+===References===
+* {{R:ar:Freytag|volume=4|page=324a–b}}
+* {{R:ar:Kazimirski|volume=2|page=1326a–1327a}}
+* {{R:ar:Wehr-4|pages=1162b–1163b}}

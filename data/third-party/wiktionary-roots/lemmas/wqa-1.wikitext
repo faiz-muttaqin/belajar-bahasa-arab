@@ -1,0 +1,155 @@
+==Arabic==
+{{ar-rootbox|و ق ع}}
+
+===Etymology 1===
+{{ar-noun of place}}, from the verb {{l|ar|وَقَعَ|gloss=to fall, to drop, to come to pass, to occur}}.
+
+====Pronunciation====
+{{ar-pr|مَوْقِع}}
+
+====Noun====
+{{ar-noun|مَوْقِع|m|pl=مَوَاقِع}}
+
+# [[site]], [[position]], [[emplacement]], [[place]], [[spot]], [[scene]], [[locus]], [[locale]], [[locality]], [[location]], [[venue]]
+# [[time]], [[date]] ''(on which something falls)''
+# place where a falling object lands
+# {{lb|ar|Internet}} a [[website]]
+
+=====Declension=====
+{{ar-decl-noun|مَوْقِع|pl=مَوَاقِع}}
+
+=====Descendants=====
+{{top3}}
+* {{desc|az|mövqe|bor=1}}
+* {{desc|chg|موقع|ts=mäwqe'|bor=1}}
+** {{desc|uz|mavqe|mavqei}}
+** {{desc|ug|مەۋقە}}
+* {{desctree|fa-cls|موقع|tr=mawqi', mawqa'|bor=1}}
+* {{desc|ota|موقع|bor=1}}
+** {{desc|tr|mevki|inh=1}}
+{{bottom}}
+
+===Etymology 2===
+{{ar-active participle}} of the verb {{l|ar|وَقَّعَ||to [[sign]]}}, from the root {{ar-root|و ق ع}}.
+
+====Pronunciation====
+{{ar-pr|مُوَقِّع}}
+
+====Noun====
+{{ar-noun|مُوَقِّع|m}}
+
+# [[signing]]
+# [[signatory]], [[signer]]
+
+=====Declension=====
+{{ar-decl-noun|مُوَقِّع}}
+
+===Etymology 3===
+{{ar-passive participle}} of the verb {{l|ar|وَقَّعَ||to [[sign]]}}, from the root {{ar-root|و ق ع}}.
+
+====Adjective====
+{{ar-adj+|مُوَقَّع}}
+
+# [[entered]], [[recorded]], [[registered]]
+# [[signed]]
+
+=====Declension=====
+{{ar-decl-adj|مُوَقَّع|pl=sp}}
+
+{{C|ar|Internet}}
+
+==Mazanderani==
+
+===Pronunciation===
+* {{IPA|mzn|/mɔːɣɐ/}}
+
+===Noun===
+{{mzn-noun|tr=moqa}}
+
+# [[time]], [[moment]] (instance of time)
+
+==Persian==
+
+===Etymology===
+{{ety|fa|:bor|ar:مَوْقِع|text=+|tree=1}}
+
+===Pronunciation===
+{{fa-IPA|mawˈqi'|cls=maw`qi',maw`qa'}}
+* {{audio|fa|Fa-موقع.ogg|a=Iran}}
+
+===Noun===
+{{fa-noun|cls=مَوْقِع|pl=موقع‌ها|pl2=مواقع|pl2tr={{fa-xlit|مَوَاقِع}}}}
+
+# [[time]], [[moment]] (instance of time)
+#: {{coi|fa|'''موقع''' دیگر|tr={{fa-xlit|مَوْقِعِ دِیگَر}}|t=another '''time'''}}
+#: {{coi|fa|برخی '''مواقع'''|tr={{fa-xlit|بَرْخِی مَوَاقِع}}|t=some'''times'''}}
+#: {{co|fa|به '''موقع'''اش|tr={{fa-xlit|بَه مَوْقِع‌اَش}}|t=at the '''appropriate time'''|lit=at its '''time'''}}
+#: {{uxa|fa|سال دیگر این '''موقع''' می‌گویید کاش امروز شروع کرده بودید|tr={{fa-xlit|سَالِ دِیگَر اِین مَوْقِع می‌گویید کَاش اِمْروز شُرُوع کَرْدَه بُودید}}|This '''time''' next year you will say I wish I had started today.}}
+#* {{quote-song|fa|year=2021|title=fa:من باهات قهرم|author={{w|Amir Tataloo}}|text=بعضی '''موقع‌ها''' همه چی هست به جز اونیکه باید باشه|tr=ba'zi '''mowqe'-hâ''' hame či hast be joz uni ke bâyad bâše|t=Some'''times''' there's everything except what there needs to be|footer=[note: ''mowqe'-hâ'' actually pronounced as ''mowqâ'']}}
+
+====Descendants====
+{{top3}}
+* {{desc|ahr|मोका|bor=1}}
+* {{desc|as|মৌকা|bor=1}}
+* {{desc|bfy|मोका|bor=1}}
+* {{desc|bn|মওকা|bor=1}}
+* {{desc|doi|-|bor=2}} mauqā
+*: {{desc|doi|मौक़ा|tr=-|sclang=1}}
+*: {{desc|doi|𑠢𑠶𑠊𑠺𑠬|tr=-|sclang=1}}
+* {{desc|gju|موقعو|tr=moqo|bor=1}}
+* {{desc|gu|મોકો|bor=1}}
+* {{desc|inc-hnd|-|bor=1}}
+*: {{desc|hi|मौक़ा}}
+*: {{desctree|ur|مَوقَع|tr=mauqā}}
+* {{desc|mai|-|bor=1}} mōkā
+*: {{desc|mai|मोका|tr=-|sclang=1}}
+*: {{desc|mai|𑒧𑒼𑒏𑒰|tr=-|sclang=1}}
+* {{desc|mup|मोको|bor=1}}
+* {{desc|mr|मोका|bor=1}}
+* {{desc|mwr|-|bor=1}}
+*: {{desc|mwr|मौको|sclang=1}}, {{l|mwr|मौकौ}}
+*: {{desc|mwr|𑅬𑅒𑅕𑅔|sclang=1}}, {{l|mwr|𑅬𑅒𑅕𑅒}}
+* {{desc|or|ମୋକା|bor=1}}
+* {{desc|pa|-|bor=1}}
+*: {{desc|pa|ਮੌਕ਼ਾ|sclang=1}}
+*: {{desc|pa|مَوقَع|sclang=1}}
+* {{desc|sd|-|bor=1}}
+*: {{desc|sd|مَوْقو|sclang=1}}
+*: {{desc|sd|मोक़ओ|sclang=1}}
+*: {{desc|sd|𑋗𑋧𑊺𑋩𑊸|sclang=1}}
+* {{desc|vah|मोक्का|bor=1}}
+{{bottom}}
+
+==Urdu==
+
+===Etymology===
+{{ety|ur|:bor|fa-cls:موقع<t:[[time]]><tr:mauqi', mauqa'>|text=2|tree=1}}
+
+===Pronunciation===
+* {{ur-IPA|mauqā}}
+* {{rhymes|ur|ɑː|s=2}}
+* {{hyph|ur|مَو|قَعْ}}
+
+===Noun===
+{{ur-noun|m|head=مَوقَعْ|pl=مَوَاقِع}}
+
+# [[chance]], [[opportunity]]
+#: {{uxa|ur|'''موقع''' گوانا نہیں چاہیے۔|You shouldn't waste an '''opportunity'''.|tr='''mauqaʻ''' gavānā nahīṉ cāhiye.}}
+
+====Declension====
+{{ur-noun-a'-m|مَوق|mauq}}
+
+====Descendants====
+* {{desc|phl|-|bor=1}}
+*: {{desc|phl|mooqá|sclang=1}}
+*: {{desc|phl|موقع|sclang=1}}
+
+===Further reading===
+{{box-top}}
+* {{R:ur:UDB|w=208032}}
+* {{R:ur:Rekhta}}
+* {{R:ur:Qureshi||page=621}}
+* {{R:inc-hnd:Platts|page=1092}}
+* {{R:Fallon}}
+* {{R:ur:Shakespear}}
+{{box-bottom}}

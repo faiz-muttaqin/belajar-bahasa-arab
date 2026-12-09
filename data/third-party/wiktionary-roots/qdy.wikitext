@@ -1,0 +1,21 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|related to [[acquittal]]}}
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I-vn-head=قَضْي،قَضَاء|I=to [[destine]], to [[stipulate]], [[impose]] upon; to [[fulfil]]; to [[redeem]]; to [[liquidate]]; to [[decide]]|II=to [[carry out]]|III=to haul before the court|III-vn-head=مُقَاضَاة|IV=to [[charge]] with|V=to be [[done]], to [[pass]]|VI=to process against; to [[litigate]] on|VII=to become [[finished]], to run out|VIII=to [[lay claim]] to, to [[demand]]|X=to [[demand]]}}
+
+; Nouns
+* {{l|ar|قَضًى|g=m|t=[[judicial]] [[decision]]}}
+* {{l|ar|قَضَوِيَّة|g=f|t=[[jurisdiction]]}}
+* {{l|ar|قَضِيَّة|g=f|t=[[case]]}}
+
+===References===
+* {{R:ar:Freytag|volume=3|pages=460–462}}
+* {{R:ar:Kazimirski|volume=2|pages=761–763}}
+* {{R:ar:Wehr-5-de|pages=1035–1036}}

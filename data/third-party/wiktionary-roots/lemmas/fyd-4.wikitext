@@ -1,0 +1,29 @@
+==Arabic==
+{{ar-rootbox|ف ي د}}
+{{ety|ar|id=advantage|:root|ف ي د<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|إِفَادَة}}
+
+===Noun===
+{{ar-noun|إِفَادَة|f}}
+
+# {{ar-verbal noun of|أَفَادَ|form=IV}}
+# [[advantage]], [[gain]]
+#: {{uxa|ar|فِي ٱلْإِعَادَةِ إِفَادَة}}
+# {{lb|ar|law}} [[testimony]]
+#: {{uxa|ar|أَدْلَى بِإِفَادَتِه|he '''testified'''}}
+
+====Declension====
+{{ar-decl-noun|إِفَادَة}}
+
+====Descendants====
+* {{desc|az|ifadə|bor=1}}
+* {{desc|kmr|îfade|bor=1}}
+* {{desc|ota|افاده|tr=ifāde|bor=1}}
+*: {{desc|tr|ifade|inh=1}}
+* {{desc|ug|ئىپادە|bor=1}}
+* {{desc|uz|ifada|ifoda|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}

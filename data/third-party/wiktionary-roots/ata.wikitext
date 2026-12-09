@@ -1,0 +1,22 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|he|עָטָה|tr=ʿāṭā|t=to grasp}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[stretch]]ing [[forth]] or [[extend]]ing [[hand]]s ''(to [[give]], to [[hand]] [[over]], to [[offer]] or [[present]], also to [[take]] something)''
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=+|I-vn-head=عَطْو|II=+|III=+|IV=+|IV-vn-head=إِعْطَاء،عَطَاء|V=+|VI=+|VII=+|X=+}}
+
+; Nouns
+* {{l|ar|عَطَاء}}
+* {{l|ar|عَطِيَّة}}
+* {{l|ar|مُعْطَيَات|g=p|t={{l|en|data}}}}
+
+; Adjectives
+* {{l|ar|مِعْطَاء}}

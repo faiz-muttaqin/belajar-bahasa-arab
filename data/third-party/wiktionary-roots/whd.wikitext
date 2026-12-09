@@ -1,0 +1,35 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to number [[one]].
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|a|I=to be single, to be alone, to be unique, to be incomparable
+|I-vn-head=حِدَة,وَحْد,وَحْدَة,وُحُود
+|I-ap=one
+|I2-pv=i|I2=to be single, to be alone, to be unique, to be incomparable
+|I2-vn-head=حِدَة,وَحْد,وَحْدَة,وُحُود
+|I2-ap=one
+|I3-pv=u|I3=to be single, to be alone, to be unique, to be incomparable
+|I3-vn-head=وَحَادَة,وُحُودَة
+|I3-ap=one
+|II=to unify, to reduce to one, to unite, to regularize
+|II-vn=monotheism
+|V=to be one, to be single
+|V-ap=isolated, alone, unique
+|VIII=to be united
+|VIII-vn=union
+|VIII-ap=united}}
+
+; Nouns and other parts of speech
+* {{l|ar|وَاحِد|t=[[one]]}}
+* {{l|ar|وَحِيد|t=alone}}
+** {{l|ar|أَوْحَد|t=unique, singular}}
+* {{l|ar|وَحْدة|t=unity}}
+** {{l|ar|وَحْدَانِيّ|t=single, isolated}}
+** {{l|ar|وَحْدَانِيَّة|t=being unique}}

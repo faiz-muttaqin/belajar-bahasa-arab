@@ -1,0 +1,133 @@
+==Arabic==
+{{ar-rootbox|ط ف ل}}
+
+===Etymology===
+{{ety|ar|id=child|:root|ط ف ل<id:root>|tree=1}}
+{{rfe|ar}}
+
+===Pronunciation===
+{{ar-pr|طِفْل|a=LL-Q13955 (ara)-AlNatiq-طفل.wav<a:MSA>}}
+
+===Noun===
+{{ar-noun|طِفْل|m|pl=أَطْفَال}}
+
+# [[child]] {{gloss|a minor}}
+#* {{quote-song|ar|title= زَهْرَة الْمَدَائِن|trans-title= {{w|Zahrat al-Mada'en|Flower of Cities}}|year= 1967|artist= w:Fairuz|lyricist= w:Said Akl|composer= w:Rahbani brothers|text= '''الطِّفْلُ''' فِي الْمَغَارَة وَأُمُّهُ مَرْيَم وَجْهَانِ يَبْكِيَانِ<br>يَبْكِيَانِ لِأَجْلِ مَنْ تَشَرَّدُوا<br>لِأَجْلِ '''أَطْفَالٍ''' بِلَا مَنَازِل|translation= '''The child''' and his mother Maryam in the cave, two faces crying.<br>Crying for those made homeless,<br>For '''children''' without houses.|url= https://youtu.be/XryCNk6q4KM}}<!--- Fairuz sang yabkiyān instead of yabkiyāni ---><!---translation based on Stone, Christopher (2008), "Fayruz, the Rahbani Brothers, Jerusalem, and the Leba-stinian song" in Jerusalem: Idea and Reality Mayer & Mourad (eds.), p. 159-160--->
+# {{lb|ar|collective}} [[children]] (a minor)
+#* {{RQ|ar|Quran|22|05|passage=وَنُقِرُّ فِي الْأَرْحَامِ مَا نَشَاءُ إِلَى أَجَلٍ مُسَمًّى ثُمَّ نُخْرِجُكُمْ '''طِفْلًا''' ثُمَّ لِتَبْلُغُوا أَشُدَّكُمْ|t=˹Then˺ We settle whatever ˹embryo˺ We will in the womb for an appointed term, then bring you forth as infants, so that ye may reach your prime. Some of you ˹may˺ die ˹young˺, while others are left to reach the most feeble stage of life so that they may know nothing after having known much.}}
+#* {{RQ|ar|Quran|24|31|passage=أَوِ '''الطِّفْلِ''' الَّذِينَ لَمْ يَظْهَرُوا عَلَى عَوْرَاتِ النِّسَاءِ|t=or '''children''' who are still unaware of women’s nakedness.}}
+
+====Declension====
+{{ar-decl-noun|طِفْل|pl=أَطْفَال}}
+
+====Descendants====
+* {{desc|mt|tifel}}
+* {{desc|bor=1|fa-cls|طِفْل}}
+** {{desc|inc-hnd|-|bor=1}}
+**: {{desc|hi|तिफ़्ल|alts=1}}
+**: {{desc|ur|طِفْل}}
+* {{desctree|bor=1|ota|طفل|tr=tıfl}}
+
+===References===
+* {{R:ar:Wehr-4|طفل}}
+
+==Egyptian Arabic==
+{{arz-root|ط ف ل}}
+
+===Etymology===
+{{ety|arz|:bor|ar:طِفْل|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|arz|[ˈtˤɪfl]}}
+
+===Noun===
+{{arz-noun|g=f|tr=ṭifl|pl=اطفال|pltr=aṭfāl}}
+
+# [[child]]
+
+==Ottoman Turkish==
+
+===Etymology===
+{{ety|ota|:bor|ar:طِفْل|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|ota|/tɯ.fɯɫ/}}
+
+===Noun===
+{{head|ota|noun|definite accusative|طفلی|plural|اطفال|f1tr=tıflı|f2tr=etfâl}}
+
+# [[child]], [[kid]]
+
+====Declension====
+{{ota-decl|tr=tıfl|pl=اطفال|pltr=etfâl}}
+
+====Descendants====
+* {{desc|tr|tıfıl}}
+* {{desc|hy|թըֆըլ|bor=1}}
+
+====References====
+* {{R:ota:Redhouse|page=1242}}
+
+==Persian==
+
+===Etymology===
+{{ety|fa|:bor|ar:طِفْل|text=+|tree=1}}
+
+===Pronunciation===
+{{fa-IPA|tifl}}
+
+===Noun===
+{{fa-noun|cls=طِفْل|pl=طفل‌ها|pl2=اطفال|pl2tr={{fa-xlit|اَطْفَال}}}}
+
+# [[infant]]
+
+====Related terms====
+{{rootsee|fa|ar|ط ف ل}}
+
+===Further reading===
+* {{R:fa:NPED}}
+* {{R:fa:Dehkhoda}}
+
+{{C|fa|Babies}}
+
+==South Levantine Arabic==
+{{ajp-root|ط ف ل}}
+
+===Etymology===
+{{ety|ajp|:inh|ar:طِفْل|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ṭifl<p:ˈtˤɪ.f(ɪ)l>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-طفل.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-noun|g=m|tr=ṭifl|f=طفلة|ftr=ṭifle|pl=أطفال|pltr=ʔaṭfāl}}
+
+# {{lb|ajp|formal}} young [[child]], [[toddler]], [[baby]]
+
+====See also====
+* {{l|ajp|بيبي|tr=bēbi|t=baby}}
+* {{l|ajp|ولد|tr=walad|t=child; boy}}
+
+{{c|ajp|Children}}
+
+==Urdu==
+
+===Etymology===
+{{ety|ur|:bor|fa-cls:طفل<tr:tifl>|text=2|tree=1}}
+
+===Pronunciation===
+* {{ur-IPA|tifl}}
+* {{rhymes|ur|ɪfl|s=1}}
+
+===Noun===
+{{ur-noun|m|head=طِفْل|pl=اَطْفال|f=طِفْلَہ}}
+
+# [[boy]], [[child]]
+
+===Further reading===
+* {{R:ur:UDB|w=143169}}
+* {{R:ur:Rekhta}}
+* {{R:ur:Qureshi}}
+
+{{C|ur|Children}}

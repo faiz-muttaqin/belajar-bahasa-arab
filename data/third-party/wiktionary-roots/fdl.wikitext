@@ -1,0 +1,11 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[surplus]], [[excess]]
+
+====Derived terms====
+'''Verbs:'''
+{{ar-verb forms|ف|ض|ل|a|I=+|II=+|III=+|V=+|VI=+|X=+}}

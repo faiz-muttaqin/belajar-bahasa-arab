@@ -1,0 +1,8 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words relating to highness
+# forms words relating to naming

@@ -1,0 +1,22 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[call]]ing
+# related to [[moist]]ure
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|a|I=to call|I2-pv=i|I2=to be [[moist]]|I-vn-head=نَدْو|I2-vn-head=نُدُوّة،نَدَاوَة،نَدًى|II=to [[bedew]]|III=to [[call out]]|IV=to [[bedew]]|V=to be [[bedew]]ed|VI=to [[club]] together|VIII=to [[gather]]}}
+
+; Nouns
+* {{l|ar|نَدْوَة|g=f|t=discussion meeting}}
+* {{l|ar|نِدَاء|g=m|t=call}}
+* {{l|ar|نُدُوّة|g=f|t=[[moisture]]}}
+* {{l|ar|نَدَاوَة|g=f|t=[[moisture]]}}
+* {{l|ar|نَدًى|g=m|t=[[moisture]]}}; pl. {{l|ar|أَنْدَاء}}, {{l|ar|أَنْدِيَة}}
+* {{l|ar|نَادٍ|g=m|t=[[club]], [[association]]}}; pl. {{l|ar|أَنْدِيَة}}, {{l|ar|نَوَادٍ}}
+* {{l|ar|مُنَادٍ|g=m|t=caller, crier}}
+* {{l|ar|مُنَادًى|g=m|t=(grammar) word in the [[vocative]]}}

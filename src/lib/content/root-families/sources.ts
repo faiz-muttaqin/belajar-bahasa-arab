@@ -8,8 +8,8 @@ import { wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import type { RootQuote, RootSourceRef } from '#lib/domain/roots/types.js';
 
 /**
- * Revision of each stored Wiktionary appendix page, pilot, KA-05 wave 1, then wave 2 (see manifest.json;
- * the spec compares). Roots of wave 2 without an appendix page have no entry here.
+ * Revision of each stored Wiktionary appendix page, pilot, KA-05 waves 1 to 3 (see manifest.json;
+ * the spec compares). Roots of waves 2 and 3 without an appendix page have no entry here.
  */
 export const WIKTIONARY_REVISIONS = {
 	ghfr: 93158327,
@@ -73,7 +73,33 @@ export const WIKTIONARY_REVISIONS = {
 	rkz: 93157808,
 	shrk: 93157949,
 	dhkr: 93157751,
-	qrr: 93158469
+	qrr: 93158469,
+	glq: 93158328,
+	whd: 93158823,
+	smw: 93157906,
+	lqy: 93158600,
+	ndw: 93158686,
+	htf: 93158770,
+	qbl: 93158416,
+	bny: 93158929,
+	sad: 93157880,
+	shra: 96192564,
+	mkn: 93158640,
+	jrb: 93158969,
+	wjd: 93158818,
+	shd: 93157974,
+	ata: 93158253,
+	mrr: 93158622,
+	nqs: 93316493,
+	nzl: 93158690,
+	mla: 93158641,
+	lff: 93158583,
+	fdl: 93158382,
+	wfq: 93158854,
+	khyr: 93157694,
+	ghyr: 93158349,
+	thlj: 93158963,
+	qdy: 93158498
 } as const;
 
 /**
@@ -84,7 +110,12 @@ export const WIKTIONARY_LEMMA_REVISIONS = {
 	mwh: { ماء: 96022878, مياه: 93332382, موه: 33098299 },
 	qlm: { قلم: 96016944, مقلمة: 95813615, تقليم: 93323837 },
 	wzf: { وظيفة: 93333300, موظف: 93332356, توظيف: 93324164, وظف: 95375093 },
-	nzf: { نظيف: 93332722, نظافة: 93332717, تنظيف: 93324042, نظف: 88978122 }
+	nzf: { نظيف: 93332722, نظافة: 93332717, تنظيف: 93324042, نظف: 88978122 },
+	fyd: { مفيد: 93331789, فائدة: 95375028, أفاد: 95873901, إفادة: 93320373 },
+	wqa: { موقع: 95809544, توقيع: 93324168, وقع: 95942515 },
+	tjr: { تجارة: 95942824, تاجر: 92961467, متجر: 93330460, تجر: 92915959 },
+	tfl: { طفل: 95942595, طفولة: 93327845 },
+	thlj: { ثلاجة: 93324261 }
 } as const;
 
 export type LemmaSlug = keyof typeof WIKTIONARY_LEMMA_REVISIONS;

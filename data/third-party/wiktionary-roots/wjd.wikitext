@@ -1,0 +1,11 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[appearance]] and [[love]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|و|ج|د|a|I=to appear|I-vn-head=وُجُود|I-vn=+|I-pp=+|I2=to [[exist]]|I2-head=وُجِدَ|I2-vn=[[existence]]|I2-vn-head=وُجُود|I2-ap=-|I2-pp=[[existing]]|I2-pp-head=مَوْجُود|IV=to produce|IV-vn=creation, creating|V=to be passionately in love, to grieve|VI=to affect passion}}
