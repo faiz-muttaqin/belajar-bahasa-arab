@@ -1,0 +1,4 @@
+#!/bin/sh
+# graphify (installed by scripts/graphify/install.sh): refresh the repo graph in the background.
+sh "$(dirname "$0")/graphify-run-refresh.sh"
+exit 0

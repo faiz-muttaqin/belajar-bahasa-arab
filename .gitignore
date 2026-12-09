@@ -45,3 +45,6 @@ db.sqlite
 
 # Synthetic wide dictionary index for e2e only (scripts/build-dictionary-e2e-fixture.ts)
 /tests/e2e/.generated/
+
+# Repo-internal graphify graph (built in <git-common-dir>/graphify-main; see AGENTS.md)
+graphify-out
