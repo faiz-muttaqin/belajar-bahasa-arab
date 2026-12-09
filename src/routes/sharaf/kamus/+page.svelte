@@ -8,6 +8,7 @@
 		type DictionaryCursor,
 		type DictionaryFamilyMember
 	} from '#lib/domain/dictionary/shards.js';
+	import { signalWithTimeout } from '#lib/domain/dictionary/abort.js';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
 	import { dictionaryPilot } from '#lib/content/dictionary-pilot.js';
@@ -43,18 +44,24 @@
 	let restartNeeded = $state(false);
 	let families = $state.raw<Record<string, FamilyState>>({});
 
-	const loader = createDictionaryLoader(async (path) => {
+	const loader = createDictionaryLoader(async (path, abort) => {
 		const url = new URL(
 			'dictionary-generated/' + path,
 			new URL(resolve(CATALOG_PATH), location.href)
 		);
-		const response = await fetch(url, {
-			cache: path === DICTIONARY_MANIFEST_PATH ? 'no-cache' : 'default',
-			signal: AbortSignal.timeout(15_000)
-		});
-		if (!response.ok)
-			throw Object.assign(new Error('Dictionary asset unavailable'), { status: response.status });
-		return response.json();
+		// A superseded search cancels its downloads; every request also times out.
+		const { signal, dispose } = signalWithTimeout(abort, 15_000);
+		try {
+			const response = await fetch(url, {
+				cache: path === DICTIONARY_MANIFEST_PATH ? 'no-cache' : 'default',
+				signal
+			});
+			if (!response.ok)
+				throw Object.assign(new Error('Dictionary asset unavailable'), { status: response.status });
+			return await response.json();
+		} finally {
+			dispose();
+		}
 	});
 	const rootKey = (root: string) => root.normalize('NFC').replace(/\s/g, '');
 	let usingIndex = $derived(loaded !== undefined);
@@ -228,15 +235,20 @@
 				? 'Tidak ada koneksi internet, jadi kamus belum bisa dimuat.'
 				: 'Kamus belum bisa dimuat.'}
 			Untuk sementara hanya lema pilot yang tampil.
-			{offline ? 'Periksa koneksi, lalu coba lagi.' : 'Coba lagi sebentar lagi.'}
+			{offline
+				? 'Periksa koneksi internet, lalu tekan “Coba lagi”.'
+				: 'Tunggu sebentar, lalu tekan “Coba lagi”.'}
+		{:else if moreFailed && restartNeeded}
+			Hasil berikutnya belum bisa dimuat karena kamus baru saja diperbarui. Tekan “Coba lagi” untuk
+			mengulang pencarian dari awal.
 		{:else if moreFailed}
 			{offline
 				? 'Tidak ada koneksi internet, jadi hasil berikutnya belum bisa dimuat.'
 				: 'Hasil berikutnya belum bisa dimuat.'}
-			{restartNeeded
-				? 'Kamus baru saja diperbarui, jadi pencarian akan diulang dari awal.'
-				: 'Hasil yang sudah tampil tetap ada.'}
-			{offline ? 'Periksa koneksi, lalu coba lagi.' : 'Coba lagi sebentar lagi.'}
+			{results.length > 0 ? 'Hasil yang sudah tampil tetap ada.' : ''}
+			{offline
+				? 'Periksa koneksi internet, lalu tekan “Coba lagi”.'
+				: 'Tunggu sebentar, lalu tekan “Coba lagi”.'}
 		{:else if loadingMore}
 			Memuat hasil berikutnya…
 		{:else if usingIndex && !exhausted && results.length === 0}
@@ -352,7 +364,7 @@
 			{/if}
 		</article>
 	{/each}
-	{#if usingIndex && !exhausted && !loadFailed}
+	{#if usingIndex && !exhausted && !loadFailed && !restartNeeded}
 		<div class="space-y-2">
 			{#if budgetReached}
 				<p id="dictionary-more-note" class="text-sm text-muted-foreground">
