@@ -31,7 +31,51 @@
 - Pemeriksaan aksesibilitas bersifat otomatis (struktur, nama, bahasa, fokus). Pembaca layar, ponsel nyata, kontras warna di perangkat dan gerak berkurang tetap pekerjaan manusia.
 - Terjemahan memakai pola tetap; pasangan ‘aṭf adalah contoh susunan, bukan ungkapan baku.
 
+## Tinjauan PR #117 (putaran sesi utama)
+
+Peninjau sesi utama menemukan satu masalah memblokir dan beberapa butir perlu perbaikan. Semua sudah ditangani:
+
+- **Memblokir (sudah diperbaiki):** nama halaman sumber di kartu tashrif dibungkus `ArabicText` sehingga nama Latin (`Lexeme:…`, `index.html`, `Wiktionary:Copyrights`) mendapat `lang="ar" dir="rtl"` (melanggar WCAG 3.1.2 dan membesarkan teks). Kini memakai `MixedText`, yang hanya menandai huruf Arab. Uji a11y menambahkan asersi kebalikannya (`langArWithoutArabic`): setiap elemen `lang="ar"` harus memuat huruf Arab.
+- **Cakupan a11y diperluas:** kartu G-04 dan G-05 yang menampung bingkai baru (`nominal-simple`, `verbal-past`, `and-two-actions`, `then-sequence`) dipindai sebelum dan sesudah memilih bingkai. `SentenceGloss` dan `ClauseGloss` kini memakai `MixedText` untuk penjelasan, detail, catatan rentang dan peran, sehingga teks Arab di dalamnya juga ditandai.
+- **Gloss غَابَ:** "absen (tidak hadir)" sesuai catatan proyek dan Lane (sense pertama `غاب` = tidak hadir). Terjemahan `Murid itu duduk, kemudian absen (tidak hadir).`
+- **Kalimat ‘aṭf lama:** bingkai `athaf-girl`, `athaf-guard`, `athaf-boy` di `clause-frames.ts` memakai "melekat (tanpa spasi)" dan "ditulis tanpa spasi, terdiri atas dua kata", sama dengan bingkai baru. Kalimat kurikulum asli di `clause-rules.ts` ("وَ tersambung pada fi‘il kedua") tidak diubah karena itu teks kurikulum.
+- **Istilah "token sambung":** pesan alasan kini "Kata setelah huruf sambung harus sama dengan sel tabel (…)".
+- **Catatan provenans:** tidak lagi menampilkan ID leksem internal; menyebut kata dan jamaknya; jamak `جَامِعَاتٌ` dan `سَيَّارَاتٌ` disebut bertumpu hanya pada Wiktionary (sesuai baris audit klaim: Wikidata belum memuat jamak itu).
+- **Jamak varian tidak boleh meminjam jamak kata lain:** `frameVariantProblems` menolak bentuk asal yang merupakan jamak kosakata lain (uji `plural-frames.spec.ts`).
+- **Rujukan tata bahasa:** kaidah khabar feminin untuk jamak tak berakal, serta isim mamnū‘ min aṣ-ṣarf (`مَدَارِسُ`, `رَسَائِلُ`), dirujuk ke Ryding (2005), _A Reference Grammar of Modern Standard Arabic_, dan Wright, _A Grammar of the Arabic Language_. **Catatan:** penulis tidak memeriksa halaman atau bab kedua buku itu; rujukan ini belum diverifikasi terhadap teksnya, dan perlu pemilik menambahkan bab/halaman sebelum dianggap tercatat.
+
+## Pemeriksaan bahasa tambahan (sesudah tinjauan PR #117)
+
+- **Sonnet dengan rujukan** (data tabel konjugasi, Form I, klaim audit kosakata, data Lane jika tersedia): pemeriksaan pertama atas bingkai yang diubah. Hasilnya dicatat di bawah.
+- **Fable** dijalankan satu putaran atas butir bahasa yang diubah, sesuai syarat tugas (dua putaran untuk bahasa dan titik kritis).
+
+**Sonnet dengan rujukan (tabel konjugasi, baris Form I, klaim audit kosakata, Lane bila ada).** Tidak ada kesalahan berat; harakat, bentuk jamak, khabar, sel kata kerja dan atribusi provenans sesuai data. Temuan yang diterapkan:
+
+- Rujukan tata bahasa: hanya Ryding (2005) yang dicantumkan, dengan catatan bahwa halaman dan isi buku belum diperiksa terhadap kaidah ini. Wright (tata bahasa Arab klasik) dihapus dari rujukan MSA.
+- Frasa "isim yang tidak bertanwin" tidak lagi dicantumkan di catatan semua jamak; catatan mamnū‘ min aṣ-ṣarf hanya pada `pl-schools` dan `pl-letters`.
+- Harakat akhir jamak tidak lagi dikaitkan dengan catatan upstream; catatan provenans menyebut kata dan jamaknya, dan jamak `جَامِعَاتٌ`/`سَيَّارَاتٌ` hanya didukung Wiktionary.
+- غَابَ: gloss "telah menghilang, tidak hadir", terjemahan "kemudian menghilang (tidak hadir)". Sense kedua di Wiktionary (menghilang, lenyap) dan Lane mendukungnya; sense "absen" adalah keadaan, sehingga "duduk, kemudian absen" janggal.
+- "benda tak berakal" menjadi "yang bukan manusia (ghayr ‘āqil)"; "tetap tunggal" menjadi "ḍamma biasa, bukan tanwin ḍamm".
+- Pesan alasan "huruf sambung" menjadi "Kata setelah وَ/فَ belum sama dengan sel tabel yang tercatat".
+- `athaf-guard` dan `then-girl` (bingkai lama): "dipakai lazim" menjadi "dipakai tanpa objek (fi‘il lāzim)", agar tidak terbaca "umum".
+
+Temuan yang **tidak** diubah, dicatat untuk tinjauan ustadz atau tindak lanjut:
+
+- `athaf-boy` memakai `الْوَلَدُ` ("anak laki-laki itu"). Di audit klaim, `msa-walad` berlabel _conflicts_ (Wiktionary: makna kolokial). Bingkai ini sudah ada sebelum PR ini; perlu diganti dengan kata yang teraudit atau diberi tanda belum diverifikasi.
+- Kata `الطَّالِبُ` dan `الطَّالِبَةُ` diterjemahkan "murid itu" dan "siswi itu" sesuai konvensi situs yang sudah ada (glosa kosakata proyek: "pelajar, mahasiswa"). Ini konvensi lama, bukan keputusan PR ini.
+- Terjemahan pola ‘aṭf lama menjatuhkan "itu" pada objek (mis. "membuka pintu") sementara glosa token memakai "itu"; itu pola terjemahan yang berlaku di seluruh kartu.
+- Penjelasan `athaf-girl` ("karena bertemu ال-") tidak menyebut kasra sebagai harakat penghubung (tā’ bersukun bertemu ال); perlu penjelasan yang lebih tepat pada tinjauan ustadz.
+- `verbs-form-i.json` menandai بنى-1, قرأ-1, وجد-1 "tidak transitif", padahal bingkai memakainya dengan objek. Data ekstraksi itu tidak dipakai untuk valensi (sudah dicatat sejak #115).
+
 ## Pemeriksaan bahasa oleh Fable
+
+**Putaran Fable atas butir yang diubah setelah tinjauan PR #117** (satu putaran, hanya butir yang berubah; permintaan peninjau agar Fable dipakai hanya untuk butir yang belum terselesaikan dihormati sebisa mungkin, tetapi syarat tugas dua putaran untuk bahasa tetap berlaku sehingga satu putaran ini dijalankan):
+
+- Tidak ada kesalahan Arab, kesesuaian atau i‘rāb dalam 12 bingkai.
+- Diterapkan: "lazim" (pengaruh arti "umum") menjadi "lāzim, tanpa objek"; rujukan ditulis sebagai rencana yang belum dicocokkan dengan isi buku; penjelasan dan gloss `غَابَ` dirapikan ("telah menghilang (juga: tidak hadir)", terjemahan "kemudian menghilang"); istilah "ḍammah tunggal, bukan ḍammatain"; pesan alasan "belum cocok dengan sel tabel"; label segmen objek di `athaf-girl` dan `athaf-boy` menjadi "Objek tindakan kedua", dengan "fā‘il tersirat" dipindah ke label fi‘il.
+- Tidak diubah (konvensi yang sudah berlaku di seluruh kartu): konsistensi "dan telah …" versus "dan …" pada glosa fi‘il kedua, dan terjemahan yang menjatuhkan "itu" pada objek di sebagian bingkai lama. Dicatat di tindak lanjut.
+
+**Keterbatasan:** perbaikan sesudah putaran ini diperiksa oleh uji unit dan E2E. Fable adalah model bahasa, bukan penutur atau guru bahasa Arab; hasilnya pemeriksaan bahasa tahap awal, bukan tashih.
 
 Bahan pemeriksaan: delapan bingkai di atas dengan token, glos, peran, asal bentuk, terjemahan dan penjelasan.
 

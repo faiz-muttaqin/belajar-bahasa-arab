@@ -163,7 +163,7 @@ export const paradigmClauseFrames: readonly ClauseFrame[] = [
 					'wikt-ghaba',
 					'past',
 					'3ms',
-					'telah menghilang',
+					'telah menghilang (juga: tidak hadir)',
 					'Fi‘il māḍī, ajwaf; fā‘il tersirat هُوَ'
 				)
 			])

@@ -27,6 +27,19 @@ async function arabicOutsideLangAr(scope: Locator): Promise<string[]> {
 	});
 }
 
+/** The converse: an element marked lang="ar" must contain Arabic letters (not Latin text). */
+async function langArWithoutArabic(scope: Locator): Promise<string[]> {
+	return scope.evaluate((root) => {
+		const arabic = /[\u0600-\u06ff]/u;
+		const bad: string[] = [];
+		for (const element of root.querySelectorAll('[lang="ar"], [lang^="ar-"]')) {
+			const text = element.textContent ?? '';
+			if (text.trim() && !arabic.test(text)) bad.push(text.trim().slice(0, 60));
+		}
+		return bad;
+	});
+}
+
 /** Interactive elements without any accessible name. */
 async function unnamedControls(scope: Locator): Promise<string[]> {
 	return scope.evaluate((root) => {
@@ -69,6 +82,7 @@ test.describe('tashrif dinamis card', () => {
 		await card(page).getByLabel('Aktif atau pasif', { exact: true }).selectOption('passive');
 		await card(page).getByText('Mengapa sebagian pilihan belum tersedia').click();
 		expect(await arabicOutsideLangAr(card(page))).toEqual([]);
+		expect(await langArWithoutArabic(card(page))).toEqual([]);
 		expect(await unnamedControls(card(page))).toEqual([]);
 	});
 
@@ -159,4 +173,36 @@ test.describe('G-03, G-04 and G-05 pickers with the new frames', () => {
 			await expect(dialog).not.toBeVisible();
 		}
 	});
+});
+
+test.describe('G-04 and G-05 cards that host the new frames', () => {
+	const cases = [
+		['/kaidah/kalimat/', 'nominal-simple', 'Ganti Topik / ism', 'pl-schools'],
+		['/kaidah/kalimat/', 'verbal-past', 'Ganti Fi‘il', 'pd-they-write'],
+		['/kaidah/klausa/', 'and-two-actions', 'Ganti Fi‘il', 'pd-athaf-sell-find'],
+		['/kaidah/klausa/', 'then-sequence', 'Ganti Fi‘il', 'pd-then-sit-absent']
+	] as const;
+
+	for (const [path, id, button, frame] of cases) {
+		test(`${id}: the card is clean before and after choosing ${frame}`, async ({ page }) => {
+			await page.goto(path);
+			const figure = page.locator(`figure[data-inline-example="${id}"]`);
+			await expect(figure).toBeVisible();
+			const scan = async (label: string) => {
+				expect(await arabicOutsideLangAr(figure), label).toEqual([]);
+				expect(await langArWithoutArabic(figure), label).toEqual([]);
+				expect(await unnamedControls(figure), label).toEqual([]);
+			};
+			await scan('before');
+			await figure
+				.getByRole('button', { name: new RegExp(button) })
+				.first()
+				.click();
+			const dialog = page.getByRole('dialog', { name: 'Pilih variasi contoh' });
+			await dialog.locator(`[data-inline-choice="${frame}"]`).click();
+			await expect(dialog).not.toBeVisible();
+			await expect(figure).toHaveAttribute('data-inline-selected', frame);
+			await scan('after');
+		});
+	}
 });

@@ -75,4 +75,25 @@ describe('G-04 plural subjects with a feminine singular khabar', () => {
 		expect(frameVariantProblems(frame)).toEqual([]);
 		expect(frameVariantProblems(invented).join(' ')).toContain('variant source is not attested');
 	});
+
+	it('refuses a plural that belongs to another word, so a plural slot cannot borrow it', () => {
+		const frame = pluralSentenceFrames[0]!;
+		const borrowed: SentenceFrame = {
+			...frame,
+			slots: frame.slots.map((meta, i) => (i === 0 ? { ...meta, derivedFrom: 'مَدَارِسُ' } : meta))
+		};
+		expect(frameVariantProblems(borrowed).join(' ')).toContain('belongs to another word');
+		expect(frameVariantProblems(frame)).toEqual([]);
+	});
+
+	it('shows the word, not an internal id, in the provenance line, with the grammar reference', () => {
+		for (const frame of pluralSentenceFrames) {
+			const provenance = frame.provenance.basis;
+			expect(provenance, frame.id).not.toMatch(/msa-/);
+			expect(provenance, frame.id).toContain('Ryding (2005)');
+		}
+		expect(
+			pluralSentenceFrames.find((f) => f.id === 'pl-universities')!.provenance.basis
+		).toContain('hanya Wiktionary');
+	});
 });

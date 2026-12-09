@@ -265,7 +265,8 @@ function attestation(meta: SlotMeta, token: FlatToken): FrameReason[] {
 		if (meta.clitic && nfc(meta.stem ?? '') !== nfc(cell.form.text))
 			reasons.push({
 				code: 'paradigm-cell',
-				message: 'Kata dasar token sambung harus sama dengan sel tabel (' + cell.form.text + ').'
+				message:
+					'Kata setelah وَ/فَ belum cocok dengan sel tabel yang tercatat (' + cell.form.text + ').'
 			});
 		const given = { ...meta.features, mood: token.mood };
 		for (const key of ['aspect', 'voice', 'person', 'gender', 'number', 'mood'] as const) {
@@ -891,11 +892,22 @@ export function resolveFrameExample(
 /** Every authored variant must name a form that the project attests (curriculum, D-03, tables, vocabulary). */
 export function frameVariantProblems(frame: AnyFrame): string[] {
 	const base = attested();
-	return frame.slots.flatMap((meta) =>
+	const errors = frame.slots.flatMap((meta) =>
 		meta.basis === 'authored-variant' && !base.has(nfc(meta.derivedFrom ?? ''))
 			? [frame.id + ': variant source is not attested: ' + meta.derivedFrom]
 			: []
 	);
+	// A recorded plural belongs to one word: a plural slot may not borrow another word's plural.
+	const vocabulary = [...publishedVocabulary('msa'), ...publishedVocabulary('harian')];
+	for (const meta of frame.slots) {
+		if (meta.basis !== 'authored-variant' || !meta.derivedFrom) continue;
+		const owners = vocabulary.filter((item) => item.msa?.plural?.value === meta.derivedFrom);
+		if (owners.length && !owners.some((item) => item.id === meta.lexemeId))
+			errors.push(
+				frame.id + ': plural ' + meta.derivedFrom + ' belongs to another word, not ' + meta.lexemeId
+			);
+	}
+	return errors;
 }
 
 /** Registry integrity for unit tests and audit: every error is a data problem to fix before shipping. */

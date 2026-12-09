@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import InlineCuratedExamplePicker from './InlineCuratedExamplePicker.svelte';
+	import MixedText from './MixedText.svelte';
 	import { contentRevisionOf } from '#lib/progress/dynamic-choices.js';
 	import { useFrameChoice } from '#lib/progress/dynamic-choices.svelte.js';
 	import type { ClauseExample, ClauseSpanKind } from '#lib/content/clause-rules.js';
@@ -102,7 +103,7 @@
 			>
 				<div class="text-start" dir="ltr">
 					<p class="text-xs font-semibold">{CLAUSE_SPAN_LABELS[span.kind]}</p>
-					<p class="max-w-60 text-xs text-muted-foreground">{span.note}</p>
+					<p class="max-w-60 text-xs text-muted-foreground"><MixedText text={span.note} /></p>
 				</div>
 				<div class="flex min-w-0 flex-wrap justify-start gap-2" dir="rtl">
 					{#each span.tokens as token, i (span.id + '-' + i)}
@@ -119,7 +120,7 @@
 								{token.gloss}
 							</span>
 							<span lang="id" dir="ltr" class="max-w-48 text-xs text-muted-foreground">
-								{token.role}
+								<MixedText text={token.role} />
 							</span>
 							{#if token.irab}
 								<span class="max-w-48 text-xs font-medium" dir="ltr">
@@ -148,7 +149,7 @@
 	</div>
 	<figcaption class="mt-4 border-t pt-3">
 		<p class="font-medium" data-inline-translation>{current.translation}</p>
-		<p class="mt-1 text-sm text-muted-foreground">{current.explanation}</p>
+		<p class="mt-1 text-sm text-muted-foreground"><MixedText text={current.explanation} /></p>
 		{#if editable && hydrated}
 			<div class="flex flex-wrap items-center justify-between gap-3 pt-2">
 				<p aria-live="polite" class="text-xs text-muted-foreground">{notice}</p>

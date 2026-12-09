@@ -303,7 +303,7 @@
 						rel="noopener noreferrer"
 						class="underline hover:text-foreground"
 						>{sourceParts(url).host}{#if sourceParts(url).page}:
-							<ArabicText text={sourceParts(url).page} />{/if}</a
+							<MixedText text={sourceParts(url).page} />{/if}</a
 					>
 				{/each}
 			</p>

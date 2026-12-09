@@ -17,13 +17,20 @@ const predicate = (arabic: string, gloss: string, id: string) =>
 	a(arabic, gloss, 'predicate', 'Khabar feminin tunggal', 'raf', 'tanwin ḍamm', id, 'f sg indef');
 
 const explanation = (adjective: string) =>
-	'Jamak benda tak berakal (ghayr ‘āqil) lazimnya memakai khabar feminin tunggal (' +
+	'Jamak yang bukan manusia (ghayr ‘āqil) lazimnya memakai khabar feminin tunggal (' +
 	adjective +
 	') dalam bahasa Arab baku modern; itulah pola yang dilatih di sini. Khabar di sini nakirah dan marfū‘.';
 
-const note = (plural: string, id: string) =>
+/** Provenance line: the word itself (not an internal id), the grammar reference, and the upstreams. */
+const note = (word: string, plural: string, upstreams: string) =>
 	own(
-		'Jamak ' + plural + ' dicatat pada entri ' + id + '; bentuk ber-ال dan marfū‘ disusun penulis.'
+		'Jamak ' +
+			plural +
+			' tercatat untuk kata ' +
+			word +
+			' (' +
+			upstreams +
+			'); bentuk ber-ال dan marfū‘ disusun penulis. Rujukan yang direncanakan (belum diperiksa): Karin C. Ryding (2005), A Reference Grammar of Modern Standard Arabic, Cambridge University Press. Kaidah ini belum dicocokkan dengan isi buku; halaman belum dicatat.'
 	);
 
 export const pluralSentenceFrames: readonly SentenceFrame[] = [
@@ -38,7 +45,7 @@ export const pluralSentenceFrames: readonly SentenceFrame[] = [
 		],
 		'Rumah-rumah itu besar.',
 		explanation('كَبِيرَةٌ'),
-		note('بُيُوتٌ', 'msa-bayt'),
+		note('بَيْتٌ', 'بُيُوتٌ', 'Wiktionary dan Wikidata'),
 		{ pluralAnimacy: 'nonhuman' }
 	),
 	authored(
@@ -52,8 +59,8 @@ export const pluralSentenceFrames: readonly SentenceFrame[] = [
 		],
 		'Sekolah-sekolah itu baru.',
 		explanation('جَدِيدَةٌ') +
-			' مَدَارِسُ termasuk mamnū‘ min aṣ-ṣarf: saat nakirah ia tidak bertanwin (مَدَارِسُ, bukan مَدَارِسٌ); pada rafa‘ ḍammanya tetap tunggal, dengan atau tanpa ال.',
-		note('مَدَارِسُ', 'msa-madrasah'),
+			' مَدَارِسُ termasuk mamnū‘ min aṣ-ṣarf: saat nakirah ia tidak bertanwin (مَدَارِسُ, bukan مَدَارِسٌ); pada rafa‘ tandanya ḍammah tunggal, bukan ḍammatain (tanwin ḍammah), dengan atau tanpa ال.',
+		note('مَدْرَسَةٌ', 'مَدَارِسُ', 'Wiktionary dan Wikidata'),
 		{ pluralAnimacy: 'nonhuman' }
 	),
 	authored(
@@ -67,8 +74,8 @@ export const pluralSentenceFrames: readonly SentenceFrame[] = [
 		],
 		'Surat-surat itu kecil.',
 		explanation('صَغِيرَةٌ') +
-			' رَسَائِلُ termasuk mamnū‘ min aṣ-ṣarf: saat nakirah ia tidak bertanwin (رَسَائِلُ, bukan رَسَائِلٌ); pada rafa‘ ḍammanya tetap tunggal, dengan atau tanpa ال.',
-		note('رَسَائِلُ', 'msa-risalah'),
+			' رَسَائِلُ termasuk mamnū‘ min aṣ-ṣarf: saat nakirah ia tidak bertanwin (رَسَائِلُ, bukan رَسَائِلٌ); pada rafa‘ tandanya ḍammah tunggal, bukan ḍammatain (tanwin ḍammah), dengan atau tanpa ال.',
+		note('رِسَالَةٌ', 'رَسَائِلُ', 'Wiktionary dan Wikidata'),
 		{ pluralAnimacy: 'nonhuman' }
 	),
 	authored(
@@ -83,7 +90,7 @@ export const pluralSentenceFrames: readonly SentenceFrame[] = [
 		'Universitas-universitas itu besar.',
 		explanation('كَبِيرَةٌ') +
 			' الْجَامِعَاتُ adalah jamak muannats sālim: akhiran ـَاتُ pada rafa‘; bentuk nakirahnya جَامِعَاتٌ (bertanwin).',
-		note('جَامِعَاتٌ', 'msa-jamiah'),
+		note('جَامِعَةٌ', 'جَامِعَاتٌ', 'hanya Wiktionary; Wikidata belum memuat jamak ini'),
 		{ pluralAnimacy: 'nonhuman' }
 	),
 	authored(
@@ -98,7 +105,7 @@ export const pluralSentenceFrames: readonly SentenceFrame[] = [
 		'Mobil-mobil itu indah.',
 		explanation('جَمِيلَةٌ') +
 			' السَّيَّارَاتُ adalah jamak muannats sālim: akhiran ـَاتُ pada rafa‘; bentuk nakirahnya سَيَّارَاتٌ (bertanwin).',
-		note('سَيَّارَاتٌ', 'msa-sayyarah'),
+		note('سَيَّارَةٌ', 'سَيَّارَاتٌ', 'hanya Wiktionary; Wikidata belum memuat jamak ini'),
 		{ pluralAnimacy: 'nonhuman' }
 	)
 ];
