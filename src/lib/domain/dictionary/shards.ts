@@ -198,7 +198,10 @@ export type DictionarySearchOptions = {
 	pos?: DictionaryPos | 'all';
 	register?: DictionaryRegister | 'all';
 	pageSize?: number;
-	/** Stops a superseded search before its next chunk of shards. Requests in flight finish. */
+	/**
+	 * Cancels a superseded search: no further chunk starts, and a download in flight is aborted
+	 * once no other search is waiting for the same file.
+	 */
 	signal?: AbortSignal;
 };
 export type DictionaryPage = {

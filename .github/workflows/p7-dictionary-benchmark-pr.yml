@@ -6,6 +6,9 @@ on:
       - 'scripts/p7-dictionary-benchmark.ts'
       - 'scripts/p7-dictionary-benchmark.spec.ts'
       - 'src/lib/domain/dictionary/shards.ts'
+      - 'src/lib/domain/dictionary/senses.ts'
+      - 'src/lib/domain/sharaf/lexicon.ts'
+      - 'scripts/build-dictionary-index.ts'
       - '.github/workflows/p7-dictionary-benchmark-pr.yml'
   workflow_dispatch:
 
@@ -36,6 +39,7 @@ jobs:
           bun scripts/p7-dictionary-benchmark.ts /tmp/p7-benchmark/results.json
           test -s /tmp/p7-benchmark/results.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: p7-dictionary-scale-benchmark
           path: /tmp/p7-benchmark/results.json

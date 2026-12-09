@@ -194,6 +194,8 @@ test('a missing file after a redeploy offers a restart from the first page', asy
 	await expect(page.locator('#dictionary-status')).toContainText('Tekan “Coba lagi”');
 	await expect(page.locator('#dictionary-status')).not.toContainText('tetap ada');
 	await expect(page.locator('#dictionary-status')).not.toContainText('Tunggu sebentar');
+	// Pressing it again would only repeat the failure; the restart button is the way forward.
+	await expect(page.getByRole('button', { name: 'Muat hasil berikutnya' })).toHaveCount(0);
 
 	state.missing = false;
 	await page.getByRole('button', { name: 'Coba lagi' }).click();
@@ -244,4 +246,22 @@ test('changing the query cancels the shard downloads of the superseded search', 
 	await expect.poll(() => held.length).toBeGreaterThan(0);
 	await page.getByRole('searchbox').fill('zzz');
 	await expect.poll(() => cancelled.length).toBe(held.length);
+});
+
+test('search still works in browsers without AbortSignal.any (iOS 16.4, Chrome 111)', async ({
+	page
+}) => {
+	await page.addInitScript(() => {
+		delete (AbortSignal as unknown as { any?: unknown }).any;
+	});
+	const state = { failing: false, requests: [] as string[] };
+	await serveWideIndex(page, state);
+	await page.goto('/sharaf/kamus/');
+	expect(await page.evaluate(() => typeof (AbortSignal as { any?: unknown }).any)).toBe(
+		'undefined'
+	);
+	await page.getByRole('searchbox').fill('ك');
+	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
+	await page.getByRole('button', { name: 'Muat hasil berikutnya' }).click();
+	await expect(page.getByRole('heading', { name: '40 lema pertama' })).toBeVisible();
 });

@@ -266,8 +266,9 @@ if (out && import.meta.main) {
 	const path = resolve(out);
 	mkdirSync(dirname(path), { recursive: true });
 	const result = await runBenchmark();
-	const violations = result.results.flatMap(benchmarkBudgetViolations);
-	if (violations.length) throw new Error('Index budget exceeded:\n' + violations.join('\n'));
+	// Write the report first, so a failed budget still leaves the numbers for diagnosis.
 	writeFileSync(path, JSON.stringify(result, null, 2) + '\n');
 	console.log(JSON.stringify(result));
+	const violations = result.results.flatMap(benchmarkBudgetViolations);
+	if (violations.length) throw new Error('Index budget exceeded:\n' + violations.join('\n'));
 }

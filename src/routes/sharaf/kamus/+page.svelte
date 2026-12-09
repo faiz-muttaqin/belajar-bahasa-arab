@@ -8,6 +8,7 @@
 		type DictionaryCursor,
 		type DictionaryFamilyMember
 	} from '#lib/domain/dictionary/shards.js';
+	import { signalWithTimeout } from '#lib/domain/dictionary/abort.js';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
 	import { dictionaryPilot } from '#lib/content/dictionary-pilot.js';
@@ -48,16 +49,19 @@
 			'dictionary-generated/' + path,
 			new URL(resolve(CATALOG_PATH), location.href)
 		);
-		const response = await fetch(url, {
-			cache: path === DICTIONARY_MANIFEST_PATH ? 'no-cache' : 'default',
-			// A superseded search cancels its downloads; every request also times out.
-			signal: abort
-				? AbortSignal.any([abort, AbortSignal.timeout(15_000)])
-				: AbortSignal.timeout(15_000)
-		});
-		if (!response.ok)
-			throw Object.assign(new Error('Dictionary asset unavailable'), { status: response.status });
-		return response.json();
+		// A superseded search cancels its downloads; every request also times out.
+		const { signal, dispose } = signalWithTimeout(abort, 15_000);
+		try {
+			const response = await fetch(url, {
+				cache: path === DICTIONARY_MANIFEST_PATH ? 'no-cache' : 'default',
+				signal
+			});
+			if (!response.ok)
+				throw Object.assign(new Error('Dictionary asset unavailable'), { status: response.status });
+			return await response.json();
+		} finally {
+			dispose();
+		}
 	});
 	const rootKey = (root: string) => root.normalize('NFC').replace(/\s/g, '');
 	let usingIndex = $derived(loaded !== undefined);
@@ -360,7 +364,7 @@
 			{/if}
 		</article>
 	{/each}
-	{#if usingIndex && !exhausted && !loadFailed}
+	{#if usingIndex && !exhausted && !loadFailed && !restartNeeded}
 		<div class="space-y-2">
 			{#if budgetReached}
 				<p id="dictionary-more-note" class="text-sm text-muted-foreground">
