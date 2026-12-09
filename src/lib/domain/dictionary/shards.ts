@@ -193,12 +193,15 @@ export function buildDictionaryAssets(
 	};
 }
 
-export type DictionaryReader = (path: string) => Promise<unknown>;
+export type DictionaryReader = (path: string, signal?: AbortSignal) => Promise<unknown>;
 export type DictionarySearchOptions = {
 	pos?: DictionaryPos | 'all';
 	register?: DictionaryRegister | 'all';
 	pageSize?: number;
-	/** Stops a superseded search before its next chunk of shards. Requests in flight finish. */
+	/**
+	 * Cancels a superseded search: no further chunk starts, and a download in flight is aborted
+	 * once no other search is waiting for the same file.
+	 */
 	signal?: AbortSignal;
 };
 export type DictionaryPage = {
@@ -291,33 +294,100 @@ function glossWindows(key: string): string[] {
 	return [...picks].map((start) => key.slice(start, start + size));
 }
 
+type Flight<T> = {
+	promise: Promise<T>;
+	controller: AbortController;
+	waiters: number;
+	done: boolean;
+};
+
+/**
+ * One request shared by every search that needs the same file. Each caller may pass its own
+ * signal; the download is aborted only when every waiter has gone, so a superseded search stops
+ * its downloads without breaking a newer search that joined the same request. Failures and
+ * aborts are never cached.
+ */
+function shared<T>(
+	cache: Map<string, Flight<T>>,
+	key: string,
+	start: (signal: AbortSignal) => Promise<T>,
+	signal?: AbortSignal,
+	onFailure?: () => void
+): Promise<T> {
+	signal?.throwIfAborted();
+	let flight = cache.get(key);
+	if (!flight) {
+		const created: Flight<T> = {
+			controller: new AbortController(),
+			waiters: 0,
+			done: false,
+			promise: undefined as unknown as Promise<T>
+		};
+		created.promise = start(created.controller.signal).then(
+			(value) => {
+				created.done = true;
+				return value;
+			},
+			(error: unknown) => {
+				if (cache.get(key) === created) cache.delete(key);
+				// The revision may have been replaced on the host: read the manifest again next time.
+				if (!created.controller.signal.aborted) onFailure?.();
+				throw error;
+			}
+		);
+		cache.set(key, created);
+		flight = created;
+	}
+	const joined = flight;
+	joined.waiters++;
+	if (!signal) return joined.promise;
+	return new Promise<T>((resolve, reject) => {
+		const leave = () => {
+			if (joined.done) return;
+			joined.waiters--;
+			if (joined.waiters <= 0) {
+				joined.controller.abort();
+				if (cache.get(key) === joined) cache.delete(key);
+			}
+		};
+		const onAbort = () => {
+			leave();
+			reject(signal.reason);
+		};
+		signal.addEventListener('abort', onAbort, { once: true });
+		joined.promise
+			.then(resolve, reject)
+			.finally(() => signal.removeEventListener('abort', onAbort));
+	});
+}
+
 /** Loader caches successful and in-flight requests; a failed request is retryable. */
 export function createDictionaryLoader(read: DictionaryReader) {
-	let manifestPromise: Promise<DictionaryManifest> | undefined;
-	const shardCache = new Map<string, Promise<DictionaryEntry[]>>();
-	const bucketCache = new Map<string, Promise<Record<string, unknown>>>();
+	const manifests = new Map<string, Flight<DictionaryManifest>>();
+	const shardCache = new Map<string, Flight<DictionaryEntry[]>>();
+	const bucketCache = new Map<string, Flight<Record<string, unknown>>>();
+	const resetManifest = () => manifests.delete('manifest');
 
-	function getManifest() {
-		manifestPromise ??= read(DICTIONARY_MANIFEST_PATH)
-			.then(parseManifest)
-			.catch((error: unknown) => {
-				manifestPromise = undefined;
-				throw error;
-			});
-		return manifestPromise;
+	function getManifest(signal?: AbortSignal) {
+		return shared(
+			manifests,
+			'manifest',
+			(own) => read(DICTIONARY_MANIFEST_PATH, own).then(parseManifest),
+			signal
+		);
 	}
 
 	const shardKey = (manifest: DictionaryManifest, id: number) => manifest.revision + ':' + id;
 
-	function getShard(manifest: DictionaryManifest, id: number) {
+	function getShard(manifest: DictionaryManifest, id: number, signal?: AbortSignal) {
 		if (!Number.isSafeInteger(id) || id < 0 || id >= manifest.shardCount)
 			throw new Error('Invalid dictionary shard ID');
-		const key = shardKey(manifest, id);
-		let pending = shardCache.get(key);
-		if (!pending) {
-			const expected = Math.min(manifest.shardSize, manifest.total - id * manifest.shardSize);
-			pending = read(dictionaryShardPath(manifest.revision, id))
-				.then((raw) => {
+		const expected = Math.min(manifest.shardSize, manifest.total - id * manifest.shardSize);
+		return shared(
+			shardCache,
+			shardKey(manifest, id),
+			(own) =>
+				read(dictionaryShardPath(manifest.revision, id), own).then((raw) => {
 					if (
 						!Array.isArray(raw) ||
 						raw.length !== expected ||
@@ -327,42 +397,40 @@ export function createDictionaryLoader(read: DictionaryReader) {
 					)
 						throw new Error('Invalid dictionary shard');
 					return raw as DictionaryEntry[];
-				})
-				.catch((error: unknown) => {
-					shardCache.delete(key);
-					// The revision may have been replaced on the host; read the manifest again next time.
-					manifestPromise = undefined;
-					throw error;
-				});
-			shardCache.set(key, pending);
-		}
-		return pending;
+				}),
+			signal,
+			resetManifest
+		);
 	}
 
-	function getBucket(manifest: DictionaryManifest, namespace: string, key: string) {
+	function getBucket(
+		manifest: DictionaryManifest,
+		namespace: string,
+		key: string,
+		signal?: AbortSignal
+	) {
 		const id = dictionaryBucketId(namespace, key, manifest.bucketCount);
-		const cacheKey = manifest.revision + ':' + id;
-		let pending = bucketCache.get(cacheKey);
-		if (!pending) {
-			pending = read(dictionaryBucketPath(manifest.revision, id))
-				.then((raw) => {
+		return shared(
+			bucketCache,
+			manifest.revision + ':' + id,
+			(own) =>
+				read(dictionaryBucketPath(manifest.revision, id), own).then((raw) => {
 					if (!raw || typeof raw !== 'object' || Array.isArray(raw))
 						throw new Error('Invalid dictionary index bucket');
 					return raw as Record<string, unknown>;
-				})
-				.catch((error: unknown) => {
-					bucketCache.delete(cacheKey);
-					// The revision may have been replaced on the host; read the manifest again next time.
-					manifestPromise = undefined;
-					throw error;
-				});
-			bucketCache.set(cacheKey, pending);
-		}
-		return pending;
+				}),
+			signal,
+			resetManifest
+		);
 	}
 
-	async function posting(manifest: DictionaryManifest, namespace: string, key: string) {
-		const bucket = await getBucket(manifest, namespace, key);
+	async function posting(
+		manifest: DictionaryManifest,
+		namespace: string,
+		key: string,
+		signal?: AbortSignal
+	) {
+		const bucket = await getBucket(manifest, namespace, key, signal);
 		const full = namespace + ':' + key;
 		return Object.hasOwn(bucket, full) ? decodeOrdinals(bucket[full], manifest.total) : [];
 	}
@@ -384,14 +452,14 @@ export function createDictionaryLoader(read: DictionaryReader) {
 					candidateShards: 0,
 					next: async () => ({ entries: [], exhausted: true, budgetReached: false })
 				};
-			const manifest = await getManifest();
+			const manifest = await getManifest(options.signal);
 			const windows = glossWindows(key);
 			const [words, roots, glosses, prefixes, ...substrings] = await Promise.all([
-				posting(manifest, 'e', key),
-				posting(manifest, 'r', key),
-				posting(manifest, 'x', key),
-				posting(manifest, 'w', key.slice(0, DICTIONARY_KEY_LENGTH)),
-				...windows.map((gram) => posting(manifest, 'g', gram))
+				posting(manifest, 'e', key, options.signal),
+				posting(manifest, 'r', key, options.signal),
+				posting(manifest, 'x', key, options.signal),
+				posting(manifest, 'w', key.slice(0, DICTIONARY_KEY_LENGTH), options.signal),
+				...windows.map((gram) => posting(manifest, 'g', gram, options.signal))
 			]);
 			// Candidates in rank order, each ordinal once. Scores 0 and 1 can only come from `e`, score 2
 			// only from `r`, score 3 only from `x`; everything else that survives scores 4.
@@ -492,7 +560,7 @@ export function createDictionaryLoader(read: DictionaryReader) {
 					}
 					const loaded = new Map(
 						await Promise.all(
-							[...needed].map(async (id) => [id, await getShard(manifest, id)] as const)
+							[...needed].map(async (id) => [id, await getShard(manifest, id, signal)] as const)
 						)
 					);
 					budget -= cost;

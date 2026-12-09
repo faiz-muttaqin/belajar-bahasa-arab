@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { dictionaryPilot } from '#lib/content/dictionary-pilot.js';
 import { normalizeArabicSearch } from '#lib/domain/sharaf/lexicon.js';
 import {
@@ -367,6 +367,116 @@ describe('P7.7 paused search without results', () => {
 		controller.abort();
 		await expect(cursor.next()).rejects.toThrow();
 		expect(requests.filter(isShardPath)).toEqual([]);
+	});
+});
+
+describe('P7.7 cancellation of superseded searches', () => {
+	const crowded = Array.from({ length: 40 }, (_, i) => ({
+		...seed,
+		id: 'a' + String(i).padStart(2, '0'),
+		lemma: 'كتب',
+		root: undefined,
+		forms: [],
+		senses: [{ ...seedSense, glossId: 'kantong motor ' + i }]
+	}));
+	const assets = buildDictionaryAssets(crowded, revision, 1);
+
+	/** A host whose shard downloads stay open until released or aborted. */
+	function slowHost() {
+		const aborted: string[] = [];
+		const releases: (() => void)[] = [];
+		const fast = host(assets);
+		const read = async (path: string, signal?: AbortSignal) => {
+			if (!isShardPath(path)) return fast.read(path);
+			return new Promise((resolve, reject) => {
+				fast.requests.push(path);
+				const finish = () => resolve(structuredClone(fast.files.get(path)));
+				releases.push(finish);
+				signal?.addEventListener('abort', () => {
+					aborted.push(path);
+					reject(signal.reason);
+				});
+			});
+		};
+		return { read, aborted, releases, requests: fast.requests };
+	}
+
+	it('aborts shard downloads when the only search waiting for them is cancelled', async () => {
+		const { read, aborted, requests } = slowHost();
+		const controller = new AbortController();
+		const cursor = await createDictionaryLoader(read).open('antor', { signal: controller.signal });
+		const pending = cursor.next();
+		await vi.waitFor(() => expect(requests.filter(isShardPath).length).toBeGreaterThan(0));
+		controller.abort();
+		await expect(pending).rejects.toThrow();
+		expect(aborted.length).toBe(requests.filter(isShardPath).length);
+	});
+
+	it('keeps a shared download alive for a newer search that joined it', async () => {
+		const { read, aborted, releases, requests } = slowHost();
+		const loader = createDictionaryLoader(read);
+		const oldController = new AbortController();
+		const oldCursor = await loader.open('antor', { signal: oldController.signal });
+		const newCursor = await loader.open('antor');
+		const oldPending = oldCursor.next();
+		const newPending = newCursor.next();
+		await vi.waitFor(() => expect(requests.filter(isShardPath).length).toBeGreaterThan(0));
+		oldController.abort();
+		await expect(oldPending).rejects.toThrow();
+		expect(aborted).toEqual([]);
+		// Release every shard request as it appears until the new search finishes.
+		const finished = newPending.then(() => true);
+		for (let i = 0; i < 20; i++) {
+			releases.splice(0).forEach((release) => release());
+			await Promise.resolve();
+		}
+		await expect(finished).resolves.toBe(true);
+	});
+
+	it('does not cache an aborted download, so the same file can be requested again', async () => {
+		const { read, requests } = slowHost();
+		const loader = createDictionaryLoader(read);
+		const controller = new AbortController();
+		const first = await loader.open('antor', { signal: controller.signal });
+		void first.next().catch(() => undefined);
+		await vi.waitFor(() => expect(requests.filter(isShardPath).length).toBeGreaterThan(0));
+		const before = requests.filter(isShardPath).length;
+		controller.abort();
+		const second = await loader.open('antor');
+		void second.next().catch(() => undefined);
+		await vi.waitFor(() => expect(requests.filter(isShardPath).length).toBeGreaterThan(before));
+	});
+});
+
+describe('P7.7 recovery after the host replaced the revision', () => {
+	it('reads the manifest again after a missing file, so the next search can use the new revision', async () => {
+		const oldAssets = buildDictionaryAssets(dictionaryPilot, revision, 1);
+		const newRevision = 'b'.repeat(16);
+		const newAssets = buildDictionaryAssets(dictionaryPilot, newRevision, 1);
+		let current = oldAssets;
+		const reads: string[] = [];
+		const read = async (path: string) => {
+			reads.push(path);
+			const asset = current;
+			if (path === DICTIONARY_MANIFEST_PATH) return structuredClone(asset.manifest);
+			const bucket = asset.buckets.findIndex(
+				(_, id) => path === dictionaryBucketPath(asset.manifest.revision, id)
+			);
+			if (bucket >= 0) return structuredClone(asset.buckets[bucket]);
+			const shard = asset.shards.findIndex(
+				(_, id) => path === dictionaryShardPath(asset.manifest.revision, id)
+			);
+			if (shard >= 0) return structuredClone(asset.shards[shard]);
+			throw Object.assign(new Error('404 ' + path), { status: 404 });
+		};
+		const loader = createDictionaryLoader(read);
+		const cursor = await loader.open('kantor');
+		current = newAssets; // the host now serves only the new revision
+		await expect(cursor.next()).rejects.toMatchObject({ status: 404 });
+		const fresh = await loader.open('kantor');
+		expect(reads.filter((path) => path === DICTIONARY_MANIFEST_PATH)).toHaveLength(2);
+		expect((await fresh.next()).entries.map((entry) => entry.id)).toEqual(['maktab']);
+		expect(reads.some((path) => path.startsWith(newRevision))).toBe(true);
 	});
 });
 

@@ -14,7 +14,7 @@ import {
 	type ResearchAudit
 } from './evidence.js';
 
-const example = msaVocabulary.find((item) => item.id === 'msa-hasub')!;
+const example = msaVocabulary.find((item) => item.id === 'msa-kitab')!;
 const fields = requiredResearchFields(example);
 const audit = example.research!;
 const WIKTIONARY = 'https://en.wiktionary.org/wiki/حاسوب';
@@ -38,7 +38,7 @@ describe('research evidence gate for general MSA', () => {
 		expect(msaVocabulary.filter((item) => item.research)).toHaveLength(220);
 		expect(
 			msaVocabulary.filter((item) => item.research?.status === 'research_verified')
-		).toHaveLength(54);
+		).toHaveLength(117);
 		expect(msaVocabulary.every((item) => item.reviewStatus === 'draft')).toBe(true);
 		expect(audit.status).toBe('partial');
 		expect(supportedResearchFields(audit)).toContain('root');
