@@ -1,0 +1,16 @@
+# graphify corpus excludes (see AGENTS.md, "Peta konteks graphify")
+data/
+static/
+content-local/
+graphify-out/
+.svelte-kit/
+build/
+node_modules/
+test-results/
+playwright-report/
+# Generated or data-only modules: large, no structure worth graphing
+src/lib/content/msa-claim-audits.ts
+src/lib/content/root-families/
+docs/research/bukti-ux-pasca-iqra/
+*.png
+*.svg

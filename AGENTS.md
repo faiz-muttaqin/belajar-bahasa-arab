@@ -36,6 +36,17 @@ Read [`docs/arabic-learning-stack-guide-sveltekit.md`](./docs/arabic-learning-st
 - `bun run check` (svelte-check), `bun run lint` (Prettier + ESLint), `bun run test:unit` (Vitest), `bun run test:e2e` (build + Playwright), `bun run build`.
 - `bun run verify` runs the whole gate. Playwright and Vitest browser tests need `bun run browsers:install` once.
 
+## Peta konteks graphify (repo ini saja)
+
+Sebelum membaca banyak file untuk memahami arsitektur atau mencari keterkaitan, tanyakan dulu ke graph repo ini. Graph hanya mencakup repo ini dan tidak digabung ke graph global atau graph di folder induk.
+
+- `bun run graph query "<pertanyaan>"`, `bun run graph explain "<nama>"`, `bun run graph path "<A>" "<B>"`, `bun run graph god-nodes`. Bisa dijalankan dari checkout utama maupun worktree mana pun.
+- `bun run graph status` menunjukkan commit `main` yang dipakai graph dan dokumen yang menunggu pembaruan semantik. `bun run graph report` mencetak lokasi `GRAPH_REPORT.md`.
+- Graph dibangun dari `main` di worktree tersembunyi `<git-common-dir>/graphify-main` dan disimpan di `graphify-out/` (tidak di-commit). Hook git (`post-commit`, `post-merge`, `post-rewrite`, `post-checkout`, `pre-push`, `reference-transaction`) memperbaruinya di latar belakang setiap kali `main` atau `origin/main` bergerak, misalnya setelah `git fetch origin main:main`. Pembaruan otomatis hanya untuk kode (AST lokal, tanpa LLM).
+- Dokumen (`docs/`, AGENTS.md) butuh ekstraksi semantik: bila `bun run graph status` melaporkan dokumen tertunda, jalankan `/graphify --update` di folder `graphify-main` tersebut.
+- Pemasangan sekali per clone: `bun run graph:setup` (butuh `graphify`, lihat `uv tool install graphifyy`). Korpus diatur `.graphifyignore`.
+- Graph adalah peta, bukan sumber kebenaran: verifikasi di file sebelum mengubah kode atau menulis klaim.
+
 ## Content work
 
 - Track every content item in [`docs/content/tracker.md`](./docs/content/tracker.md) (pipeline stages, owners, blockers). Update the row when an item moves stage.

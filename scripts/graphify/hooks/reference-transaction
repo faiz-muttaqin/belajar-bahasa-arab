@@ -1,0 +1,8 @@
+#!/bin/sh
+# graphify (installed by scripts/graphify/install.sh): refresh the repo graph when main or
+# origin/main moves, for example after `git fetch origin main:main` or a pull.
+[ "$1" = "committed" ] || { cat >/dev/null; exit 0; }
+if grep -qE ' refs/(heads|remotes/origin)/main$'; then
+	sh "$(dirname "$0")/graphify-run-refresh.sh"
+fi
+exit 0
