@@ -6,6 +6,7 @@
 	} from '#lib/domain/grammar/inline-curated-examples.js';
 	import type { FrameChoice } from '#lib/domain/grammar/sentence-clause-frames.js';
 	import { choiceStorage } from '#lib/progress/dynamic-choices.svelte.js';
+	import MixedText from './MixedText.svelte';
 
 	let {
 		source,
@@ -123,19 +124,21 @@
 								{item.surfaces.join(' ')}
 							</span>
 						{/if}
-						<span class="text-sm font-medium">{item.translation}</span>
+						<span class="text-sm font-medium"><MixedText text={item.translation} /></span>
 						{#if item.id === selectedId}
 							<span class="text-xs text-muted-foreground">Contoh saat ini</span>
 						{/if}
 					</button>
 					<p class="mt-1 px-2 text-xs text-muted-foreground" data-inline-reason={item.id}>
-						{item.allowed
-							? item.explanation
-							: 'Belum bisa dipilih: ' + item.reasons.map((reason) => reason.message).join(' ')}
+						<MixedText
+							text={item.allowed
+								? item.explanation
+								: 'Belum bisa dipilih: ' + item.reasons.map((reason) => reason.message).join(' ')}
+						/>
 					</p>
 					{#if item.provenance}
 						<p class="mt-2 px-2 text-xs text-muted-foreground" data-inline-provenance={item.id}>
-							{item.provenance}
+							<MixedText text={item.provenance} />
 						</p>
 					{/if}
 					{#if !item.gap}

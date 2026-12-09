@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import InlineCuratedExamplePicker from './InlineCuratedExamplePicker.svelte';
+	import MixedText from './MixedText.svelte';
 	import { contentRevisionOf } from '#lib/progress/dynamic-choices.js';
 	import { useFrameChoice } from '#lib/progress/dynamic-choices.svelte.js';
 	import type { SentenceExample, SentenceRole } from '#lib/content/sentence-rules.js';
@@ -100,7 +101,7 @@
 				<span lang="ar" dir="rtl" class="text-3xl leading-[1.9]">{token.arabic}</span>
 				<span lang="id" dir="ltr" class="text-sm font-semibold">{token.gloss}</span>
 				<span lang="id" dir="ltr" class="max-w-44 text-xs text-muted-foreground">
-					{SENTENCE_ROLE_LABELS[token.role]} · {token.detail}
+					{SENTENCE_ROLE_LABELS[token.role]} · <MixedText text={token.detail} />
 				</span>
 				{#if token.irab}
 					<span class="rounded-md bg-background/80 px-2 py-0.5 text-xs font-medium">
@@ -125,7 +126,7 @@
 	</div>
 	<figcaption class="mt-4 border-t pt-3">
 		<p class="font-medium" data-inline-translation>{current.translation}</p>
-		<p class="mt-1 text-sm text-muted-foreground">{current.explanation}</p>
+		<p class="mt-1 text-sm text-muted-foreground"><MixedText text={current.explanation} /></p>
 		{#if editable && hydrated}
 			<div class="flex flex-wrap items-center justify-between gap-3 pt-2">
 				<p aria-live="polite" class="text-xs text-muted-foreground">{notice}</p>

@@ -47,7 +47,7 @@ describe('paradigm-backed G-04 and G-05 frames', () => {
 		expect(validateFrameRegistry('sentence')).toEqual([]);
 		expect(validateFrameRegistry('clause')).toEqual([]);
 		expect(paradigmSentenceFrames.length).toBeGreaterThanOrEqual(20);
-		expect(paradigmClauseFrames).toHaveLength(3);
+		expect(paradigmClauseFrames).toHaveLength(6);
 		for (const [kind, frames] of [
 			['sentence', paradigmSentenceFrames],
 			['clause', paradigmClauseFrames]
@@ -291,5 +291,62 @@ describe('paradigm-backed G-04 and G-05 frames', () => {
 		);
 		expect(paradigmCell('wikt-bana', 'active', 'subjunctive', '3ms').marker).toBe('fatḥa');
 		expect(paradigmCell('wikt-bana', 'passive', 'jussive', '3ms').marker).toBe('ḥadhf ḥarf ‘illat');
+	});
+
+	it('writes the conjunction and the table cell as one token, and refuses a stem that is not the cell', () => {
+		const frame = clause('pd-athaf-sell-find');
+		const joinedIndex = frame.slots.findIndex((meta) => meta.clitic);
+		expect(joinedIndex).toBeGreaterThan(0);
+		const joined = frame.slots[joinedIndex]!;
+		const example = frame.example as ClauseExample;
+		const tokens = example.spans.flatMap((span) => span.tokens);
+		expect(tokens[joinedIndex]!.arabic).toBe('وَوَجَدَ');
+		expect(joined.stem).toBe('وَجَدَ');
+		const wrongStem: ClauseFrame = {
+			...frame,
+			slots: frame.slots.map((meta, i) => (i === joinedIndex ? { ...meta, stem: 'وَجَدْتُ' } : meta))
+		};
+		expect(codes('clause', wrongStem)).toContain('paradigm-cell');
+		const respelled: ClauseFrame = {
+			...frame,
+			example: {
+				...example,
+				spans: example.spans.map((span) => ({
+					...span,
+					tokens: span.tokens.map((token) =>
+						token.arabic === 'وَوَجَدَ' ? { ...token, arabic: 'وَجَدَ' } : token
+					)
+				}))
+			}
+		};
+		expect(codes('clause', respelled)).toEqual(expect.arrayContaining(['paradigm-cell']));
+	});
+
+	it('checks the meaning of each action and doer in an ‘aṭf clause, with the reason', () => {
+		const frame = clause('pd-athaf-build-read');
+		expect(assessFrame('clause', frame).allowed).toBe(true);
+		const objectAt = 2;
+		const letter: ClauseFrame = {
+			...frame,
+			slots: frame.slots.map((meta, i) =>
+				i === objectAt ? { ...meta, lexemeId: 'msa-risalah' } : meta
+			)
+		};
+		const reasons = assessFrame('clause', letter).reasons;
+		expect(reasons.map((reason) => reason.code)).toContain('semantic-meaning');
+		expect(reasons.map((reason) => reason.message).join(' ')).toContain('dapat dibangun');
+		const thing: ClauseFrame = {
+			...clause('pd-then-sit-absent')
+		};
+		expect(assessFrame('clause', thing).allowed).toBe(true);
+		const book: ClauseFrame = {
+			...thing,
+			slots: thing.slots.map((meta, i) => (i === 1 ? { ...meta, lexemeId: 'msa-kitab' } : meta))
+		};
+		expect(
+			assessFrame('clause', book)
+				.reasons.map((reason) => reason.message)
+				.join(' ')
+		).toContain('harus orang');
 	});
 });

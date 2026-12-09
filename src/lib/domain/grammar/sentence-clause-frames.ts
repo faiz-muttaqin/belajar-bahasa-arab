@@ -14,6 +14,8 @@ import { clauseFrames, clauseGaps, type ClauseFrame } from '#lib/content/clause-
 import { paradigmCell } from '#lib/content/frame-authoring.js';
 import { paradigmClauseFrames } from '#lib/content/clause-frames-paradigm.js';
 import { paradigmSentenceFrames } from '#lib/content/sentence-frames-paradigm.js';
+import { pluralSentenceFrames } from '#lib/content/sentence-frames-plural.js';
+import { publishedVocabulary } from '#lib/content/vocabulary.js';
 import {
 	sentenceFrames,
 	sentenceGapVerbs,
@@ -65,7 +67,11 @@ import {
 } from './verb-paradigms.js';
 
 const allFrames = {
-	sentence: [...sentenceFrames, ...paradigmSentenceFrames] as readonly SentenceFrame[],
+	sentence: [
+		...sentenceFrames,
+		...paradigmSentenceFrames,
+		...pluralSentenceFrames
+	] as readonly SentenceFrame[],
 	clause: [...clauseFrames, ...paradigmClauseFrames] as readonly ClauseFrame[]
 };
 
@@ -149,6 +155,10 @@ function attestedSurfaces(): Set<string> {
 	for (const verb of recordedVerbs) {
 		set.add(nfc(verb.past));
 		set.add(nfc(verb.present));
+	}
+	// The recorded plural of every published vocabulary word is an attested surface too.
+	for (const item of [...publishedVocabulary('msa'), ...publishedVocabulary('harian')]) {
+		if (item.msa?.plural) set.add(nfc(item.msa.plural.value));
 	}
 	for (const verb of paradigmVerbs) {
 		for (const voice of ['active', 'passive'] as const)
@@ -246,10 +256,17 @@ function attestation(meta: SlotMeta, token: FlatToken): FrameReason[] {
 		const cell = resolveParadigmForm({ verbId: meta.lexemeId, ...meta.paradigm });
 		if (!cell.ok) return [{ code: 'paradigm-cell', message: cell.reason }];
 		const reasons: FrameReason[] = [];
-		if (nfc(cell.form.text) !== text)
+		const expectedText = nfc((meta.clitic ?? '') + cell.form.text);
+		if (expectedText !== text)
 			reasons.push({
 				code: 'paradigm-cell',
-				message: 'Ejaan fi‘il berbeda dari sel tabel yang tercatat (' + cell.form.text + ').'
+				message: 'Ejaan fi‘il berbeda dari sel tabel yang tercatat (' + expectedText + ').'
+			});
+		if (meta.clitic && nfc(meta.stem ?? '') !== nfc(cell.form.text))
+			reasons.push({
+				code: 'paradigm-cell',
+				message:
+					'Kata setelah وَ/فَ belum cocok dengan sel tabel yang tercatat (' + cell.form.text + ').'
 			});
 		const given = { ...meta.features, mood: token.mood };
 		for (const key of ['aspect', 'voice', 'person', 'gender', 'number', 'mood'] as const) {
@@ -263,7 +280,8 @@ function attestation(meta: SlotMeta, token: FlatToken): FrameReason[] {
 			meta.lexemeId,
 			meta.paradigm.voice,
 			meta.paradigm.tense,
-			meta.paradigm.person
+			meta.paradigm.person,
+			meta.clitic
 		);
 		if ((token.marker ?? undefined) !== expected.marker)
 			reasons.push({
@@ -317,6 +335,7 @@ function relativeFramesOf(family: string): CuratedRelativeFrame[] {
  */
 function meaningReasons(frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
 	const sentence = frame as SentenceFrame;
+	if (!('template' in sentence) || !sentence.template) return [];
 	const place: Partial<Record<string, [number, number | undefined, number | undefined]>> = {
 		verbal: [0, 1, 2],
 		'nominal-verbal': [1, 0, 2],
@@ -340,9 +359,40 @@ function meaningReasons(frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
 	);
 }
 
+/** Meaning check for the ‘aṭf clauses: each verb with its doer and object, from the same slot positions. */
+function clauseMeaningReasons(frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
+	const template = (frame as ClauseFrame).template;
+	const pairs: [number, number | undefined, number | undefined][] =
+		template === 'athaf-actions'
+			? [
+					[0, 1, 2],
+					[3, 1, 4]
+				]
+			: template === 'athaf-sequence'
+				? [
+						[0, 1, undefined],
+						[3, 1, undefined]
+					]
+				: [];
+	const results = [];
+	for (const [verbAt, agentAt, objectAt] of pairs) {
+		const verb = s[verbAt];
+		if (!verb || !verbSense(verb.id)) continue;
+		if (agentAt !== undefined && s[agentAt])
+			results.push(evaluateAgentMeaning(verb.id, s[agentAt]!.id));
+		if (objectAt !== undefined && s[objectAt])
+			results.push(evaluateObjectMeaning(verb.id, s[objectAt]!.id));
+	}
+	return results.flatMap((result) =>
+		result.reasons.map((item) => ({ code: 'semantic-meaning' as const, message: item.message }))
+	);
+}
+
 function checkTemplate(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
 	const grammar = checkTemplateGrammar(kind, frame, s);
-	return kind === 'sentence' ? [...grammar, ...meaningReasons(frame, s)] : grammar;
+	return kind === 'sentence'
+		? [...grammar, ...meaningReasons(frame, s)]
+		: [...grammar, ...clauseMeaningReasons(frame, s)];
 }
 
 function checkTemplateGrammar(kind: FrameKind, frame: AnyFrame, s: FrameSlot[]): FrameReason[] {
@@ -839,20 +889,37 @@ export function resolveFrameExample(
 	return frame && assessCached(kind, frame).allowed ? frameExample(kind, frame) : undefined;
 }
 
+/** Every authored variant must name a form that the project attests (curriculum, D-03, tables, vocabulary). */
+export function frameVariantProblems(frame: AnyFrame): string[] {
+	const base = attested();
+	const errors = frame.slots.flatMap((meta) =>
+		meta.basis === 'authored-variant' && !base.has(nfc(meta.derivedFrom ?? ''))
+			? [frame.id + ': variant source is not attested: ' + meta.derivedFrom]
+			: []
+	);
+	// A recorded plural belongs to one word: a plural slot may not borrow another word's plural.
+	const vocabulary = [...publishedVocabulary('msa'), ...publishedVocabulary('harian')];
+	for (const meta of frame.slots) {
+		if (meta.basis !== 'authored-variant' || !meta.derivedFrom) continue;
+		const owners = vocabulary.filter((item) => item.msa?.plural?.value === meta.derivedFrom);
+		if (owners.length && !owners.some((item) => item.id === meta.lexemeId))
+			errors.push(
+				frame.id + ': plural ' + meta.derivedFrom + ' belongs to another word, not ' + meta.lexemeId
+			);
+	}
+	return errors;
+}
+
 /** Registry integrity for unit tests and audit: every error is a data problem to fix before shipping. */
 export function validateFrameRegistry(kind: FrameKind): string[] {
 	const errors: string[] = [];
 	const ids = new Set<string>();
-	const base = attested();
 	for (const frame of framesOf(kind)) {
 		if (ids.has(frame.id)) errors.push('Duplicate frame id: ' + frame.id);
 		ids.add(frame.id);
 		for (const reason of assessFrame(kind, frame).reasons)
 			errors.push(frame.id + ': ' + reason.code + ' - ' + reason.message);
-		for (const meta of frame.slots) {
-			if (meta.basis === 'authored-variant' && !base.has(nfc(meta.derivedFrom ?? '')))
-				errors.push(frame.id + ': variant source is not attested: ' + meta.derivedFrom);
-		}
+		errors.push(...frameVariantProblems(frame));
 		if (familyOf(kind, frame.id).length < 2)
 			errors.push('Singleton interactive family: ' + frame.id);
 	}

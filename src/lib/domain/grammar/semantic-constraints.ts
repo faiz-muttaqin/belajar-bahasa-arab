@@ -38,6 +38,7 @@ export const nounSenses: readonly NounSense[] = [
 		gloss: 'surat',
 		traits: ['writable', 'readable', 'openable', 'findable']
 	},
+	{ id: 'curr-muallim', gender: 'masculine', gloss: 'guru', traits: ['animate', 'findable'] },
 	{ id: 'curr-haris', gender: 'masculine', gloss: 'penjaga', traits: ['animate', 'findable'] },
 	{
 		id: 'curr-dars',
