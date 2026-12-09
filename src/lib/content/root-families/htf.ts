@@ -14,7 +14,7 @@ export const htf: RootFamily = {
 	slug: 'htf',
 	core: {
 		short:
-			'Suara, yaitu berseru atau berteriak; dari situ seruan, sorak, dan (dalam pemakaian masa kini) panggilan telepon.',
+			'Suara, yaitu berseru atau berteriak; terkait seruan dan sorak. Arti telepon dicatat Wiktionary, bukan Ibnu Fāris.',
 		id: 'Ibnu Fāris menyebut ه ت ف hanya satu kata (كلمة واحدة), yaitu الهتف: الصوت (suara). Ia memberi contoh هتفت الحمامة (burung dara bersuara) dan قوس هتافة (busur yang berbunyi). Halaman Appendix Wiktionary merumuskan akar ini sebagai berkaitan dengan berseru atau berteriak, dan mendaftarkan kata kerja bentuk I (berseru, berteriak; juga menelepon seseorang), bentuk III (menelepon), dan bentuk VI (saling berseru memberi semangat). Data kata kerja Wiktionary mencatat هَتَفَ sebagai berseru, bersorak menyambut, dan mencemooh. Arti telepon (هَاتِف) hanya dicatat Wiktionary, tidak oleh Ibnu Fāris. Tidak ada artikel Lane untuk akar ini. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الهَتْفُ: الصَّوْت',
 		quotes: [

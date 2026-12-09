@@ -103,8 +103,9 @@ export const tjr: RootFamily = {
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَل',
 			glossId: 'toko; tempat berdagang',
+			register: 'msa',
 			link: 'Wiktionary mencatat مَتْجَر sebagai isim makān dari تَجَرَ dengan arti toko dan toko serba ada. Lane mencatat مَتْجَر juga di antara maṣdar تَجَرَ (menurut A), dan mencatat أَرْضٌ مُتْجَرَة, tanah tempat berdagang dilakukan, dengan jamak مَتَاجِر (menurut TA); bacaan مَتْجَرَة itu belum dicek ke cetakan Lane (lihat catatan cabang tersendiri).',
-			note: 'Pola مَفْعَل dapat berupa isim makān atau maṣdar. Jenis isim makān dipilih mengikuti Wiktionary; Lane menyebutnya sebagai maṣdar. Arti toko hanya dicatat Wiktionary.',
+			note: 'Pola مَفْعَل dapat berupa isim makān atau maṣdar. Jenis isim makān dipilih mengikuti Wiktionary; Lane menyebutnya sebagai maṣdar. Arti toko hanya dicatat Wiktionary dan merupakan pemakaian masa kini.',
 			kindEvidence: wiktLemma('tjr', 'متجر'),
 			sources: [wiktLemma('tjr', 'متجر'), L(98), L(105)],
 			confidence: 'medium'
@@ -116,7 +117,7 @@ export const tjr: RootFamily = {
 			pattern: 'مَفْعَلَة',
 			glossId: '(tanah) tempat berdagang dilakukan',
 			link: 'Lane menulis أَرْضٌ مُتْجَرَة (ejaan salinan digital), yang di sini dibaca مَتْجَرَة (lihat catatan): tanah tempat berdagang dilakukan dan tempat orang pergi untuk berdagang. Lane menyebut jamaknya مَتَاجِر (menurut TA).',
-			note: 'Salinan digital Lane menulis مُتْجَرَة (ḍammah pada huruf pertama), yang kemungkinan salah ketik: jamak مَتَاجِر cocok dengan pola مَفْعَلَة, dan Lane sendiri menyebut bahwa مَتْجِرَة dalam TA salah. Bacaan مَتْجَرَة ini penilaian penyusun data dan belum dicek ke cetakan Lane. Jenis isim makān dipilih karena Lane mendefinisikannya sebagai tanah tempat berdagang dilakukan.',
+			note: 'Salinan digital Lane menulis مُتْجَرَة (ḍammah pada huruf pertama), yang kemungkinan salah ketik: jamak مَتَاجِر cocok dengan pola مَفْعَلَة, dan Lane sendiri menyebut bahwa مَتْجِرَة dalam TA salah. Bacaan مَتْجَرَة ini keputusan proyek dan belum dicek ke cetakan Lane. Jenis isim makān dipilih karena Lane mendefinisikannya sebagai tanah tempat berdagang dilakukan.',
 			kindEvidence: L(105),
 			sources: [L(105)],
 			confidence: 'medium'

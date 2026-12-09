@@ -19,7 +19,7 @@ export const ndw: RootFamily = {
 	core: {
 		short:
 			'Berkumpul (majelis), basah (embun), dan memanggil; Ibnu Fāris memisahkan dua asal pertama.',
-		id: 'Ibnu Fāris menulis akar ini di bawah judul ندي dan menyebut bahwa huruf-hurufnya menunjukkan berkumpul (تجمع), dan kadang menunjukkan basah (بلل) pada sesuatu. Ia lalu menyebut dua asal: pertama النادي dan الندي, yaitu majelis tempat orang berkumpul di sekelilingnya (contoh: دار الندوة di Makkah, dinamai demikian karena mereka berkumpul di sana, dan ناديته: جالسته في الندي), dan asal lain الندى dari basah, yang sudah dikenal. Dari asal kedua ia mencatat وهو أندى من فلان (lebih banyak kebaikannya). Ia juga memasukkan ke bab ini (ومن الباب) ندى الصوت: بعد مذهبه (jauhnya jangkauan suara), dengan syair yang memuat ينادي. Halaman Appendix Wiktionary merumuskan akar ini sebagai berkaitan dengan memanggil dan berkaitan dengan basah; arti memanggil (نَادَى, نِدَاء) ditempatkan di sini sebagai kelompok tersendiri karena Ibnu Fāris tidak menyebutnya sebagai asal. Lane mencatat نَادَى sebagai memanggil dan نِدَاء sebagai mengangkat suara. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menulis akar ini di bawah judul ندي dan menyebut bahwa huruf-hurufnya menunjukkan berkumpul (تجمع), dan kadang menunjukkan basah (بلل) pada sesuatu. Ia lalu menyebut dua asal: pertama النادي dan الندي, yaitu majelis tempat orang berkumpul di sekelilingnya (contoh: دار الندوة di Makkah, dinamai demikian karena mereka berkumpul di sana, dan ناديته: جالسته في الندي), dan asal lain الندى dari basah, yang sudah dikenal. Dari asal kedua ia mencatat وهو أندى من فلان (lebih banyak kebaikannya). Ia juga memasukkan ke bab ini (ومن الباب) ندى الصوت: بعد مذهبه (jauhnya jangkauan suara), dengan syair yang memuat ينادي. Halaman Appendix Wiktionary merumuskan akar ini sebagai berkaitan dengan memanggil dan berkaitan dengan basah; arti memanggil (نَدَا, نَادَى, نِدَاء) ditempatkan di sini sebagai kelompok tersendiri karena Ibnu Fāris tidak menyebutnya sebagai asal. Lane mencatat نَادَى sebagai memanggil dan نِدَاء sebagai mengangkat suara. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'يَدُلُّ عَلَى تَجَمُّعٍ، وَقَدْ يَدُلُّ عَلَى بَلَل',
 		senses: [
 			'Berkumpul; majelis',
@@ -48,11 +48,24 @@ export const ndw: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَعَلَ',
 			verbForm: 1,
-			glossId: 'berkumpul (di sekeliling majelis); memanggil; mengundang',
-			link: 'Data kata kerja Wiktionary mencatat نَدَا يَنْدُو dengan arti memanggil, mengundang, dan menyeru. Ibnu Fāris memakai bentuk yang sama untuk berkumpul: المجلس يندو القوم حواليه (majelis yang dikelilingi orang) dan كانوا يندون فيها, أي يجتمعون (mereka berkumpul di sana).',
-			note: 'Arti memanggil hanya dicatat Wiktionary; arti berkumpul hanya dicatat Ibnu Fāris. Halaman Appendix mendaftarkan bentuk I dengan arti memanggil.',
+			glossId: 'berkumpul (di sekeliling majelis)',
+			link: 'Ibnu Fāris memakai يندو untuk berkumpul: المجلس يندو القوم حواليه (majelis yang dikelilingi orang) dan كانوا يندون فيها, أي يجتمعون (mereka berkumpul di sana). Bentuk kata kerjanya (نَدَا يَنْدُو) dicatat data kata kerja Wiktionary.',
+			note: 'Arti berkumpul hanya dicatat Ibnu Fāris; data kata kerja Wiktionary mencatat kata kerja yang sama dengan arti memanggil (lihat cabang berikutnya).',
 			senseIndex: 0,
-			sources: [verb('ندا-1'), M(412), w],
+			sources: [M(412), verb('ندا-1')],
+			confidence: 'medium'
+		},
+		{
+			id: 'ndw-nada-call',
+			lemma: 'نَدَا',
+			kind: 'fiil',
+			pattern: 'فَعَلَ',
+			verbForm: 1,
+			glossId: 'memanggil; mengundang; menyeru',
+			link: 'Data kata kerja Wiktionary mencatat نَدَا يَنْدُو dengan arti memanggil, mengundang, dan menyeru; halaman Appendix mendaftarkan bentuk I dengan arti memanggil. Lane mencatat arti memanggil untuk bentuk III (نَادَى), bukan bentuk I.',
+			note: 'Arti memanggil untuk bentuk I hanya dicatat Wiktionary.',
+			senseIndex: 2,
+			sources: [verb('ندا-1'), w],
 			confidence: 'medium'
 		},
 		{
@@ -109,9 +122,10 @@ export const ndw: RootFamily = {
 			lemma: 'نَادٍ',
 			kind: 'belum-ditentukan',
 			pattern: 'فَاعِل',
-			glossId: 'klub; perkumpulan; majelis tempat orang berkumpul',
+			glossId: 'klub; perkumpulan',
+			register: 'msa',
 			link: 'Ibnu Fāris menyebut النادي sebagai majelis yang dikelilingi orang yang berkumpul. Halaman Appendix Wiktionary mencatat نَادٍ sebagai klub dan perkumpulan, dengan jamak أَنْدِيَة dan نَوَادٍ.',
-			note: 'Bentuk نَادٍ juga isim fā‘il dari نَدَا dalam data kata kerja Wiktionary (dengan arti memanggil), tetapi sumber tidak menyebut jenis kata untuk arti klub, sehingga jenisnya tidak ditetapkan. Arti klub dan perkumpulan hanya dicatat Wiktionary.',
+			note: 'Bentuk نَادٍ juga isim fā‘il dari نَدَا dalam data kata kerja Wiktionary (dengan arti memanggil), tetapi sumber tidak menyebut jenis kata untuk arti klub, sehingga jenisnya tidak ditetapkan. Arti klub dan perkumpulan hanya dicatat Wiktionary dan merupakan pemakaian masa kini; arti majelis النادي menurut Ibnu Fāris dicakup cabang نَدِيّ.',
 			senseIndex: 0,
 			sources: [w, M(412), verb('ندا-1')],
 			confidence: 'medium'

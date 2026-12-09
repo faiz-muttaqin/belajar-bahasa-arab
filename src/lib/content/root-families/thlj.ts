@@ -112,11 +112,11 @@ export const thlj: RootFamily = {
 		{
 			id: 'thlj-thalij',
 			lemma: 'ثَلِج',
-			kind: 'sifah-musyabbahah',
+			kind: 'belum-ditentukan',
 			pattern: 'فَعِل',
 			glossId: 'dingin (tentang air)',
 			link: 'Lane mencatat arti dingin, dipakai untuk air (menurut Qāmūs dan Tāj al-‘Arūs). Data kata kerja Wiktionary mendaftarkan ثَلِج sebagai partisip aktif ثَلِجَ (bergembira) tanpa memberi arti tersendiri.',
-			kindEvidence: verb('ثلج-2'),
+			note: 'Pola ambigu; sumber tidak menetapkan jenisnya.',
 			sources: [L(399), verb('ثلج-2')],
 			confidence: 'medium'
 		},

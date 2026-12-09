@@ -108,10 +108,11 @@ export const bny: RootFamily = {
 		{
 			id: 'bny-bannaa-maker',
 			lemma: 'بَنَّاء',
-			kind: 'mubalaghah',
+			kind: 'belum-ditentukan',
 			pattern: 'فَعَّال',
 			glossId: 'tukang bangunan; pembangun; arsitek',
 			link: 'Lane mencatat بَنَّآءٌ sebagai pembangun, yaitu orang yang pekerjaannya membangun, juga arsitek. Wiktionary mencatatnya sebagai kata benda pekerjaan, “pembangun”.',
+			note: 'Pola فَعَّال di sini menunjuk pekerjaan; sumber tidak menetapkan jenisnya.',
 			sources: [L(1848), w],
 			confidence: 'high'
 		},

@@ -17,7 +17,7 @@ export const lff: RootFamily = {
 	slug: 'lff',
 	core: {
 		short:
-			'Melilit: sesuatu melilit atau membelit pada sesuatu; dari situ membungkus, pembungkus, dan yang terhimpun atau berbelit.',
+			'Melilit: sesuatu melilit atau membelit pada sesuatu; terkait dengannya membungkus, pembungkus, dan yang terhimpun atau berbelit.',
 		id: 'Ibnu Fāris menyebut akar ل ف (entrinya di Maqāyīs berjudul dua huruf; akar ل ف ف) sebagai asal yang sahih yang menunjukkan تلوي شيء على شيء, sesuatu melilit pada sesuatu. Contohnya لففت عمامتي على رأسي, aku melilitkan serbanku pada kepalaku, dan الألفاف, pepohonan yang saling melilit. Dari makna melilit ia mencantumkan juga orang yang kedua pahanya saling mendekat karena gemuk, seolah-olah saling melilit (الألف), dan orang yang lidahnya seolah melilit. Lane mencatat arti pertama kata kerja dasarnya sebagai melipat, atau lebih tepat membungkus atau menggulung, sesuatu pada sesuatu yang lain. Wiktionary menggolongkan akar ini sebagai terkait “berputar mengelilingi” (turning around). Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'تَلَوِّي شَيْءٍ عَلَى شَيْءٍ',
 		quotes: [
@@ -141,6 +141,7 @@ export const lff: RootFamily = {
 			glossId: 'kubis',
 			link: 'Halaman akar Wiktionary mendaftarkan مَلْفُوف di antara kata benda akar ini dengan arti kubis. Wiktionary tidak menjelaskan hubungannya; polanya مَفْعُول bisa dibaca “yang dikenai perbuatan”, tetapi sumber tidak menyatakannya.',
 			sources: [w],
+			register: 'msa',
 			confidence: 'medium',
 			note: 'Hanya Wiktionary yang mencatat kata ini; Lane dan Maqāyīs tidak memuatnya.'
 		},

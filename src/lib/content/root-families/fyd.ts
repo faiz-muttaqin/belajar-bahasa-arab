@@ -161,10 +161,11 @@ export const fyd: RootFamily = {
 		{
 			id: 'fyd-fayyad',
 			lemma: 'فَيَّاد',
-			kind: 'mubalaghah',
+			kind: 'belum-ditentukan',
 			pattern: 'فَعَّال',
 			glossId: 'orang yang berjalan dengan lenggang congkak; (juga) burung hantu jantan',
-			link: 'Ibnu Fāris menyebut رجل فياد, dan menerangkan الفيادة dalam syair Abū al-Najm sebagai orang yang membanggakan diri dan congkak dalam jalannya. Ia menyebut pula الفياد: ذكر البوم (burung hantu jantan). Lane mencatat فَيَّاد dan فَيَّادَة, dan menyebut bahwa ة pada yang kedua ditambahkan untuk memberi makna sangat.',
+			link: 'Ibnu Fāris menyebut رجل فياد, dan menerangkan الفيادة dalam syair Abū al-Najm sebagai orang yang membanggakan diri dan congkak dalam jalannya. Ia menyebut pula الفياد: ذكر البوم (burung hantu jantan). Lane mencatat فَيَّاد dan فَيَّادَة, dan menyebut bahwa ة pada yang kedua ditambahkan untuk memberi makna sangat (sifat).',
+			note: 'Pola فَعَّال di sini menunjuk sifat atau pelaku, tetapi artinya juga mencakup kata benda (burung hantu jantan); sumber tidak menetapkan jenisnya. Keterangan Lane tentang ة pada فَيَّادَة menguatkan sifat itu bila ة tertulis.',
 			senseIndex: 2,
 			sources: [L(2326), M(463), M(464)],
 			confidence: 'high'

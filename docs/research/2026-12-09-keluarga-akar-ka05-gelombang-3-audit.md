@@ -14,11 +14,11 @@ Ditunda (sumber ada, pemakaian di bawah batas 30 akar): نهر، ثوب، سعر
 
 ## Sumber per akar
 
-| Keadaan sumber                                                            | Akar                                                                                                                                 |
-| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Halaman Appendix, artikel Lane, Maqāyīs, dan data kata kerja Wiktionary   | 25 akar: غلق، وحد، سمو، لقي، ندو، قبل، بني، سعد، شرع، مكن، جرب، وجد، شهد، عطو، مرر، نقص، نزل، ملء، لفف، فضل، وفق، خير، غير، ثلج، قضي |
-| Lane, Maqāyīs, data kata kerja, dan entri lema Wiktionary; tanpa Appendix | 4 akar: فيد، وقع، تجر، طفل (13 entri lema)                                                                                           |
-| Halaman Appendix, Maqāyīs, dan data kata kerja; tanpa artikel Lane        | هتف                                                                                                                                  |
+| Keadaan sumber                                                            | Akar                                                                                                                                                                                                                                               |
+| ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Halaman Appendix, artikel Lane, Maqāyīs, dan data kata kerja Wiktionary   | 25 akar (mrr tidak mengutip data kata kerja walau tersedia, dan ملء tidak mengutip Maqāyīs karena tidak ada entrinya): غلق، وحد، سمو، لقي، ندو، قبل، بني، سعد، شرع، مكن، جرب، وجد، شهد، عطو، مرر، نقص، نزل، ملء، لفف، فضل، وفق، خير، غير، ثلج، قضي |
+| Lane, Maqāyīs, data kata kerja, dan entri lema Wiktionary; tanpa Appendix | 4 akar: فيد، وقع، تجر، طفل (13 entri lema)                                                                                                                                                                                                         |
+| Halaman Appendix, Maqāyīs, dan data kata kerja; tanpa artikel Lane        | هتف                                                                                                                                                                                                                                                |
 
 - **Halaman Appendix Wiktionary:** 26 halaman baru lewat `scripts/build-root-families.ts` (jeda 2,5 detik, User-Agent generik tanpa data pemilik); total 88 halaman. Empat akar tidak punya halaman (`appendix: false`).
 - **Entri lema Wiktionary:** 13 entri untuk فيد (`مفيد`, `فائدة`, `أفاد`, `إفادة`), وقع (`موقع`, `توقيع`, `وقع`), تجر (`تجارة`, `تاجر`, `متجر`, `تجر`), dan طفل (`طفل`, `طفولة`), ditambah `ثلاجة` untuk ثلج (akar ini punya halaman Appendix, tetapi halaman itu hanya mencatat "mesin salju" untuk ثَلَّاجَة, kata yang dipakai pelajaran untuk lemari es); total 28 entri di `data/third-party/wiktionary-roots/lemmas/`. Registri sumber: hanya angka di `caveat` `wiktionary-roots` yang berubah (88 halaman, 28 entri).
@@ -69,12 +69,13 @@ Satu agen Fable berurutan menilai tujuh butir yang tidak bisa diputuskan referen
 
 - **Halaman Maqāyīs** mengikuti penanda halaman OpenITI (penanda menutup halaman) dan belum dicocokkan dengan cetakan Hārūn. Harakat pada teks Arab Ibnu Fāris yang ditulis di kalimat penjelas adalah bacaan penulis, karena salinan OpenITI tidak berharakat; beberapa ditandai di `note`.
 - **Atribusi di dalam Lane** (singkatan Ṣiḥāḥ, Qāmūs, Tāj al-‘Arūs, Miṣbāḥ, Asās, Muqaddimat al-Adab dan lain-lain) mengikuti Lane dan tidak dicek ke kitab asalnya. Keterangan dalam kurung siku di Lane adalah tambahan Lane sendiri; beberapa singkatan (mis. "MA" dibaca Muqaddimat al-Adab) adalah tafsiran penulis dan pemeriksa.
-- **Harakat مَتْجَرَة** (tjr): penilaian pemeriksa bahwa ḍammah di salinan digital Lane salah ketik; belum dicek ke cetakan Lane.
+- **Harakat مَتْجَرَة** (tjr): keputusan proyek, berdasarkan penilaian bahwa ḍammah di salinan digital Lane salah ketik (jamak مَتَاجِر cocok dengan مَفْعَلَة); belum dicek ke cetakan Lane atau Tāj al-‘Arūs.
 - **Penilaian `w` (halaman Appendix)** didasarkan pada wikitext tersimpan (parameter `ar-verb forms`), bukan halaman yang dirender.
 - **Akar dengan sumber tipis:** empat akar tanpa halaman Appendix dan satu tanpa artikel Lane bersandar pada lebih sedikit sumber; cabang satu sumber `confidence` sedang atau rendah (162 sedang, 9 rendah). Arti modern (مَوْقِع "situs web", مَتْجَر "toko", نَادٍ "klub", هَاتِف "telepon", مُعْطَيَات "data", ثَلَّاجَة "lemari es", مُشَاهِد "penonton") bersumber Wiktionary saja dan berregister MSA bila ditandai.
 - **`bny` (ابن، بنت، بُنَيّ):** dimasukkan karena Lane memuatnya di artikel akar بنى, padahal Ibnu Fāris menaruhnya di entri (بنو); rumusan di `core.id` dan `note` menyatakannya. Keanggotaan kata-kata ini pada akar tetap penilaian linguistik.
 - **Jenis yang dipilih lewat `kindEvidence`** sering bersandar pada arti di Lane atau data kata kerja, bukan pernyataan jenis eksplisit (praktik gelombang sebelumnya). 92 cabang sengaja dibiarkan belum ditentukan.
 - **Kata Asmaul Husna dan istilah ibadah** hanya dijelaskan secara bahasa dan menunggu ustadz (35 cabang bertanda).
 - **Seluruh pemeriksaan dilakukan model** (Fable dan Sonnet). Tinjauan ustadz menyeluruh di akhir jalur tetap diperlukan (ADR-004 D-9).
+- **Ukuran data di klien:** data akar kini sekitar 1,25 MB mentah (sekitar 223 KB gzip) di bundle klien, 33% lebih besar daripada sebelum gelombang ini (gelombang 3 menambah sekitar 400 KB mentah, sekitar 77 KB gzip, di tiap chunk yang memuat `rootFamilies`; ukuran serialisasi, bukan chunk hasil build). Pemisahan bundle dicatat sebagai tindak lanjut, bukan bagian PR ini.
 - **Pemeringkat** masih salah membaca sebagian bentuk kata; pilihan akar akhir manual.
 - **Akar yang belum masuk:** daftar ditunda di atas, serta حيي (belum ada sumber).

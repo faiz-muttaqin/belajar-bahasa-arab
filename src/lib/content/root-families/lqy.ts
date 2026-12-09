@@ -19,7 +19,7 @@ export const lqy: RootFamily = {
 	core: {
 		short:
 			'Tiga asal menurut Ibnu Fāris: bengkok, bertemunya dua hal, dan melempar; cabang di sini terutama bertemu dan melempar.',
-		id: 'Ibnu Fāris menyebut akar ل ق dengan huruf lemah (أصول ثلاثة) punya tiga asal: yang pertama menunjukkan kebengkokan (عوج), yang kedua bertemunya dua hal, dan yang ketiga melempar sesuatu (طرح شيء). Asal pertama ia contohkan dengan اللقوة, penyakit yang membengkokkan wajah, dan kata-kata lain yang berkaitan dengan bengkok. Asal kedua adalah اللقاء: الملاقاة وتوافي الاثنين متقابلين (pertemuan, dan bertemunya dua hal yang berhadapan). Asal ketiga: ألقيته، نبذته إلقاء (aku melemparkannya), dan sesuatu yang dibuang disebut لقى. Wiktionary mencatat satu baris makna, “kata-kata terkait pertemuan dan perjumpaan”. Lane memuat arti bertemu dan mendapati, serta أَلْقَى dengan arti melemparkan; ia mengutip ar-Rāghib bahwa أَلْقَاهُ semula berarti melemparkannya ke tempat ia akan menemukannya. Karena itu cabang di bawah diberi nomor asal: asal ke-2 untuk bertemu dan berhadapan, asal ke-3 untuk melempar. Kata yang tidak disebut Ibnu Fāris (تَلَاقَى، اِلْتَقَى، تَلَقَّى، تِلْقَاء، اِسْتَلْقَى, beserta maṣdar تَلَاقٍ، اِلْتِقَاء، تَلَقٍّ) dikelompokkan oleh penyusun menurut arti yang dicatat Lane dan Wiktionary. Asal pertama (bengkok) tidak punya cabang di sini karena sumber-sumber lain yang dikutip tidak memuat lemanya. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ل ق dengan huruf lemah (أصول ثلاثة) punya tiga asal: yang pertama menunjukkan kebengkokan (عوج), yang kedua bertemunya dua hal, dan yang ketiga melempar sesuatu (طرح شيء). Asal pertama ia contohkan dengan اللقوة, penyakit yang membengkokkan wajah, dan kata-kata lain yang berkaitan dengan bengkok. Asal kedua adalah اللقاء: الملاقاة وتوافي الاثنين متقابلين (pertemuan, dan bertemunya dua hal yang berhadapan). Asal ketiga: ألقيته، نبذته إلقاء (aku melemparkannya), dan sesuatu yang dibuang disebut لقى. Wiktionary mencatat satu baris makna, “kata-kata terkait pertemuan dan perjumpaan”. Lane memuat arti bertemu dan mendapati, serta أَلْقَى dengan arti melemparkan; ia mengutip ar-Rāghib bahwa أَلْقَاهُ semula berarti melemparkannya ke tempat ia akan menemukannya. Karena itu cabang di bawah diberi nomor asal: asal ke-2 untuk bertemu dan berhadapan, asal ke-3 untuk melempar. Kata yang tidak disebut Ibnu Fāris (تَلَاقَى، اِلْتَقَى، تِلْقَاء، اِسْتَلْقَى, beserta maṣdar تَلَاقٍ، اِلْتِقَاء) dikelompokkan oleh penyusun menurut arti yang dicatat Lane dan Wiktionary. Dua kata, تَلَقَّى dan maṣdarnya تَلَقٍّ (menerima), tidak dikelompokkan pada asal mana pun karena sumber-sumber yang dipakai tidak menjelaskan hubungan arti ini dengan makna inti. Asal pertama (bengkok) tidak punya cabang di sini karena sumber-sumber lain yang dikutip tidak memuat lemanya. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'اللِّقَاءُ: الْمُلَاقَاةُ وَتَوَافِي الِاثْنَيْنِ مُتَقَابِلَيْنِ',
 		senses: [
 			'bengkok (disebut Ibnu Fāris; tanpa cabang di sini)',
@@ -156,8 +156,7 @@ export const lqy: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'menerima; memperoleh',
-			link: 'Lane mencatat تَلَقَّاهُ مِنْهُ sebagai menerimanya darinya, dan تَلَقَّى sebagai sepadan dengan تَلَقَّنَ (menurut Bd). Data kata kerja Wiktionary mencatat arti menerima dan memperoleh.',
-			senseIndex: 1,
+			link: 'Lane mencatat تَلَقَّاهُ مِنْهُ sebagai menerimanya darinya, dan تَلَقَّى sebagai sepadan dengan تَلَقَّنَ (menurut Bd). Data kata kerja Wiktionary mencatat arti menerima dan memperoleh. Sumber-sumber yang dipakai tidak menjelaskan hubungan arti ini dengan makna inti, sehingga kata ini tidak dikelompokkan pada asal mana pun.',
 			sources: [L(195), verb('تلقى-V-1', true), w],
 			confidence: 'high'
 		},
@@ -168,9 +167,8 @@ export const lqy: RootFamily = {
 			pattern: 'تَفَعُّل',
 			verbForm: 5,
 			glossId: 'penerimaan; hal menerima',
-			link: 'Maṣdar تَلَقَّى menurut data kata kerja Wiktionary; Wiktionary juga mendaftarkannya di antara kata turunan akar ini.',
+			link: 'Maṣdar تَلَقَّى menurut data kata kerja Wiktionary; Wiktionary juga mendaftarkannya di antara kata turunan akar ini. Sumber-sumber yang dipakai tidak menjelaskan hubungan arti ini dengan makna inti.',
 			note: 'Sumber Wiktionary memuat bentuk ini tanpa glos; artinya disusun dari arti تَلَقَّى.',
-			senseIndex: 1,
 			sources: [verb('تلقى-V-1', true), w],
 			confidence: 'medium'
 		},

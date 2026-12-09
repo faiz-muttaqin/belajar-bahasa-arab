@@ -14,8 +14,8 @@ export const nzl: RootFamily = {
 	slug: 'nzl',
 	core: {
 		short:
-			'Turun: sesuatu turun dan jatuh; dari situ singgah dan tempat singgah, menurunkan, dan yang menimpa.',
-		id: 'Ibnu Fāris menyebut akar ن ز ل sebagai kata yang sahih yang menunjukkan هبوط شيء ووقوعه, turunnya sesuatu dan jatuhnya. Contohnya نزل المطر من السماء, hujan turun dari langit, dan النازلة, kesulitan berat yang turun menimpa. Dalam entri yang sama ia mendaftar النزال في الحرب, kedua pihak saling turun dalam pertempuran, النزيل, tamu, dan النزل, apa yang disiapkan bagi tamu. Lane mencatat arti pertama kata kerja dasarnya sebagai turun lalu berhenti, singgah, atau menetap di suatu tempat. Wiktionary menggolongkan akar ini sebagai terkait “turun” (descending) dan “menumpang atau singgah” (lodging). Dari situ bercabang menurunkan, tempat singgah dan kedudukan, tamu, serta kesukaran yang menimpa. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+			'Turun: sesuatu turun dan jatuh; terkait dengannya singgah dan tempat singgah, menurunkan, dan yang menimpa.',
+		id: 'Ibnu Fāris menyebut akar ن ز ل sebagai kata yang sahih yang menunjukkan هبوط شيء ووقوعه, turunnya sesuatu dan jatuhnya. Contohnya نزل المطر من السماء, hujan turun dari langit, dan النازلة, kesulitan berat yang turun menimpa. Dalam entri yang sama ia mendaftar النزال في الحرب, kedua pihak saling turun dalam pertempuran, النزيل, tamu, dan النزل, apa yang disiapkan bagi tamu. Lane mencatat arti pertama kata kerja dasarnya sebagai turun lalu berhenti, singgah, atau menetap di suatu tempat. Wiktionary menggolongkan akar ini sebagai terkait “turun” (descending) dan “menumpang atau singgah” (lodging). Kata-kata yang dicatat sumber-sumber itu dan terkait dengan makna turun meliputi menurunkan, tempat singgah dan kedudukan, tamu, serta kesukaran yang menimpa. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'هُبُوط شَيْءٍ وَوُقُوعُه',
 		quotes: [
 			maqayis(5, 417, 'نزل', 'النون والزاء واللام كلمة صحيحة تدل على هبوط شيء ووقوعه'),
@@ -145,6 +145,7 @@ export const nzl: RootFamily = {
 			glossId: 'menurunkan; (arti MSA) mengunduh',
 			link: 'Bentuk II. Data kata kerja Wiktionary mencatat arti “menurunkan, membawa turun” dan, di arti modern, “mengunduh”. Ibnu Fāris tidak menyebut kata kerja ini, tetapi maṣdarnya, تَنْزِيل, ia jelaskan sebagai menaruh sesuatu pada tempatnya.',
 			sources: [verb('نزل-II-1', true), w],
+			register: 'msa',
 			confidence: 'medium',
 			awaitsUstadz: true,
 			note: 'Data kata kerja Wiktionary juga mencatat arti “mewahyukan”; arti itu istilah keagamaan dan menunggu tinjauan ustadz. Arti “mengunduh” bersumber Wiktionary saja.'

@@ -110,7 +110,9 @@ export const smw: RootFamily = {
 			pattern: 'تَفْعِلَة',
 			verbForm: 2,
 			glossId: 'penamaan; pemberian nama',
-			link: 'Maṣdar سَمَّى: data kata kerja Wiktionary mencatat تَسْمِيَة sebagai maṣdarnya, dan Lane menulis maṣdar yang sama dalam kurung siku di entri سَمَّاهُ.',
+			link: 'Maṣdar سَمَّى: data kata kerja Wiktionary mencatat تَسْمِيَة sebagai maṣdarnya, dan Lane menulis maṣdar yang sama dalam kurung siku di entri سَمَّاهُ. Entri Lane itu juga memuat arti mengucapkan nama Allah atas sesuatu, yang dijelaskan hanya secara bahasa.',
+			note: 'Penjelasan keagamaan atas arti yang menyangkut ucapan nama Allah menunggu ustadz.',
+			awaitsUstadz: true,
 			kindEvidence: verb('سمى-II-1', true),
 			sources: [verb('سمى-II-1', true), L(2390)],
 			confidence: 'medium'

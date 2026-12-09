@@ -14,7 +14,7 @@ export const mla: RootFamily = {
 	slug: 'mla',
 	core: {
 		short:
-			'Memenuhi: mengisi sesuatu sampai penuh; dari situ penuh, takaran sepenuh, dan, secara kiasan, memuaskan mata.',
+			'Memenuhi: mengisi sesuatu sampai penuh; terkait dengannya penuh, takaran sepenuh, dan, secara kiasan, memuaskan mata.',
 		id: 'Wiktionary menggolongkan akar م ل ء sebagai terkait “mengisi” (filling) dan mencatat dua kata kerja dasar: مَلَأَ, “mengisi”, dan مَلُؤَ, “terisi” (to be filled). Lane (yang menulis akarnya ملأ) memberi arti pertama مَلَأَ sebagai mengisi sebuah wadah; مِلْء adalah takaran yang dimuat wadah bila penuh, dan مَلْآن berarti penuh. Lane mencatat juga arti kiasan, seperti مَلَأَ العَيْنَ, memuaskan mata dengan keindahan rupa, dan menjadi penuh oleh amarah. Beberapa kata lain akar ini, seperti مَلَأ (majelis, para pemuka) dan مَلِيء (kaya, dapat dipercaya), dicatat Lane tanpa uraian lengkap tentang hubungannya dengan makna mengisi; hanya satu keterangan, dari TA, tentang مُلَآء (jamak مَلِيء dalam arti para pemuka): dinamai demikian karena kaya akan hal yang diperlukan. Salinan Maqāyīs yang dipakai di sini tidak memuat entri akar ini, sehingga inti bersandar pada Wiktionary dan Lane. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْمَلْء',
 		quotes: [
