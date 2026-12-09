@@ -28,6 +28,8 @@ The same change adds `src/lib/domain/vocabulary/morphology.ts`. Plural classific
 
 All 223 MSA entries were audited against English Wiktionary and Wikidata Lexemes, then re-checked by an independent model pass; a third pass tried to refute each promotion. 54 entries were `research_verified` on 4 December; a second round on 8 December added a second meaning witness from Lane's Lexicon or the Arabic Academy of Cairo dictionary, and 117 entries are now `research_verified`, 103 stay partial and 3 have no supported claim. These are model checks under this ADR, not teacher approval. Details: [MSA claim audit](../research/2026-12-04-msa-claim-audit.md).
 
+Witness rules used in the 8 December round: Lane's Lexicon (classical, CC BY-SA 3.0 US) and al-Mu‘jam al-Wasīṭ of the Arabic Academy of Cairo (modern; copyright status unknown, used as evidence only) may serve as the second meaning witness. A sense that Lane marks as tropical does not count, nor does a sense under a specialist field label or one known only through a phrase. Every comma-separated part of the Indonesian gloss needs two upstreams that ship a claim (enforced by `msa-claim-audits.spec.ts`). A claim from a source of unclear status states only which gloss part the source records; it does not translate the definition.
+
 ## Source usage / licensing
 
 - Five checked lexemes: [Wiktionary Arabic entries](https://en.wiktionary.org/wiki/Wiktionary:Copyrights), CC BY-SA 4.0 / GFDL, used to cross-check lexical facts, not as copied prose; author/entry link, source section and date are stored on each claim.

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { msaVocabulary } from '#lib/content/msa-vocabulary.js';
 import { independentWitnesses, MIN_INDEPENDENT_WITNESSES } from '#lib/domain/research/evidence.js';
@@ -135,6 +136,109 @@ describe('LM-02 MSA claim audit', () => {
 			for (const id of partial) {
 				const status = byId.get(id)?.research?.status;
 				expect(status === 'partial' || status === undefined, id).toBe(true);
+			}
+		});
+
+		it('ties each Academy headword to its entry and names the dictionary in every row', () => {
+			const plain = (text: string) =>
+				text
+					.replace(/[\u064b-\u065f\u0670\u0640]/gu, '')
+					.replace(/[أإآٱ]/gu, 'ا')
+					.replace(/[ىئ]/gu, 'ي')
+					.replace(/ؤ/gu, 'و')
+					.replace(/ة/gu, 'ه')
+					.trim();
+			let seen = 0;
+			for (const item of msaVocabulary) {
+				for (const claim of item.research?.claims ?? []) {
+					if (!claim.sourceUrl.startsWith('https://www.arabicacademy.gov.eg/')) continue;
+					seen++;
+					const headword = decodeURIComponent(
+						claim.sourceUrl.split('/محرك-البحث/')[1]!.split('?')[0]!
+					);
+					expect(plain(headword), item.id).toBe(plain(item.arabic));
+					expect(claim.section, item.id).toMatch(
+						/^Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, /u
+					);
+				}
+			}
+			expect(seen).toBeGreaterThan(50);
+		});
+
+		it('keeps Academy assertions short and free of dictionary wording', () => {
+			for (const item of msaVocabulary) {
+				for (const claim of item.research?.claims ?? []) {
+					if (!claim.sourceUrl.startsWith('https://www.arabicacademy.gov.eg/')) continue;
+					expect(claim.assertion, item.id).toMatch(/^al-Mu‘jam al-Wasīṭ /u);
+					expect(claim.assertion.length, item.id).toBeLessThan(300);
+					// No Arabic definition text, only at most a short headword or phrase.
+					expect(
+						claim.assertion
+							.match(/[\u0600-\u06ff]+(?:\s+[\u0600-\u06ff]+)*/gu)
+							?.every((run) => run.length <= 20) ?? true,
+						item.id
+					).toBe(true);
+				}
+			}
+		});
+
+		it('marks the religious senses that the shahadah and rukhsah glosses leave out', () => {
+			for (const id of ['msa-shahadah', 'msa-rukhsah']) {
+				const academy = byId
+					.get(id)!
+					.research!.claims.find((claim) =>
+						claim.sourceUrl.startsWith('https://www.arabicacademy.gov.eg/')
+					);
+				expect(academy?.assertion, id).toMatch(/arti keagamaan/i);
+				expect(academy?.assertion, id).toContain('tinjauan ustadz');
+			}
+		});
+
+		it('does not ship a Lane claim for a sense that Lane marks as tropical', () => {
+			for (const id of ['msa-daribah', 'msa-sahih']) {
+				const lane = byId
+					.get(id)!
+					.research!.claims.filter((claim) => claim.sourceUrl.includes('alpheios-project/lan'));
+				expect(lane, id).toEqual([]);
+			}
+		});
+
+		it('requires every gloss part of a promoted entry to have two upstreams that ship a claim', () => {
+			const archive = JSON.parse(
+				readFileSync('data/research/msa-claim-audit-2026-12-04.json', 'utf8')
+			) as {
+				entries: Record<
+					string,
+					{
+						secondMeaningWitness?: {
+							promoted: boolean;
+							refute?: { keep: boolean; partSupport: Record<string, string[]> };
+						};
+					}
+				>;
+			};
+			const promoted = Object.entries(archive.entries).filter(
+				([, entry]) => entry.secondMeaningWitness?.promoted
+			);
+			expect(promoted).toHaveLength(63);
+			for (const [id, entry] of promoted) {
+				const item = byId.get(id)!;
+				expect(item.research?.status, id).toBe('research_verified');
+				const shipped = new Set<string>();
+				for (const claim of item.research!.claims) {
+					if (claim.field !== 'meaning' || claim.outcome !== 'supports') continue;
+					if (claim.sourceUrl.includes('wiktionary.org')) shipped.add('wiktionary');
+					else if (claim.sourceUrl.includes('wikidata.org')) shipped.add('wikidata');
+					else if (claim.sourceUrl.includes('alpheios-project/lan')) shipped.add('lane');
+					else if (claim.sourceUrl.includes('arabicacademy.gov.eg')) shipped.add('academy');
+				}
+				const parts = item.meaning.split(',').map((part) => part.trim());
+				const support = entry.secondMeaningWitness!.refute!.partSupport;
+				expect(Object.keys(support).sort(), id).toEqual([...parts].sort());
+				for (const part of parts) {
+					const backed = (support[part] ?? []).filter((source) => shipped.has(source));
+					expect(backed.length, `${id}: ${part}`).toBeGreaterThanOrEqual(2);
+				}
 			}
 		});
 	});

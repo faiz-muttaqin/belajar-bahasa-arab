@@ -580,15 +580,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'l',
 				'supports',
 				'entry جَارٌ (root جور), first sense [n6672]',
-				"Makna 'tetangga' tercatat sebagai arti pertama entri جَارٌ di Lane.",
+				'Lane mencatat makna “tetangga” sebagai arti pertama entri جَارٌ.',
 				'2026-12-08'
 			],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الجارُ (root جور), first sense',
-				"Al-Mu'jam al-Wasit mendefinisikan الجارُ sebagai orang yang berdekatan di tempat tinggal, yaitu tetangga.",
+				'al-Mu‘jam al-Wasīṭ, مدخل الجارُ (root جور), first sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tetangga” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -634,8 +634,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الأُسْرة, second sense',
-				"Al-Mu'jam al-Wasit mencatat الأُسْرة sebagai keluarga seseorang beserta kerabat sukunya, dan juga kelompok yang terikat urusan bersama.",
+				'al-Mu‘jam al-Wasīṭ, مدخل الأُسْرة, second sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “keluarga” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -884,8 +884,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المُهَنْدِسُ, senses 1 and 2',
-				"Al-Mu'jam al-Wasit mendefinisikan المُهَنْدِسُ sebagai orang yang menguasai atau menjalankan bidang keteknikan (هندسة), yaitu insinyur.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المُهَنْدِسُ, senses 1 and 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “insinyur” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -967,8 +967,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل التِّلميذُ, senses 1 and 2',
-				"Al-Mu'jam al-Wasit mencatat التِّلميذُ sebagai penuntut ilmu dan sebagai pelajar pada jenjang pendidikan awal.",
+				'al-Mu‘jam al-Wasīṭ, مدخل التِّلميذُ, senses 1 and 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “murid sekolah” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -1157,8 +1157,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل القَرْيَةُ, second sense',
-				"Al-Mu'jam al-Wasit mencatat القَرْيَةُ sebagai permukiman di daerah pedesaan yang lebih kecil dari kota.",
+				'al-Mu‘jam al-Wasīṭ, مدخل القَرْيَةُ, second sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “desa” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -1479,8 +1479,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المُسْتَشْفَى',
-				"Al-Mu'jam al-Wasit mendefinisikan المُسْتَشْفَى sebagai tempat perawatan yang dilengkapi dokter, perawat, obat, dan tempat tidur, yaitu rumah sakit.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المُسْتَشْفَى',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “rumah sakit” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -1635,8 +1635,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَطارُ (root طير), first sense',
-				"Al-Mu'jam al-Wasit mendefinisikan المَطارُ sebagai tempat yang dilengkapi sarana teknis untuk lepas landas dan mendaratnya pesawat, yaitu bandara.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المَطارُ (root طير), first sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bandara” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2012,8 +2012,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الدَّرّاجةُ, third sense',
-				'Wasit mencatat makna kendaraan besi beroda dua yang digerakkan dengan kayuhan kaki atau bahan bakar.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الدَّرّاجةُ, third sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sepeda” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2047,8 +2047,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الحافلةُ',
-				'Wasit mencatat makna kendaraan umum besar yang berjalan dengan bensin atau sejenisnya, yaitu bus.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الحافلةُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bus” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2103,8 +2103,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الخَريطةُ, second sense (geography)',
-				'Wasit mencatat makna gambar permukaan bumi pada bidang datar dengan skala tertentu, yaitu peta.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الخَريطةُ, second sense (geography)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “peta” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2150,8 +2150,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الجَرِيدةُ, last sense (periodical)',
-				"Wasit mencatat makna terbitan berkala yang memuat berita dan artikel, yaitu surat kabar, dengan jamak jara'id.",
+				'al-Mu‘jam al-Wasīṭ, مدخل الجَرِيدةُ, last sense (periodical)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “surat kabar” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2360,8 +2360,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الخُبْزُ',
-				'Wasit mencatat makna adonan tepung yang dimasak matang dengan api, yaitu roti.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الخُبْزُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “roti” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2521,8 +2521,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الفاكِهَةُ',
-				'Wasit mencatat makna buah-buahan yang lezat untuk dinikmati, dengan jamak fawakih.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الفاكِهَةُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “buah-buahan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2592,8 +2592,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَوْزُ',
-				'Wasit mencatat mawz sebagai tumbuhan herba besar penghasil buah manis dan juga buahnya, dengan satuan mawzah.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المَوْزُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pisang” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2744,8 +2744,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الشَّمْسُ',
-				'Wasit mencatat makna bintang utama yang dikelilingi bumi dan planet lain dalam tata surya, yaitu matahari.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الشَّمْسُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “matahari” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -2878,8 +2878,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل السَّماءُ, first and second senses',
-				'Wasit mencatat makna yang berhadapan dengan bumi dan orbit tempat benda langit beredar, yaitu langit.',
+				'al-Mu‘jam al-Wasīṭ, مدخل السَّماءُ, first and second senses',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “langit” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -3093,8 +3093,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل النَّهْرُ | النَّهَرُ',
-				'Wasit mencatat makna air tawar yang melimpah dan mengalir serta alur airnya, yaitu sungai.',
+				'al-Mu‘jam al-Wasīṭ, مدخل النَّهْرُ | النَّهَرُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sungai” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -3203,8 +3203,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَطَرُ',
-				"Al-Mu'jam al-Wasit mendefinisikan المَطَرُ sebagai air yang turun dari awan, yaitu hujan.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المَطَرُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hujan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -3686,8 +3686,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل اللَّحْظةُ, second sense',
-				"Al-Mu'jam al-Wasit mencatat اللَّحْظةُ sebagai waktu singkat seukuran kedipan pandangan mata.",
+				'al-Mu‘jam al-Wasīṭ, مدخل اللَّحْظةُ, second sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sekejap” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -3891,15 +3891,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'l',
 				'supports',
 				'entry قَدِيمٌ, sense 1 [n42578]',
-				"Lane mencatat makna 'kuno, lama' untuk قَدِيمٌ, yaitu sesuatu yang tidak ditetapkan awalnya.",
+				'Lane mencatat makna “kuno” dan “lama” untuk قَدِيمٌ pada arti pertama entri.',
 				'2026-12-08'
 			],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل القَدِيمُ, sense 1',
-				"Al-Mu'jam al-Wasit mendefinisikan القَدِيمُ sebagai sesuatu yang sudah lama sekali berlalu sejak keberadaannya.",
+				'al-Mu‘jam al-Wasīṭ, مدخل القَدِيمُ, sense 1',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lama”, “kuno” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -4434,8 +4434,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الصَّعْبُ',
-				'Wasit menjelaskan الصَّعْبُ dengan sinonim العَسِرُ, yakni sulit, serta contoh jalan mendaki yang berat.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الصَّعْبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sulit” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -4502,8 +4502,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الجَيِّدُ (root جود)',
-				'Wasit mendefinisikan الجَيِّدُ sebagai yang baik dan terbuat dengan cermat, dengan jamak جِيادٌ.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الجَيِّدُ (root جود)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “baik”, “bagus” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -4638,7 +4638,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'l',
 				'supports',
 				'entry قَذِرٌ (root قذر) [n35332]',
-				"Lane mencatat makna 'kotor, najis' untuk قَذِرٌ, yaitu benda yang tidak bersih.",
+				'Lane mencatat makna “kotor” dan “tidak bersih” untuk قَذِرٌ.',
 				'2026-12-08'
 			]
 		]
@@ -4705,8 +4705,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الحارُّ (root حرر)',
-				'Wasit mendefinisikan الحارُّ dengan sinonim الساخن, yaitu panas, dan juga pekerjaan yang berat.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الحارُّ (root حرر)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “panas” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -4796,8 +4796,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل القَرِيبُ',
-				'Wasit mendefinisikan kata ini sebagai yang dekat dalam tempat, waktu, atau kekerabatan.',
+				'al-Mu‘jam al-Wasīṭ, مدخل القَرِيبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “dekat” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -4852,8 +4852,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل البَعِيدُ',
-				'Wasit menjelaskan kata ini dengan sinonim yang berarti jauh, ditambah makna lain yang lebih sempit.',
+				'al-Mu‘jam al-Wasīṭ, مدخل البَعِيدُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jauh” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5161,7 +5161,6 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-sahih': {
 		w: 'صحيح',
 		d: 'L1490899',
-		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_S0.xml#L3632',
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective', 'Lema صَحِيح tercatat di Wiktionary.'],
 			['meaning', 'w', 'supports', 'Adjective', "Wiktionary mencatat arti 'benar' dan 'sahih'."],
@@ -5193,14 +5192,6 @@ const entries: Readonly<Record<string, Entry>> = {
 				'supports',
 				'language Q13955',
 				'Leksem berbahasa Arab tanpa anotasi dialek atau arkais.'
-			],
-			[
-				'meaning',
-				'l',
-				'supports',
-				'entry صَحِيحٌ, senses 1 and tropical senses [n23764]',
-				"Makna 'benar' dan 'sahih' tercatat melalui rangkaian makna sah, benar, dan tepat.",
-				'2026-12-08'
 			]
 		]
 	},
@@ -5467,8 +5458,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الهاتِفُ, second sense',
-				"Wasit mencatat bahwa 'الهاتف' juga berarti telepon (التليفون).",
+				'al-Mu‘jam al-Wasīṭ, مدخل الهاتِفُ, second sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “telepon” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5578,8 +5569,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الحاسُوبُ',
-				"Wasit mendefinisikan 'الحاسوب' sebagai pengitung elektronik, yaitu komputer.",
+				'al-Mu‘jam al-Wasīṭ, مدخل الحاسُوبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “komputer” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5647,8 +5638,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الشّاشةُ',
-				"Wasit mendefinisikan 'الشاشة' sebagai permukaan tempat gambar film, televisi, atau program komputer tampil.",
+				'al-Mu‘jam al-Wasīṭ, مدخل الشّاشةُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “layar” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5676,8 +5667,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الشَّبَكةُ, senses 2 to 4',
-				'Wasit mencatat makna jaringan: apa pun yang saling terhubung, serta jaringan listrik, komunikasi, dan komputer.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الشَّبَكةُ, senses 2 to 4',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jaringan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5731,8 +5722,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل التَّطبِيقُ',
-				"Wasit mendefinisikan 'التطبيق' sebagai penundukan masalah pada kaidah ilmiah atau hukum, yaitu penerapan. Hanya bagian glos “penerapan” yang didukung.",
+				'al-Mu‘jam al-Wasīṭ, مدخل التَّطبِيقُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penerapan” untuk lema ini. Bagian glos lain tidak tercakup.',
 				'2026-12-08'
 			]
 		]
@@ -5806,8 +5797,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل المِلَفُّ, senses 2 and 4',
-				'Wasit mencatat berkas kumpulan dokumen dan, dalam istilah komputer, ruang memori berisi informasi satu topik.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المِلَفُّ, senses 2 and 4',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “berkas”, “file” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5865,8 +5856,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المعلومات',
-				"Al-Mu'jam al-Wasit mendefinisikan kata ini sebagai segala sesuatu yang mengantar pada terungkapnya fakta dan jelasnya perkara, yaitu informasi.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المعلومات',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “informasi” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -5925,8 +5916,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل صفحة الشيء, صفحة الورقة',
-				"Wasit mencatat 'sisi lembaran kertas' sebagai salah satu makna صفحة, setara dengan halaman.",
+				'al-Mu‘jam al-Wasīṭ, مدخل صفحة الشيء, صفحة الورقة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “halaman” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -6473,8 +6464,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل راديو',
-				'Wasit mencatat راديو sebagai istilah umum untuk komunikasi nirkabel gelombang elektromagnetik dan untuk pesawat penerimanya, yaitu radio.',
+				'al-Mu‘jam al-Wasīṭ, مدخل راديو',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “radio” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -6717,8 +6708,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الشهادة, document sense',
-				'Wasit mencatat makna dokumen resmi yang menyatakan seseorang meraih tingkat atau gelar pendidikan atau keahlian, dengan contoh ijazah menengah dan sertifikat keahlian.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الشهادة, document sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sertifikat”, “ijazah” untuk lema ini. Catatan ini hanya mencakup arti dokumen. Arti lain, termasuk kesaksian dan syahadat (pengakuan iman), tidak tercakup; arti keagamaan perlu tinjauan ustadz.',
 				'2026-12-08'
 			]
 		]
@@ -6760,8 +6751,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل التوقيع, sense 2',
-				'Wasit mencatat makna orang menulis sendiri namanya pada sebuah dokumen dengan cara yang biasa ia pakai untuk menyatakan persetujuan, yaitu tanda tangan.',
+				'al-Mu‘jam al-Wasīṭ, مدخل التوقيع, sense 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tanda tangan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -6806,8 +6797,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل العنوان',
-				'Wasit mencatat العنوان sebagai petunjuk atas sesuatu, dengan contoh judul buku dan alamat tempat tinggal, serta judul berita.',
+				'al-Mu‘jam al-Wasīṭ, مدخل العنوان',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “alamat”, “judul” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -6882,8 +6873,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الرخصة, government permit sense',
-				'Wasit mencatat makna izin yang diberikan pemerintah kepada pemegangnya untuk menjalankan suatu pekerjaan atau memakai sesuatu, misalnya izin membawa senjata dan izin mengemudi.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الرخصة, government permit sense',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “izin”, “lisensi” untuk lema ini. Catatan ini hanya mencakup arti izin resmi. Arti keagamaan, misalnya keringanan hukum dalam fikih, tidak tercakup dan perlu tinjauan ustadz.',
 				'2026-12-08'
 			]
 		]
@@ -6930,8 +6921,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الهُوِيّةُ (بضم الهاء)',
-				'Wasit mencatat makna hakikat yang membedakan sesuatu dari yang lain, dan juga kartu identitas.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الهُوِيّةُ (بضم الهاء)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “identitas”, “dokumen identitas” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7204,8 +7195,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل السِّفارةُ (بكسر السين), sense 2',
-				'Wasit mencatat السِّفارةُ sebagai pekerjaan duta, dan juga tempat kedudukannya, yaitu kedutaan.',
+				'al-Mu‘jam al-Wasīṭ, مدخل السِّفارةُ (بكسر السين), sense 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kedutaan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7308,8 +7299,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَوْعِدُ, sense 2',
-				'Wasit mencatat المَوْعِدُ sebagai waktu janji, di samping makna perjanjian dan tempat janji. Hanya bagian glos “waktu yang ditetapkan” yang didukung.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المَوْعِدُ, sense 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “waktu yang ditetapkan” untuk lema ini. Bagian glos lain tidak tercakup.',
 				'2026-12-08'
 			]
 		]
@@ -7481,8 +7472,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل التِّجارةُ',
-				'Wasit mendefinisikan التِّجارةُ sebagai kumpulan kegiatan yang bertujuan memperdagangkan barang di dalam atau luar negeri.',
+				'al-Mu‘jam al-Wasīṭ, مدخل التِّجارةُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perdagangan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7545,8 +7536,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل السِّعْرُ (بكسر السين)',
-				'Wasit mencatat السِّعْرُ sebagai harga yang menjadi dasar transaksi suatu barang.',
+				'al-Mu‘jam al-Wasīṭ, مدخل السِّعْرُ (بكسر السين)',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “harga” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7661,15 +7652,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'l',
 				'supports',
 				'entry رَاتِبٌ, sense b2 [n14669]',
-				'Lane mencatat pada bahasa modern bahwa رَاتِبٌ berarti pensiun tetap, gaji, dan tunjangan. Hanya bagian glos “gaji” yang didukung.',
+				'Lane mencatat bahwa dalam bahasa modern رَاتِبٌ sebagai nomina berarti pensiun tetap, gaji, dan tunjangan; hanya “gaji” yang didukung. Keterangan ini berasal dari catatan penyunting Lane tentang bahasa modern, bukan dari arti klasik entri.',
 				'2026-12-08'
 			],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الراتِبُ',
-				'Wasit mendefinisikan الراتِبُ sebagai bayaran yang diterima karyawan atas pekerjaannya untuk jangka waktu tertentu.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الراتِبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “gaji”, “upah” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7716,8 +7707,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الوَظِيفَةُ, sense 3',
-				'Wasit mencatat الوَظِيفَةُ juga bermakna jabatan dan tugas pelayanan yang ditentukan. Hanya bagian glos “jabatan” yang didukung.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الوَظِيفَةُ, sense 3',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jabatan” untuk lema ini. Bagian glos lain tidak tercakup.',
 				'2026-12-08'
 			]
 		]
@@ -7780,8 +7771,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل العَقْدُ',
-				'Wasit mencatat العَقْدُ sebagai perjanjian dan kesepakatan dua pihak yang mengikat, seperti akad jual beli dan nikah.',
+				'al-Mu‘jam al-Wasīṭ, مدخل العَقْدُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kontrak”, “perjanjian” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7835,8 +7826,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الاستثمارُ',
-				'Wasit mendefinisikan الاستثمارُ sebagai penggunaan dana dalam produksi, langsung atau lewat pembelian saham dan obligasi, yaitu investasi.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الاستثمارُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “investasi” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -7922,7 +7913,6 @@ const entries: Readonly<Record<string, Entry>> = {
 	'msa-daribah': {
 		w: 'ضريبة',
 		d: 'L1478468',
-		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_D0.xml#L5891',
 		a: 'ضريبة',
 		verified: true,
 		rows: [
@@ -7961,18 +7951,10 @@ const entries: Readonly<Record<string, Entry>> = {
 			['plural', 'd', 'supports', 'form ضَرَائِبُ (plural)', 'Bentuk jamak ضَرَائِبُ tercatat.'],
 			[
 				'meaning',
-				'l',
-				'supports',
-				'entry ضَرِيبَةٌ, sense b4 [n25704]',
-				'Lane mencatat ضَرِيبَةٌ sebagai pungutan yang dikenakan, misalnya pajak kepala atau pajak tanah.',
-				'2026-12-08'
-			],
-			[
-				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الضَّرِيبة',
-				'Wasit mencatat makna pungutan yang diwajibkan negara atas kekayaan, pekerjaan dan penghasilan, dengan contoh pajak penjualan dan pajak penghasilan.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الضَّرِيبة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pajak” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8020,8 +8002,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المِهْنة',
-				'Wasit mencatat makna pekerjaan yang menuntut keahlian, keterampilan dan ketangkasan dalam menjalankannya.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المِهْنة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “profesi” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8090,8 +8072,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل التَّكْلِفَة, sense 2',
-				"Wasit mencatat makna 'apa yang dikeluarkan untuk membuat atau mengerjakan sesuatu tanpa memperhitungkan laba', yaitu biaya pokok.",
+				'al-Mu‘jam al-Wasīṭ, مدخل التَّكْلِفَة, sense 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “biaya” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8145,8 +8127,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَصْنَع, sense 1',
-				'Wasit mencatat makna tempat yang digunakan untuk menjalankan satu atau berbagai industri, yaitu pabrik.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المَصْنَع, sense 1',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pabrik” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8209,8 +8191,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَرَض',
-				'Wasit mencatat المَرَض sebagai segala hal yang membuat makhluk hidup keluar dari batas sehat dan seimbang, antara lain karena penyakit.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المَرَض',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penyakit” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8267,8 +8249,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الدَّواء',
-				'Wasit mendefinisikan الدَّواء sebagai sesuatu yang dipakai untuk berobat dan mengobati.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الدَّواء',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “obat” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8316,8 +8298,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الصَّيْدَلِية',
-				'Wasit mencatat makna tempat apoteker bekerja dan menyimpan obat serta bahan racikan, yaitu apotek.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الصَّيْدَلِية',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “apotek” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8365,8 +8347,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل العِيادة',
-				'Wasit mencatat makna tempat yang disediakan dokter untuk memeriksa pasiennya, yaitu klinik.',
+				'al-Mu‘jam al-Wasīṭ, مدخل العِيادة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “klinik” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8552,8 +8534,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الرِّحلة (kasra form), sense 1',
-				'Wasit mencatat الرِّحلة berkasrah sebagai perpindahan dan perjalanan, serta buku catatan perjalanan seorang pengembara.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الرِّحلة (kasra form), sense 1',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perjalanan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8589,8 +8571,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المَرْكبة',
-				"Makna 'kendaraan' tercatat untuk entri ini sebagai sesuatu yang disiapkan untuk ditunggangi, seperti mobil, bus, pesawat atau pesawat ruang angkasa.",
+				'al-Mu‘jam al-Wasīṭ, مدخل المَرْكبة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kendaraan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8632,8 +8614,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل السّائِقُ',
-				'Makna orang yang mengemudikan mobil atau kereta api tercatat untuk entri ini.',
+				'al-Mu‘jam al-Wasīṭ, مدخل السّائِقُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pengemudi” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8736,8 +8718,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل الوَقُودُ, sense 2',
-				'Makna bahan apa pun yang menghasilkan energi panas ketika dibakar tercatat untuk entri ini.',
+				'al-Mu‘jam al-Wasīṭ, مدخل الوَقُودُ, sense 2',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bahan bakar” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8878,8 +8860,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل البِيئةُ, sense 3',
-				'Makna segala sesuatu yang mengelilingi manusia dan memengaruhinya tercatat, termasuk lingkungan alam, sosial dan politik.',
+				'al-Mu‘jam al-Wasīṭ, مدخل البِيئةُ, sense 3',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lingkungan” untuk lema ini.',
 				'2026-12-08'
 			]
 		]
@@ -8965,8 +8947,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المُناخُ, sense under مُناخُ البلادِ',
-				'Makna keadaan cuaca suatu negeri sepanjang tahun tercatat, yaitu iklim, lewat ungkapan muna al-bilad.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المُناخُ, sense under مُناخُ البلادِ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “iklim” hanya pada frasa مُنَاخُ البِلَادِ, bukan sebagai arti lema tersendiri.',
 				'2026-12-08'
 			]
 		]
@@ -9059,8 +9041,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'المعجم الوسيط, مدخل المُخْتَبَرُ',
-				'Makna tempat dilakukannya percobaan ilmiah tercatat, serta tempat analisis medis dan pencitraan diagnostik.',
+				'al-Mu‘jam al-Wasīṭ, مدخل المُخْتَبَرُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “laboratorium” untuk lema ini.',
 				'2026-12-08'
 			]
 		]

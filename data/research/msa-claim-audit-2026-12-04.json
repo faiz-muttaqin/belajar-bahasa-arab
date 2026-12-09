@@ -1106,7 +1106,7 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna 'tetangga' tercatat sebagai arti pertama entri جَارٌ di Lane.",
+     "assertion": "Lane mencatat makna “tetangga” sebagai arti pertama entri جَارٌ.",
      "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uj0.xml#L31194",
      "section": "Lane > entry جَارٌ (root جور), first sense [n6672]",
      "outcome": "supports",
@@ -1115,12 +1115,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan الجارُ sebagai orang yang berdekatan di tempat tinggal, yaitu tetangga.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tetangga” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/جار?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الجارُ (root جور), first sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الجارُ (root جور), first sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Page lists first the different word جارّ (root جرر, to delay). The relevant entry is الجارُ, root جور; first sense is one who is adjacent in dwelling, i.e. neighbour."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -1140,7 +1139,7 @@
       "outcome": "supports",
       "url": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uj0.xml#L31194",
       "section": "entry جَارٌ (root جور), first sense",
-      "assertion": "Makna 'tetangga' tercatat sebagai arti pertama entri جَارٌ di Lane.",
+      "assertion": "Lane mencatat makna “tetangga” sebagai arti pertama entri جَارٌ.",
       "supportedParts": [
        "tetangga"
       ],
@@ -1171,7 +1170,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AC%D8%A7%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل الجارُ (root جور), first sense",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan الجارُ sebagai orang yang berdekatan di tempat tinggal, yaitu tetangga.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tetangga” untuk lema ini.",
       "supportedParts": [
        "tetangga"
       ],
@@ -1286,12 +1285,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mencatat الأُسْرة sebagai keluarga seseorang beserta kerabat sukunya, dan juga kelompok yang terikat urusan bersama.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “keluarga” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اسرة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الأُسْرة, second sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الأُسْرة, second sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Second sense is a man's family (أهل) and clan; third is a group bound by a common matter, e.g. student groups. First sense is strong armour. 'keluarga' matches the second sense."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -1330,7 +1328,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A7%D8%B3%D8%B1%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الأُسْرة, second sense",
-      "assertion": "Al-Mu'jam al-Wasit mencatat الأُسْرة sebagai keluarga seseorang beserta kerabat sukunya, dan juga kelompok yang terikat urusan bersama.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “keluarga” untuk lema ini.",
       "supportedParts": [
        "keluarga"
       ],
@@ -1919,12 +1917,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan المُهَنْدِسُ sebagai orang yang menguasai atau menjalankan bidang keteknikan (هندسة), yaitu insinyur.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “insinyur” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مهندس?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المُهَنْدِسُ, senses 1 and 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المُهَنْدِسُ, senses 1 and 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 1 is one versed in a branch of engineering sciences; sense 2 is one who practises a branch of engineering arts. Descriptive definition, taken as engineer."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -1963,7 +1960,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%87%D9%86%D8%AF%D8%B3?exact_search=true",
       "section": "المعجم الوسيط, مدخل المُهَنْدِسُ, senses 1 and 2",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan المُهَنْدِسُ sebagai orang yang menguasai atau menjalankan bidang keteknikan (هندسة), yaitu insinyur.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “insinyur” untuk lema ini.",
       "supportedParts": [
        "insinyur"
       ],
@@ -2162,12 +2159,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mencatat التِّلميذُ sebagai penuntut ilmu dan sebagai pelajar pada jenjang pendidikan awal.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “murid sekolah” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تلميذ?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل التِّلميذُ, senses 1 and 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل التِّلميذُ, senses 1 and 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 1 is a seeker of knowledge; sense 2 is a student in the first educational stages, i.e. a school pupil. Supports 'murid sekolah' via sense 2."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -2221,7 +2217,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AA%D9%84%D9%85%D9%8A%D8%B0?exact_search=true",
       "section": "المعجم الوسيط, مدخل التِّلميذُ, senses 1 and 2",
-      "assertion": "Al-Mu'jam al-Wasit mencatat التِّلميذُ sebagai penuntut ilmu dan sebagai pelajar pada jenjang pendidikan awal.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “murid sekolah” untuk lema ini.",
       "supportedParts": [
        "murid sekolah"
       ],
@@ -2503,7 +2499,6 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%86%D8%B2%D9%84?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَنْزِلُ, senses 1 and 2",
-      "assertion": "Al-Mu'jam al-Wasit memberi padanan الدارُ (rumah) untuk المَنْزِلُ, di samping tempat persinggahan musafir.",
       "supportedParts": [
        "rumah",
        "tempat tinggal"
@@ -2748,12 +2743,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mencatat القَرْيَةُ sebagai permukiman di daerah pedesaan yang lebih kecil dari kota.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “desa” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/قرية?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل القَرْيَةُ, second sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل القَرْيَةُ, second sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "First sense is البلدة (town); second is a settlement in a rural area, smaller than a city. The second matches 'desa'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -2805,7 +2799,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%82%D8%B1%D9%8A%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل القَرْيَةُ, second sense",
-      "assertion": "Al-Mu'jam al-Wasit mencatat القَرْيَةُ sebagai permukiman di daerah pedesaan yang lebih kecil dari kota.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “desa” untuk lema ini.",
       "supportedParts": [
        "desa"
       ],
@@ -2954,7 +2948,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B4%D8%A7%D8%B1%D8%B9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الشّارِعُ",
-      "assertion": "Al-Mu'jam al-Wasit memberi padanan الطريقُ (jalan) untuk الشّارِعُ, tanpa pembatas 'raya'.",
       "supportedParts": [],
       "unsupportedParts": [
        "jalan raya"
@@ -3522,12 +3515,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan المُسْتَشْفَى sebagai tempat perawatan yang dilengkapi dokter, perawat, obat, dan tempat tidur, yaitu rumah sakit.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “rumah sakit” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مستشفى?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المُسْتَشْفَى",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المُسْتَشْفَى",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as a place for seeking cure, equipped with doctors, nurses, medicines and beds. This describes a hospital. Plural مُسْتَشفيات."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -3548,7 +3540,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89?exact_search=true",
       "section": "المعجم الوسيط, مدخل المُسْتَشْفَى",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan المُسْتَشْفَى sebagai tempat perawatan yang dilengkapi dokter, perawat, obat, dan tempat tidur, yaitu rumah sakit.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “rumah sakit” untuk lema ini.",
       "supportedParts": [
        "rumah sakit"
       ],
@@ -3925,12 +3917,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan المَطارُ sebagai tempat yang dilengkapi sarana teknis untuk lepas landas dan mendaratnya pesawat, yaitu bandara.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bandara” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مطار?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَطارُ (root طير), first sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَطارُ (root طير), first sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as a place equipped with technical means for aircraft to take off and land. This describes an airport."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -3969,7 +3960,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B7%D8%A7%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَطارُ (root طير), first sense",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan المَطارُ sebagai tempat yang dilengkapi sarana teknis untuk lepas landas dan mendaratnya pesawat, yaitu bandara.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bandara” untuk lema ini.",
       "supportedParts": [
        "bandara"
       ],
@@ -4098,7 +4089,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%AA%D8%AC%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَتْجَرُ",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan المَتْجَرُ sebagai tempat berdagang secara umum, tanpa menyebut toko eceran.",
       "supportedParts": [],
       "unsupportedParts": [
        "toko"
@@ -4454,7 +4444,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%88%D8%B1%D9%82%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الوَرَقةُ",
-      "assertion": "Makna 'lembar kertas' tidak ditemukan pada entri Wasit untuk kata ini.",
       "supportedParts": [],
       "unsupportedParts": [
        "lembar kertas"
@@ -4838,7 +4827,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AD%D8%B0%D8%A7%D8%A1?exact_search=true",
       "section": "المعجم الوسيط, مدخل الحِذاءُ",
-      "assertion": "Wasit mendefinisikan kata ini dengan sinonim na'l (sandal atau alas kaki), yang tidak jelas sama dengan 'sepatu'.",
       "supportedParts": [],
       "unsupportedParts": [
        "sepatu"
@@ -5103,12 +5091,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna kendaraan besi beroda dua yang digerakkan dengan kayuhan kaki atau bahan bakar.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sepeda” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/دراجة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الدَّرّاجةُ, third sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الدَّرّاجةُ, third sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Third sense: iron vehicle with two wheels moved by pedalling legs or by fuel. Matches bicycle; the fuel alternative also covers motorcycles. Earlier senses are child's wheel and siege testudo."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -5149,7 +5136,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AF%D8%B1%D8%A7%D8%AC%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الدَّرّاجةُ, third sense",
-      "assertion": "Wasit mencatat makna kendaraan besi beroda dua yang digerakkan dengan kayuhan kaki atau bahan bakar.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sepeda” untuk lema ini.",
       "supportedParts": [
        "sepeda"
       ],
@@ -5264,12 +5251,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna kendaraan umum besar yang berjalan dengan bensin atau sejenisnya, yaitu bus.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bus” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/حافلة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الحافلةُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الحافلةُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as a large public vehicle running on petrol or similar. This is a description of a bus, with no synonym needed. Single sense."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -5294,7 +5280,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AD%D8%A7%D9%81%D9%84%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الحافلةُ",
-      "assertion": "Wasit mencatat makna kendaraan umum besar yang berjalan dengan bensin atau sejenisnya, yaitu bus.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bus” untuk lema ini.",
       "supportedParts": [
        "bus"
       ],
@@ -5506,12 +5492,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna gambar permukaan bumi pada bidang datar dengan skala tertentu, yaitu peta.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “peta” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/خريطة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الخَريطةُ, second sense (geography)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الخَريطةُ, second sense (geography)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Second sense, in geography: a picture of the earth's surface drawn flat to a scale. Clearly a map. First sense is a leather container."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -5552,7 +5537,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الخَريطةُ, second sense (geography)",
-      "assertion": "Wasit mencatat makna gambar permukaan bumi pada bidang datar dengan skala tertentu, yaitu peta.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “peta” untuk lema ini.",
       "supportedParts": [
        "peta"
       ],
@@ -5666,12 +5651,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna terbitan berkala yang memuat berita dan artikel, yaitu surat kabar, dengan jamak jara'id.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “surat kabar” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/جريدة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الجَرِيدةُ, last sense (periodical)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الجَرِيدةُ, last sense (periodical)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Last sense: a sahifa (periodical) published at regular intervals with news and articles; plural jara'id. Earlier senses are palm frond, remainder of money, horse troop, army ledger."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -5709,7 +5693,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AC%D8%B1%D9%8A%D8%AF%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الجَرِيدةُ, last sense (periodical)",
-      "assertion": "Wasit mencatat makna terbitan berkala yang memuat berita dan artikel, yaitu surat kabar, dengan jamak jara'id.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “surat kabar” untuk lema ini.",
       "supportedParts": [
        "surat kabar"
       ],
@@ -6117,12 +6101,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna adonan tepung yang dimasak matang dengan api, yaitu roti.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “roti” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/خبز?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الخُبْزُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الخُبْزُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as kneaded flour cooked through by fire, with a Quranic citation. This describes bread. The same page also lists the verb khabaza."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -6170,7 +6153,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AE%D8%A8%D8%B2?exact_search=true",
       "section": "المعجم الوسيط, مدخل الخُبْزُ",
-      "assertion": "Wasit mencatat makna adonan tepung yang dimasak matang dengan api, yaitu roti.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “roti” untuk lema ini.",
       "supportedParts": [
        "roti"
       ],
@@ -6558,12 +6541,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna buah-buahan yang lezat untuk dinikmati, dengan jamak fawakih.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “buah-buahan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/فاكهة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الفاكِهَةُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الفاكِهَةُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as the delicious fruits one enjoys eating; plural fawakih. Single sense, matches fruit in the general sense."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -6613,7 +6595,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%81%D8%A7%D9%83%D9%87%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الفاكِهَةُ",
-      "assertion": "Wasit mencatat makna buah-buahan yang lezat untuk dinikmati, dengan jamak fawakih.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “buah-buahan” untuk lema ini.",
       "supportedParts": [
        "buah-buahan"
       ],
@@ -6816,12 +6798,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat mawz sebagai tumbuhan herba besar penghasil buah manis dan juga buahnya, dengan satuan mawzah.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pisang” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/موز?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَوْزُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَوْزُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Describes a large monocot herb grown for sugary fruit in clusters, also called talh, and its fruit; unit noun mawzah. Matches banana even without naming it."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -6871,7 +6852,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%88%D8%B2?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَوْزُ",
-      "assertion": "Wasit mencatat mawz sebagai tumbuhan herba besar penghasil buah manis dan juga buahnya, dengan satuan mawzah.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pisang” untuk lema ini.",
       "supportedParts": [
        "pisang"
       ],
@@ -7414,12 +7395,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna bintang utama yang dikelilingi bumi dan planet lain dalam tata surya, yaitu matahari.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “matahari” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/شمس?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الشَّمْسُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الشَّمْسُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "The principal star the earth and other planets of the solar system revolve around. The page also has verb entries shamasa and shammasa, which are not this word."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -7456,7 +7436,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B4%D9%85%D8%B3?exact_search=true",
       "section": "المعجم الوسيط, مدخل الشَّمْسُ",
-      "assertion": "Wasit mencatat makna bintang utama yang dikelilingi bumi dan planet lain dalam tata surya, yaitu matahari.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “matahari” untuk lema ini.",
       "supportedParts": [
        "matahari"
       ],
@@ -7755,12 +7735,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna yang berhadapan dengan bumi dan orbit tempat benda langit beredar, yaitu langit.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “langit” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سماء?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل السَّماءُ, first and second senses",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل السَّماءُ, first and second senses",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "First sense: what faces the earth; second: the orbit in which celestial bodies move; also top of anything, cloud, rain, herbage. The first two senses equal sky or heavens."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -7813,7 +7792,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%85%D8%A7%D8%A1?exact_search=true",
       "section": "المعجم الوسيط, مدخل السَّماءُ, first and second senses",
-      "assertion": "Wasit mencatat makna yang berhadapan dengan bumi dan orbit tempat benda langit beredar, yaitu langit.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “langit” untuk lema ini.",
       "supportedParts": [
        "langit"
       ],
@@ -8199,12 +8178,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna air tawar yang melimpah dan mengalir serta alur airnya, yaitu sungai.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sungai” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/نهر?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل النَّهْرُ | النَّهَرُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل النَّهْرُ | النَّهَرُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Abundant flowing fresh water, and the course of fresh water; plurals anhar, anhur, nuhur. Matches river. The page also lists verb nahara and nahar entries."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -8257,7 +8235,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%86%D9%87%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل النَّهْرُ | النَّهَرُ",
-      "assertion": "Wasit mencatat makna air tawar yang melimpah dan mengalir serta alur airnya, yaitu sungai.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sungai” untuk lema ini.",
       "supportedParts": [
        "sungai"
       ],
@@ -8551,12 +8529,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan المَطَرُ sebagai air yang turun dari awan, yaitu hujan.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hujan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مطر?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَطَرُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَطَرُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition is water falling from the clouds, plural أَمْطارٌ. This describes rain; the word itself is not used as a synonym."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -8603,7 +8580,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B7%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَطَرُ",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan المَطَرُ sebagai air yang turun dari awan, yaitu hujan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hujan” untuk lema ini.",
       "supportedParts": [
        "hujan"
       ],
@@ -9757,12 +9734,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mencatat اللَّحْظةُ sebagai waktu singkat seukuran kedipan pandangan mata.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sekejap” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/لحظة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل اللَّحْظةُ, second sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل اللَّحْظةُ, second sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Second sense is a short time, about the span of a glance of the eye; example given is staying silent for a lahzah. Matches 'sekejap'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -9814,7 +9790,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%84%D8%AD%D8%B8%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل اللَّحْظةُ, second sense",
-      "assertion": "Al-Mu'jam al-Wasit mencatat اللَّحْظةُ sebagai waktu singkat seukuran kedipan pandangan mata.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sekejap” untuk lema ini.",
       "supportedParts": [
        "sekejap"
       ],
@@ -10218,7 +10194,7 @@
     },
     {
      "field": "meaning",
-     "assertion": "Lane mencatat makna 'kuno, lama' untuk قَدِيمٌ, yaitu sesuatu yang tidak ditetapkan awalnya.",
+     "assertion": "Lane mencatat makna “kuno” dan “lama” untuk قَدِيمٌ pada arti pertama entri.",
      "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq1.xml#L1109",
      "section": "Lane > entry قَدِيمٌ, sense 1 [n42578]",
      "outcome": "supports",
@@ -10227,12 +10203,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan القَدِيمُ sebagai sesuatu yang sudah lama sekali berlalu sejak keberadaannya.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lama”, “kuno” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/قديم?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل القَدِيمُ, sense 1",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل القَدِيمُ, sense 1",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as what a long time has passed over since its existence; plural قُدَماءُ. This covers both 'lama' and 'kuno' in a loose sense; no explicit word for 'ancient'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -10285,7 +10260,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%82%D8%AF%D9%8A%D9%85?exact_search=true",
       "section": "المعجم الوسيط, مدخل القَدِيمُ, sense 1",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan القَدِيمُ sebagai sesuatu yang sudah lama sekali berlalu sejak keberadaannya.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lama”, “kuno” untuk lema ini.",
       "supportedParts": [
        "lama",
        "kuno"
@@ -10974,7 +10949,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%82%D8%B5%D9%8A%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل القَصِيرُ",
-      "assertion": "Entri القَصِيرُ di Wasit hanya memuat makna khusus dan kiasan, bukan makna dasar 'pendek'.",
       "supportedParts": [],
       "unsupportedParts": [
        "pendek"
@@ -11140,7 +11114,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D8%B1%D9%8A%D8%B9?exact_search=true",
       "section": "المعجم الوسيط, مدخل السَّريعُ",
-      "assertion": "Wasit hanya mencatat السَّريعُ sebagai ranting pohon bashām dan nama salah satu bahar syair, bukan 'cepat'.",
       "supportedParts": [],
       "unsupportedParts": [
        "cepat"
@@ -11453,7 +11426,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%87%D9%84?exact_search=true",
       "section": "المعجم الوسيط, مدخل السَّهْل",
-      "assertion": "Wasit mendefinisikan السَّهْل sebagai sesuatu yang lunak dan dataran, bukan 'mudah' dalam arti tidak sulit.",
       "supportedParts": [],
       "unsupportedParts": [
        "mudah"
@@ -11580,12 +11552,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit menjelaskan الصَّعْبُ dengan sinonim العَسِرُ, yakni sulit, serta contoh jalan mendaki yang berat.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sulit” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صعب?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الصَّعْبُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الصَّعْبُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition gives the synonym العَسِرُ (difficult), which equals 'sulit'; examples: a hard climb (عقبة شاقة) and a harsh life."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -11634,7 +11605,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B5%D8%B9%D8%A8?exact_search=true",
       "section": "المعجم الوسيط, مدخل الصَّعْبُ",
-      "assertion": "Wasit menjelaskan الصَّعْبُ dengan sinonim العَسِرُ, yakni sulit, serta contoh jalan mendaki yang berat.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sulit” untuk lema ini.",
       "supportedParts": [
        "sulit"
       ],
@@ -11756,12 +11727,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan الجَيِّدُ sebagai yang baik dan terbuat dengan cermat, dengan jamak جِيادٌ.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “baik”, “bagus” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/جيد?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الجَيِّدُ (root جود)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الجَيِّدُ (root جود)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition الحَسَنُ المُتْقَنُ (good, well made); the page also shows homograph الجِيدُ (neck) and جَيِدَ (verb), which were not used."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -11813,7 +11783,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AC%D9%8A%D8%AF?exact_search=true",
       "section": "المعجم الوسيط, مدخل الجَيِّدُ (root جود)",
-      "assertion": "Wasit mendefinisikan الجَيِّدُ sebagai yang baik dan terbuat dengan cermat, dengan jamak جِيادٌ.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “baik”, “bagus” untuk lema ini.",
       "supportedParts": [
        "baik",
        "bagus"
@@ -11981,7 +11951,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%8A%D8%A6?exact_search=true",
       "section": "المعجم الوسيط, مدخل السَّيِّئُ",
-      "assertion": "Wasit hanya mencantumkan السَّيِّئُ dengan varian السَّيْءُ tanpa memberi definisi makna.",
       "supportedParts": [],
       "unsupportedParts": [
        "buruk"
@@ -12183,7 +12152,7 @@
     },
     {
      "field": "meaning",
-     "assertion": "Lane mencatat makna 'kotor, najis' untuk قَذِرٌ, yaitu benda yang tidak bersih.",
+     "assertion": "Lane mencatat makna “kotor” dan “tidak bersih” untuk قَذِرٌ.",
      "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L5531",
      "section": "Lane > entry قَذِرٌ (root قذر) [n35332]",
      "outcome": "supports",
@@ -12237,7 +12206,6 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%82%D8%B0%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل قَذِرَ (adjective فهو قَذِرٌ)",
-      "assertion": "Wasit menyebut قَذِرٌ sebagai sifat orang atau benda yang menjadi kotor, dari kata kerja قَذِرَ yang berarti menjadi kotor.",
       "supportedParts": [
        "kotor"
       ],
@@ -12360,12 +12328,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan الحارُّ dengan sinonim الساخن, yaitu panas, dan juga pekerjaan yang berat.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “panas” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/حار?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الحارُّ (root حرر)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الحارُّ (root حرر)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition is the synonym الساخن (hot), which equals 'panas'. Page also shows other entries حارَ (to return) and حارَ بَصَرُه (bewildered), which were ignored."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -12416,7 +12383,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AD%D8%A7%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل الحارُّ (root حرر)",
-      "assertion": "Wasit mendefinisikan الحارُّ dengan sinonim الساخن, yaitu panas, dan juga pekerjaan yang berat.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “panas” untuk lema ini.",
       "supportedParts": [
        "panas"
       ],
@@ -12584,7 +12551,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A8%D8%A7%D8%B1%D8%AF?exact_search=true",
       "section": "مدخل البارد, only the phrase عيش بارد",
-      "assertion": "Wasit hanya mendefinisikan frasa 'عيش بارد' sebagai hidup nyaman, bukan makna 'dingin'.",
       "supportedParts": [],
       "unsupportedParts": [
        "dingin"
@@ -12693,12 +12659,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan kata ini sebagai yang dekat dalam tempat, waktu, atau kekerabatan.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “dekat” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/قريب?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل القَرِيبُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل القَرِيبُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined with synonym الداني in place, time or kinship. Also relative and a Persian poetic metre; dekat is clearly covered."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -12748,7 +12713,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%82%D8%B1%D9%8A%D8%A8?exact_search=true",
       "section": "مدخل القَرِيبُ",
-      "assertion": "Wasit mendefinisikan kata ini sebagai yang dekat dalam tempat, waktu, atau kekerabatan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “dekat” untuk lema ini.",
       "supportedParts": [
        "dekat"
       ],
@@ -12870,12 +12835,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit menjelaskan kata ini dengan sinonim yang berarti jauh, ditambah makna lain yang lebih sempit.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jauh” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/بعيد?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل البَعِيدُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل البَعِيدُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined by synonym المتنائي (distant, far), which equals jauh. Further senses are narrower."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -12921,7 +12885,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A8%D8%B9%D9%8A%D8%AF?exact_search=true",
       "section": "مدخل البَعِيدُ",
-      "assertion": "Wasit menjelaskan kata ini dengan sinonim yang berarti jauh, ditambah makna lain yang lebih sempit.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jauh” untuk lema ini.",
       "supportedParts": [
        "jauh"
       ],
@@ -13671,15 +13635,6 @@
      "section": "Lexeme L1490899 > language Q13955",
      "outcome": "supports",
      "note": "language Q13955; klaim P5920, P11038, P5185, P14910; tanpa anotasi dialek/arkais."
-    },
-    {
-     "field": "meaning",
-     "assertion": "Makna 'benar' dan 'sahih' tercatat melalui rangkaian makna sah, benar, dan tepat.",
-     "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_S0.xml#L3632",
-     "section": "Lane > entry صَحِيحٌ, senses 1 and tropical senses [n23764]",
-     "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "First sense is healthy or sound; marked assumed-tropical senses give valid, true, right, correct. Backs benar and sahih (valid)."
     }
    ],
    "glossCheck": {
@@ -13732,7 +13687,6 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B5%D8%AD%D9%8A%D8%AD?exact_search=true",
       "section": "مدخل الصَّحيحُ, hadith sense",
-      "assertion": "Wasit mencatat 'sahih' sebagai istilah hadis yang bersambung sanadnya dan perawinya adil serta cermat.",
       "supportedParts": [
        "sahih"
       ],
@@ -13786,6 +13740,7 @@
      },
      "glossSuggestion": "benar, sahih; sehat (needs a second non-figurative witness for 'benar'/'sahih' before promotion)"
     },
+    "laneRowNotShipped": "Lane menandai arti benar/sah sebagai kiasan (assumed tropical); tidak dihitung.",
     "promoted": false
    }
   },
@@ -14179,7 +14134,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%BA%D8%A7%D9%84?exact_search=true",
       "section": "no adjective entry; غالَ verbs and الغالُّ valley",
-      "assertion": "Halaman Wasit tidak memuat adjektiva غَالٍ; yang ada hanya kata kerja غالَ dan الغالُّ (lembah).",
       "supportedParts": [],
       "unsupportedParts": [
        "mahal"
@@ -14369,12 +14323,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat bahwa 'الهاتف' juga berarti telepon (التليفون).",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “telepon” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/هاتف?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل الهاتِفُ, second sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الهاتِفُ, second sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "First sense is an unseen caller's voice; then '- التليفون' (telephone), plural هَواتِفُ. Synonym equals telepon."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -14396,7 +14349,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%87%D8%A7%D8%AA%D9%81?exact_search=true",
       "section": "مدخل الهاتِفُ, second sense",
-      "assertion": "Wasit mencatat bahwa 'الهاتف' juga berarti telepon (التليفون).",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “telepon” untuk lema ini.",
       "supportedParts": [
        "telepon"
       ],
@@ -14658,12 +14611,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan 'الحاسوب' sebagai pengitung elektronik, yaitu komputer.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “komputer” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/حاسوب?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل الحاسُوبُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الحاسُوبُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as الحاسب الآلي (the electronic computer), which clearly equals komputer. Related entry list mentions الحاسب الآلي أو الإلكتروني."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -14685,7 +14637,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8?exact_search=true",
       "section": "مدخل الحاسُوبُ",
-      "assertion": "Wasit mendefinisikan 'الحاسوب' sebagai pengitung elektronik, yaitu komputer.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “komputer” untuk lema ini.",
       "supportedParts": [
        "komputer"
       ],
@@ -14901,12 +14853,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan 'الشاشة' sebagai permukaan tempat gambar film, televisi, atau program komputer tampil.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “layar” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/شاشة?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل الشّاشةُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الشّاشةُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as the surface on which cinema or TV images, or computer programme displays, appear. Matches layar."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -14927,7 +14878,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B4%D8%A7%D8%B4%D8%A9?exact_search=true",
       "section": "مدخل الشّاشةُ",
-      "assertion": "Wasit mendefinisikan 'الشاشة' sebagai permukaan tempat gambar film, televisi, atau program komputer tampil.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “layar” untuk lema ini.",
       "supportedParts": [
        "layar"
       ],
@@ -15039,12 +14990,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna jaringan: apa pun yang saling terhubung, serta jaringan listrik, komunikasi, dan komputer.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jaringan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/شبكة?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل الشَّبَكةُ, senses 2 to 4",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الشَّبَكةُ, senses 2 to 4",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Besides the hunter's net, defines anything interlinked (e.g. transport network) and sets of computers linked together. Matches jaringan."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -15082,7 +15032,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B4%D8%A8%D9%83%D8%A9?exact_search=true",
       "section": "مدخل الشَّبَكةُ, senses 2 to 4",
-      "assertion": "Wasit mencatat makna jaringan: apa pun yang saling terhubung, serta jaringan listrik, komunikasi, dan komputer.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jaringan” untuk lema ini.",
       "supportedParts": [
        "jaringan"
       ],
@@ -15287,12 +15237,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan 'التطبيق' sebagai penundukan masalah pada kaidah ilmiah atau hukum, yaitu penerapan. Hanya bagian glos “penerapan” yang didukung.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penerapan” untuk lema ini. Bagian glos lain tidak tercakup.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تطبيق?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل التَّطبِيقُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل التَّطبِيقُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as subjecting issues to a scientific or legal rule, i.e. applying. No sense of a software application appears; 'applied sciences' phrases only."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -15313,7 +15262,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82?exact_search=true",
       "section": "مدخل التَّطبِيقُ",
-      "assertion": "Wasit mendefinisikan 'التطبيق' sebagai penundukan masalah pada kaidah ilmiah atau hukum, yaitu penerapan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penerapan” untuk lema ini. Bagian glos lain tidak tercakup.",
       "supportedParts": [
        "penerapan"
       ],
@@ -15740,12 +15689,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat berkas kumpulan dokumen dan, dalam istilah komputer, ruang memori berisi informasi satu topik.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “berkas”, “file” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ملف?exact_search=true",
-     "section": "Arabic Academy of Cairo > مدخل المِلَفُّ, senses 2 and 4",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المِلَفُّ, senses 2 and 4",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 2: الإضبارة gathering papers (dossier, berkas). Sense 4, computing terminology: memory area holding information on one topic, i.e. a computer file."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -15766,7 +15714,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%84%D9%81?exact_search=true",
       "section": "مدخل المِلَفُّ, senses 2 and 4",
-      "assertion": "Wasit mencatat berkas kumpulan dokumen dan, dalam istilah komputer, ruang memori berisi informasi satu topik.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “berkas”, “file” untuk lema ini.",
       "supportedParts": [
        "berkas",
        "file"
@@ -16056,12 +16004,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Al-Mu'jam al-Wasit mendefinisikan kata ini sebagai segala sesuatu yang mengantar pada terungkapnya fakta dan jelasnya perkara, yaitu informasi.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “informasi” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معلومات?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المعلومات",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المعلومات",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Entry for المعلومات defined as whatever leads to uncovering facts and clarifying matters, with singular معلومة. This is a descriptive definition of information, not a bare synonym."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -16082,7 +16029,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA?exact_search=true",
       "section": "المعجم الوسيط, مدخل المعلومات",
-      "assertion": "Al-Mu'jam al-Wasit mendefinisikan kata ini sebagai segala sesuatu yang mengantar pada terungkapnya fakta dan jelasnya perkara, yaitu informasi.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “informasi” untuk lema ini.",
       "supportedParts": [
        "informasi"
       ],
@@ -16232,7 +16179,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B1%D8%A7%D8%A8%D8%B7?exact_search=true",
       "section": "المعجم الوسيط, مدخل الرابط",
-      "assertion": "Entri الرابط di Wasit hanya memuat ungkapan 'berhati teguh' dan 'napas lapang', tidak ada makna 'tautan'.",
       "supportedParts": [],
       "unsupportedParts": [
        "tautan"
@@ -16318,12 +16264,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat 'sisi lembaran kertas' sebagai salah satu makna صفحة, setara dengan halaman.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “halaman” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صفحة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل صفحة الشيء, صفحة الورقة",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل صفحة الشيء, صفحة الورقة",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit gives the face or side of a thing, and one of the two faces of a sheet of paper, which is a page. Other senses: breadth of chest, cheeks."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -16361,7 +16306,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B5%D9%81%D8%AD%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل صفحة الشيء, صفحة الورقة",
-      "assertion": "Wasit mencatat 'sisi lembaran kertas' sebagai salah satu makna صفحة, setara dengan halaman.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “halaman” untuk lema ini.",
       "supportedParts": [
        "halaman"
       ],
@@ -17935,12 +17880,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat راديو sebagai istilah umum untuk komunikasi nirkabel gelombang elektromagnetik dan untuk pesawat penerimanya, yaitu radio.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “radio” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/راديو?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل راديو",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل راديو",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Entry راديو defined as general term for wireless communication by electromagnetic waves, or the receiving device (given as synonym المذياع). Also a prefix meaning radiation-related."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -17966,7 +17910,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B1%D8%A7%D8%AF%D9%8A%D9%88?exact_search=true",
       "section": "المعجم الوسيط, مدخل راديو",
-      "assertion": "Wasit mencatat راديو sebagai istilah umum untuk komunikasi nirkabel gelombang elektromagnetik dan untuk pesawat penerimanya, yaitu radio.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “radio” untuk lema ini.",
       "supportedParts": [
        "radio"
       ],
@@ -18720,7 +18664,6 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%88%D8%AB%D9%8A%D9%82%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الوثيقة, sense 1",
-      "assertion": "Wasit mendefinisikan الوثيقة sebagai teks yang disimpan, bertanda tangan, dan menjadi bukti, dengan contoh akad, paspor dan perjanjian internasional.",
       "supportedParts": [
        "dokumen tertulis"
       ],
@@ -18839,12 +18782,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna dokumen resmi yang menyatakan seseorang meraih tingkat atau gelar pendidikan atau keahlian, dengan contoh ijazah menengah dan sertifikat keahlian.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sertifikat”, “ijazah” untuk lema ini. Catatan ini hanya mencakup arti dokumen. Arti lain, termasuk kesaksian dan syahadat (pengakuan iman), tidak tercakup; arti keagamaan perlu tinjauan ustadz.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/شهادة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الشهادة, document sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الشهادة, document sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Official document attesting attainment of an educational or vocational level. Examples: secondary certificate, qualification certificate, experience certificate. Covers both certificate and diploma-type documents."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -18883,7 +18825,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B4%D9%87%D8%A7%D8%AF%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الشهادة, document sense",
-      "assertion": "Wasit mencatat makna dokumen resmi yang menyatakan seseorang meraih tingkat atau gelar pendidikan atau keahlian, dengan contoh ijazah menengah dan sertifikat keahlian.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “sertifikat”, “ijazah” untuk lema ini. Catatan ini hanya mencakup arti dokumen. Arti lain, termasuk kesaksian dan syahadat (pengakuan iman), tidak tercakup; arti keagamaan perlu tinjauan ustadz.",
       "supportedParts": [
        "sertifikat",
        "ijazah"
@@ -19020,12 +18962,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna orang menulis sendiri namanya pada sebuah dokumen dengan cara yang biasa ia pakai untuk menyatakan persetujuan, yaitu tanda tangan.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tanda tangan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/توقيع?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل التوقيع, sense 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل التوقيع, sense 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 2 describes a person writing their own name on a document in their habitual manner to express consent. This is a signature. Sense 1 is a superior's written decision on a request."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -19047,7 +18988,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AA%D9%88%D9%82%D9%8A%D8%B9?exact_search=true",
       "section": "المعجم الوسيط, مدخل التوقيع, sense 2",
-      "assertion": "Wasit mencatat makna orang menulis sendiri namanya pada sebuah dokumen dengan cara yang biasa ia pakai untuk menyatakan persetujuan, yaitu tanda tangan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tanda tangan” untuk lema ini.",
       "supportedParts": [
        "tanda tangan"
       ],
@@ -19185,12 +19126,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat العنوان sebagai petunjuk atas sesuatu, dengan contoh judul buku dan alamat tempat tinggal, serta judul berita.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “alamat”, “judul” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/عنوان?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل العنوان",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل العنوان",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Defined as what indicates something else, e.g. a book title and a dwelling's address. Also headlines of news. Both gloss parts are named as examples."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -19247,7 +19187,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B9%D9%86%D9%88%D8%A7%D9%86?exact_search=true",
       "section": "المعجم الوسيط, مدخل العنوان",
-      "assertion": "Wasit mencatat العنوان sebagai petunjuk atas sesuatu, dengan contoh judul buku dan alamat tempat tinggal, serta judul berita.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “alamat”, “judul” untuk lema ini.",
       "supportedParts": [
        "alamat",
        "judul"
@@ -19416,7 +19356,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B7%D9%84%D8%A8?exact_search=true",
       "section": "المعجم الوسيط, مدخل الطلب",
-      "assertion": "Wasit mendefinisikan الطلب sebagai 'yang dicari' dan, dalam ekonomi, permintaan pasar; makna pengajuan ke pengadilan hanya pada bentuk jamak الطلبات.",
       "supportedParts": [],
       "unsupportedParts": [
        "permohonan",
@@ -19522,12 +19461,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna izin yang diberikan pemerintah kepada pemegangnya untuk menjalankan suatu pekerjaan atau memakai sesuatu, misalnya izin membawa senjata dan izin mengemudi.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “izin”, “lisensi” untuk lema ini. Catatan ini hanya mencakup arti izin resmi. Arti keagamaan, misalnya keringanan hukum dalam fikih, tidak tercakup dan perlu tinjauan ustadz.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/رخصة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الرخصة, government permit sense",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الرخصة, government permit sense",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Permit issued by government to practise an activity or use something (weapon permit, driving licence). Also a certificate of fitness for a vehicle or vessel, e.g. car licence."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -19567,7 +19505,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B1%D8%AE%D8%B5%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الرخصة, government permit sense",
-      "assertion": "Wasit mencatat makna izin yang diberikan pemerintah kepada pemegangnya untuk menjalankan suatu pekerjaan atau memakai sesuatu, misalnya izin membawa senjata dan izin mengemudi.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “izin”, “lisensi” untuk lema ini. Catatan ini hanya mencakup arti izin resmi. Arti keagamaan, misalnya keringanan hukum dalam fikih, tidak tercakup dan perlu tinjauan ustadz.",
       "supportedParts": [
        "izin",
        "lisensi"
@@ -19705,12 +19643,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna hakikat yang membedakan sesuatu dari yang lain, dan juga kartu identitas.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “identitas”, “dokumen identitas” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/هوية?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الهُوِيّةُ (بضم الهاء)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الهُوِيّةُ (بضم الهاء)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit gives the philosophical sense (what distinguishes a person or thing) and a card recording name, nationality, birth and work, called the national ID card."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -19732,7 +19669,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%87%D9%88%D9%8A%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الهُوِيّةُ (بضم الهاء)",
-      "assertion": "Wasit mencatat makna hakikat yang membedakan sesuatu dari yang lain, dan juga kartu identitas.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “identitas”, “dokumen identitas” untuk lema ini.",
       "supportedParts": [
        "identitas",
        "dokumen identitas"
@@ -20135,7 +20072,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%86%D9%87%D8%AC?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَنْهَجُ",
-      "assertion": "Wasit mencatat المَنْهَجُ hanya sebagai sinonim المِنْهاجُ dengan jamak مَناهجُ, tanpa batasan makna.",
       "supportedParts": [],
       "unsupportedParts": [
        "kurikulum",
@@ -20385,7 +20321,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%88%D8%A7%D8%AC%D8%A8?exact_search=true",
       "section": "المعجم الوسيط, مدخل الواجِبُ",
-      "assertion": "Wasit mendefinisikan الواجِبُ sebagai hal yang diwajibkan dan dihukum bila ditinggalkan, bukan tugas atau pekerjaan rumah.",
       "supportedParts": [],
       "unsupportedParts": [
        "tugas",
@@ -20801,12 +20736,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat السِّفارةُ sebagai pekerjaan duta, dan juga tempat kedudukannya, yaitu kedutaan.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kedutaan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سفارة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل السِّفارةُ (بكسر السين), sense 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل السِّفارةُ (بكسر السين), sense 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 1 is the work of the ambassador; sense 2 is his seat (مقرّه), which equals an embassy. The same page has السُّفارةُ (sweepings), a different word, ignored."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -20843,7 +20777,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل السِّفارةُ (بكسر السين), sense 2",
-      "assertion": "Wasit mencatat السِّفارةُ sebagai pekerjaan duta, dan juga tempat kedudukannya, yaitu kedutaan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kedutaan” untuk lema ini.",
       "supportedParts": [
        "kedutaan"
       ],
@@ -21059,12 +20993,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat المَوْعِدُ sebagai waktu janji, di samping makna perjanjian dan tempat janji. Hanya bagian glos “waktu yang ditetapkan” yang didukung.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “waktu yang ditetapkan” untuk lema ini. Bagian glos lain tidak tercakup.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/موعد?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَوْعِدُ, sense 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَوْعِدُ, sense 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Senses: covenant (العهد), time of the promise (وقت الوعد), its place. The time-of-promise sense backs 'waktu yang ditetapkan'; 'jadwal janji' is not stated as such."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -21104,7 +21037,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%88%D8%B9%D8%AF?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَوْعِدُ, sense 2",
-      "assertion": "Wasit mencatat المَوْعِدُ sebagai waktu janji, di samping makna perjanjian dan tempat janji.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “waktu yang ditetapkan” untuk lema ini. Bagian glos lain tidak tercakup.",
       "supportedParts": [
        "waktu yang ditetapkan"
       ],
@@ -21443,12 +21376,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan التِّجارةُ sebagai kumpulan kegiatan yang bertujuan memperdagangkan barang di dalam atau luar negeri.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perdagangan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تجارة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل التِّجارةُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل التِّجارةُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit defines it as the sum of activities aimed at circulating goods within or outside the state, which equals commerce or trade."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -21497,7 +21429,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل التِّجارةُ",
-      "assertion": "Wasit mendefinisikan التِّجارةُ sebagai kumpulan kegiatan yang bertujuan memperdagangkan barang di dalam atau luar negeri.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perdagangan” untuk lema ini.",
       "supportedParts": [
        "perdagangan"
       ],
@@ -21631,12 +21563,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat السِّعْرُ sebagai harga yang menjadi dasar transaksi suatu barang.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “harga” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سعر?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل السِّعْرُ (بكسر السين)",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل السِّعْرُ (بكسر السين)",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit defines it as that on which the price stands, with examples about value, and compounds such as cost price. Other entries on the page are السُّعْرُ and the verb, which are different words."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -21683,7 +21614,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D8%B9%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل السِّعْرُ (بكسر السين)",
-      "assertion": "Wasit mencatat السِّعْرُ sebagai harga yang menjadi dasar transaksi suatu barang.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “harga” untuk lema ini.",
       "supportedParts": [
        "harga"
       ],
@@ -22017,7 +21948,7 @@
     },
     {
      "field": "meaning",
-     "assertion": "Lane mencatat pada bahasa modern bahwa رَاتِبٌ berarti pensiun tetap, gaji, dan tunjangan. Hanya bagian glos “gaji” yang didukung.",
+     "assertion": "Lane mencatat bahwa dalam bahasa modern رَاتِبٌ sebagai nomina berarti pensiun tetap, gaji, dan tunjangan; hanya “gaji” yang didukung. Keterangan ini berasal dari catatan penyunting Lane tentang bahasa modern, bukan dari arti klasik entri.",
      "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ur0.xml#L8189",
      "section": "Lane > entry رَاتِبٌ, sense b2 [n14669]",
      "outcome": "supports",
@@ -22026,12 +21957,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan الراتِبُ sebagai bayaran yang diterima karyawan atas pekerjaannya untuk jangka waktu tertentu.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “gaji”, “upah” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/راتب?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الراتِبُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الراتِبُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: what an employee receives as pay (أجر) for work over a set period. Also a phrase meaning constant provision. Pay for work covers both salary and wages."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -22087,7 +22017,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B1%D8%A7%D8%AA%D8%A8?exact_search=true",
       "section": "المعجم الوسيط, مدخل الراتِبُ",
-      "assertion": "Wasit mendefinisikan الراتِبُ sebagai bayaran yang diterima karyawan atas pekerjaannya untuk jangka waktu tertentu.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “gaji”, “upah” untuk lema ini.",
       "supportedParts": [
        "gaji",
        "upah"
@@ -22221,12 +22151,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat الوَظِيفَةُ juga bermakna jabatan dan tugas pelayanan yang ditentukan. Hanya bagian glos “jabatan” yang didukung.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jabatan” untuk lema ini. Bagian glos lain tidak tercakup.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/وظيفة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الوَظِيفَةُ, sense 3",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الوَظِيفَةُ, sense 3",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Senses: an assigned quantity of work, food or provision; pledge and condition; post (المَنصب) and assigned service. 'jabatan' is backed by post; 'pekerjaan' only loosely by assigned service, so left unsupported."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -22263,7 +22192,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%88%D8%B8%D9%8A%D9%81%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الوَظِيفَةُ, sense 3",
-      "assertion": "Wasit mencatat الوَظِيفَةُ juga bermakna jabatan dan tugas pelayanan yang ditentukan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jabatan” untuk lema ini. Bagian glos lain tidak tercakup.",
       "supportedParts": [
        "jabatan"
       ],
@@ -22411,12 +22340,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat العَقْدُ sebagai perjanjian dan kesepakatan dua pihak yang mengikat, seperti akad jual beli dan nikah.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kontrak”, “perjanjian” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/عقد?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل العَقْدُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل العَقْدُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit gives covenant (العهد) and an agreement between two parties binding both, e.g. sale or marriage contract; also decade-type numbers and built structure senses."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -22467,7 +22395,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B9%D9%82%D8%AF?exact_search=true",
       "section": "المعجم الوسيط, مدخل العَقْدُ",
-      "assertion": "Wasit mencatat العَقْدُ sebagai perjanjian dan kesepakatan dua pihak yang mengikat, seperti akad jual beli dan nikah.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kontrak”, “perjanjian” untuk lema ini.",
       "supportedParts": [
        "kontrak",
        "perjanjian"
@@ -22603,12 +22531,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan الاستثمارُ sebagai penggunaan dana dalam produksi, langsung atau lewat pembelian saham dan obligasi, yaitu investasi.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “investasi” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/استثمار?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الاستثمارُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الاستثمارُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: use of money in production, directly by buying machines and materials or indirectly by buying shares and bonds. This describes investment."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -22630,7 +22557,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل الاستثمارُ",
-      "assertion": "Wasit mendefinisikan الاستثمارُ sebagai penggunaan dana dalam produksi, langsung atau lewat pembelian saham dan obligasi, yaitu investasi.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “investasi” untuk lema ini.",
       "supportedParts": [
        "investasi"
       ],
@@ -22773,7 +22700,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل المِيزانِيّة",
-      "assertion": "Wasit mendefinisikan kata ini sebagai catatan neraca sumber daya dan pengeluaran yang disusun pada akhir tahun, bukan rencana anggaran.",
       "supportedParts": [],
       "unsupportedParts": [
        "anggaran"
@@ -22893,7 +22819,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B9%D9%85%D9%8A%D9%84?exact_search=true",
       "section": "المعجم الوسيط, مدخل العَمِيل",
-      "assertion": "Wasit mencatat makna umum 'orang yang bertransaksi dengan pihak lain' dan makna 'agen suatu negara asing', tanpa menyebut pelanggan atau klien secara eksplisit.",
       "supportedParts": [],
       "unsupportedParts": [
        "pelanggan",
@@ -22996,21 +22921,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Lane mencatat ضَرِيبَةٌ sebagai pungutan yang dikenakan, misalnya pajak kepala atau pajak tanah.",
-     "sourceUrl": "https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/u_D0.xml#L5891",
-     "section": "Lane > entry ضَرِيبَةٌ, sense b4 [n25704]",
-     "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense b4: an impost levied, of the poll-tax or land-tax and the like, marked tropical. Other senses (struck, wool, nature) are unrelated."
-    },
-    {
-     "field": "meaning",
-     "assertion": "Wasit mencatat makna pungutan yang diwajibkan negara atas kekayaan, pekerjaan dan penghasilan, dengan contoh pajak penjualan dan pajak penghasilan.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pajak” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ضريبة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الضَّرِيبة",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الضَّرِيبة",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense: what the state imposes on property, work and income, with examples property tax, sales tax, customs, income tax. Other senses (struck, wool, nature) are unrelated."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -23061,7 +22976,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الضَّرِيبة",
-      "assertion": "Wasit mencatat makna pungutan yang diwajibkan negara atas kekayaan, pekerjaan dan penghasilan, dengan contoh pajak penjualan dan pajak penghasilan.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pajak” untuk lema ini.",
       "supportedParts": [
        "pajak"
       ],
@@ -23098,6 +23013,7 @@
      },
      "glossSuggestion": null
     },
+    "laneRowNotShipped": "Lane menandai arti pajak (b4) sebagai kiasan (tropical); tidak dihitung.",
     "promoted": true
    }
   },
@@ -23187,12 +23103,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna pekerjaan yang menuntut keahlian, keterampilan dan ketangkasan dalam menjalankannya.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “profesi” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مهنة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المِهْنة",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المِهْنة",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "First gives plain 'work', then 'work needing experience, skill and proficiency', which equals profession. Synonym listed: العمل. Also in service of one's family, and work clothes."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -23227,7 +23142,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%87%D9%86%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل المِهْنة",
-      "assertion": "Wasit mencatat makna pekerjaan yang menuntut keahlian, keterampilan dan ketangkasan dalam menjalankannya.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “profesi” untuk lema ini.",
       "supportedParts": [
        "profesi"
       ],
@@ -23447,12 +23362,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna 'apa yang dikeluarkan untuk membuat atau mengerjakan sesuatu tanpa memperhitungkan laba', yaitu biaya pokok.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “biaya” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تكلفة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل التَّكْلِفَة, sense 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل التَّكْلِفَة, sense 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 2: what is spent on making or doing a thing, ignoring profit, with the phrase 'sold at cost price'. Sense 1 is hardship (المشقة), a separate meaning."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -23474,7 +23388,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AA%D9%83%D9%84%D9%81%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل التَّكْلِفَة, sense 2",
-      "assertion": "Wasit mencatat makna 'apa yang dikeluarkan untuk membuat atau mengerjakan sesuatu tanpa memperhitungkan laba', yaitu biaya pokok.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “biaya” untuk lema ini.",
       "supportedParts": [
        "biaya"
       ],
@@ -23603,12 +23517,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna tempat yang digunakan untuk menjalankan satu atau berbagai industri, yaitu pabrik.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pabrik” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مصنع?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَصْنَع, sense 1",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَصْنَع, sense 1",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Sense 1: a place where one or several industries are practised. Later senses: water cistern, and large buildings or fortresses (plural). Sense 1 equals factory."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -23645,7 +23558,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B5%D9%86%D8%B9?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَصْنَع, sense 1",
-      "assertion": "Wasit mencatat makna tempat yang digunakan untuk menjalankan satu atau berbagai industri, yaitu pabrik.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pabrik” untuk lema ini.",
       "supportedParts": [
        "pabrik"
       ],
@@ -23780,12 +23693,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat المَرَض sebagai segala hal yang membuat makhluk hidup keluar dari batas sehat dan seimbang, antara lain karena penyakit.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penyakit” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مرض?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَرَض",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَرَض",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Entry المَرَض: whatever takes a living being out of health, through illness (علة), hypocrisy or negligence. Illness sense matches; the other two are extensions."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -23834,7 +23746,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B1%D8%B6?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَرَض",
-      "assertion": "Wasit mencatat المَرَض sebagai segala hal yang membuat makhluk hidup keluar dari batas sehat dan seimbang, antara lain karena penyakit.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “penyakit” untuk lema ini.",
       "supportedParts": [
        "penyakit"
       ],
@@ -23972,12 +23884,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mendefinisikan الدَّواء sebagai sesuatu yang dipakai untuk berobat dan mengobati.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “obat” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/دواء?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الدَّواء",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الدَّواء",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition: that with which one is treated and healed. Plural أَدوِية. Straightforward match for medicine."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -24027,7 +23938,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%AF%D9%88%D8%A7%D8%A1?exact_search=true",
       "section": "المعجم الوسيط, مدخل الدَّواء",
-      "assertion": "Wasit mendefinisikan الدَّواء sebagai sesuatu yang dipakai untuk berobat dan mengobati.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “obat” untuk lema ini.",
       "supportedParts": [
        "obat"
       ],
@@ -24152,12 +24063,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna tempat apoteker bekerja dan menyimpan obat serta bahan racikan, yaitu apotek.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “apotek” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صيدلية?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الصَّيْدَلِية",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الصَّيْدَلِية",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition: the place where the pharmacist does his work and keeps the drugs and medicines he owns. This is a pharmacy."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -24178,7 +24088,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الصَّيْدَلِية",
-      "assertion": "Wasit mencatat makna tempat apoteker bekerja dan menyimpan obat serta bahan racikan, yaitu apotek.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “apotek” untuk lema ini.",
       "supportedParts": [
        "apotek"
       ],
@@ -24302,12 +24212,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat makna tempat yang disediakan dokter untuk memeriksa pasiennya, yaitu klinik.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “klinik” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/عيادة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل العِيادة",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل العِيادة",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Definition: a place a doctor sets aside to examine his patients. The page also shows a second, empty-looking entry that only cross-refers to العيد."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -24329,7 +24238,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل العِيادة",
-      "assertion": "Wasit mencatat makna tempat yang disediakan dokter untuk memeriksa pasiennya, yaitu klinik.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “klinik” untuk lema ini.",
       "supportedParts": [
        "klinik"
       ],
@@ -24668,7 +24577,6 @@
       "outcome": "not_found",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%84%D9%82%D8%A7%D8%AD?exact_search=true",
       "section": "المعجم الوسيط, مدخل اللَّقاح (vaccine sense under the fatha form)",
-      "assertion": "Makna vaksin tercatat di Wasit hanya pada bentuk اللَّقاح dengan fathah, sedangkan bentuk berkasrah اللِّقاح dicatat sebagai air mani hewan jantan dan serbuk sari.",
       "supportedParts": [],
       "unsupportedParts": [
        "vaksin"
@@ -24884,12 +24792,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Wasit mencatat الرِّحلة berkasrah sebagai perpindahan dan perjalanan, serta buku catatan perjalanan seorang pengembara.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perjalanan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/رحلة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الرِّحلة (kasra form), sense 1",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الرِّحلة (kasra form), sense 1",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Kasra entry: movement and travel (الانتقال والمسير), then a book describing a traveller's observations. The damm entry الرُّحلة (destination, strong camel) is a different word and was not used."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -24943,7 +24850,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B1%D8%AD%D9%84%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل الرِّحلة (kasra form), sense 1",
-      "assertion": "Wasit mencatat الرِّحلة berkasrah sebagai perpindahan dan perjalanan, serta buku catatan perjalanan seorang pengembara.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “perjalanan” untuk lema ini.",
       "supportedParts": [
        "perjalanan"
       ],
@@ -25074,12 +24981,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna 'kendaraan' tercatat untuk entri ini sebagai sesuatu yang disiapkan untuk ditunggangi, seperti mobil, bus, pesawat atau pesawat ruang angkasa.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kendaraan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مركبة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المَرْكبة",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المَرْكبة",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit defines it as something prepared for riding: car, bus, aircraft, spacecraft. Plural مركبات given. Matches 'kendaraan'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -25103,7 +25009,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%B1%D9%83%D8%A8%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل المَرْكبة",
-      "assertion": "Makna 'kendaraan' tercatat untuk entri ini sebagai sesuatu yang disiapkan untuk ditunggangi, seperti mobil, bus, pesawat atau pesawat ruang angkasa.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kendaraan” untuk lema ini.",
       "supportedParts": [
        "kendaraan"
       ],
@@ -25227,12 +25133,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna orang yang mengemudikan mobil atau kereta api tercatat untuk entri ini.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pengemudi” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سائق?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل السّائِقُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل السّائِقُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: one who drives a car, train or the like; plural ساقة. Matches 'pengemudi'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -25272,7 +25177,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%B3%D8%A7%D8%A6%D9%82?exact_search=true",
       "section": "المعجم الوسيط, مدخل السّائِقُ",
-      "assertion": "Makna orang yang mengemudikan mobil atau kereta api tercatat untuk entri ini.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pengemudi” untuk lema ini.",
       "supportedParts": [
        "pengemudi"
       ],
@@ -25594,12 +25499,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna bahan apa pun yang menghasilkan energi panas ketika dibakar tercatat untuk entri ini.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bahan bakar” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/وقود?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل الوَقُودُ, sense 2",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل الوَقُودُ, sense 2",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: any substance whose burning produces heat energy. Matches 'bahan bakar'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -25652,7 +25556,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%88%D9%82%D9%88%D8%AF?exact_search=true",
       "section": "المعجم الوسيط, مدخل الوَقُودُ, sense 2",
-      "assertion": "Makna bahan apa pun yang menghasilkan energi panas ketika dibakar tercatat untuk entri ini.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bahan bakar” untuk lema ini.",
       "supportedParts": [
        "bahan bakar"
       ],
@@ -25982,7 +25886,6 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8?exact_search=true",
       "section": "المعجم الوسيط, مدخل الانْتِخابُ",
-      "assertion": "Makna prosedur hukum untuk memilih satu orang atau lebih bagi jabatan atau keanggotaan tercatat, yaitu pemilihan dalam arti pemilu.",
       "supportedParts": [
        "pemilihan"
       ],
@@ -26103,12 +26006,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna segala sesuatu yang mengelilingi manusia dan memengaruhinya tercatat, termasuk lingkungan alam, sosial dan politik.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lingkungan” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/بيئة?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل البِيئةُ, sense 3",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل البِيئةُ, sense 3",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: everything surrounding and affecting a person, with natural, social and political examples. Earlier senses are dwelling and state. Matches 'lingkungan'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -26147,7 +26049,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D8%A8%D9%8A%D8%A6%D8%A9?exact_search=true",
       "section": "المعجم الوسيط, مدخل البِيئةُ, sense 3",
-      "assertion": "Makna segala sesuatu yang mengelilingi manusia dan memengaruhinya tercatat, termasuk lingkungan alam, sosial dan politik.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lingkungan” untuk lema ini.",
       "supportedParts": [
        "lingkungan"
       ],
@@ -26360,12 +26262,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna keadaan cuaca suatu negeri sepanjang tahun tercatat, yaitu iklim, lewat ungkapan muna al-bilad.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “iklim” hanya pada frasa مُنَاخُ البِلَادِ, bukan sebagai arti lema tersendiri.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مناخ?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المُناخُ, sense under مُناخُ البلادِ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المُناخُ, sense under مُناخُ البلادِ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: state of a country's weather over the year, with a hot and humid example. Matches 'iklim'; the climate sense is attached to a phrase."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -26404,7 +26305,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D9%86%D8%A7%D8%AE?exact_search=true",
       "section": "المعجم الوسيط, مدخل المُناخُ, sense under مُناخُ البلادِ",
-      "assertion": "Makna keadaan cuaca suatu negeri sepanjang tahun tercatat, yaitu iklim, lewat ungkapan muna al-bilad.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “iklim” hanya pada frasa مُنَاخُ البِلَادِ, bukan sebagai arti lema tersendiri.",
       "supportedParts": [
        "iklim"
       ],
@@ -26632,12 +26533,11 @@
     },
     {
      "field": "meaning",
-     "assertion": "Makna tempat dilakukannya percobaan ilmiah tercatat, serta tempat analisis medis dan pencitraan diagnostik.",
+     "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “laboratorium” untuk lema ini.",
      "sourceUrl": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مختبر?exact_search=true",
-     "section": "Arabic Academy of Cairo > المعجم الوسيط, مدخل المُخْتَبَرُ",
+     "section": "Arabic Academy of Cairo > al-Mu‘jam al-Wasīṭ, مدخل المُخْتَبَرُ",
      "outcome": "supports",
-     "checkedOn": "2026-12-08",
-     "note": "Wasit: the place where scientific experiments are conducted; also a facility for medical analyses and diagnostic imaging. Matches 'laboratorium'."
+     "checkedOn": "2026-12-08"
     }
    ],
    "glossCheck": {
@@ -26676,7 +26576,7 @@
       "outcome": "supports",
       "url": "https://www.arabicacademy.gov.eg/ar/%D9%85%D8%AD%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%AD%D8%AB/%D9%85%D8%AE%D8%AA%D8%A8%D8%B1?exact_search=true",
       "section": "المعجم الوسيط, مدخل المُخْتَبَرُ",
-      "assertion": "Makna tempat dilakukannya percobaan ilmiah tercatat, serta tempat analisis medis dan pencitraan diagnostik.",
+      "assertion": "al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “laboratorium” untuk lema ini.",
       "supportedParts": [
        "laboratorium"
       ],
@@ -26834,12 +26734,18 @@
   "checkedOn": "2026-12-08",
   "sources": {
    "lane": "Lane's Arabic-English Lexicon, Alpheios corpus pinned at commit 7dd04e1182c13a4b0883978867d2a3b04616542a (CC BY-SA 3.0 US); every file checked against its git blob hash in scripts/lane/lane-source-manifest.json; the URL points at the entry line.",
-   "academy": "Arabic Academy of Cairo dictionary search (al-Mu'jam al-Wasit and specialist glossaries), per-headword exact search URL."
+   "academy": "al-Mu'jam al-Wasit (Majma' al-Lugha al-'Arabiyyah, Cairo), registered as 'wasit' (copyright status unknown, used as evidence only). Only al-Mu'jam al-Wasit was used; the search page also lists other Academy dictionaries, which were not relied on."
   },
+  "limits": [
+   "Academy claim URLs are per-headword search pages (exact search), not entry permalinks: the site has none. The section field of each claim names the dictionary and the entry; the page can also list homographs and other dictionaries.",
+   "Shipped Academy claims are short project statements that name the supported gloss part; they do not restate the dictionary's definition. Definition gists are kept only in the reviewer notes below.",
+   "Two Lane rows (msa-daribah, msa-sahih) rest only on senses Lane marks as tropical; they are not shipped as support."
+  ],
   "method": "Candidates: 92 entries whose only single-witness field was meaning (the nine edited after the audit and the owner-pending glosses excluded). Lane headword matches were taken from the pinned corpus by consonant skeleton; Academy pages were fetched per headword. Eight Sonnet collectors judged each source, four Fable verifiers re-judged the claims independently, four Fable refuters then tried to refute each promotion; two promotions were withheld by the author after the refutation pass.",
   "counts": {
    "candidates": 92,
-   "withConfirmedSecondWitness": 72,
+   "withShippedSecondWitness": 71,
+   "shippedClaims": 94,
    "refuteKept": 65,
    "promoted": 63
   }
