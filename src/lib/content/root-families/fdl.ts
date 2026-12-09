@@ -16,7 +16,7 @@ export const fdl: RootFamily = {
 	core: {
 		short:
 			'Kelebihan: sesuatu yang melebihi atau tersisa; dari situ keutamaan, mengutamakan, dan memberi dengan murah hati.',
-		id: 'Ibnu Fāris menyebut akar ف ض ل sebagai asal yang sahih yang menunjukkan زيادة في شيء, kelebihan pada sesuatu. Dari situ ia menyebut الفضل, kelebihan dan kebaikan, dan الإفضال, berbuat baik. Ia menyebut pula المتفضل, orang yang mengaku punya kelebihan atas sebayanya, dan orang yang menyampirkan pakaian di pundaknya. Lane mencatat arti pertama kata kerja dasarnya sebagai melebihi atau menjadi berlebih, kemudian arti tersisa, dan فَضْل sebagai kelebihan, lawan kekurangan. Wiktionary menggolongkan akar ini sebagai terkait “surplus, kelebihan” (surplus, excess). Dari kelebihan itu bercabang kelebihan dalam kebaikan (keutamaan, unggul), kelebihan yang diberikan (karunia, kemurahan), dan sisa. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar ف ض ل sebagai asal yang sahih yang menunjukkan زيادة في شيء, kelebihan pada sesuatu. Dari situ ia menyebut الفضل, kelebihan dan kebaikan, dan الإفضال, berbuat baik. Ia menyebut pula المتفضل, yang menurutnya berarti orang yang mengaku punya kelebihan atas sebayanya; arti kedua yang ia sebut untuk kata yang sama adalah المتوشح بثوبه, orang yang berpakaian dengan cara tawashshuh (Lane menerangkan التوشح sebagai menyampirkan sebagian pakaian di pundak). Lane mencatat arti pertama kata kerja dasarnya sebagai melebihi atau menjadi berlebih, kemudian arti tersisa, dan فَضْل sebagai kelebihan, lawan kekurangan. Wiktionary menggolongkan akar ini sebagai terkait “surplus, kelebihan” (surplus, excess). Dari kelebihan itu bercabang kelebihan dalam kebaikan (keutamaan, unggul), kelebihan yang diberikan (karunia, kemurahan), dan sisa. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'زِيَادَةٌ فِي شَيْءٍ',
 		quotes: [
 			maqayis(4, 508, 'فضل', 'الفاء والضاد واللام أصل صحيح يدل على زيادة في شيء'),
@@ -70,7 +70,7 @@ export const fdl: RootFamily = {
 			kind: 'belum-ditentukan',
 			pattern: 'فَعْلَة',
 			glossId: 'sisa; bagian yang berlebih',
-			link: 'Lane merujuk فَضْلَة ke فَضْل, bagian yang tersisa atau berlebih dari sesuatu, dan mencatat فَضْلَة dan فُضَالَة sebagai arti yang sama. Dalam istilah para ahli nahwu, Lane (dalam kurung siku) mencatatnya sebagai unsur kalimat yang boleh dibuang, lawan عُمْدَة.',
+			link: 'Lane merujuk فَضْلَة ke فَضْل, bagian yang tersisa atau berlebih dari sesuatu, dan mencatat فَضْلَة dan فُضَالَة sebagai arti yang sama. Lane (kata penghubung “dalam istilah para ahli nahwu” ada dalam kurung siku) mencatat فَضْلَة sebagai unsur kalimat yang boleh dibuang, lawan عُمْدَة, menurut rujukan yang ia singkat I’Ak.',
 			sources: [L(1409), L(1407)],
 			confidence: 'medium',
 			note: 'Jenis belum ditentukan karena pola فَعْلَة ambigu dan sumber tidak menetapkannya.'
@@ -82,7 +82,7 @@ export const fdl: RootFamily = {
 			pattern: 'فَاعِل',
 			verbForm: 1,
 			glossId: 'yang melebihi; yang berlebih; yang unggul',
-			link: 'Pelaku فَضَلَ. Lane (dalam kurung siku) menyebutnya partisip aktif فَضَلَ, “melebihi”, dan mencatat: harta yang banyak sampai melebihi bekal pokok (menurut TA), serta orang yang memiliki keunggulan; secara istilah, orang yang berilmu. Data kata kerja Wiktionary mencatat فَاضِل sebagai partisip aktif.',
+			link: 'Pelaku فَضَلَ. Lane (dalam kurung siku) menyebutnya partisip aktif فَضَلَ, “melebihi”, dan mencatat: harta yang banyak sampai melebihi bekal pokok (menurut Tāj al-‘Arūs), serta orang yang memiliki keunggulan; secara istilah, orang yang berilmu. Data kata kerja Wiktionary mencatat فَاضِل sebagai partisip aktif.',
 			kindEvidence: verb('فضل-1'),
 			sources: [L(1419), verb('فضل-1')],
 			confidence: 'high'
@@ -104,7 +104,7 @@ export const fdl: RootFamily = {
 			kind: 'isim-tafdil',
 			pattern: 'أَفْعَل',
 			glossId: 'lebih utama; paling utama',
-			link: 'Lane (dalam kurung siku) mencatat أَفْضَلُ sebagai “lebih unggul dan paling unggul”, muannas فُضْلَى, jamak أَفَاضِلُ. Dalam entri bentuk II Lane menerangkan istilah nahwu اسم التفضيل (juga أَفْعَلُ التَّفْضِيلِ), kata benda atau sifat untuk perbandingan dan tingkat paling, yang beraturan berpola أَفْعَلُ.',
+			link: 'Lane (dalam kurung siku) mencatat أَفْضَلُ sebagai “lebih unggul dan paling unggul”, muannas فُضْلَى, jamak أَفَاضِلُ. Dalam entri bentuk II Lane menerangkan, dalam kurung siku sebagai keterangannya sendiri, istilah nahwu اسم التفضيل (juga أَفْعَلُ التَّفْضِيلِ), kata benda atau sifat untuk perbandingan dan tingkat paling, yang beraturan berpola أَفْعَلُ.',
 			kindEvidence: L(1421),
 			sources: [L(1421), L(1401)],
 			confidence: 'medium'
@@ -127,7 +127,7 @@ export const fdl: RootFamily = {
 			pattern: 'تَفْعِيل',
 			verbForm: 2,
 			glossId: 'hal mengutamakan; penilaian lebih utama',
-			link: 'Maṣdar فَضَّلَ. Lane menulis inf. n. تَفْضِيلٌ untuk bentuk II, dan data kata kerja Wiktionary mendaftarkannya sebagai maṣdar. Dari nama ini Lane menyebut istilah nahwu اسم التفضيل.',
+			link: 'Maṣdar فَضَّلَ. Lane menulis inf. n. تَفْضِيلٌ untuk bentuk II, dan data kata kerja Wiktionary mendaftarkannya sebagai maṣdar. Lane juga menerangkan, di entri bentuk II dan dalam kurung siku sebagai keterangannya sendiri, istilah nahwu اسم التفضيل.',
 			sources: [L(1401), verb('فضل-II-1', true)],
 			confidence: 'high'
 		},
@@ -149,7 +149,7 @@ export const fdl: RootFamily = {
 			pattern: 'إِفْعَال',
 			verbForm: 4,
 			glossId: 'kemurahan; hal berbuat baik kepada seseorang',
-			link: 'Ibnu Fāris menyebut والإفضال: الإحسان, berbuat baik. Lane mencatat إِفْضَال sebagai maṣdar bentuk IV (menurut Miṣbāḥ dan TA), dan data kata kerja Wiktionary mendaftarkannya sebagai maṣdar.',
+			link: 'Ibnu Fāris menyebut والإفضال: الإحسان, berbuat baik. Lane mencatat إِفْضَال sebagai maṣdar bentuk IV (menurut Miṣbāḥ dan Tāj al-‘Arūs), dan data kata kerja Wiktionary mendaftarkannya sebagai maṣdar.',
 			sources: [M, L(1404), verb('أفضل-IV-1', true)],
 			confidence: 'high'
 		},
@@ -160,7 +160,7 @@ export const fdl: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'berkenan; bermurah hati memberi; mengaku punya kelebihan atas orang lain',
-			link: 'Bentuk V. Lane mencatat تفضّل عَلَيْهِ dalam beberapa arti: menganggap diri lebih unggul darinya (menurut Qāmūs dan TA); atau searti dengan افضل عليه, yaitu berbuat baik kepadanya dan memberinya dari kemurahannya; atau mengaku punya keunggulan atas sebayanya (menurut Ṣiḥāḥ dan Qāmūs). Ibnu Fāris menyebut المتفضل sebagai orang yang mengaku punya kelebihan atas sebayanya, dan juga sebagai orang yang menyampirkan pakaian di pundaknya. Data kata kerja Wiktionary mencatat arti berbaik hati, berkenan, dan sudi.',
+			link: 'Bentuk V. Lane mencatat تفضّل عَلَيْهِ dalam beberapa arti: menganggap diri lebih unggul darinya (menurut Qāmūs dan Tāj al-‘Arūs); atau searti dengan افضل عليه, yaitu berbuat baik kepadanya dan memberinya dari kemurahannya; atau mengaku punya keunggulan atas sebayanya (menurut Ṣiḥāḥ dan Qāmūs). Ibnu Fāris menyebut المتفضل sebagai orang yang mengaku punya kelebihan atas sebayanya, dan sebagai arti kedua kata yang sama, المتوشح بثوبه (orang yang berpakaian dengan cara tawashshuh). Data kata kerja Wiktionary mencatat arti berbaik hati, berkenan, dan sudi.',
 			sources: [L(1404), M, verb('تفضل-V-1', true), w],
 			confidence: 'high',
 			awaitsUstadz: true,
@@ -184,7 +184,7 @@ export const fdl: RootFamily = {
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
 			glossId: 'berbeda dalam keutamaan; tidak sama keunggulannya',
-			link: 'Bentuk VI. Data kata kerja Wiktionary mencatat arti berbeda dalam keunggulan. Lane mencatat التَّفَاضُلُ بَيْنَ القَوْمِ sebagai perbedaan keunggulan sebagian terhadap sebagian di antara kaum itu (menurut TA), dan الأَشْيَاءُ تَتَفَاضَلُ, benda-benda itu tidak sama keunggulannya; ia juga mencatat التَّفَاضُلُ, di entri bentuk III, sebagai saling berlomba dalam keunggulan.',
+			link: 'Bentuk VI. Data kata kerja Wiktionary mencatat arti berbeda dalam keunggulan. Lane mencatat التَّفَاضُلُ بَيْنَ القَوْمِ sebagai perbedaan keunggulan sebagian terhadap sebagian di antara kaum itu (menurut Tāj al-‘Arūs), dan الأَشْيَاءُ تَتَفَاضَلُ, benda-benda itu tidak sama keunggulannya; ia juga mencatat التَّفَاضُلُ, di entri bentuk III, sebagai saling berlomba dalam keunggulan.',
 			sources: [verb('تفاضل-VI-1', true), L(1405), L(1402)],
 			confidence: 'high'
 		},
@@ -194,7 +194,7 @@ export const fdl: RootFamily = {
 			kind: 'belum-ditentukan',
 			pattern: 'مِفْعَال',
 			glossId: 'orang yang banyak kelebihan dan kemurahannya',
-			link: 'Lane mencatat رَجُلٌ مِفْضَالٌ sebagai orang yang memiliki banyak keunggulan, kebaikan, dan kedermawanan (menurut Qāmūs dan TA), dan اِمْرَأَةٌ مِفْضَالَةٌ عَلَى قَوْمِهَا, perempuan yang unggul dan dermawan terhadap kaumnya (menurut Ṣiḥāḥ dan Qāmūs).',
+			link: 'Lane mencatat رَجُلٌ مِفْضَالٌ sebagai orang yang memiliki banyak keunggulan, kebaikan, dan kedermawanan (menurut Qāmūs dan Tāj al-‘Arūs), dan اِمْرَأَةٌ مِفْضَالَةٌ عَلَى قَوْمِهَا, perempuan yang unggul dan dermawan terhadap kaumnya (menurut Ṣiḥāḥ dan Qāmūs).',
 			sources: [L(1425)],
 			confidence: 'medium',
 			note: 'Jenis belum ditentukan karena pola مِفْعَال ambigu dan sumber tidak menetapkannya.'

@@ -103,21 +103,23 @@ export const tjr: RootFamily = {
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَل',
 			glossId: 'toko; tempat berdagang',
-			link: 'Wiktionary mencatat مَتْجَر sebagai isim makān dari تَجَرَ dengan arti toko dan toko serba ada. Lane mencatat مَتْجَر juga di antara maṣdar تَجَرَ (menurut A), dan mencatat أَرْضٌ مُتْجَرَة, tanah tempat berdagang dilakukan, dengan jamak مَتَاجِر (menurut TA); harakat مُتْجَرَة itu perlu dicocokkan dengan cetakan (lihat cabang tersendiri).',
+			link: 'Wiktionary mencatat مَتْجَر sebagai isim makān dari تَجَرَ dengan arti toko dan toko serba ada. Lane mencatat مَتْجَر juga di antara maṣdar تَجَرَ (menurut A), dan mencatat أَرْضٌ مُتْجَرَة, tanah tempat berdagang dilakukan, dengan jamak مَتَاجِر (menurut TA); bacaan مَتْجَرَة itu belum dicek ke cetakan Lane (lihat catatan cabang tersendiri).',
 			note: 'Pola مَفْعَل dapat berupa isim makān atau maṣdar. Jenis isim makān dipilih mengikuti Wiktionary; Lane menyebutnya sebagai maṣdar. Arti toko hanya dicatat Wiktionary.',
 			kindEvidence: wiktLemma('tjr', 'متجر'),
 			sources: [wiktLemma('tjr', 'متجر'), L(98), L(105)],
 			confidence: 'medium'
 		},
 		{
-			id: 'tjr-mutjarah',
-			lemma: 'مُتْجَرَة',
-			kind: 'belum-ditentukan',
+			id: 'tjr-matjarah',
+			lemma: 'مَتْجَرَة',
+			kind: 'isim-makan-zaman',
+			pattern: 'مَفْعَلَة',
 			glossId: '(tanah) tempat berdagang dilakukan',
-			link: 'Lane mencatat أَرْضٌ مُتْجَرَة: tanah yang dipakai berdagang dan tempat orang pergi untuk berdagang. Lane menyebut jamaknya مَتَاجِر.',
-			note: 'Harakat huruf pertama mengikuti salinan digital Lane; jamak مَتَاجِر mengisyaratkan bacaan lain (مَتْجَرَة) dan perlu dicocokkan dengan cetakan. Lane juga mencatat bahwa dalam TA tertulis مَتْجِرَة, tetapi menilainya salah. Polanya tidak dibaca di sini, jadi jenisnya belum ditentukan.',
+			link: 'Lane menulis أَرْضٌ مُتْجَرَة (ejaan salinan digital), yang di sini dibaca مَتْجَرَة (lihat catatan): tanah tempat berdagang dilakukan dan tempat orang pergi untuk berdagang. Lane menyebut jamaknya مَتَاجِر (menurut TA).',
+			note: 'Salinan digital Lane menulis مُتْجَرَة (ḍammah pada huruf pertama), yang kemungkinan salah ketik: jamak مَتَاجِر cocok dengan pola مَفْعَلَة, dan Lane sendiri menyebut bahwa مَتْجِرَة dalam TA salah. Bacaan مَتْجَرَة ini penilaian penyusun data dan belum dicek ke cetakan Lane. Jenis isim makān dipilih karena Lane mendefinisikannya sebagai tanah tempat berdagang dilakukan.',
+			kindEvidence: L(105),
 			sources: [L(105)],
-			confidence: 'low'
+			confidence: 'medium'
 		},
 		{
 			id: 'tjr-tajara-iii',

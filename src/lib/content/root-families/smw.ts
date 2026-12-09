@@ -42,7 +42,7 @@ export const smw: RootFamily = {
 			pattern: 'فَعَلَ',
 			verbForm: 1,
 			glossId: 'tinggi; menjulang; terangkat; menjadi mulia',
-			link: 'Arti dasar dari asal ketinggian yang disebut Ibnu Fāris: يقال سموت، إذا علوت. Lane mencatat سَمَا untuk orang atau benda yang tinggi dan terangkat, سَمَا بَصَرُهُ untuk pandangan yang terangkat, juga untuk orang yang mulia atau luhur kedudukannya (menurut TA), serta سَمَتْ هِمَّتُهُ إِلَى مَعَالِي الأُمُورِ, cita-citanya terangkat pada hal-hal luhur (Msb, TA).',
+			link: 'Arti dasar dari asal ketinggian yang disebut Ibnu Fāris: يقال سموت، إذا علوت. Lane mencatat سَمَا untuk orang atau benda yang tinggi dan terangkat, سَمَا بَصَرُهُ untuk pandangan yang terangkat, juga untuk orang yang mulia atau luhur kedudukannya (menurut TA), serta سَمَتْ هِمَّتُهُ إِلَى مَعَالِي الأُمُورِ, cita-citanya terangkat pada hal-hal luhur (terjemahan dalam kurung siku, tambahan Lane sendiri); dari Msb dan TA, Lane mencatat arti ia mencari kemuliaan, kekuatan, dan keluhuran.',
 			note: 'Teks Arab ungkapan سَمَتْ هِمَّتُهُ di salinan Lane rusak (tertulis سَمَتة); ejaan di sini mengikuti terjemahan Lane.',
 			sources: [L(2389), verb('سما-1'), M98],
 			confidence: 'high'

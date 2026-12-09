@@ -9,8 +9,9 @@ export const khyr: RootFamily = {
 	root: 'خير',
 	slug: 'khyr',
 	core: {
-		short: 'Kebaikan dan pilihan: apa yang dicenderungi orang, lalu dipilih.',
-		id: 'Ibnu Fāris menulis bahwa asal خ ي ر adalah العطف والميل (condong dan cenderung kepada sesuatu), lalu kata-kata lain dibawa kepadanya. الخير adalah lawan الشر, karena setiap orang cenderung kepadanya dan berpihak kepada pemiliknya. Dari kecenderungan itu ia menaruh الخيرة dan الخيار (pilihan), الخير dalam arti kemurahan hati, dan الاستخارة, yaitu meminta yang terbaik dari dua perkara. Lane, mengutip ar-Rāghib, mencatat خَيْر sebagai sesuatu yang diinginkan semua orang, lawan شَرّ, dan mencatat اِخْتَارَ sebagai memilih atau mengutamakan. Wiktionary menulis dua keterangan untuk akar ini: membentuk kata yang terkait kebaikan, dan kata yang terkait pilihan atau seleksi. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		short:
+			'Kebaikan dan pilihan: apa yang dicenderungi orang; dari kecenderungan itu juga kata untuk memilih.',
+		id: 'Ibnu Fāris menulis bahwa asal خ ي ر adalah العطف والميل (condong dan cenderung kepada sesuatu), lalu kata-kata lain dibawa kepadanya. الخير adalah lawan الشر, karena setiap orang cenderung kepadanya dan berpihak kepada pemiliknya. Dari kecenderungan itu ia menaruh الخيرة dan الخيار (pilihan), الخير dalam arti kemurahan hati, dan الاستخارة, yaitu meminta yang terbaik dari dua perkara. Lane, mengutip ar-Rāghib, mencatat خَيْر sebagai sesuatu yang diinginkan semua orang; lawannya شَرّ (menurut Ṣiḥāḥ, Asās, dan Miṣbāḥ). Ia juga mencatat اِخْتَارَ sebagai memilih atau mengutamakan. Wiktionary menulis dua keterangan untuk akar ini: membentuk kata yang terkait kebaikan, dan kata yang terkait pilihan atau seleksi. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْعَطْفُ وَالْمَيْلُ',
 		quotes: [
 			maqayis(2, 232, 'خير', 'الخاء والياء والراء أصله العطف والميل، ثم يحمل عليه.'),
@@ -27,7 +28,7 @@ export const khyr: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَعَلَ',
 			verbForm: 1,
-			glossId: 'memilih; mengutamakan; menjadi baik atau berkecukupan',
+			glossId: 'memilih; mengutamakan; menjadi baik atau kaya; mengungguli',
 			link: 'Lane mencatat arti pertama, menurut Qāmūs dan Tāj al-‘Arūs: menjadi pemilik kebaikan; dalam kurung siku, sebagai tambahannya sendiri, ia menambahkan menjadi baik dan berbuat baik. Lane juga mencatat خَارَهُ عَلَى صَاحِبِهِ, mengutamakannya atas temannya. Wiktionary memisahkan dua entri: memilih atau mengutamakan, dan menjadi kaya atau mengungguli seseorang.',
 			sources: [L(2143), verb('خار-3'), verb('خار-4'), w],
 			confidence: 'high'
@@ -165,10 +166,17 @@ export const khyr: RootFamily = {
 			lemma: 'خِيَار',
 			kind: 'belum-ditentukan',
 			pattern: 'فِعَال',
-			glossId: 'pilihan; hak memilih; yang terbaik dari sesuatu',
-			link: 'Lane mencatatnya sebagai kata benda dari الاِخْتِيَار, yaitu pilihan atau opsi, dan juga sebagai jamak خَيْر dalam pemakaian sifat. Ibnu Fāris menulis الخيرة: الخيار. Lane juga mencatat istilah jual beli yang memakainya, misalnya خِيَارُ الشَّرْطِ, yaitu hak memilih untuk mengembalikan barang yang dibeli bila salah satu pihak mensyaratkannya.',
+			glossId: 'pilihan; hak memilih; yang terbaik dari sesuatu (dalam kurung siku Lane)',
+			link: 'Lane mencatatnya sebagai kata benda dari الاِخْتِيَار, yaitu pilihan atau opsi, dan juga sebagai jamak خَيْر dalam pemakaian sifat. Ibnu Fāris menulis الخيرة: الخيار. Lane juga mencatat istilah jual beli yang memakainya, misalnya خِيَارُ الشَّرْطِ, yaitu hak memilih untuk mengembalikan barang yang dibeli bila salah satu pihak mensyaratkannya. Lane juga mencatat خِيَار sebagai yang terbaik dari sesuatu (dalam entri مُخْتَار, dalam kurung siku sebagai keterangannya sendiri), dan خِيَارُ المَالِ, yang unggul dari unta atau sejenisnya (menurut Miṣbāḥ dan Qāmūs), di entri خَيْر.',
 			note: 'Lane (dari Ṣiḥāḥ, Mughrib, Qāmūs) menyebutnya kata benda dari الاِخْتِيَار; data kata kerja Wiktionary mendaftarkannya sebagai maṣdar bentuk VIII. Jenis belum ditentukan. Lane juga mencatat خِيَار, sejenis mentimun, sebagai kata yang diarabkan (menurut Mughrib; menurut Ṣiḥāḥ bukan kata Arab), dan menambahkan dalam kurung siku bahwa asalnya Persia; kata itu tidak termasuk keluarga akar ini.',
-			sources: [L(2163), maqayisRef(2, 232, 'خير'), verb('اختار-VIII-1', true), w],
+			sources: [
+				L(2163),
+				L(2171),
+				L(2151),
+				maqayisRef(2, 232, 'خير'),
+				verb('اختار-VIII-1', true),
+				w
+			],
 			confidence: 'high'
 		},
 		{
@@ -196,8 +204,8 @@ export const khyr: RootFamily = {
 			id: 'khyr-ikhtiyariyy',
 			lemma: 'اِخْتِيَارِيّ',
 			kind: 'isim-mansub',
-			glossId: 'berkaitan dengan pilihan atau kehendak; atas pilihan sendiri',
-			link: 'Bentuk bernisbah dari اِخْتِيَار. Arti itu ada dalam kurung siku Lane, jadi tambahan Lane sendiri: berkaitan dengan kehendak atau pilihan; Lane mencatat صِفَة اِخْتِيَارِيَّة, sifat yang bergantung pada kehendak, lawan خِلْقِيَّة (menurut Miṣbāḥ).',
+			glossId: 'berkaitan dengan pilihan atau kehendak',
+			link: 'Bentuk bernisbah dari اِخْتِيَار. Arti itu ada dalam kurung siku Lane, jadi tambahan Lane sendiri: berkaitan dengan kehendak atau pilihan; Lane mencatat صِفَة اِخْتِيَارِيَّة (arti “sifat yang bergantung pada kehendak” adalah keterangan Lane dalam kurung siku) sebagai lawan خِلْقِيَّة, menurut Miṣbāḥ.',
 			kindEvidence: L(2168),
 			sources: [L(2168), w],
 			confidence: 'medium'

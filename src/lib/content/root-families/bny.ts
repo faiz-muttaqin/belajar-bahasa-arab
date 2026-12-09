@@ -176,7 +176,7 @@ export const bny: RootFamily = {
 			glossId: 'anak perempuan; putri',
 			link: 'Lane mencatat بِنْتٌ (jamak بَنَاتٌ) sebagai bentuk perempuan dari اِبْنٌ, dan membahas bersamanya asal huruf akhir yang dibuang, و atau ي. Ibnu Fāris tidak menyebut kata ini di entri (بني).',
 			note: 'Di entri (بنو), jld. 1 hlm. 303, Ibnu Fāris hanya menyebut بنت ketika berkata nisbahnya juga بنوي. Lane tidak menghubungkan بِنْت dengan “membangun”; kata ini ikut di sini sebagai bentuk perempuan اِبْنٌ.',
-			sources: [L(1833), L(1852)],
+			sources: [L(1833), L(1852), maqayisRef(1, 303, 'بني', 'بنو')],
 			confidence: 'medium'
 		},
 		{

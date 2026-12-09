@@ -16,7 +16,7 @@ export const wfq: RootFamily = {
 	core: {
 		short:
 			'Kesesuaian: dua hal yang cocok dan selaras; dari situ menyesuaikan, menyetujui, bersepakat, dan keberhasilan.',
-		id: 'Ibnu Fāris menyebut akar و ف ق sebagai kata yang menunjukkan ملاءمة الشيئين, kesesuaian dua hal. Contohnya الوفق, yang ia samakan dengan الموافقة (kesesuaian), dan اتفق الشيئان, dua hal itu saling mendekat dan saling cocok. Lane mencatat arti kata kerja bentuk III sebagai sesuai, cocok, atau bersesuaian dengan sesuatu, dan arti bentuk II sebagai menyesuaikan sesuatu pada tujuannya. Wiktionary menggolongkan akar ini sebagai terkait “kecocokan dan kepantasan” (suiting and befitting). Dari kesesuaian itu bercabang menyesuaikan, menyetujui, bersepakat, kebetulan, dan keberhasilan. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menyebut akar و ف ق sebagai kata yang menunjukkan ملاءمة الشيئين, kesesuaian dua hal. Contohnya الوفق, yang ia samakan dengan الموافقة (kesesuaian), dan اتفق الشيئان, dua hal itu saling mendekat dan saling cocok. Lane mencatat arti kata kerja bentuk III sebagai sesuai, cocok, atau bersesuaian dengan sesuatu, dan arti bentuk II sebagai menyesuaikan sesuatu pada tujuannya (keterangan Lane dalam kurung siku). Wiktionary menggolongkan akar ini sebagai terkait “kecocokan dan kepantasan” (suiting and befitting). Dari kesesuaian itu bercabang menyesuaikan, menyetujui, bersepakat, kebetulan, dan keberhasilan. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'مُلَاءَمَةُ الشَّيْئَيْنِ',
 		quotes: [
 			maqayis(6, 128, 'وفق', 'الواو والفاء والقاف: كلمة تدل على ملاءمة الشيئين'),
@@ -34,7 +34,7 @@ export const wfq: RootFamily = {
 			pattern: 'فَعِلَ',
 			verbForm: 1,
 			glossId: 'sesuai; cocok; berjalan sesuai harapan',
-			link: 'Kata kerja dasar akar ini. Lane mencatat وَفِقَ أَمْرُهُ, urusannya benar dan sesuai dengan yang dikehendaki (menurut Asās dan TA). Data kata kerja Wiktionary mencatat arti mendapati cocok, cocok atau menyenangkan, dan berguna.',
+			link: 'Kata kerja dasar akar ini. Lane mencatat وَفِقَ أَمْرُهُ, urusannya benar dan sesuai dengan yang dikehendaki (menurut Asās dan Tāj al-‘Arūs). Data kata kerja Wiktionary mencatat arti mendapati cocok, cocok atau menyenangkan, dan berguna.',
 			sources: [L(269), verb('وفق-1')],
 			confidence: 'high'
 		},
@@ -57,8 +57,8 @@ export const wfq: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId:
-				'menyesuaikan; mencocokkan; mendamaikan; (tentang Allah) mengarahkan seseorang pada jalan yang benar',
-			link: 'Bentuk II. Lane mencatat وَفَّقَ أَمْرَهُ, menyesuaikan urusannya pada tujuannya hingga berhasil; وَفَّقَهُ لِأَمْرٍ, menyesuaikannya atau menjadikannya cocok untuk suatu urusan; dan وَفَّقَ بين الشَّيْئَيْنِ, mewujudkan kesesuaian, keselarasan, atau damai di antara dua hal (menurut Muqaddimat al-Adab). Data kata kerja Wiktionary mencatat arti menyesuaikan, mencocokkan sesuatu pada yang lain, dan mendamaikan keadaan.',
+				'menyesuaikan; mencocokkan; menyesuaikan keadaan; mendamaikan; (tentang Allah) mengarahkan seseorang pada jalan yang benar',
+			link: 'Bentuk II. Lane mencatat وَفَّقَ أَمْرَهُ sebagai membuat urusannya berhasil (menurut rujukan yang ia singkat TK); keterangan “menyesuaikan urusannya pada tujuannya dan mengarahkannya pada hasil yang benar” ada dalam kurung siku, jadi tambahan Lane sendiri; وَفَّقَهُ لِأَمْرٍ, menyesuaikannya atau menjadikannya cocok untuk suatu urusan; dan وَفَّقَ بين الشَّيْئَيْنِ, mewujudkan kesesuaian, keselarasan, atau damai di antara dua hal (menurut Muqaddimat al-Adab). Data kata kerja Wiktionary mencatat arti menyesuaikan, mencocokkan sesuatu pada yang lain, serta menyesuaikan keadaan dan mendamaikan.',
 			sources: [L(270), verb('وفق-II-1', true), w],
 			confidence: 'high',
 			awaitsUstadz: true,
@@ -71,7 +71,7 @@ export const wfq: RootFamily = {
 			pattern: 'تَفْعِيل',
 			verbForm: 2,
 			glossId: 'penyesuaian; pendamaian; keberhasilan',
-			link: 'Maṣdar وَفَّقَ menurut data kata kerja Wiktionary. Wiktionary mencatat arti penyesuaian, pendamaian, dan keberhasilan. Lane mencatat pula arti hukum: sejenis dokumen hukum, yaitu surat pernyataan pihak yang berperkara.',
+			link: 'Maṣdar وَفَّقَ menurut data kata kerja Wiktionary. Wiktionary mencatat arti penyesuaian, pendamaian, dan keberhasilan. Lane mencatat pula arti hukum: “a pleading”, sejenis dokumen hukum, dengan rujukan ke مَحْضَر. Di entri مَحْضَر (artikel Lane untuk akar حضر) Lane mengutip Kull hlm. 352: tulisan yang dibuat ketika seseorang mengajukan tuduhan terhadap orang lain disebut تَوْفِيق bila pihak lawan menjawab dan membuktikannya, dan disebut سِجِلّ bila putusan dijatuhkan.',
 			sources: [verb('وفق-II-1', true), w, L(274)],
 			confidence: 'medium',
 			awaitsUstadz: true,
@@ -98,10 +98,10 @@ export const wfq: RootFamily = {
 			pattern: 'فَاعَلَ',
 			verbForm: 3,
 			glossId: 'sesuai dengan; cocok dengan; menyetujui; sepakat dengan',
-			link: 'Bentuk III. Lane mencatat وَافَقَهُ sebagai sesuai dengan, bersesuaian dengan, dan cocok bagi sesuatu, juga وَافَقَهُ عَلَى أَمْرٍ, sepakat dan sependapat dengannya dalam suatu urusan (menurut TA); dan sebagai bertemu dengannya, sama dengan صَادَفَهُ. Ibnu Fāris menjelaskan ووافقت فلانا dengan menambahkan bahwa seolah keduanya berkumpul dalam keadaan selaras (كأنهما اجتمعا متوافقين). Data kata kerja Wiktionary mencatat arti berhasil, cocok dengan selera, dan bertemu seseorang.',
+			link: 'Bentuk III. Lane mencatat وَافَقَهُ sebagai sesuai dengan, bersesuaian dengan, dan cocok bagi sesuatu, juga وَافَقَهُ عَلَى أَمْرٍ, sepakat dan sependapat dengannya dalam suatu urusan (menurut Tāj al-‘Arūs); dan sebagai bertemu dengannya, sama dengan صَادَفَهُ. Ibnu Fāris menjelaskan ووافقت فلانا dengan menambahkan bahwa seolah keduanya berkumpul dalam keadaan selaras (كأنهما اجتمعا متوافقين). Data kata kerja Wiktionary mencatat arti berhasil, cocok dengan selera, dan bertemu seseorang.',
 			sources: [L(271), M, verb('وافق-III-1', true), w],
 			confidence: 'high',
-			note: 'Salinan OpenITI menulis صادقته pada kalimat Ibnu Fāris; Lane menulis صَادَفَهُ (bertemu dengannya). Bacaan Maqāyīs belum dicek ke cetakan.'
+			note: 'Salinan OpenITI menulis صادقته pada kalimat Ibnu Fāris. Penyusun data menilai bacaan yang dimaksud صادفته, karena lanjutan kalimat (كأنهما اجتمعا متوافقين) bicara tentang pertemuan dan Lane memberi padanan صَادَفَهُ (bertemu dengannya). Ini penilaian penyusun data; cetakan Maqāyīs belum dicek.'
 		},
 		{
 			id: 'wfq-muwafaqah',
@@ -155,7 +155,7 @@ export const wfq: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'mendapati urusannya sesuai dengan keinginannya',
-			link: 'Bentuk IV. Lane mencatat أَوْفَقَ أَمْرَهُ sebagai ia mendapati urusannya sesuai dengan yang ia inginkan (menurut TA).',
+			link: 'Bentuk IV. Lane mencatat أَوْفَقَ أَمْرَهُ sebagai ia mendapati urusannya sesuai dengan yang ia inginkan (menurut Tāj al-‘Arūs).',
 			sources: [L(272)],
 			confidence: 'medium'
 		},

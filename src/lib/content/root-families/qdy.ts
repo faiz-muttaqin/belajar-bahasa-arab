@@ -28,6 +28,7 @@ export const qdy: RootFamily = {
 				'القاف والضاد والحرف المعتل أصل صحيح يدل على إحكام أمر وإتقانه وإنفاذه'
 			),
 			laneQuote('uq1', 205, 'He finished a thing entirely, by word, or by deed.'),
+			maqayis(5, 100, 'قضي', 'القضأة: العيب'),
 			wiktQuote('qdy', 'قضي', 'related to acquittal')
 		]
 	},
@@ -41,7 +42,7 @@ export const qdy: RootFamily = {
 			pattern: 'فَعَلَ',
 			verbForm: 1,
 			glossId: 'menyelesaikan; memutuskan; menetapkan; mengadili; menunaikan',
-			link: 'Kata kerja dasar akar ini. Lane mengutip Bayḍāwī: makna asalnya menyelesaikan sesuatu sampai tuntas, dengan ucapan atau perbuatan; Lane menambahkan dalam kurung siku bahwa ia berarti memutuskan, menetapkan, atau mengadili. Lane juga mencatat قَضَى عَلَيْهِ, menghakimi atau memutuskan atas seseorang (menurut TA), dan قَضَى, mencapai keperluannya (menurut Miṣbāḥ). Data kata kerja Wiktionary mencatat arti memutuskan, menetapkan, memerintahkan, dan menjatuhkan vonis; halaman akar Wiktionary juga mencatat menunaikan dan melunasi.',
+			link: 'Kata kerja dasar akar ini. Lane mengutip Bayḍāwī: makna asalnya menyelesaikan sesuatu sampai tuntas, dengan ucapan atau perbuatan; Lane menambahkan dalam kurung siku bahwa ia berarti memutuskan, menetapkan, atau mengadili. Lane juga mencatat قَضَى عَلَيْهِ, menghakimi atau memutuskan atas seseorang (menurut Tāj al-‘Arūs), dan قَضَى, mencapai keperluannya (menurut Miṣbāḥ). Data kata kerja Wiktionary mencatat arti memutuskan, menetapkan, memerintahkan, dan menjatuhkan vonis; halaman akar Wiktionary juga mencatat menunaikan dan melunasi.',
 			sources: [L(205), M, verb('قضى-1'), w],
 			confidence: 'high',
 			awaitsUstadz: true,
@@ -112,7 +113,7 @@ export const qdy: RootFamily = {
 			pattern: 'فَاعَلَ',
 			verbForm: 3,
 			glossId: 'menggugat; membawa ke hadapan hakim',
-			link: 'Bentuk III. Lane mencatat قَاضَاهُ sebagai membawanya ke hadapan hakim (menurut TA). Data kata kerja Wiktionary mencatat arti menggugat dan membawa ke pengadilan.',
+			link: 'Bentuk III. Lane mencatat قَاضَاهُ sebagai membawanya ke hadapan hakim (menurut Tāj al-‘Arūs). Data kata kerja Wiktionary mencatat arti menggugat dan membawa ke pengadilan.',
 			sources: [L(206), verb('قاضى-III-1', true), w],
 			confidence: 'high'
 		},
@@ -134,7 +135,7 @@ export const qdy: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'berlalu; habis; terlaksana',
-			link: 'Bentuk V. Lane mencatat تقضّى sebagai bentuk lain اِنْقَضَى: berlalu, berakhir, atau terputus (menurut Qāmūs dan TA). Data kata kerja Wiktionary mencatat arti terlaksana dan berlalu.',
+			link: 'Bentuk V. Lane mencatat تقضّى sebagai bentuk lain اِنْقَضَى: berlalu, berakhir, atau terputus (menurut Qāmūs dan Tāj al-‘Arūs). Data kata kerja Wiktionary mencatat arti terlaksana dan berlalu.',
 			sources: [L(209), verb('تقضى-V-1', true), w],
 			confidence: 'high'
 		},
@@ -145,7 +146,7 @@ export const qdy: RootFamily = {
 			pattern: 'اِنْفَعَلَ',
 			verbForm: 7,
 			glossId: 'berlalu; berakhir; habis',
-			link: 'Bentuk VII. Lane mencatat اِنْقَضَى sebagai berlalu, berakhir, atau menjadi habis (menurut Qāmūs dan TA). Data kata kerja Wiktionary mencatat arti berakhir dan berlalu.',
+			link: 'Bentuk VII. Lane mencatat اِنْقَضَى sebagai berlalu, berakhir, atau terputus (menurut Qāmūs dan Tāj al-‘Arūs). Data kata kerja Wiktionary mencatat arti berakhir dan berlalu; halaman akar Wiktionary menulis bentuk VII dengan arti menjadi selesai atau habis.',
 			sources: [L(209), verb('انقضى-VII-1', true), w],
 			confidence: 'high'
 		},

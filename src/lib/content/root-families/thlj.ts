@@ -19,7 +19,7 @@ export const thlj: RootFamily = {
 	slug: 'thlj',
 	core: {
 		short: 'Salju; dari dinginnya bercabang makna mendinginkan dan hati yang menjadi sejuk.',
-		id: 'Ibnu Fāris menulis bahwa ث ل ج adalah satu asal, yaitu الثلج المعروف (salju yang dikenal), dan kata-kata dalam babnya bercabang darinya. Lane mencatat ثَلْج sebagai salju yang turun dari langit, dan ثَلَجَتِ السَّمَاءُ sebagai langit menurunkan salju. Dari dinginnya salju, Ibnu Fāris membawa dua pemakaian kiasan ke asal yang sama. Pertama, ثَلِجَ بِخَبَرٍ: orang bergembira karena kabar, sebab kesusahan yang menimpa hati membawa rasa panas, dan ketika datang lawannya datanglah sejuknya kegembiraan. Kedua, مَثْلُوج الْفُؤَاد: orang yang dungu dan lemah, seolah hatinya dipukul dengan salju sehingga panasnya mendingin dan menjadi tumpul. Lane mencatat kedua pemakaian itu dan menandainya sebagai kiasan. Wiktionary hanya mencatat makna “terkait salju”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
+		id: 'Ibnu Fāris menulis bahwa ث ل ج adalah satu asal, yaitu الثلج المعروف (salju yang dikenal), dan kata-kata dalam babnya bercabang darinya. Lane mencatat ثَلْج sebagai salju yang turun dari langit, dan ثَلَجَتِ السَّمَاءُ sebagai langit menurunkan salju. Dari dinginnya salju, Ibnu Fāris membawa dua pemakaian kiasan ke asal yang sama. Pertama, ثَلِجَ بِخَبَرٍ: orang bergembira karena kabar, sebab kesusahan yang menimpa hati membawa rasa panas, dan ketika datang lawannya datanglah sejuknya kegembiraan. Kedua, مَثْلُوج الْفُؤَاد: orang yang dungu dan lemah, seolah hatinya dipukul dengan salju sehingga panasnya mendingin dan menjadi tumpul. Lane mencatat kedua pemakaian itu dan menandainya sebagai kiasan (pada ثَلِجَ dengan keterangan assumed tropical, yaitu dugaan Lane). Wiktionary hanya mencatat makna “terkait salju”. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الثَّلْجُ',
 		quotes: [
 			maqayis(1, 385, 'ثلج', 'الثاء واللام والجيم أصل واحد، وهو الثلج المعروف.'),
@@ -48,7 +48,7 @@ export const thlj: RootFamily = {
 			pattern: 'فَعِلَ',
 			verbForm: 1,
 			glossId: 'hatinya menjadi sejuk dan lega; bergembira',
-			link: 'Pemakaian kiasan dari dingin salju. Lane, mengutip Ibnu al-A‘rābī dan Qāmūs, mencatat bahwa hatinya menjadi sejuk, segar, dan lega akan sesuatu, dan bahwa ia bergembira; Lane menandainya sebagai kiasan. Ibnu Fāris menulis bahwa orang berkata ثلج بخبر أتاه ketika ia bergembira karena kabar itu, dan menyebutnya masih dalam bab ini.',
+			link: 'Pemakaian kiasan dari dingin salju. Lane, mengutip Ibnu al-A‘rābī dan Qāmūs, mencatat bahwa hatinya menjadi sejuk, segar, dan lega akan sesuatu, dan bahwa ia bergembira; Lane menandainya sebagai kiasan menurut dugaannya sendiri (assumed tropical). Ibnu Fāris menulis bahwa orang berkata ثلج بخبر أتاه ketika ia bergembira karena kabar itu, dan menyebutnya masih dalam bab ini.',
 			sources: [L(395), verb('ثلج-2'), maqayisRef(1, 386, 'ثلج'), w],
 			confidence: 'high'
 		},
@@ -72,7 +72,7 @@ export const thlj: RootFamily = {
 			verbForm: 4,
 			glossId:
 				'menjadi bersalju (tentang hari atau tahun); mendapati salju; (kiasan) menggembirakan',
-			link: 'Lane mencatat arti pertama: hari atau tahun menjadi bersalju; juga mendapati atau memasuki salju. Dari dingin itu Lane mencatat arti kiasan: اثلجه, ia menggembirakannya, dan اثلج صدري, kabar itu menyembuhkan dan menenangkanku. Wiktionary mencatat “turun salju; mendinginkan; menghibur”.',
+			link: 'Lane mencatat arti pertama: hari atau tahun menjadi bersalju; juga mendapati atau memasuki salju. Dari dingin itu Lane mencatat arti yang ia tandai kiasan: اثلجه, ia menggembirakannya (dugaan Lane), dan اثلج صدري, kabar itu menyembuhkan dan menenangkanku. Wiktionary mencatat “turun salju; mendinginkan; menghibur”.',
 			sources: [L(397), verb('أثلج-IV-1', true), w],
 			confidence: 'high'
 		},
@@ -138,7 +138,7 @@ export const thlj: RootFamily = {
 			kind: 'belum-ditentukan',
 			pattern: 'فُعُل',
 			glossId: 'orang-orang yang gembira karena kabar; orang-orang yang dungu',
-			link: 'Lane mencatat dua arti kiasan pada kata ini, yang saling bertolak arah: orang-orang yang gembira karena kabar (menurut Ibnu al-A‘rābī), dan orang-orang yang dungu atau kurang akal (menurut Tāj al-‘Arūs). Kedua arti itu sejalan dengan dua cabang makna dari dingin salju di atas.',
+			link: 'Lane mencatat dua arti pada kata ini, yang ia duga kiasan dan yang saling bertolak arah: orang-orang yang gembira karena kabar (menurut Ibnu al-A‘rābī), dan orang-orang yang dungu atau kurang akal (menurut Tāj al-‘Arūs). Kedua arti itu sejalan dengan dua cabang makna dari dingin salju di atas.',
 			sources: [L(400)],
 			confidence: 'medium'
 		},
@@ -158,7 +158,7 @@ export const thlj: RootFamily = {
 			kind: 'isim-ala',
 			pattern: 'فَعَّالَة',
 			glossId: 'lemari es',
-			link: 'Entri Wiktionary untuk kata ini mencatat arti lemari es dan menyatakannya sebagai kata benda alat (ar-tool noun) dari akar ث ل ج. Halaman akar Wiktionary hanya mencatat arti mesin salju untuk kata yang sama.',
+			link: 'Entri Wiktionary untuk kata ini mencatat arti lemari es dan menyatakannya sebagai kata benda alat dari akar ث ل ج. Halaman akar Wiktionary hanya mencatat arti mesin salju untuk kata yang sama.',
 			register: 'msa',
 			kindEvidence: wiktLemma('thlj', 'ثلاجة'),
 			sources: [wiktLemma('thlj', 'ثلاجة'), w],
@@ -169,10 +169,11 @@ export const thlj: RootFamily = {
 			lemma: 'مَثْلَجَة',
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَلَة',
-			glossId: 'tempat menyimpan salju; (menurut Wiktionary) wadah salju, kotak es, lemari es',
-			link: 'Nama tempat dari ثَلْج. Lane (menurut Qāmūs) mencatatnya sebagai tempat yang di dalamnya ada (disimpan) salju; keterangan “untuk mendinginkan air dan sebagainya di musim panas” adalah tambahan Lane sendiri. Wiktionary mencatat arti wadah salju, kotak es, dan lemari es.',
+			glossId:
+				'tempat adanya salju; (menurut Wiktionary, arti masa kini) wadah salju, kotak es, lemari es',
+			link: 'Nama tempat dari ثَلْج. Lane (menurut Qāmūs) mencatatnya sebagai tempat yang di dalamnya ada salju; kata “disimpan” dan keterangan “untuk mendinginkan air dan sebagainya di musim panas” adalah tambahan Lane sendiri dalam kurung siku. Wiktionary mencatat arti wadah salju, kotak es, dan lemari es.',
 			kindEvidence: L(404),
-			note: 'Arti “lemari es” hanya tercatat di Wiktionary.',
+			note: 'Arti “lemari es” hanya tercatat di Wiktionary. Entri Wiktionary untuk ثَلَّاجَة (cabang tersendiri di bawah) juga mencatat arti lemari es.',
 			sources: [L(404), w],
 			confidence: 'medium'
 		},

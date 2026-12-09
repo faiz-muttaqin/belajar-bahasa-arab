@@ -4,16 +4,19 @@ import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './s
 const w = wikt('ghyr', 'غير');
 const L = (entry: number) => lane('ug0', entry);
 
-/** غ ي ر: Ibnu Fāris memisahkan dua asal sahih, yaitu manfaat (bekal, cemburu) dan perbedaan (lain, mengubah). */
+/** غ ي ر: Ibnu Fāris memisahkan dua asal sahih, yaitu manfaat (bekal, cemburu) dan perbedaan (lain; kata mengubah ditaruh di sini sebagai asosiasi makna). */
 export const ghyr: RootFamily = {
 	root: 'غير',
 	slug: 'ghyr',
 	core: {
 		short:
-			'Dua asal menurut Ibnu Fāris: manfaat dan bekal (termasuk cemburu), dan perbedaan (lain, mengubah).',
+			'Dua asal menurut Ibnu Fāris: manfaat dan bekal (termasuk cemburu), dan perbedaan (lain). Kata mengubah ditaruh di asal kedua sebagai asosiasi makna.',
 		id: 'Ibnu Fāris menulis bahwa غ ي ر punya dua asal yang sahih. Asal pertama menunjukkan صلاح وإصلاح ومنفعة (kebaikan, perbaikan, manfaat): contohnya الغيرة yang berarti الميرة, bekal yang memperbaiki keadaan keluarga, dan غارهم الله بالغيث, “Allah menurunkan hujan yang memperbaiki dan memberi manfaat kepada mereka”. Ia juga menaruh غيرة الرجل على أهله (cemburu seorang laki-laki terhadap keluarganya) di bab ini, karena menurutnya itu adalah صلاح dan منفعة. Asal kedua adalah ketika kita berkata هذا الشيء غير ذاك, “ini bukan itu”, yaitu sesuatu yang lain dan berbeda; pengecualian dengan غير termasuk asal ini. Lane menghimpun kedua asal dalam satu artikel; Wiktionary hanya mencatat makna “terkait perbedaan atau perubahan”. Cabang di bawah diberi nomor asal. Ibnu Fāris tidak membahas غَيَّرَ dan تَغَيَّرَ (mengubah, berubah) sebagai kata tersendiri; ia hanya memakai kata kerja itu ketika menjelaskan الغير (diyat): قود فغير إلى الدية, qisas yang diubah menjadi diyat, yang menurutnya bisa termasuk asal pertama atau asal kedua. Lane mencatat غَيَّرَ sebagai membuat sesuatu menjadi lain dari semula, sehingga kata itu ditaruh pada asal kedua sebagai asosiasi makna. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'صَلَاحٌ وَإِصْلَاحٌ وَمَنْفَعَةٌ؛ اِخْتِلَافُ شَيْئَيْنِ',
-		senses: ['manfaat dan bekal, termasuk cemburu', 'perbedaan: lain, mengubah'],
+		senses: [
+			'manfaat dan bekal, termasuk cemburu',
+			'perbedaan: lain, berbeda (kata mengubah ditaruh di sini sebagai asosiasi makna)'
+		],
 		quotes: [
 			maqayis(4, 403, 'غير', 'الغين والياء والراء أصلان صحيحان'),
 			maqayis(4, 404, 'غير', 'والأصل الآخر: قولنا: هذا الشيء غير ذاك، أي هو سواه وخلافه.'),
@@ -48,7 +51,7 @@ export const ghyr: RootFamily = {
 			pattern: 'فَعِلَ',
 			verbForm: 1,
 			glossId: 'cemburu (terhadap istri atau keluarga)',
-			link: 'Dengan mudhari‘ يَغَارُ, Lane mencatat غَارَ عَلَى أَهْلِهِ, ia cemburu terhadap keluarganya, dengan maṣdar غَيْرَة. Ibnu Fāris menaruhnya pada asal pertama, karena menurutnya cemburu itu صلاح dan منفعة. Wiktionary mencatat arti cemburu, dan juga waspada atau melindungi.',
+			link: 'Dengan mudhari‘ يَغَارُ, Lane mencatat غَارَ عَلَى أَهْلِهِ, ia cemburu terhadap keluarganya, dengan maṣdar غَيْرَة. Ibnu Fāris menaruhnya pada asal pertama, karena menurutnya cemburu itu صلاح dan منفعة. Data kata kerja Wiktionary mencatat pola فَعِلَ يَفْعَلُ dan arti cemburu, juga waspada atau melindungi.',
 			senseIndex: 0,
 			sources: [L(1515), maqayisRef(4, 404, 'غير'), verb('غار-1'), w],
 			confidence: 'high'
@@ -72,7 +75,7 @@ export const ghyr: RootFamily = {
 			pattern: 'تَفْعِيل',
 			verbForm: 2,
 			glossId: 'perubahan; pengubahan',
-			link: 'Maṣdar غَيَّرَ. Lane mencatatnya sebagai maṣdar dan menyamakannya dengan غَيْر dan غِيَر dalam arti perbuatan mengubah.',
+			link: 'Maṣdar غَيَّرَ (Lane entri 1516, menurut Miṣbāḥ). Lane menyamakan تَغْيِير dengan غَيْر dan غِيَر dalam arti perbuatan mengubah, tetapi menyebut dua kata itu kata benda dari غَيَّرَهُ, bukan maṣdar.',
 			senseIndex: 1,
 			sources: [L(1516), L(1522), verb('غير-II-1', true)],
 			confidence: 'high'
@@ -120,7 +123,7 @@ export const ghyr: RootFamily = {
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
 			glossId: 'saling berbeda',
-			link: 'Lane mencatat تَغَايَرَتِ الأَشْيَاءُ, benda-benda itu berbeda satu dari yang lain (menurut Ṣiḥāḥ),. Entri bentuk III Lane merujuk ke entri ini.',
+			link: 'Lane mencatat تَغَايَرَتِ الأَشْيَاءُ, benda-benda itu berbeda satu dari yang lain (menurut Ṣiḥāḥ). Entri bentuk III Lane merujuk ke entri ini (dalam kurung siku).',
 			senseIndex: 1,
 			sources: [L(1520), w],
 			confidence: 'medium'
@@ -156,10 +159,10 @@ export const ghyr: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'membuat istrinya cemburu (dengan menikah lagi)',
-			link: 'Lane mencatat اغار أَهْلَهُ: ia menikah lagi selain istrinya sehingga istrinya cemburu. Lane menambahkan bahwa kata ini termasuk artikel ini dan artikel غور.',
-			note: 'أَغَارَ dalam arti menyerang atau menyerbu berasal dari akar غ و ر, bukan dari akar ini.',
+			link: 'Lane mencatat اغار أَهْلَهُ: ia menikah lagi di samping istrinya sehingga istrinya cemburu (menurut al-Aṣma‘ī, Abū ‘Ubayd, Miṣbāḥ, dan Qāmūs). Lane menambahkan bahwa kata ini termasuk artikel ini dan artikel غور.',
+			note: 'Data kata kerja Wiktionary mendaftarkan أَغَارَ juga dengan arti menyerang atau menyerbu; arti itu tidak dibahas di artikel Lane ini dan tidak dimasukkan ke cabang ini. Asal akar arti itu belum diperiksa dari sumber tersimpan.',
 			senseIndex: 0,
-			sources: [L(1518), w],
+			sources: [L(1518), verb('أغار-IV-1', true), w],
 			confidence: 'medium'
 		},
 		{
@@ -251,8 +254,9 @@ export const ghyr: RootFamily = {
 			kind: 'sifah-musyabbahah',
 			pattern: 'فَعْلَان',
 			glossId: 'pencemburu; sangat cemburu',
-			link: 'Lane mencatatnya sebagai sifat dari الغَيْرَة, sejajar dengan غَيُور, dengan bentuk perempuan غَيْرَى. Wiktionary mencatatnya sebagai partisip aktif غَارَ yang berarti cemburu.',
+			link: 'Lane mencatatnya sebagai sifat (epithet) dari الغَيْرَة, sejajar dengan غَيُور, dengan bentuk perempuan غَيْرَى (menurut Ṣiḥāḥ, Miṣbāḥ, dan Qāmūs). Wiktionary mencatatnya sebagai partisip aktif غَارَ yang berarti cemburu. Kurung siku Lane yang menyebut semuanya intensif adalah keterangan Lane sendiri.',
 			kindEvidence: L(1528),
+			note: 'Jenis dipilih dari kandidat pola فَعْلَان: Lane menyebutnya sifat dengan bentuk perempuan غَيْرَى dari kata kerja yang tak berobjek langsung.',
 			senseIndex: 0,
 			sources: [L(1528), L(1526), verb('غار-1'), w],
 			confidence: 'medium'
