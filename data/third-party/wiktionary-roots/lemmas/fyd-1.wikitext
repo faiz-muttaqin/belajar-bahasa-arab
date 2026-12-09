@@ -1,0 +1,26 @@
+{{also|مفید}}
+==Arabic==
+
+===Etymology===
+{{ar-rootbox|ف ي د}}
+{{ety|ar|id=useful|:root|ف ي د<id:root>|tree=1}}
+{{ar-active participle}} of {{m|ar|أَفَادَ}}.
+
+===Pronunciation===
+{{ar-pr|مُفِيد}}
+* {{rhymes|ar|iːd|s=2}}
+
+===Adjective===
+{{ar-adj+|مُفِيد}}
+
+# [[useful]], [[beneficial]]
+#: {{syn|ar|نَافِع}}
+#: {{ux|ar|أَرْجُو أَنْ تَتَعَلَّمَ بَعْضًا مِنَ ٱلْعَرَبِيَّةِ '''ٱلْمُفِيدَةِ'''.|I hope you will learn some useful Arabic.}}
+
+====Declension====
+{{ar-decl-adj|مُفِيد|pl=sp}}
+
+====Descendants====
+* {{desc|ota|مفید|tr=Müfîd|bor=1}}
+** {{desc|tr|Müfit|inh=1}}
+* {{desc|uz|mufid|bor=1}}

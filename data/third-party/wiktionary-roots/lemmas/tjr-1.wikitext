@@ -1,0 +1,33 @@
+{{also|تجارت}}
+==Arabic==
+{{ar-rootbox|ت ج ر}}
+
+===Etymology===
+{{ety|ar|id=commerce|:root|ت ج ر<id:root>|tree=1}}
+{{ar-verbal noun}} of {{l|ar|تَجَرَ}}.
+
+===Pronunciation===
+{{ar-pr|تِجَارَة}}
+
+===Noun===
+{{ar-noun|تِجَارَة|f|d=تِجَارَتَان|pl=+}}
+
+# {{ar-verbal noun of|تَجَرَ|form=I}}
+# [[commerce]]
+#* {{RQ|ar|Quran|24|37|passage=رِجَالٌ لَّا تُلْهِيهِمْ '''تِجَارَةٌ''' وَلَا بَيْعٌ عَن ذِكْرِ اللَّهِ وَإِقَامِ الصَّلَاةِ وَإِيتَاءِ الزَّكَاةِ يَخَافُونَ يَوْمًا تَتَقَلَّبُ فِيهِ الْقُلُوبُ وَالْأَبْصَارُ|t=[They are] men whom neither '''commerce''' nor sale distracts from the remembrance of God and performance of prayer and giving of alms. They fear a Day in which the hearts and eyes will turn about.|subst=وَلَا/وَ-لَا,اللَّهِ/لَّهِ,وَإِقَامِ/وَ-إِقَامِ,وَإِيتَاءِ/وَ-إِيتَاءِ,وَالْأَبْصَارُ/وَ-ٱلْأَبْصَارُ}}
+# [[traffic]]
+
+====Declension====
+{{ar-decl-noun|تِجَارَة|pl=sfp}}
+
+====Descendants====
+* {{desc|hy|թուջարաթ|bor=1}}
+* {{desc|az|ticarət|bor=1}}
+* {{desc|bn|তেজারত|bor=1}}
+* {{desctree|ota|تجارت|tr=ticaret|bor=1}}
+* {{desc|es|atijara|bor=1}}
+* {{desc|ug|تىجارەت|bor=1}}
+* {{desc|uz|tijorat|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}

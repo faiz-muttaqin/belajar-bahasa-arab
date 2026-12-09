@@ -1,0 +1,29 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# relating to {{l|en|shouting}} or {{l|en|crying out}}
+
+===Derived terms===
+;Verbs
+{{ar-verb forms|a
+|I=to {{l|en|shout}}, {{l|en|cry out}}, {{l|en|exclaim}}; to call someone via {{l|en|telephone}}
+|I-vn-head=هَتَف،هُتَاف
+|I-ap={{l|en|shouting}}, calling loudly
+|III=to {{l|en|telephone}}
+|III-vn={{l|en|phone call}}
+|VI={{lb|ar|reciprocal|nocat=1}} to {{l|en|shout}} {{l|en|encouragement}} to one another, to {{l|en|encourage}} each other 
+|VI-vn={{l|en|phone call}}
+|VI-pp=-
+}}
+;Other parts of speech
+*{{l|ar|هَاتِف|t={{l|en|telephone}}}} pl. {{l|ar|هَوَاتِف}}
+**{{l|ar|هَاتِفِيٌ|t={{l|en|telephonic}}}}
+**{{l|ar|هَاتِفِيًّا|t= via {{l|en|telephone}}}}
+*{{l|ar|هَتْفَة|t={{l|en|shout}}, {{l|en|cry}}}}
+*{{l|ar|هُتَاف|t={{l|en|shout}}, {{l|en|cry}}, {{l|en|call}}}} pl. {{l|ar|هُتَافَات}}
+
+===References===
+*{{R:ar:Wehr-4}}

@@ -1,0 +1,50 @@
+{{also|أقاد}}
+==Arabic==
+{{ar-rootbox|ف ي د}}
+{{ety|ar|id=to benefit|:root|ف ي د<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|أَفَادَ}}
+
+===Verb===
+{{ar-verb|IV.II:ي.pass}}
+
+# {{lb|ar|transitive}} to [[benefit]], to be [[helpful]], [[useful]], [[beneficial]], [[profitable]], [[advantageous]] for (someone)
+#: {{uxa|ar|وَحِكْمَةُ الْكِتَابِ الْمُقَدَّسِ، الَّتِي تُفِيدُ فِي كُلِّ الْعُصُورِ، تُسَاعِدُنَا أَنْ نَصِلَ إِلَى هَذَا الْهَدَفِ.|t=The wisdom of the Bible, which is '''useful''' in all ages, helps us reach this goal.}}
+# {{lb|ar|intransitive}} to  [[profit]], to [[benefit]] {{+obj|ar|:مِن<from something>}}
+#: {{syn|ar|اِسْتَفَاد}}
+# {{lb|ar|ditransitive}} to [[teach]] {{+obj|ar|acc<something> + acc<to someone>}}
+# {{lb|ar|ditransitive}} to [[notify]], to [[inform]], to [[advise]] {{+obj|ar|:بِ/acc<about something> + acc<to someone>|acc<someone> + :بِأَنَّ(clause)/:أَنَّ(clause)<that ...>}} {{q|idiomatically translated by {{m+|en|[[inform]] someone about something}}}}
+# {{lb|ar|ditransitive}} to [[report]], to [[inform]] (the [[police]]) {{+obj|ar|:بِ/acc<something>|:بِأَنَّ(clause)/:أَنَّ(clause)<that ...>}}
+#* {{quote-journal|ar|url=https://www.libyaakhbar.com/libya-news/469181.html|title=ar:السلطات اللبنانية: تحرير ثلاثة مواطنين خطفوا في بغداد|date=Oct 29 2017|work=Libya Akhbar|accessdate=29 October 2017|archiveurl=https://web.archive.org/web/20171029161632/https://www.libyaakhbar.com/libya-news/469181.html|archivedate=29 October 2017
+|passage=وأفادت وزارة الداخلية اللبنانية في بيان «تم فجر اليوم تحرير اللبنانيين الثلاثة (…)، بعدما اختطفتهم عصابة» لدى وصولهم إلى بغداد.
+|translation=And the Lebanese Minister of the Interior reported in his statement that “in the dawn of the day there happened the liberation of the three Lebanese, after a gang had kidnapped them” at their arrival at Baghdad.}}
+# {{lb|ar|transitive}} to [[get]], to [[acquire]], to [[win]]
+# {{lb|ar|transitive}} to [[mean]]
+#: {{syn|ar|عَنَى}}
+
+====Conjugation====
+{{ar-conj|IV.II:ي.pass}}
+
+===References===
+* {{R:ar:Almaany}}
+* {{R:ar:Oxford}}
+* {{R:ar:Wehr-4|(فيد)}}
+
+==South Levantine Arabic==
+{{ajp-root|ف ي د}}
+
+===Etymology===
+{{ety|ajp|:lbor|ar:أَفَادَ|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ʔafād<p:ʔaˈfæːd>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-أفاد.wav|a=al-Lidd}}
+
+===Verb===
+{{ajp-verb|IV|tr=ʔafād|pres=بفيد|prestr=bifīd}}
+
+# to be [[useful]] or [[beneficial]]
+
+====Conjugation====
+{{ajp-conj/4D|ف|د|f|d}}

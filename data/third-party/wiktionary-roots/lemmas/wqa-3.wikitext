@@ -1,0 +1,174 @@
+==Arabic==
+
+===Etymology 1.1===
+{{ar-rootbox|و ق ع}}
+
+====Pronunciation====
+{{ar-pr|وَقَعَ}}
+{{rfap|ar}}
+
+====Verb====
+{{ar-verb|I/a~a.ipass.vn:وُقُوع}}
+
+# to [[fall down]], to [[fall]]
+# to [[occur]] to the [[mind]]
+# to [[alight]] {{+obj|ar|:عَلَى<on a perch>}} {{q|of a bird}}
+# to [[kneel down]]
+# to [[lie down]]
+# to [[happen]], to [[occur]] {{+obj|ar|:لِ<to someone>}}
+#* {{RQ|ar|Quran|77|7|passage=إِنَّمَا تُوعَدُونَ '''لَوَاقِعٌ'''|t=Surely what you are promised will '''happen'''.}}
+# to be [[firm]], [[solid]], [[fortified]]
+# to be [[necessary]], [[incumbent]], [[indispensable]]
+# to [[run across]], to [[meet with]] {{+obj|ar|:عَلَى<someone>}}
+# to [[arrive]] {{+obj|ar|:إِلَى<at a location>}}
+# to [[consist]] {{+obj|ar|:فِي<of specified items>}}
+# to have [[sexual intercourse]] {{+obj|ar|:عَلَى<with someone>}} {{q|of a man}}
+# to be [[locate]]d
+
+=====Conjugation=====
+{{ar-conj|I/a~a.ipass.vn:وُقُوع}}
+
+=====Descendants=====
+* {{desc|mt|waqa'}}
+
+====Verb====
+{{ar-verb|I/a~a.ipass?.vn:وَقْع}}
+
+# to [[hurry]] [[away]], to [[depart]]
+# to [[rush]] [[upon]], to [[attack]] and [[fight]] {{+obj|ar|:بِ<someone>}}
+# to [[desist]]
+# to [[intercede]] in [[favor]] of
+# to [[sharpen]]
+
+=====Conjugation=====
+{{ar-conj|I/a~a.ipass?.vn:وَقْع}}
+
+====Verb====
+{{ar-verb|I/a~a.ipass.vn:وَقِيعَة}}
+
+# to [[slander]], to [[insult]], to [[blacken]] the [[character]] of {{+obj|ar|:فِي/:بِ<someone>}}
+
+=====Conjugation=====
+{{ar-conj|I/a~a.ipass.vn:وَقِيعَة}}
+
+===Etymology 1.2===
+
+====Pronunciation====
+{{ar-pr|وَقَّعَ}}
+
+====Verb====
+{{ar-verb|II}}
+
+# to [[apply]]
+# to [[adjust]], [[arrange]]
+# to [[sign]] {{gloss|[[put]] a [[signature]] onto}} {{qualifier|{{m|ar|عَن}} on behalf of}}
+# to [[seal]] {{gloss|[[sign]] with a [[seal]]}}
+# to [[register]]
+# to [[write down]], [[put]] into [[writing]]
+
+=====Conjugation=====
+{{ar-conj|II}}
+
+===Etymology 1.3===
+
+====Pronunciation====
+{{ar-pr|وَقْع}}
+
+====Noun====
+{{ar-noun|وَقْع|m}}
+
+# {{ar-verbal noun of|وَقَعَ|form=I}}
+# [[falling]], [[fall]], [[blow]], [[stroke]]
+# [[event]]
+# [[gravity]] of [[bearing]] or [[manners]]
+
+=====Declension=====
+{{ar-decl-noun|وَقْع}}
+
+===References===
+* {{R:ar:Dozy|volume=2|pages=829–831}}
+* {{R:ar:Freytag|volume=4|pages=494}}
+* {{R:ar:Steingass|pages=1226–1227}}
+* {{R:ar:Wahrmund|volume=2|pages=1210}}
+* {{R:ar:Wehr-4|page=1276–1277}}
+
+==Hijazi Arabic==
+{{acw-root|و ق ع}}
+
+===Etymology===
+{{ety|acw|:inh|ar:وَقَّعَ|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/waɡ.ɡaʕ/}}
+
+===Verb===
+{{acw-verb|head=وَقَّع|II|tr=waggaʕ|np=يِوَقِّع|nptr=yiwaggiʕ}}
+
+# to [[sign]]
+
+====Conjugation====
+{{acw-conj/II|و|ق|ع|w|g|ʕ}}
+
+==Persian==
+
+===Etymology===
+{{ety|fa|:bor|ar:وَقْع|text=+|tree=1}}
+
+===Pronunciation===
+{{fa-IPA|`waq'|dari=`waq',`waqa'|kbl=waq,waqa|haz=waq,waqa}}
+
+===Noun===
+{{fa-noun|cls=وَقْع}}
+
+# [[regard]], [[consideration]]
+# [[respect]], [[esteem]], [[dignity]]
+
+====Derived terms====
+{{col|fa
+|{{fa-l|وَقْع گُذَشْتَن}}
+}}
+
+====Related terms====
+{{rootsee|fa|ar|و ق ع}}
+
+===Further reading===
+* {{R:prs:Bulkin}}
+* {{R:fa:Hayyim}}
+* {{R:tg:Vozhaju}}
+
+==South Levantine Arabic==
+{{ajp-root|و ق ع}}
+
+===Etymology 1===
+{{ety|ajp|:inh|ar:وَقَعَ|text=+|tree=1}}
+
+====Pronunciation====
+* {{ajp-IPA|wiʔiʕ<p:ˈwi.ʔɪʕ><q:Urban>|wiɡiʕ<p:ˈwi.ɡɪʕ><q:Bedouin>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-وِقِع.wav|a=al-Lidd}}
+
+====Verb====
+{{ajp-verb|head=وقع|I|tr=wiʔiʕ|pres=بوقع|prestr=būʔaʕ}}
+
+# to [[fall]], to [[fall down]]
+#: {{uxa|ajp|[[وقع]] [[من]] [[شجر|شجرة]] [[و]] [[انكسر|انكسرت]] [[ايد|ايد]][[ه|ه]]. |tr= '''wiʔiʕ''' min šajara w-inkasarat ʔīdo |t=He fell from a tree and broke his hand (lit. his hand broke).}}
+# {{lb|ajp|intransitive}} to [[drop]]
+#: {{uxa|ajp|[[وقع]] [[من|منّك]] [[جزدان|الجزدان]] |tr= '''wiʔiʕ''' minnak il-juzdān |t=You dropped your wallet (lit. the wallet fell from you).}}
+
+=====Conjugation=====
+{{ajp-conj/U2|و|ق|ع|w|ʔ|ʕ}}
+
+===Etymology 2===
+{{ety|ajp|:inh|ar:وَقَّعَ|text=+|tree=1}}
+
+====Pronunciation====
+* {{ajp-IPA|waʔʔaʕ<p:ˈwaʔ.ʔaʕ><q:Urban>|waɡɡaʕ<p:ˈwaɡ.ɡaʕ><q:Bedouin>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-وَقَّع.wav|a=al-Lidd}}
+
+====Verb====
+{{ajp-verb|head=وقّع|II|tr=waʔʔaʕ|pres=بوقّع|prestr=biwaʔʔeʕ}}
+
+# to [[knock]] over, to [[drop]] (something)
+# {{lb|ajp|formal}} to [[sign]]
+
+=====Conjugation=====
+{{ajp-conj/2A|و|ق|ع|w|ʔ|ʕ}}

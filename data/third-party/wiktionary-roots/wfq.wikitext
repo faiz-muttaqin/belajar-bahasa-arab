@@ -1,0 +1,38 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to suiting and befitting.
+
+====Derived terms====
+; Verbs and verb forms
+{{ar-verb forms
+|i|I=+|I-vn-head=وَفْق, وَفِقَ
+|II=+
+|III=+
+|V=+
+|VI=+
+|VIII=+
+}}
+
+; Nouns
+* {{l|ar|وَفْق|t=sufficiency; agreement, conformity, accordance; harmony, concord||id=|pos=|tr=|g=m-s}}
+* {{l|ar|وَفقة|t=wage for piecework||id=|pos=|tr=|g=f-s}}
+* {{l|ar|تَوْفيق|t=confirmation, adaptation, accommodation; balancing, settlement, adjustment; reconciliation, mediation, arbitration, peacemaking; success, happy outcome, good fortune, prosperity||id=|pos=|tr=|g=m-s}}
+* {{l|ar|وِفاق|t=accordance, conformity; unity, concord, harmony; consent, assent; agreement, covenant||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مُوافَقة|t=agreement, conformity; accordance; correspondence, analogy; suitability, fitness; approval, consent, assent, authorisation, sanction||id=|pos=|tr=|g=f-s}}
+* {{l|ar|تَوافُق|t=coincidence, congruence; agreement, conformity||id=|pos=|tr=|g=m-s}}
+* {{l|ar|اِتِّفاق|t=coincidence, congruence; agreement, conformity; accident, chance; covenant, compact, contract; understanding, arrangement; agreement, treaty, pact||id=|pos=|tr=|g=m-s}}
+* {{l|ar|اِتِّفاقية|t=agreement, treaty; convention, concordat||id=|pos=|tr=|g=f-s}}
+
+====Adjectives====
+* {{l|ar|اَوْفَق|t=more suitable, more appropriate, fitter||id=|pos=|tr=|g=m-s}}
+* {{l|ar|اِتِّفاقي|t=accidental, fortuitous, chance; based on convention, conventional||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مُوَفَّق|t=successful, prospering, fortunate, lucky||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مُوافِق|t=accordant, congruous, consistent, concordant, corresponding, analogous; suitable, fit, appropriate; agreeable, acceptable, convenient, favourable, propitious, wholesome, beneficial, conducive||id=|pos=|tr=|g=m-s}}
+* {{l|ar|مُتَوَفِّق|t=successful, prospering, fortunate, lucky||id=|pos=|tr=|g=m-s}}
+
+===References===
+* {{R:ar:Wehr-3|وفق}}

@@ -1,0 +1,50 @@
+==Arabic==
+
+===Etymology===
+{{ar-rootbox|و ق ع}}
+{{ety|ar|id=signature|:root|و ق ع<id:root>|tree=1}}
+{{ar-verbal noun}} of {{m|ar|وَقَّعَ||to [[register]], [[sign]]}}.
+
+===Pronunciation===
+{{ar-pr|تَوْقِيع}}
+* {{rhymes|ar|iːʕ|s=2}}
+
+===Noun===
+{{ar-noun|تَوْقِيع|m|pl=+f,تَوَاقِيع}}
+
+# {{ar-verbal noun of|وَقَّعَ|form=II}}
+# [[signature]]
+#: {{synonyms|ar|إِمْضَاء}}
+# [[signing]]
+# [[applying]], [[application]]
+# [[adjusting]], [[arranging]]
+# [[registering]]
+# [[write down|writing down]]
+# [[royal]] [[signet]]
+# [[seal]] {{gloss|[[object]] used for [[signing]] a [[document]]}}
+# [[notion]], [[idea]]
+
+====Declension====
+{{ar-decl-noun|تَوْقِيع|pl=تَوْقِيعَات|pl2=تَوَاقِيع}}
+
+====References====
+* {{R:ar:Steingass}}
+* {{R:ar:Wehr-4}} <!-- only for pl -->
+
+==Hijazi Arabic==
+{{acw-root|و ق ع}}
+
+===Etymology===
+{{ety|acw|:lbor|ar:تَوْقِيع|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/taw.ɡiːʕ/|[taw.qiːʕ]}} {{q|[q] pronunciation}}
+
+===Noun===
+{{acw-noun|g=m|tr=tawgīʕ|pl=تَوَاقِيع|pltr=tawāgīʕ|pl2=تَوْقيعات|pl2tr=tawgīʕāt}}
+
+# [[signature]]
+# [[dropping]]
+
+====Usage notes====
+Both [q] and [g] are common pronunciations.

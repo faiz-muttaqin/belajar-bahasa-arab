@@ -1,0 +1,28 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[passing]], [[going by]]
+
+====Derived terms====
+{{ar-verb forms|م|ر|ر|a|I=+|II=+|IV=+|X=+}}
+* {{l|ar|مَرّ}}
+* {{l|ar|مَرَّة}}
+* {{l|ar|مُرُور}}
+* {{l|ar|اِسْتِمْرَارِيَّة}}
+* {{l|ar|مَمَرّ|t=transition, passage}}
+
+===Root===
+{{ar-root}}
+
+# related to being [[bitter]]
+
+====Derived terms====
+* {{l|ar|مَرَارَة|t=gall bladder; bitterness}}
+* {{l|ar|مِرَّة|t=gall, bile}}
+* {{l|ar|مُرّ|t=bitter}}
+** {{l|ar|مُرَّان|t=[[ash tree]]}}
+* {{l|ar|مَرِير|t=tenacious; bitter}}
+* {{l|ar|أَمَرّ|t=firmer; bitterer}}

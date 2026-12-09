@@ -1,0 +1,32 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Related to {{cog|he|ק־ב־ל}}, whence {{m|he|קבלה}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[front]] or [[acceptance]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|i|I=to accept
+|I-vn-head=قَبُول
+|I-pp=+
+|II=to kiss
+|II-pp=+
+|II-vn=[[kissing]]
+|III=+
+|III-pp=+
+|IV=+
+|IV-pp=+
+|V=+
+|VI=+
+|VIII=+
+|X=+
+}}
+
+; Nouns and adjectives
+* {{l|ar|قَابِلِيَّة|t=predisposition, receptivity}}
+* {{l|ar|قُبْلَة|g=f|pos=noun|t=[[kiss]]}}

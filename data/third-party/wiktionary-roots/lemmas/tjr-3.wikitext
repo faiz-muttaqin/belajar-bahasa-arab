@@ -1,0 +1,21 @@
+==Arabic==
+
+===Etymology===
+{{ar-rootbox|ت ج ر}}
+{{ety|ar|id=store|:root|ت ج ر<id:root>|tree=1}}
+{{ar-noun of place}} from the verb {{m|ar|تَجَرَ}}.
+
+===Pronunciation===
+{{ar-pr|مَتْجَر}}
+
+===Noun===
+{{ar-noun|مَتْجَر|m|pl=مَتَاجِر}}
+
+# [[store]]
+# [[department store]]
+
+====Declension====
+{{ar-decl-noun|مَتْجَر|pl=مَتَاجِر}}
+
+====Synonyms====
+* {{l|ar|سُوق}}

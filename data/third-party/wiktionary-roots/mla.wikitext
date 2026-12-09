@@ -1,0 +1,17 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[filling]]
+
+====Derived terms====
+{{ar-verb forms|م|ل|ء|a|I=to [[fill]]|I-vn-head=مَلْء,مَلْأَة,مِلْأَة|I-ap=+|I-pp=+}}
+{{ar-verb forms|م|ل|ء|u|I=to be [[filled]]|I-vn-head=مَلَاءَة,مَلَاء|I-ap=+|I-pp=+
+|III=+
+|V=+
+|VI=+
+|VIII=+
+|X=+}}
+* {{l|ar|مَلآن}}

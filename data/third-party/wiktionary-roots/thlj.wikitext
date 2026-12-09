@@ -1,0 +1,33 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[snow]]
+
+====Derived terms====
+{{ar-verb forms|a|
+I=to [[snow]]
+|I2-pp=-
+|I2=to be [[delight]]ed, to be [[gladden]]ed
+|I2-pv=i
+|I-vn-head=ثَلْج
+|I2-vn-head=ثَلَج
+|I3-pv=a|I3=+|I3-vn-head=ثُلُوج
+|II=to [[freeze]], to [[refrigerate]], to [[cool down]]
+|IV=to reach upon snow; to snow; to cool, to make cold}}
+
+* {{l|ar|ثَلْج|t=snow}}
+* {{l|ar|ثَلَّاج|t=snow dealer}}
+* {{l|ar|ثَلَّاجَة|t=snow machine}}
+* {{l|ar|مَثْلَجَة|t=snow container, icebox, refrigerator}}
+
+===References===
+* {{R:ar:Dozy|volume=1|page=163}}
+* {{R:ar:Freytag|volume=1|pages=225–226}}
+* {{R:ar:Kazimirski|volume=1|pages=233–234}}
+* {{R:ar:Lane|pages=349–350}}
+* {{R:ar:Wehr-4|page=127}}
+
+{{C|ar|Snow}}

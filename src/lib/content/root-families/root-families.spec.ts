@@ -41,7 +41,7 @@ describe('curated root families', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
 	});
 
-	it('cover each listed root once (pilot, KA-05 waves 1 and 2), with the slug of the list', () => {
+	it('cover each listed root once (pilot, KA-05 waves 1 to 3), with the slug of the list', () => {
 		for (const { root, slug } of ALL_ROOTS) {
 			const family = rootFamilies.find((item) => item.root === root);
 			expect(family?.slug, root).toBe(slug);

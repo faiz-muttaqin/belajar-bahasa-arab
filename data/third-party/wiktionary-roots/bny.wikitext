@@ -1,0 +1,35 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[build]]ing}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+|I-vn-head=بِنَاء, بُنْيَان,بِنَايَة
+|II=+
+|III=+
+|IV=+
+|V=+
+|VI=+
+|VII=+
+|VIII=+
+}}
+
+; Nouns
+* {{l|ar|بِنَائِيّ|t=related to building}}
+* {{l|ar|بِنْيَة}}, {{l|ar|بُنْيَة|t=structure}}
+** {{l|ar|بِنْيَوِيّ}}, {{l|ar|بُنْيَوِيّ|t=structural}}
+** {{l|ar|بِنْيَوِيَّة}}, {{l|ar|بُنْيَوِيَّة|t=structuralism}}
+* {{l|ar|بِنَايَة}}
+* {{l|ar|بَنَّاء|t=builder|pos={{ar-occupational noun|lc=1|nocat=1}}}}
+* {{l|ar|مَبْنًى|t=construction}}
+** {{l|ar|مَبَانٍ}}
+* {{l|ar|بِنَاء|t=building}}
+** {{l|ar|أَبْنِيَة|t=buildings}}
+
+===References===
+{{R:ar:Wehr-4|بنى}}

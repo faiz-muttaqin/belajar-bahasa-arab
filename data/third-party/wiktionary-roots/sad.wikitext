@@ -1,0 +1,20 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|he|ס־ע־ד||support}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[happiness]]
+# related to [[help]], [[assist]]
+
+====Derived terms====
+* '''[[Appendix:Arabic_verbs#Form_I|Form I]]''': {{l|ar|سُعِدَ|t=to be happy, to be lucky, to be successful}}
+** Verbal noun: {{l|ar|سَعْد|t=good fortune, luck}}, {{l|ar|سَعَادَة|t=happiness, luck, good fortune}}
+** Passive participle: {{l|ar|مَسْعُود|t=happy}}
+{{ar-verb forms|س|ع|د|a|I=to be fortunate, to be propitious|I-vn-head=سَعْد,سُعُود|I2-pv=i|I2=to be happy, to be lucky, to be successful|I2-vn-head=سَعْد,سَعَادَة|III=to help, to assist|III-vn=help|III-ap=assistant|IV=+}}
+
+; Adjectives
+* {{l|ar|سَعِيد|t=happy}}

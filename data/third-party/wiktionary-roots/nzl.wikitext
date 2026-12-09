@@ -1,0 +1,26 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[descending]]
+# Related to [[lodging]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|ن|ز|ل|a|I=+|I-vn-head=نُزُول|II=+|III=+|IV=+|V=+|VI=+|X=+}}
+
+; Nouns
+* {{l|ar|نَزْل|g=m|t=[[lodge]]}}
+* {{l|ar|نَزْلَة|g=f|t=[[cold]]}}
+* {{l|ar|نِزَالَة|g=f|t=[[settlement]]}}
+* {{l|ar|نَزِيل|g=m|t=[[lodger]]}}
+* {{l|ar|مَنْزِل|g=m|t=[[house]]}}
+* {{l|ar|مَنْزِلَة|g=f|t=[[rank]]}}
+* {{l|ar|نَازِلَة|g=f|t=[[calamity]]}}
+* {{l|ar|اَلتَّنْزِيل الْعَزِيز}}
+
+; Adjectives
+* {{l|ar|تَنَازُلِيّ}}
+** {{l|ar|عَدّ تَنَازُلِيّ|t=[[countdown]]}}

@@ -1,0 +1,20 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[might]], [[power]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|u|I=to have {{l|en|power}}|I-vn-head=مَكَانَة|II=to {{l|en|empower}}|IV=to {{l|en|empower}}|V=to gain power|X=to gain foot; to gain power}}
+
+; Nouns
+* {{l|ar|مُكْنَة}}, {{l|ar|مَكِنَة|t=power}}
+
+; Adjectives
+* {{l|ar|مَكِين|t=solid, powerful}}; pl. {{l|ar|مُكَنَاء}}
+
+===References===
+* {{R:ar:Kazimirski|volume=2|pages=1139–1140}}

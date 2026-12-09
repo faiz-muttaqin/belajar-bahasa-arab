@@ -1,0 +1,29 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# relating to [[difference]] or [[change]]
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+|I-vn-head=غَيْرَة|I-pv=a
+|II=+
+|III=+
+|IV=+
+|V=+
+|VI=+
+}}
+
+; Nouns
+* {{l|ar|غَيْر}}
+** {{l|ar|غَيْرِيّ}}
+* {{l|ar|غِيَار}}
+* {{l|ar|غَيُور}}
+* {{l|ar|غَيْرَان}}
+* {{l|ar|تَغْيِيرَة}}
+
+===References===
+{{R:ar:Wehr-4|غَار (غير)}}

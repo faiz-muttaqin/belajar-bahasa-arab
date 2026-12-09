@@ -1,0 +1,82 @@
+{{also|تأجر|تأخر}}
+
+==Arabic==
+{{ar-rootbox|ت ج ر}}
+
+===Etymology 1.1===
+{{ety|ar|id=trader|:bor|syc:ܬܓܪܐ<tr:taggārā>|:root|ت ج ر|tree=+}}
+{{bor+|ar|syc|ܬܓܪܐ|tr=taggārā}}; perhaps it was loaned as {{m|ar|تُجَّار}}, which was then analyzed as a plural for a singular {{m|ar|تَاجِر}} to be derived by {{bf|ar|nocap=1}}.
+The Syriac descends through a form ''*tangār'' from {{der|ar|akk|tamkārum|𒁮𒃼|tr=tamkārum|t=trader}}. {{doublet|ar|مَاكِر<t:planner, schemer>}}.
+
+====Pronunciation====
+{{ar-pr|تَاجِر}}
+
+====Noun====
+{{ar-noun+|تَاجِر|m|pl=+,تُجَّار}}
+
+# {{active participle of|ar|تَجَرَ}}:
+# [[merchant]], [[trader]], [[businessman]], [[dealer]]
+#* {{quote-book|ar|year=a. 1400|chapter=ar:فلما كانت الليلة ٢٤٩ - حكاية علاء الدين أبي الشامات|chapterurl= https://cms-dev.hindawi.org/books/36973840/120/ |editor=|editors=|title=ar:ألف ليلة وليلة|volume=2|publisher=Hindawi Foundation|page=379|location=Windsor, UK|isbn=978-1-5273-2500-5|trans-title={{w|One Thousand and One Nights}}|year_published=2022|passage=قالت: بلغني أيها الملك السعيد، أنه كان في قديم الزمان وسالف العصر والأوان رجل تاجر بمصر يقال له شمس الدين، وكان من أحسن التجار، وأصدقهم مقالًا،{{…}}
+|translation=}}
+
+=====Declension=====
+{{ar-decl-gendered-noun|تَاجِر|pl=تَاجِرُونَ|pl2=تُجَّار|f=تَاجِرَة|fpl=تَاجِرَات|fpl2=تَوَاجِرُ}}
+
+=====Descendants=====
+{{col-top|2|desc}}
+* {{desc|pga|tajir}}
+* {{desc|az|tacir|bor=1}}
+* {{desc|ms|tajir|bor=1}}
+** {{desc|id|tajir}}
+* {{desc|fa|تاجر|bor=1}}
+* {{desc|ota|تاجر|bor=1}}
+** {{desc|tr|tacir}}
+* {{desc|sw|tajiri|bor=1}}
+* {{desc|so|taajir|bor=1}}
+* {{desc|tk|täjir|bor=1}}
+* {{desc|uz|tojir|bor=1}}
+
+{{q|via plural form {{m|ar|تُجَّار}}}}:
+* {{desc|fa|تجار|tr={{fa-xlit|تُجَّار}}|bor=1}}
+** {{desctree|ota|تجار|tr=tüccar|bor=1}}
+** {{desc|tk|tüçjar|bor=1}}
+* {{desc|shi-med|*اَتَجَّارْ|tr=ateggar|bor=1}}
+{{col-bottom}}
+
+===Etymology 1.2===
+{{ety|ar|id=to trade|:denominal|تَاجِر<id:trader>|text=+|tree=1}}
+
+====Pronunciation====
+{{ar-pr|تَاجَرَ}}
+
+====Verb====
+{{ar-verb|III.pass.vn:+}}
+
+# to [[trade]]
+
+=====Conjugation=====
+{{ar-conj|III.pass.vn:+}}
+
+===References===
+* {{R:ar:Fraenkel|page=181}}
+* {{R:sem:Lipinski|page=568 Nr. 64.4}}
+
+{{C|ar|Occupations}}
+
+==Persian==
+
+===Etymology===
+{{ety|fa|:bor|ar:تَاجِر|text=+|tree=1}}
+
+===Pronunciation===
+{{fa-IPA|tāˈjir}}
+
+===Noun===
+{{fa-noun|tr=tâjer|pl=تجار|pltr=tojjâr|pl2=تاجرها|pl3=تاجران}}
+
+# [[merchant]], [[businessman]]
+#: {{uxa|fa|چرا ایران برای '''تجار''' چینی جذاب است؟|tr=čerâ irân barâ-ye '''tojjâr'''-e čini jazzâb ast?|t=Why is Iran attractive for Chinese '''businessmen'''?}}
+#* {{quote-book|fa|title=fa:دیوان امیر معزی|year=c. 1100|author=Amīr Mu'izzī|chapter=Qaṣīda 146|url=https://ganjoor.net/amir/ghasa/sh146|text=دل تو هست دریای گهر بار<br>منم بر ساحل دریا چو '''تاجر'''|tr=dil-i tu hast daryā-yi guhar bār<br>man-am bar sāhil-i daryā čū '''tājir'''|t=Your heart is a sea that rains jewels;<br>I am on the seashore like a '''merchant'''.|footer=(Classical Persian transliteration)}}
+
+===Further reading===
+* {{R:NPED}}

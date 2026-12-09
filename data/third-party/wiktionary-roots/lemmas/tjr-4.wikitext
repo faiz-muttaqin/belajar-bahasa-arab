@@ -1,0 +1,92 @@
+{{also|تخر|بجز|تجز|بحر|بَجَر}}
+==Arabic==
+
+===Etymology 1.1===
+{{ar-rootbox|ت ج ر}}
+
+{{bf|ar|تَاجِر|t=trader}}, which see. {{doublet|ar|مَكَرَ<t:to scheme, plot>}}.
+
+====Pronunciation====
+{{ar-pr|تَجَرَ}}
+
+====Verb====
+{{ar-verb|I/a~u.ipass?.vn:تَجْر,تِجَارَة,مَتْجَر}}
+
+<!-- This defn not in Steingass, Lane or Wehr
+
+# to be [[adjacent]], [[neighbour]]/[[neighbor]] -->
+# to [[trade]], to [[traffic]], to [[practice]] [[commerce]]
+
+=====Conjugation=====
+{{ar-conj|I/a~u.ipass?.vn:تَجْر,تِجَارَة,مَتْجَر}}
+
+=====References=====
+* {{R:ar:Lane}}
+
+===Etymology 1.2===
+
+====Noun====
+{{ar-noun|تَجْر|m}}
+
+# {{ar-verbal noun of|تَجَرَ|form=I}}
+
+=====Declension=====
+{{ar-decl-noun|تَجْر}}
+
+===Etymology 2.1===
+
+====Verb====
+{{ar-verb form|+جار<I>}}
+
+===Etymology 3.1===
+
+====Verb====
+{{ar-verb form|+أجار<IV>}}
+
+===Etymology 4.1===
+
+====Verb====
+{{ar-verb form|+جر<I>}}
+
+===Etymology 4.2===
+
+====Verb====
+{{ar-verb form|+أجر<IV>}}
+
+===Etymology 5.1===
+
+====Verb====
+{{ar-verb form|+جرى<I>}}
+
+===Etymology 5.2===
+
+====Verb====
+{{ar-verb form|+جرى<II>}}
+
+===Etymology 5.3===
+
+====Verb====
+{{ar-verb form|+أجرى<IV>}}
+
+===Etymology 6===
+
+====Verb====
+{{ar-verb form|+وجر<I>}}
+
+==Persian==
+
+===Alternative forms===
+* {{alt|fa|تچر|tr=tačar}}
+* {{alt|fa|تزر|tr=tazar}}
+
+===Etymology===
+From {{uder|fa|ira-mid|-}} (compare Manichaean {{cog|xpr|𐫎𐫝𐫡|ts=*tažar|t=palace, dwelling}}), from {{uder|fa|peo|𐎫𐎨𐎼|ts=tačara-||palace}}. Akin to {{cog|xcl|տաճար|}}, {{cog|oge|ტაძარი}}, {{m|oge|ტაზარი}} and {{cog|ar|طَزَر}}, Iranian borrowings.
+
+===Noun===
+{{fa-noun|tr=tajar}}
+
+# winter house; [[storehouse]]
+# [[castle]]
+
+====References====
+* {{R:STEIN|تجر}}

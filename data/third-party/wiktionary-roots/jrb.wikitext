@@ -1,0 +1,32 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[scratch]]ing
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|i|I=to have [[mange]]; to be [[rusty]]|
+|I-vn-head=جَرَب|I-vn=[[mange]], [[scurvy]]; [[rust]]
+|II=to [[experience]], [[try]], conduct a [[trial]]|II-vn-head=تَجْرِيب,تَجْرِبَة
+|IV=to have [[mangy]] cattle, to infect with [[mange]]
+|V=to be tried, tested}}
+
+; Nouns and adjectives
+* {{l|ar|جَرِيب|g=m|t=a division of cropland}}
+* {{l|ar|تَجْرِبَة|g=f|t=[[test]], [[trial]]}}, pl. {{l|ar|تَجَارِب}}
+* {{l|ar|تَجْرِيب|g=m|t=[[experimentation]]}}
+** {{l|ar|تَجْرِيبِيّ||t=[[empirical]], [[experimental]]}}
+** {{l|ar|تَجْرِيبِيَّة|g=f|t=[[empiricism]]}}
+* {{l|ar|مُجَرِّب|g=m|t=[[tester]]}}
+* {{l|ar|جَرِب|t=mangy}}
+* {{l|ar|أَجْرَب|t=mangy}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=180–181}}
+* {{R:ar:Freytag|volume=1|pages=261–262}}
+* {{R:ar:Kazimirski|volume=1|pages=273–274}}
+* {{R:ar:Lane|pages=402–404}}
+* {{R:ar:Wehr-5-de|pages=173–174}}
