@@ -25,6 +25,7 @@ import {
 } from '#lib/domain/grammar/verb-paradigms.js';
 import type { VerbMood } from './sentence-rules.js';
 import { wiktionaryPage } from './frame-verbs.js';
+import { publishedVocabulary } from './vocabulary.js';
 
 const genders: Record<string, Gender> = { m: 'masculine', f: 'feminine' };
 const numbers: Record<string, GrammaticalNumber> = { sg: 'singular', du: 'dual', pl: 'plural' };
@@ -50,6 +51,11 @@ export function feat(spec: string): MorphFeatures {
 	}
 	return f;
 }
+
+const vocabularyById = new Map(
+	[...publishedVocabulary('msa'), ...publishedVocabulary('harian')].map((item) => [item.id, item])
+);
+const vocabularySources = (id: string): readonly string[] => vocabularyById.get(id)?.sources ?? [];
 
 const KAIKKI = 'https://kaikki.org/dictionary/Arabic/index.html';
 
@@ -77,6 +83,9 @@ export function sourcesFor(slots: readonly SlotMeta[]): string[] {
 	for (const slot of slots) {
 		const url = lexemeSource[slot.lexemeId] ?? wiktionaryPage(slot.lexemeId);
 		if (url) urls.add(url);
+		// A vocabulary word without an entry above brings the sources of its own entry.
+		if (!url && slot.lexemeId.startsWith('msa-'))
+			for (const source of vocabularySources(slot.lexemeId)) urls.add(source);
 		if (slot.basis === 'paradigm-form') {
 			const page = paradigmVerb(slot.lexemeId)?.page;
 			if (page) urls.add(page);
@@ -146,7 +155,9 @@ export function paradigmCell(
 	verbId: string,
 	voice: ParadigmVoice,
 	tense: ParadigmTense,
-	person: PersonKey
+	person: PersonKey,
+	/** A prefixed conjunction written as one token: the Arabic is clitic + cell. */
+	clitic?: 'وَ' | 'فَ'
 ): ParadigmCell {
 	const result = resolveParadigmForm({ verbId, voice, tense, person });
 	if (!result.ok)
@@ -161,7 +172,7 @@ export function paradigmCell(
 					? 'subjunctive'
 					: undefined;
 	return {
-		arabic: result.form.text,
+		arabic: (clitic ?? '') + result.form.text,
 		mood,
 		marker: mood ? endingMarker(mood, person, result.verb.verbClass, result.form.text) : undefined,
 		meta: {
@@ -169,7 +180,8 @@ export function paradigmCell(
 			wordClass: 'verb',
 			features: { aspect, voice, person: personNumber, gender, number },
 			basis: 'paradigm-form',
-			paradigm: { voice, tense, person }
+			paradigm: { voice, tense, person },
+			...(clitic ? { clitic, stem: result.form.text } : {})
 		}
 	};
 }

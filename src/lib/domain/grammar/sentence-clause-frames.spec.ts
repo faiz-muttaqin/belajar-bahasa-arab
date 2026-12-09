@@ -637,7 +637,8 @@ describe('D-05b/c lineage: forms come from recorded data', () => {
 		const audit =
 			readFileSync('docs/data/dynamic-clauses-d05bc-audit.md', 'utf8') +
 			readFileSync('docs/data/g05-static-card-frames-audit.md', 'utf8') +
-			readFileSync('docs/data/dynamic-paradigm-frames-audit.md', 'utf8');
+			readFileSync('docs/data/dynamic-paradigm-frames-audit.md', 'utf8') +
+			readFileSync('docs/data/dynamic-remaining-audit.md', 'utf8');
 		for (const kind of ['sentence', 'clause'] as const)
 			for (const frame of frameRegistry(kind))
 				expect(audit, frame.id).toContain('`' + frame.id + '`');

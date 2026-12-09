@@ -20,7 +20,7 @@ export type ClauseFrame = FrameDef<ClauseExample, ClauseTemplate>;
 
 export type Part = { token: ClauseToken; slot: SlotMeta };
 
-const noun = (
+export const noun = (
 	arabic: string,
 	gloss: string,
 	role: string,
@@ -248,7 +248,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 				noun('الطَّالِبَةُ', 'siswi itu', 'Fā‘il', 'raf', 'ḍamma', 'curr-talibah', 'f sg def'),
 				noun('الْكِتَابَ', 'buku itu', 'Maf‘ūl bih', 'nasb', 'fatḥa', 'msa-kitab', 'm sg def')
 			]),
-			span('join', 'link', 'وَ tersambung pada fi‘il kedua', [
+			span('join', 'link', 'وَ melekat (tanpa spasi) pada fi‘il kedua', [
 				variantVerb(
 					'وَكَتَبَتِ',
 					'dan telah menulis',
@@ -259,7 +259,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 					{ clitic: 'وَ', stem: 'كَتَبَتِ' }
 				)
 			]),
-			span('next', 'main', 'Tindakan kedua, fā‘il tersirat هِيَ', [
+			span('next', 'main', 'Objek tindakan kedua', [
 				noun('الدَّرْسَ', 'pelajaran itu', 'Maf‘ūl bih', 'nasb', 'fatḥa', 'curr-dars', 'm sg def')
 			])
 		],
@@ -278,20 +278,25 @@ export const clauseFrames: readonly ClauseFrame[] = [
 				noun('الْحَارِسُ', 'penjaga itu', 'Fā‘il', 'raf', 'ḍamma', 'curr-haris', 'm sg def'),
 				noun('الْبَابَ', 'pintu itu', 'Maf‘ūl bih', 'nasb', 'fatḥa', 'bab', 'm sg def')
 			]),
-			span('join', 'link', 'وَ tersambung pada fi‘il kedua yang lazim, fā‘il tersirat هُوَ', [
-				variantVerb(
-					'وَدَخَلَ',
-					'dan masuk',
-					'وَ + fi‘il māḍī lazim',
-					'wikt-dakhala',
-					'3 m sg perf act',
-					'دَخَلَ',
-					{ clitic: 'وَ', stem: 'دَخَلَ' }
-				)
-			])
+			span(
+				'join',
+				'link',
+				'وَ melekat (tanpa spasi) pada fi‘il kedua (fi‘il lāzim, tanpa objek), fā‘il tersirat هُوَ',
+				[
+					variantVerb(
+						'وَدَخَلَ',
+						'dan masuk',
+						'وَ + fi‘il māḍī lāzim',
+						'wikt-dakhala',
+						'3 m sg perf act',
+						'دَخَلَ',
+						{ clitic: 'وَ', stem: 'دَخَلَ' }
+					)
+				]
+			)
 		],
 		'Penjaga itu membuka pintu dan masuk.',
-		'وَدَخَلَ satu token. دَخَلَ dipakai lazim pada contoh ini, jadi tidak ada objek kedua; pelakunya tetap penjaga yang sama.',
+		'وَدَخَلَ ditulis tanpa spasi, terdiri atas dua kata: وَ dan دَخَلَ. دَخَلَ dipakai secara lāzim (tanpa objek) pada contoh ini, jadi tidak ada objek kedua; pelakunya tetap penjaga yang sama.',
 		own('فَتَحَ dari D-03; دَخَلَ adalah token contoh G-05 (then-sequence), وَ ditambahkan penulis.')
 	),
 	authored(
@@ -305,7 +310,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 				noun('الْوَلَدُ', 'anak laki-laki itu', 'Fā‘il', 'raf', 'ḍamma', 'msa-walad', 'm sg def'),
 				noun('الرِّسَالَةَ', 'surat itu', 'Maf‘ūl bih', 'nasb', 'fatḥa', 'msa-risalah', 'f sg def')
 			]),
-			span('join', 'link', 'وَ tersambung pada fi‘il kedua', [
+			span('join', 'link', 'وَ melekat (tanpa spasi) pada fi‘il kedua', [
 				variantVerb(
 					'وَقَرَأَ',
 					'dan membaca',
@@ -316,7 +321,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 					{ clitic: 'وَ', stem: 'قَرَأَ' }
 				)
 			]),
-			span('next', 'main', 'Tindakan kedua, fā‘il tersirat هُوَ', [
+			span('next', 'main', 'Objek tindakan kedua', [
 				noun('الْكِتَابَ', 'buku itu', 'Maf‘ūl bih', 'nasb', 'fatḥa', 'msa-kitab', 'm sg def')
 			])
 		],
@@ -414,7 +419,7 @@ export const clauseFrames: readonly ClauseFrame[] = [
 			])
 		],
 		'Murid itu hadir, kemudian duduk.',
-		'ثُمَّ menunjukkan urutan; kedua fi‘il dipakai lazim pada contoh ini dan memakai pelaku yang sama.',
+		'ثُمَّ menunjukkan urutan; kedua fi‘il dipakai tanpa objek pada contoh ini dan memakai pelaku yang sama.',
 		own('Semua token adalah token contoh G-05 yang sudah ada.')
 	),
 

@@ -38,12 +38,15 @@
 
 	let example = $derived(composeParadigmExample(selection));
 	let sources = $derived([...new Set(example.evidence.flatMap((item) => item.sourceUrls))]);
-	const sourceLabel = (url: string) => {
+	const sourceParts = (url: string) => {
 		try {
-			const page = decodeURIComponent(new URL(url).pathname.split('/').pop() ?? '');
-			return new URL(url).hostname + ': ' + page;
+			const parsed = new URL(url);
+			return {
+				host: parsed.hostname,
+				page: decodeURIComponent(parsed.pathname.split('/').pop() ?? '')
+			};
 		} catch {
-			return url;
+			return { host: url, page: '' };
 		}
 	};
 	let persons = $derived(personOptions(selection));
@@ -298,7 +301,9 @@
 						href={url}
 						target="_blank"
 						rel="noopener noreferrer"
-						class="underline hover:text-foreground">{sourceLabel(url)}</a
+						class="underline hover:text-foreground"
+						>{sourceParts(url).host}{#if sourceParts(url).page}:
+							<MixedText text={sourceParts(url).page} />{/if}</a
 					>
 				{/each}
 			</p>

@@ -55,7 +55,7 @@ export const n = (
 ) => nominal('noun', arabic, gloss, role, detail, irab, marker, lexemeId, features, from);
 
 /** Adjective used as khabar or predicate. */
-const a = (
+export const a = (
 	arabic: string,
 	gloss: string,
 	role: SentenceRole,
