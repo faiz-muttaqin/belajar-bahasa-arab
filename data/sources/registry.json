@@ -298,7 +298,7 @@
 			"checkedOn": "2026-12-01",
 			"useType": "rujukan-konsep",
 			"usedBy": ["/kaidah/masdar/"],
-			"note": "Konsep maṣdar sebagai verbal noun. Tidak memuat pola maṣdar bentuk turunan (G-02 audit lanjutan)."
+			"note": "Konsep maṣdar sebagai verbal noun. Tidak memuat pola maṣdar bentuk turunan (G-02 audit lanjutan). Buku Elementary Arabic adalah salinan LibreTexts dari MSU Elementary Arabic II yang audit awal #55 catat NC; halaman ini hanya rujukan konsep tanpa teks yang disalin (docs/data/oer-crosswalk.md, aturan E3)."
 		},
 		{
 			"id": "lt-level4-2-06",
