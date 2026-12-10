@@ -87,24 +87,24 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 
 Unit order follows ADR-004 D-4. Can-do goals are drafts; outcomes and evidence per node are in [CURRICULUM_COMPARISON.md §5](../research/CURRICULUM_COMPARISON.md#5-competency-records).
 
-| Unit       | Nodes                          | D-4 step                                       | Draft can-do (Indonesian learner voice)                                                                                    |
-| ---------- | ------------------------------ | ---------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| U1         | CB-01 (+ CB-02 optional panel) | Unit 1: core shalat words                      | "Saya tahu arti kata inti yang saya ucapkan dalam shalat."                                                                 |
-| U2         | CB-03, CB-04                   | Pointing words with question words             | "Saya bisa memahami 'ini apa?' dan 'ini siapa?' tentang benda di sekitar."                                                 |
-| U3         | CB-05, CB-06                   | Definite al- (nominal sentence inserted by us) | "Saya bisa membedakan 'sebuah buku' dan 'buku tertentu', dan memahami kalimat pendek tanpa 'adalah'."                      |
-| U4         | CB-07, CB-08                   | Huruf jarr and pronouns                        | "Saya bisa memahami di mana sesuatu berada dan siapa yang dibicarakan."                                                    |
-| U5         | CB-09                          | Iḍāfah                                         | "Saya bisa memahami milik siapa sesuatu."                                                                                  |
-| U6         | CB-10                          | Feminine pointing words                        | "Saya mengenali kata tunjuk untuk kata berjenis feminin."                                                                  |
-| U7         | CB-11                          | Adjective phrase                               | "Saya bisa memahami deskripsi singkat sebuah benda."                                                                       |
-| U8         | CB-12                          | Attached pronouns                              | "Saya bisa memahami 'bukuku', 'bukumu' dan sejenisnya."                                                                    |
-| U9         | CB-13, CB-14                   | Most frequent verbs                            | "Saya memahami kata kerja paling sering dan siapa melakukan apa."                                                          |
-| U10        | CB-15, CB-16                   | Not in D-4 (consolidation)                     | "Saya bisa membedakan aksi lampau dan bukan lampau, dan menjelaskan ism, fiʿl, ḥarf dengan contoh."                        |
-| Thread     | CB-19                          | Not in D-4                                     | Each function word is introduced when it first appears in a unit.                                                          |
-| Backlog    | CB-17, CB-18, CB-20, CB-21     | Not in D-4                                     | Old B-list items kept as can-do backlog (D-4 point 3).                                                                     |
-| KB-02 (L1) | CB-25                          | Not in D-4 (KB-02)                             | "Saya bisa memahami pertanyaan tentang tempat, asal, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh." |
-| KB-02 (L3) | CB-26                          | Not in D-4 (KB-02)                             | "Saya bisa membaca angka, jam, hari dan bulan pada pesan pendek."                                                          |
-| Reference  | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                          |
-| Jalur A    | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                   |
+| Unit       | Nodes                          | D-4 step                                       | Draft can-do (Indonesian learner voice)                                                                                             |
+| ---------- | ------------------------------ | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| U1         | CB-01 (+ CB-02 optional panel) | Unit 1: core shalat words                      | "Saya tahu arti kata inti yang saya ucapkan dalam shalat."                                                                          |
+| U2         | CB-03, CB-04                   | Pointing words with question words             | "Saya bisa memahami 'ini apa?' dan 'ini siapa?' tentang benda di sekitar."                                                          |
+| U3         | CB-05, CB-06                   | Definite al- (nominal sentence inserted by us) | "Saya bisa membedakan 'sebuah buku' dan 'buku tertentu', dan memahami kalimat pendek tanpa 'adalah'."                               |
+| U4         | CB-07, CB-08                   | Huruf jarr and pronouns                        | "Saya bisa memahami di mana sesuatu berada dan siapa yang dibicarakan."                                                             |
+| U5         | CB-09                          | Iḍāfah                                         | "Saya bisa memahami milik siapa sesuatu."                                                                                           |
+| U6         | CB-10                          | Feminine pointing words                        | "Saya mengenali kata tunjuk untuk kata berjenis feminin."                                                                           |
+| U7         | CB-11                          | Adjective phrase                               | "Saya bisa memahami deskripsi singkat sebuah benda."                                                                                |
+| U8         | CB-12                          | Attached pronouns                              | "Saya bisa memahami 'bukuku', 'bukumu' dan sejenisnya."                                                                             |
+| U9         | CB-13, CB-14                   | Most frequent verbs                            | "Saya memahami kata kerja paling sering dan siapa melakukan apa."                                                                   |
+| U10        | CB-15, CB-16                   | Not in D-4 (consolidation)                     | "Saya bisa membedakan aksi lampau dan bukan lampau, dan menjelaskan ism, fiʿl, ḥarf dengan contoh."                                 |
+| Thread     | CB-19                          | Not in D-4                                     | Each function word is introduced when it first appears in a unit.                                                                   |
+| Backlog    | CB-17, CB-18, CB-20, CB-21     | Not in D-4                                     | Old B-list items kept as can-do backlog (D-4 point 3).                                                                              |
+| KB-02 (L1) | CB-25                          | Not in D-4 (KB-02)                             | "Saya bisa memahami pertanyaan tentang tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh." |
+| KB-02 (L3) | CB-26                          | Not in D-4 (KB-02)                             | "Saya bisa membaca angka, jam, hari dan bulan pada pesan pendek."                                                                   |
+| Reference  | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                   |
+| Jalur A    | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                            |
 
 ### Cakupan bacaan tingkat menengah
 

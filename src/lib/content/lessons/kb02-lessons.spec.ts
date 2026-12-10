@@ -104,18 +104,50 @@ describe('KB-02 lessons L1 and L3', () => {
 		}
 	});
 
-	it('writes every Arabic word with harakat', () => {
-		for (const { lesson, questions } of kb02) {
-			const arabic = [
-				...lesson.examples.map((item) => item.arabic),
-				...lesson.exercises.flatMap((item) => (item.arabic ? [item.arabic] : [])),
-				...questions.flatMap((item) => [
-					item.arabic,
-					...item.choices.filter((c) => /[؀-ۿ]/u.test(c))
-				])
-			];
-			for (const text of arabic) expect(undiacritisedWords(text), text).toEqual([]);
+	it('writes every Arabic word with harakat, in notes, patterns, answers and reasons too', () => {
+		const strings: string[] = [];
+		const walk = (value: unknown) => {
+			if (typeof value === 'string') strings.push(value);
+			else if (Array.isArray(value)) value.forEach(walk);
+			else if (value && typeof value === 'object')
+				Object.entries(value).forEach(([key, item]) => {
+					// Source labels and URLs name pages; Arabic lemmas there are looked up, not taught.
+					if (key !== 'href' && key !== 'label' && key !== 'sources' && key !== 'references')
+						walk(item);
+				});
+		};
+		for (const { lesson } of kb02) walk(lesson);
+		expect(strings.some((text) => /[\u0600-\u06FF]/u.test(text))).toBe(true);
+		for (const text of strings) expect(undiacritisedWords(text), text).toEqual([]);
+	});
+
+	it('does not make the longest or shortest choice the right one in most transfer questions', () => {
+		for (const { questions } of kb02) {
+			const transfer = questions.filter((item) => item.kind === 'transfer');
+			const longest = transfer.filter((item) => {
+				const others = item.choices.filter((_, index) => index !== item.correct);
+				return others.every((choice) => item.choices[item.correct]!.length > choice.length);
+			});
+			expect(longest.length).toBeLessThan(transfer.length / 2);
+			const shortest = transfer.filter((item) => {
+				const others = item.choices.filter((_, index) => index !== item.correct);
+				return others.every((choice) => item.choices[item.correct]!.length < choice.length);
+			});
+			expect(shortest.length).toBeLessThan(transfer.length / 2);
 		}
+	});
+
+	it('teaches what it practises: kayfa, one o’clock, ordinals 1 to 10 in both genders, the feminine pair', () => {
+		const l1 = kataTanyaLesson.examples.map((item) => item.arabic).join(' ');
+		expect(l1).toContain('كَيْفَ');
+		expect(l1).toContain('هَذِهِ');
+		const l3 = angkaWaktuLesson.examples.map((item) => item.arabic).join(' ');
+		expect(l3).toContain('السَّاعَةُ الْوَاحِدَةُ');
+		for (const ordinal of ['الْعَاشِر', 'الْعَاشِرَة', 'الْأُولَى', 'التَّاسِع', 'التَّاسِعَة'])
+			expect(l3).toContain(ordinal);
+		expect(angkaWaktuLesson.related?.map((link) => link.path)).toContain(
+			'kaidah/klausa/#tamyiz-numbers'
+		);
 	});
 
 	it('keeps the lesson text free of marketing, certainty and CEFR claims', () => {

@@ -30,6 +30,31 @@ const sources = {
 		href: 'https://en.wiktionary.org/wiki/لمن',
 		usageType: 'independent-original'
 	},
+	wiktionaryQahwa: {
+		label: 'Wiktionary · قَهْوَة (lema dan arti)',
+		href: 'https://en.wiktionary.org/wiki/قهوة',
+		usageType: 'independent-original'
+	},
+	wiktionaryMisbah: {
+		label: 'Wiktionary · مِصْبَاح (lema dan arti)',
+		href: 'https://en.wiktionary.org/wiki/مصباح',
+		usageType: 'independent-original'
+	},
+	wiktionaryShajara: {
+		label: 'Wiktionary · شَجَرَة (lema dan arti)',
+		href: 'https://en.wiktionary.org/wiki/شجرة',
+		usageType: 'independent-original'
+	},
+	wiktionaryHal: {
+		label: 'Wiktionary · حَال (lema dan arti)',
+		href: 'https://en.wiktionary.org/wiki/حال',
+		usageType: 'independent-original'
+	},
+	wiktionaryClock: {
+		label: 'Wiktionary · كم الساعة (lema dan arti)',
+		href: 'https://en.wiktionary.org/wiki/كم_الساعة',
+		usageType: 'independent-original'
+	},
 	wiktionaryAyna: {
 		label: 'Wiktionary · أَيْنَ (lema dan arti)',
 		href: 'https://en.wiktionary.org/wiki/أين',
@@ -148,7 +173,7 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'Pilih jawaban yang cocok',
 		'مِنْ أَيْنَ الطَّالِبُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Pukul tujuh', 'Dari kota besar', 'Ada tiga'],
+		['Pukul tujuh pagi', 'Dari kota Medan', 'Tiga buah'],
 		1,
 		'Pertanyaan ini meminta asal siswa itu, jadi jawaban yang menyebut tempat asal yang cocok.',
 		'madinah42',
@@ -160,8 +185,8 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'Pilih jawaban yang cocok',
 		'مَتَى الْمَوْعِدُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Di rumah', 'Milik Ali', 'Besok pagi'],
-		2,
+		['Di rumah', 'Besok pagi', 'Milik Ali Hasan'],
+		1,
 		'مَتَى meminta waktu, jadi jawaban yang menyebut waktu yang cocok. الْمَوْعِدُ berarti “janji” atau “jadwal”.',
 		'madinah42'
 	),
@@ -171,7 +196,7 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'Pilih jawaban yang cocok',
 		'لِمَنْ هَذَا الْقَلَمُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Milik Fatimah', 'Ada lima', 'Di sekolah'],
+		['Milik Fatimah', 'Ada lima', 'Di sekolah kami'],
 		0,
 		'لِمَنْ meminta nama pemilik, jadi jawaban “milik Fatimah” yang cocok.',
 		'wiktionaryLiman'
@@ -182,7 +207,7 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'Pilih jawaban yang cocok',
 		'مَاذَا تَشْرَبُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Di dapur', 'Air putih', 'Kemarin'],
+		['Di dapur', 'Teh manis', 'Kemarin pagi'],
 		1,
 		'مَاذَا berarti “apa” dan dipakai bersama kata kerja. تَشْرَبُ berarti “kamu minum”. Jawabannya berupa benda yang diminum.',
 		'madinah41'
@@ -193,22 +218,23 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'Pilih jawaban yang cocok',
 		'أَيْنَ تَسْكُنُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Seorang guru', 'Dua kali', 'Di kota kecil'],
+		['Seorang guru', 'Dua kali sehari', 'Di kota Bogor'],
 		2,
 		'أَيْنَ meminta tempat. تَسْكُنُ berarti “kamu tinggal”. Jawabannya menyebut tempat tinggal.',
 		'madinah42',
 		'wiktionaryAyna'
 	),
 	question(
-		'l1-how-weather',
+		'l1-how-coffee',
 		'transfer',
 		'Pilih jawaban yang cocok',
-		'كَيْفَ الْجَوُّ؟',
+		'كَيْفَ الْقَهْوَةُ؟',
 		'Jawaban mana yang cocok untuk pertanyaan ini?',
-		['Cuacanya dingin', 'Dua jam', 'Di kantor'],
+		['Panas sekali', 'Dua jam lagi', 'Di kantor'],
 		0,
-		'كَيْفَ meminta keadaan. الْجَوُّ berarti “cuaca”. Jawaban yang menyebut keadaan cuaca yang cocok.',
-		'madinah42'
+		'كَيْفَ meminta keadaan. الْقَهْوَةُ berarti “kopi”. Jawaban yang menyebut keadaan kopi yang cocok.',
+		'madinah42',
+		'wiktionaryQahwa'
 	),
 	question(
 		'l1-far-mosque',
@@ -233,15 +259,16 @@ export const kataTanyaMeaningQuestions: MeaningPractice = [
 		'madinah7'
 	),
 	question(
-		'l1-chair-bed',
+		'l1-chair-lamp',
 		'transfer',
 		'Dekat dan jauh dalam satu kalimat',
-		'هَذَا كُرْسِيٌّ وَذَلِكَ سَرِيرٌ.',
+		'هَذَا كُرْسِيٌّ وَذَلِكَ مِصْبَاحٌ.',
 		'Benda mana yang jauh dari penutur?',
-		['Tempat tidur', 'Kursi', 'Keduanya dekat'],
+		['Lampu', 'Kursi', 'Keduanya dekat'],
 		0,
-		'هَذَا menunjuk benda dekat (كُرْسِيٌّ, kursi). ذَلِكَ menunjuk benda jauh (سَرِيرٌ, tempat tidur).',
-		'madinah2'
+		'هَذَا menunjuk benda dekat (كُرْسِيٌّ, kursi). ذَلِكَ menunjuk benda jauh (مِصْبَاحٌ, lampu).',
+		'madinah2',
+		'wiktionaryMisbah'
 	)
 ];
 
@@ -256,7 +283,7 @@ export const kataTanyaLesson: Lesson = {
 	title: 'Tanya di mana, berapa, kapan dan mengapa',
 	minutes: 9,
 	competencies: ['CB-25'],
-	goal: 'Pilih kata tanya untuk tempat, asal, jumlah, waktu, sebab dan pemilik, lalu bedakan kata tunjuk dekat dan jauh.',
+	goal: 'Pilih kata tanya untuk tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, lalu bedakan kata tunjuk dekat dan jauh.',
 	references: [
 		{
 			label: sources.madinah41.label,
@@ -269,7 +296,12 @@ export const kataTanyaLesson: Lesson = {
 		{ label: sources.madinah2.label, href: sources.madinah2.href },
 		{ label: sources.madinah7.label, href: sources.madinah7.href },
 		{ label: sources.wiktionaryAyna.label, href: sources.wiktionaryAyna.href },
-		{ label: sources.wiktionaryLiman.label, href: sources.wiktionaryLiman.href }
+		{ label: sources.wiktionaryLiman.label, href: sources.wiktionaryLiman.href },
+		{ label: sources.wiktionaryHal.label, href: sources.wiktionaryHal.href },
+		{ label: sources.wiktionaryClock.label, href: sources.wiktionaryClock.href },
+		{ label: sources.wiktionaryQahwa.label, href: sources.wiktionaryQahwa.href },
+		{ label: sources.wiktionaryMisbah.label, href: sources.wiktionaryMisbah.href },
+		{ label: sources.wiktionaryShajara.label, href: sources.wiktionaryShajara.href }
 	],
 	selfChecks: [
 		{ id: 'l1-ask-origin', exerciseIndex: 1, competencyIds: ['CB-25'], skill: 'meaning' },
@@ -291,12 +323,17 @@ export const kataTanyaLesson: Lesson = {
 		{
 			arabic: 'كَمْ كِتَابًا هُنَاكَ؟',
 			meaning: 'Ada berapa buku di sana?',
-			note: 'كَمْ menanyakan jumlah. Bila كَمْ menanyakan jumlah benda yang dapat dihitung, bendanya berakhiran tanwin fathah (كِتَابًا). Untuk umur, harga dan jam, bendanya tidak begitu (misalnya كَمْ عُمْرُكَ؟ dan كَمِ السَّاعَةُ؟). Aturan ini dibahas di pelajaran lanjut; di sini cukup dikenali.'
+			note: 'كَمْ menanyakan jumlah. Bila yang ditanyakan jumlah benda, benda itu umumnya tidak bertanda tertentu (tanpa الْ) dan berakhiran tanwin fathah, seperti كِتَابًا. Bila yang ditanyakan besaran seperti umur atau jam, kata sesudahnya bertanda tertentu atau dimiliki dan berharakat damma, misalnya كَمْ عُمْرُكَ؟ (“Berapa umurmu?”) dan كَمِ السَّاعَةُ؟ (“Jam berapa?”). Ada pengecualian, misalnya pada susunan idafah; aturan lengkapnya ada di kaidah, dan di sini cukup dikenali.'
 		},
 		{
 			arabic: 'مَتَى يَصِلُ الْقِطَارُ؟',
 			meaning: 'Kapan kereta tiba?',
 			note: 'مَتَى menanyakan waktu. Kata kerja يَصِلُ berarti “tiba”.'
+		},
+		{
+			arabic: 'كَيْفَ حَالُكَ؟',
+			meaning: 'Apa kabarmu (laki-laki)?',
+			note: 'كَيْفَ menanyakan keadaan atau cara. حَالُ berarti “keadaan” dan كَ di akhirnya berarti “-mu”; susunan ini dibahas di pelajaran kata ganti melekat. Jawaban yang lazim: أَنَا بِخَيْرٍ (“Saya baik”). Sapaan ini sangat lazim; Madinah Arabic mencatat bahwa sebagian pandangan nahwu lebih menyukai كَيْفَ أَنْتَ؟. Untuk perempuan: كَيْفَ حَالُكِ؟.'
 		},
 		{
 			arabic: 'لِمَاذَا تَدْرُسُ الْعَرَبِيَّةَ؟',
@@ -319,15 +356,20 @@ export const kataTanyaLesson: Lesson = {
 			note: 'هَذَا menunjuk benda yang dekat. ذَلِكَ menunjuk benda yang jauh dari penutur.'
 		},
 		{
+			arabic: 'هَذِهِ سَيَّارَةٌ وَتِلْكَ شَجَرَةٌ.',
+			meaning: 'Ini mobil dan itu pohon.',
+			note: 'هَذِهِ menunjuk benda feminin yang dekat, تِلْكَ yang jauh. Banyak benda feminin berakhiran ـَة (tā’ marbūṭah), tetapi tidak semua: ada yang tanpa tanda, misalnya الْيَدُ. Pasangan feminin ini dibahas lebih rinci di pelajaran kata tunjuk feminin.'
+		},
+		{
 			arabic: 'مَا تِلْكَ؟',
 			meaning: 'Itu apa?',
 			note: 'تِلْكَ adalah kata tunjuk jauh untuk benda feminin. Jawabannya, misalnya: تِلْكَ سَيَّارَةٌ (“Itu sebuah mobil”).'
 		}
 	],
 	patterns: [
-		'Letakkan kata tanya di awal kalimat. Sesudahnya datang benda atau kata kerja yang ditanyakan, seperti أَيْنَ الْكِتَابُ؟ dan مَتَى يَصِلُ الْقِطَارُ؟.',
+		'Letakkan kata tanya di awal kalimat. Sesudahnya datang benda atau kata kerja yang ditanyakan, seperti أَيْنَ الْكِتَابُ؟ dan مَتَى يَصِلُ الْقِطَارُ؟ juga كَيْفَ حَالُكَ؟',
 		'مِنْ أَيْنَ menanyakan asal, لِمَنْ menanyakan pemilik, dan لِمَاذَا menanyakan sebab. Ketiganya berawal dari kata depan (مِنْ atau لِ) yang berada di depan kata tanya.',
-		'ذَلِكَ menunjuk benda jauh yang maskulin, sama seperti هَذَا untuk benda dekat. تِلْكَ dipakai untuk benda jauh yang feminin. Pasangan dekat untuk benda feminin dipelajari di pelajaran kata tunjuk feminin.'
+		'ذَلِكَ menunjuk benda jauh yang maskulin, sama seperti هَذَا untuk benda dekat. Untuk benda feminin, هَذِهِ menunjuk yang dekat dan تِلْكَ yang jauh. Pelajaran kata tunjuk feminin membahasnya lebih rinci.'
 	],
 	exercises: [
 		{
@@ -356,6 +398,11 @@ export const kataTanyaLesson: Lesson = {
 			arabic: 'هَذَا قَلَمٌ وَذَلِكَ دَفْتَرٌ.',
 			prompt: 'Benda mana yang jauh dari penutur?',
 			answer: 'دَفْتَرٌ (buku catatan), karena ذَلِكَ menunjuk benda yang jauh.'
+		},
+		{
+			arabic: 'كَيْفَ حَالُكَ؟',
+			prompt: 'Apa yang ditanyakan, dan jawaban singkat apa yang cocok?',
+			answer: 'Keadaan lawan bicara. Jawaban yang lazim: أَنَا بِخَيْرٍ. (“Saya baik.”)'
 		}
 	],
 	meaningPractice: kataTanyaMeaningQuestions,

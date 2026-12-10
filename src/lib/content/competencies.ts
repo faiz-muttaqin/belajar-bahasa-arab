@@ -245,7 +245,7 @@ export const competencies: readonly Competency[] = [
 	node(
 		'CB-25',
 		'Kata tanya dan kata tunjuk jauh',
-		'Saya bisa memahami kata tanya untuk tempat, asal, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh.',
+		'Saya bisa memahami kata tanya untuk tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh.',
 		prerequisites(['CB-04'])
 	),
 	node(

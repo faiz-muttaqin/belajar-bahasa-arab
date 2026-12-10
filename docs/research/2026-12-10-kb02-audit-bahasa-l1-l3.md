@@ -26,14 +26,33 @@ Catatan pemeriksaan bahasa untuk dua pelajaran baru: [kata tanya dan kata tunjuk
 | Sitasi                               | لِمَنْ tidak dibahas di Madinah 41; كَمِ السَّاعَةُ tidak di Madinah 42; sumber yang dipakai soal tidak semua tercantum di daftar rujukan.                                       | Sitasi dirapikan: لِمَنْ dan كَمِ السَّاعَةُ memakai Wiktionary saja; rujukan pelajaran dilengkapi.                                                                 |
 | corpus.quran.com                     | Semua alamat dokumentasinya dialihkan ke halaman depan; tidak bisa diperiksa.                                                                                           | Dihapus dari L1. **Rujukan kata tanya** (`src/lib/content/reference-tanya.ts`) masih mengutipnya dan perlu ditinjau terpisah.                              |
 
+## Putaran 2: tinjauan PR #128 dan pemeriksaan ulang
+
+Tinjauan dari sesi utama menemukan satu butir pemblokir dan beberapa perbaikan. Semuanya diterapkan, lalu butir baru diperiksa Sonnet terhadap sumber (tanpa Fable).
+
+- **Sumber idiom jam.** Halaman LibreTexts bab 5.6 (CC BY 4.0) memuat نصف، رُبع، وربع، إلّا ربع, dan pengecualian jam satu. Bentuk berالْ (`الساعة العاشرة والنصف`, `الساعة السادسة والربع`) ada pada latihan tertanam di halaman itu, tidak pada teks utamanya. Halaman ini dikutip untuk bilangan urutan dan jam. Harakat akhir pada وَالنِّصْفُ dan وَالرُّبْعُ adalah inferensi proyek dan tetap menunggu tinjauan ustadz.
+- **Jam satu** (`السَّاعَةُ الْوَاحِدَةُ`) dan jam 11 dan 12 ditambahkan sebagai contoh dan catatan.
+- **Bilangan urutan** 1 sampai 10, maskulin dan feminin, diajarkan di badan pelajaran (sebelumnya hanya muncul di soal).
+- **كَمْ.** Catatan memakai kriteria jumlah benda versus besaran (umur, jam), dengan pengecualian idafah, sesuai Madinah 42 bagian 5. Baris `reference-tanya.ts` diperbaiki dengan rumusan yang sama, dan kutipan `corpus.quran.com` di sana diganti Madinah 41 dan 42.
+- **كَيْفَ** diajarkan di badan pelajaran (`كَيْفَ حَالُكَ؟`, dengan catatan Madinah bahwa sebagian pandangan nahwu lebih menyukai `كَيْفَ أَنْتَ؟`).
+- **هَذِهِ dan تِلْكَ** diajarkan berpasangan di L1, sehingga L1 tidak lagi bergantung pada pelajaran kata tunjuk feminin di Tahap 3. Pelajaran itu tetap membahasnya lebih rinci.
+- **Tamyiz bilangan.** Dua contoh pengenalan (`ثَلَاثَةُ أَقْلَامٍ`, `عِشْرُونَ طَالِبًا`) dan tautan ke kaidah `tamyiz-numbers` di `/kaidah/klausa/`.
+- **Label sumber berbahasa Arab** kini dirender dengan `MixedText` (`lang="ar" dir="rtl"`), di `LessonReader` dan `MeaningPractice`.
+- **Kalimat dekat dengan Madinah** diganti: `ذَلِكَ سَرِيرٌ` menjadi `ذَلِكَ مِصْبَاحٌ`, `كَيْفَ الْجَوُّ؟` menjadi `كَيْفَ الْقَهْوَةُ؟`.
+- **Pilihan jawaban** enam soal transfer L1 disusun ulang agar jawaban benar tidak selalu yang terpanjang atau terpendek; uji menjaga hal itu.
+- **Sumber tambahan** untuk kata baru: Wiktionary قَهْوَة، مِصْبَاح، شَجَرَة، حَال، كم الساعة.
+- **Harakat.** Uji memeriksa semua teks Arab di pelajaran (catatan, pola, jawaban dan alasan), bukan hanya contoh dan soal.
+
+Tersisa sebagai butir terbuka: tabel nama bulan Levant dan Irak (شُبَاط، آذَار, dan seterusnya) belum dibuat; ejaan bilangan urutan 11 dan 12 untuk jam hanya dikenali.
+
 ## Butir tanpa rujukan yang bisa diperiksa (untuk tinjauan ustadz akhir)
 
 Tidak dikirim ke Fable. Dicatat di sini untuk tinjauan menyeluruh di akhir jalur (D-9).
 
-1. **وَالنِّصْفُ dan وَالرُّبْعُ untuk jam** (contoh `السَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ.`, pola ketiga, latihan 3, soal `l3-time-half`, pemeriksaan diri `l3-half-hour`). Idiom ini lazim, tetapi tidak ada pada halaman Madinah dan entri Wiktionary yang dikutip.
+1. **Harakat akhir pada وَالنِّصْفُ dan وَالرُّبْعُ untuk jam** (contoh `السَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ.`, pola ketiga, latihan 3, soal `l3-time-half`, pemeriksaan diri `l3-half-hour`). Bentuknya tercatat pada latihan tertanam LibreTexts 5.6 (tanpa harakat); damma pada akhir kata adalah inferensi proyek.
 2. **Daftar nama bulan masehi.** Wiktionary mencatat lebih dari satu harakat untuk beberapa nama (سِبْتَمْبِر, أُكْتُوبَر, نُوفِمْبِر, دِيسَمْبِر). Satu bentuk dipilih; lema berbeda tidak dianggap salah.
 3. **Klaim wilayah** untuk كَانُونُ الثَّانِي (Levant dan Irak) berasal dari catatan Wiktionary yang dibaca pemeriksa dan belum diperiksa pada sumber kedua.
-4. **Aturan ‘adad dan ma‘dūd** sengaja tidak dilatih. Angka 3 sampai 10 yang berlawanan jenis dengan benda yang dihitung hanya dikenali, dan ditunda ke jenjang lanjut (riset 4.5, no 2).
+4. **Aturan ‘adad dan ma‘dūd** hanya dikenali lewat dua contoh dan tidak dilatih; aturan lengkap ada di kaidah `tamyiz-numbers` ([riset 4.5](./2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md), no 2).
 
 ## Sumber
 

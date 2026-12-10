@@ -4,8 +4,8 @@ import type { Lesson, MeaningPractice, MeaningQuestion } from './types.js';
 // docs/research/2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md (2.4, 2.5, 4.5 no. 2).
 // Every phrase, sentence and question below is written by the project; the sources
 // below are cited for sequence, terms and word forms only (ADR-004 D-9, D-10).
-// Number agreement ('adad-ma'dud) is deliberately left to a later level: numbers
-// are recognised here, not combined with counted nouns.
+// Number agreement ('adad-ma'dud) is only recognised through two short examples
+// (ثَلَاثَةُ أَقْلَامٍ, عِشْرُونَ طَالِبًا); the full rule stays on the clause rules page (tamyiz-numbers).
 const sources = {
 	madinah19: {
 		label: 'Madinah Arabic · Bilangan 1 sampai 10 untuk benda maskulin (pelajaran 19)',
@@ -25,6 +25,12 @@ const sources = {
 	madinah42: {
 		label: 'Madinah Arabic · Pelajaran 42: كَمْ dan jam',
 		href: 'https://madinaharabic.com/free-content/grammar/lesson-42/part-1',
+		usageType: 'independent-original'
+	},
+	libretexts: {
+		label:
+			'LibreTexts · Introduction to Arabic II (Hanaa Alkassas, Layla Bahar Al-Aloom, Samira Murtada), bab 5.6: bilangan urutan dan jam, termasuk latihan tertanam (CC BY 4.0)',
+		href: 'https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)/05:_My_Daily_Routine/5.06:_Grammar_(1)__Ordinal_Number_and_Telling_Time',
 		usageType: 'independent-original'
 	},
 	numerals: {
@@ -140,7 +146,8 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		['Pelajaran keempat', 'Pelajaran keempat belas', 'Empat pelajaran'],
 		0,
 		'الرَّابِعُ adalah bilangan urutan “keempat”. Ia mengikuti kata benda seperti kata sifat.',
-		'ordinals'
+		'ordinals',
+		'libretexts'
 	),
 	question(
 		'l3-time-six',
@@ -152,7 +159,8 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		1,
 		'السَّاعَةُ berarti “jam”. السَّادِسَةُ adalah bilangan urutan feminin, “keenam”, karena سَاعَة feminin. Jadi “pukul enam”.',
 		'clock',
-		'ordinals'
+		'ordinals',
+		'libretexts'
 	),
 	question(
 		'l3-day-saturday',
@@ -210,7 +218,8 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		0,
 		'الْعَاشِرَةُ adalah “kesepuluh” (pukul sepuluh). وَالنِّصْفُ berarti “dan setengah”, yaitu 10.30.',
 		'clock',
-		'ordinals'
+		'ordinals',
+		'libretexts'
 	),
 	question(
 		'l3-day-tuesday',
@@ -232,7 +241,8 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		['Tahun kedua', 'Tiga tahun', 'Tahun ketiga'],
 		2,
 		'السَّنَةُ berarti “tahun” (feminin), jadi bilangan urutannya berakhiran ـَةُ: الثَّالِثَةُ, “ketiga”.',
-		'ordinals'
+		'ordinals',
+		'libretexts'
 	),
 	question(
 		'l3-lesson-eight',
@@ -248,7 +258,9 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		0,
 		'يَبْدَأُ berarti “mulai”. السَّاعَةَ الثَّامِنَةَ berarti “pada pukul delapan”.',
 		'clock',
-		'ordinals'
+		'ordinals',
+		'libretexts',
+		'madinah42'
 	),
 	question(
 		'l3-today-friday',
@@ -315,7 +327,8 @@ export const angkaWaktuMeaningQuestions: MeaningPractice = [
 		['Hari pertama', 'Hari terakhir', 'Satu hari'],
 		0,
 		'الْأَوَّلُ adalah bilangan urutan “pertama”. Ia mengikuti kata benda dan menyesuaikan jenisnya.',
-		'ordinals'
+		'ordinals',
+		'libretexts'
 	)
 ];
 
@@ -338,6 +351,7 @@ export const angkaWaktuLesson: Lesson = {
 		{ label: sources.madinah42.label, href: sources.madinah42.href },
 		{ label: sources.numerals.label, href: sources.numerals.href },
 		{ label: sources.ordinals.label, href: sources.ordinals.href },
+		{ label: sources.libretexts.label, href: sources.libretexts.href },
 		{ label: sources.clock.label, href: sources.clock.href },
 		{ label: sources.days.label, href: sources.days.href },
 		{ label: sources.friday.label, href: sources.friday.href },
@@ -355,7 +369,7 @@ export const angkaWaktuLesson: Lesson = {
 		{
 			arabic: 'وَاحِد، اثْنَان، ثَلَاثَة، أَرْبَعَة، خَمْسَة',
 			meaning: '1, 2, 3, 4, 5',
-			note: 'Bentuk ini dipakai untuk benda maskulin. Pada angka 3 sampai 10, bentuk angka berlawanan jenis dengan benda yang dihitung; aturan lengkapnya dibahas di jenjang lanjut, jadi di sini angka hanya dikenali.'
+			note: 'Bentuk ini dipakai untuk benda maskulin. Pada angka 3 sampai 10, bentuk angka berlawanan jenis dengan benda yang dihitung; aturan lengkapnya ada di kaidah tamyiz bilangan, jadi di sini angka hanya dikenali.'
 		},
 		{
 			arabic: 'سِتَّة، سَبْعَة، ثَمَانِيَة، تِسْعَة، عَشَرَة',
@@ -386,9 +400,32 @@ export const angkaWaktuLesson: Lesson = {
 			note: 'Pada 21 sampai 99, satuan disebut lebih dulu, lalu وَ (“dan”), lalu puluhan: “lima dan tiga puluh”.'
 		},
 		{
-			arabic: 'الْأَوَّلُ، الثَّانِي، الثَّالِثُ، الرَّابِعُ، الْخَامِسُ',
-			meaning: 'pertama, kedua, ketiga, keempat, kelima',
+			arabic: 'ثَلَاثَةُ أَقْلَامٍ',
+			meaning: 'tiga pena',
+			note: 'Untuk benda maskulin, angka 3 sampai 10 berbentuk ـَة, dan benda yang dihitung berbentuk jamak dan berakhiran kasrah (tanwin): أَقْلَام adalah jamak dari قَلَم. Aturan lengkap ada di kaidah tamyiz bilangan.'
+		},
+		{
+			arabic: 'عِشْرُونَ طَالِبًا',
+			meaning: 'dua puluh siswa',
+			note: 'Mulai 11 sampai 99, benda yang dihitung berbentuk tunggal dan berakhiran tanwin fathah.'
+		},
+		{
+			arabic: 'الْأَوَّل، الثَّانِي، الثَّالِث، الرَّابِع، الْخَامِس',
+			meaning: 'pertama, kedua, ketiga, keempat, kelima (maskulin)',
 			note: 'Bilangan urutan dipakai seperti kata sifat: ia mengikuti kata benda dan menyesuaikan jenis serta الْ-nya.'
+		},
+		{
+			arabic: 'السَّادِس، السَّابِع، الثَّامِن، التَّاسِع، الْعَاشِر',
+			meaning: 'keenam, ketujuh, kedelapan, kesembilan, kesepuluh (maskulin)'
+		},
+		{
+			arabic: 'الْأُولَى، الثَّانِيَة، الثَّالِثَة، الرَّابِعَة، الْخَامِسَة',
+			meaning: 'pertama, kedua, ketiga, keempat, kelima (feminin)',
+			note: 'Bentuk feminin dipakai untuk benda feminin dan untuk jam. “Pertama” feminin tidak beraturan: الْأُولَى.'
+		},
+		{
+			arabic: 'السَّادِسَة، السَّابِعَة، الثَّامِنَة، التَّاسِعَة، الْعَاشِرَة',
+			meaning: 'keenam, ketujuh, kedelapan, kesembilan, kesepuluh (feminin)'
 		},
 		{
 			arabic: 'الدَّرْسُ الثَّالِثُ',
@@ -408,6 +445,11 @@ export const angkaWaktuLesson: Lesson = {
 			arabic: 'السَّاعَةُ الثَّالِثَةُ.',
 			meaning: 'Pukul tiga.',
 			note: 'Jam disebut dengan bilangan urutan feminin karena سَاعَة feminin.'
+		},
+		{
+			arabic: 'السَّاعَةُ الْوَاحِدَةُ.',
+			meaning: 'Pukul satu.',
+			note: 'Jam satu adalah pengecualian: dipakai الْوَاحِدَةُ (“satu” bentuk feminin), bukan الْأُولَى. Jam sebelas dan dua belas berbentuk dua bagian, الْحَادِيَةَ عَشْرَةَ dan الثَّانِيَةَ عَشْرَةَ; keduanya hanya dikenali di sini.'
 		},
 		{
 			arabic: 'السَّاعَةُ الْعَاشِرَةُ وَالنِّصْفُ.',
@@ -446,7 +488,7 @@ export const angkaWaktuLesson: Lesson = {
 		{
 			arabic: 'يَنَايِر، فِبْرَايِر، مَارِس، أَبْرِيل، مَايُو، يُونْيُو',
 			meaning: 'Januari sampai Juni',
-			note: 'Nama bulan masehi ini diserap dari nama Latin atau Eropa. Daftar lain, misalnya كَانُونُ الثَّانِي untuk Januari, dipakai di Levant dan Irak. Harakat nama bulan masehi bervariasi antarkamus; yang penting dikenali hurufnya.'
+			note: 'Nama bulan masehi ini diserap dari nama Latin atau Eropa. Daftar lain, misalnya كَانُون الثَّانِي untuk Januari, dipakai di Levant dan Irak. Harakat nama bulan masehi bervariasi antarkamus; yang penting dikenali hurufnya.'
 		},
 		{
 			arabic: 'يُولْيُو، أَغُسْطُس، سِبْتَمْبِر، أُكْتُوبَر، نُوفِمْبِر، دِيسَمْبِر',
@@ -454,9 +496,9 @@ export const angkaWaktuLesson: Lesson = {
 		}
 	],
 	patterns: [
-		'Angka 3 sampai 10 berlawanan jenis dengan benda yang dihitung (aturan ‘adad dan ma‘dūd). Di pelajaran ini angka hanya dikenali; aturan lengkapnya dipelajari di jenjang lanjut.',
+		'Angka 3 sampai 10 berlawanan jenis dengan benda yang dihitung (aturan ‘adad dan ma‘dūd), seperti pada ثَلَاثَةُ أَقْلَامٍ. Aturan lengkapnya ada di kaidah tamyiz bilangan (halaman Klausa).',
 		'Angka 11 sampai 19 memakai dua bagian (satuan lalu عَشَرَ). Pada 21 sampai 99, satuan disebut lebih dulu, lalu وَ, lalu puluhan.',
-		'Jam disebut dengan bilangan urutan feminin karena السَّاعَةُ feminin: السَّاعَةُ الثَّالِثَةُ berarti “pukul tiga”. Tambahkan وَالنِّصْفُ untuk setengah dan وَالرُّبْعُ untuk seperempat.',
+		'Jam disebut dengan bilangan urutan feminin karena السَّاعَةُ feminin: السَّاعَةُ الثَّالِثَةُ berarti “pukul tiga”. Pengecualiannya jam satu: السَّاعَةُ الْوَاحِدَةُ. Tambahkan وَالنِّصْفُ untuk setengah dan وَالرُّبْعُ untuk seperempat.',
 		'Nama hari dan nama bulan sering didahului يَوْمُ (“hari”) dan شَهْرُ (“bulan”).'
 	],
 	exercises: [
@@ -481,7 +523,7 @@ export const angkaWaktuLesson: Lesson = {
 			answer: 'Hari Kamis, hari kelima. الْخَمِيس berasal dari kata خَمْسَة (“lima”).'
 		},
 		{
-			arabic: 'رَمَضَانُ',
+			arabic: 'رَمَضَان',
 			prompt: 'Bulan ke berapa dalam kalender hijriah?',
 			answer:
 				'Bulan kesembilan. Urutannya: مُحَرَّم, صَفَر, رَبِيع الْأَوَّل, رَبِيع الْآخِر, جُمَادَى الْأُولَى, جُمَادَى الْآخِرَة, رَجَب, شَعْبَان, رَمَضَان.'
@@ -493,5 +535,8 @@ export const angkaWaktuLesson: Lesson = {
 		}
 	],
 	meaningPractice: angkaWaktuMeaningQuestions,
-	related: [{ label: 'Rujukan kata tanya (كَمْ)', path: 'rujukan/kata-tanya/#kata-tanya' }]
+	related: [
+		{ label: 'Kaidah tamyiz bilangan', path: 'kaidah/klausa/#tamyiz-numbers' },
+		{ label: 'Rujukan kata tanya (كَمْ)', path: 'rujukan/kata-tanya/#kata-tanya' }
+	]
 };

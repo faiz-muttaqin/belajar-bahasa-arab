@@ -381,7 +381,7 @@
 			{#each lesson.references as reference (reference.href)}
 				<li>
 					<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external source URL validated at build -->
-					<a href={reference.href} class="underline">{reference.label}</a>
+					<a href={reference.href} class="underline"><MixedText text={reference.label} /></a>
 				</li>
 			{/each}
 		</ul>
