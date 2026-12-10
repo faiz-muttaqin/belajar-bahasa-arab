@@ -23,7 +23,7 @@ describe('G-03: sourced phrase and i‘rab lessons', () => {
 			'idafah-nasb-marifah'
 		]);
 		expect(phraseRules.map((rule) => rule.examples.length)).toEqual([
-			2, 4, 3, 3, 4, 5, 6, 4, 5, 5, 5, 5
+			4, 4, 3, 3, 4, 5, 6, 4, 5, 5, 5, 5
 		]);
 		expect(phraseRules.every((rule) => rule.reviewStatus === 'draft')).toBe(true);
 		expect(validatePhraseRules(phraseRules)).toEqual([]);

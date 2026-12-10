@@ -17,8 +17,16 @@
 			"url": "https://github.com/fawazahmed0/hadith-api/tree/df57907be35291c91ad6a6691180e22ca9920784",
 			"copyrightStatus": "public-domain",
 			"license": "Unlicense",
-			"usage": "quotation",
-			"caveat": "Only classical Arabic matn excerpts. The project supplies its own glosses, spelling normalization and Indonesian meanings."
+			"usage": "verbatim",
+			"caveat": "Only the matn of the hadiths cited by the doa and dzikir readings (DZ-01), whole words and byte for byte, with the grades the source records. The project supplies its own glosses and Indonesian meanings.",
+			"path": "data/third-party/hadith-api"
+		},
+		{
+			"id": "hisn-al-muslim-index",
+			"title": "Hisnul Muslim (Ḥiṣn al-Muslim) by Sa‘id bin Ali bin Wahf al-Qahthani, as an index only",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Used only to find which hadiths record a daily doa. No wording, numbering, translation or commentary is copied; every reading cites a hadith directly (DZ-01)."
 		},
 		{
 			"id": "lane",

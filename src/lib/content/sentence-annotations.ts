@@ -351,5 +351,72 @@ export const sentenceOriginalAnnotations: readonly AnnotatedSentence[] = [
 			rel('fiil-fail', [2], [3], 'Yang menulis adalah الطَّالِبُ.'),
 			rel('fiil-maful-bih', [2], [4], 'Yang ditulis adalah الدَّرْسَ.')
 		]
+	}),
+	annotate({
+		id: 'sn-fataha-talib-bab',
+		rule: 'verbal',
+		example: 'verbal-open',
+		sources: [aj.fail, aj.mafulBih, aj.marfuat, aj.manshubat, md.doer, md.direct],
+		links: [links.verbal],
+		tokens: [
+			fiil('Verba kalimat verbal; pelaku disebut sesudahnya.'),
+			faail('طَالِبٌ berarti “murid”.'),
+			mafulBih('بَابٌ berarti “pintu”.')
+		],
+		relations: [
+			rel('fiil-fail', [1], [2], 'Yang membuka adalah الطَّالِبُ.'),
+			rel('fiil-maful-bih', [1], [3], 'Yang dibuka adalah الْبَابَ.')
+		]
+	}),
+	annotate({
+		id: 'sn-yaktubu-ustadh-dars',
+		rule: 'verbal',
+		example: 'verbal-teacher-writes',
+		sources: [aj.fail, aj.mafulBih, aj.marfuat, aj.manshubat, md.doer, md.direct],
+		links: [links.verbal],
+		tokens: [
+			fiil('Verba kalimat verbal; pelaku disebut sesudahnya.', { wc: tandaFiilMudhari }),
+			faail('أُسْتَاذٌ berarti “guru”.'),
+			mafulBih('دَرْسٌ berarti “pelajaran”.')
+		],
+		relations: [
+			rel('fiil-fail', [1], [2], 'Yang menulis adalah الْأُسْتَاذُ.'),
+			rel('fiil-maful-bih', [1], [3], 'Yang ditulis adalah الدَّرْسَ.')
+		]
+	}),
+	annotate({
+		id: 'sn-hal-bab-maftuh',
+		rule: 'questions',
+		example: 'question-nominal-door',
+		sources: [md.q3, aj.mubtada, aj.marfuat],
+		links: [links.questions],
+		tokens: [
+			harf(
+				'harf-istifham',
+				'Harf istifhām: membuat kalimat tanya ya atau tidak. Ia tidak mengubah kasus isim sesudahnya.'
+			),
+			mubtada('pintu', 'بَابٌ berarti “pintu”.'),
+			khabarTanwin(
+				'Informasi yang ditanyakan: apakah pintu itu terbuka.',
+				'مَفْتُوحٌ berarti “terbuka”.'
+			)
+		],
+		relations: [rel('mubtada-khabar', [2], [3], 'Yang ditanyakan: apakah pintu itu terbuka.')]
+	}),
+	annotate({
+		id: 'sn-hal-ghurfah-kabirah',
+		rule: 'questions',
+		example: 'question-nominal-room',
+		sources: [md.q3, aj.mubtada, aj.marfuat],
+		links: [links.questions],
+		tokens: [
+			harf(
+				'harf-istifham',
+				'Harf istifhām: membuat kalimat tanya ya atau tidak. Ia tidak mengubah kasus isim sesudahnya.'
+			),
+			mubtada('ruangan', 'غُرْفَةٌ berarti “ruangan”.'),
+			khabarTanwin('Informasi yang ditanyakan: apakah ruangan itu besar.', 'كَبِيرَةٌ berarti “besar”.')
+		],
+		relations: [rel('mubtada-khabar', [2], [3], 'Yang ditanyakan: apakah ruangan itu besar.')]
 	})
 ];

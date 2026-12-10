@@ -16,9 +16,9 @@ test('G-05 clause roadmap and previous sentence lessons link in both directions'
 	await expect(page).toHaveURL(/\/kaidah\/klausa\/$/);
 });
 
-test('G-05 renders 16 examples with explicit nested clause and token roles', async ({ page }) => {
+test('G-05 renders 20 examples with explicit nested clause and token roles', async ({ page }) => {
 	await page.goto('/kaidah/klausa/');
-	await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(16);
+	await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(20);
 	await expect(page.locator('#coordination figure')).toHaveCount(3);
 	await expect(page.locator('#relative-clauses figure')).toHaveCount(3);
 	await expect(page.locator('#conditions figure')).toHaveCount(3);
@@ -53,11 +53,11 @@ test('G-05 shows conditional jussive and distinguishes cause, contrast and excep
 test.describe('G-05 Arabic clause reading without JS on narrow screen', () => {
 	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
 
-	test('keeps 16 examples, labels and native exercises accessible without overflow', async ({
+	test('keeps 20 examples, labels and native exercises accessible without overflow', async ({
 		page
 	}) => {
 		await page.goto('/kaidah/klausa/');
-		await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(16);
+		await expect(page.locator('#klausa-inti section[id] figure')).toHaveCount(20);
 		await expect(page.locator('#klausa-inti [data-span="relative"]')).toHaveCount(3);
 		await expect(page.locator('#conditions [data-mood="jussive"]')).toHaveCount(5);
 		await expect(page.locator('#adjuncts [data-span="specification"]')).toContainText('كِتَابًا');

@@ -285,6 +285,63 @@ export const sentenceRules: readonly SentenceRule[] = [
 				translation: 'Murid itu sedang membaca buku itu.',
 				explanation:
 					'Fi‘il muḍāri‘ memiliki mood (di sini marfū‘), sedangkan isim yang menjadi fā‘il dan maf‘ūl bih memiliki kasus.'
+			},
+			{
+				id: 'verbal-open',
+				tokens: [
+					{ arabic: 'فَتَحَ', gloss: 'telah membuka', role: 'verb', detail: 'Fi‘il māḍī' },
+					{
+						arabic: 'الطَّالِبُ',
+						gloss: 'murid itu',
+						role: 'agent',
+						detail: 'Fā‘il',
+						irab: 'raf',
+						marker: 'ḍamma'
+					},
+					{
+						arabic: 'الْبَابَ',
+						gloss: 'pintu itu',
+						role: 'object',
+						detail: 'Maf‘ūl bih',
+						irab: 'nasb',
+						marker: 'fatḥa'
+					}
+				],
+				translation: 'Murid itu telah membuka pintu itu.',
+				explanation:
+					'Fi‘il māḍī orang ketiga tunggal maskulin; pelaku الطَّالِبُ marfū‘ dan objek الْبَابَ manṣūb.'
+			},
+			{
+				id: 'verbal-teacher-writes',
+				tokens: [
+					{
+						arabic: 'يَكْتُبُ',
+						gloss: 'sedang menulis',
+						role: 'verb',
+						detail: 'Fi‘il muḍāri‘',
+						mood: 'indicative',
+						marker: 'ḍamma'
+					},
+					{
+						arabic: 'الْأُسْتَاذُ',
+						gloss: 'guru itu',
+						role: 'agent',
+						detail: 'Fā‘il',
+						irab: 'raf',
+						marker: 'ḍamma'
+					},
+					{
+						arabic: 'الدَّرْسَ',
+						gloss: 'pelajaran itu',
+						role: 'object',
+						detail: 'Maf‘ūl bih',
+						irab: 'nasb',
+						marker: 'fatḥa'
+					}
+				],
+				translation: 'Guru itu sedang menulis pelajaran itu.',
+				explanation:
+					'Fi‘il muḍāri‘ marfū‘ dengan ḍamma, dapat bermakna “sedang menulis”, “menulis”, atau “akan menulis” menurut konteks; fā‘il الْأُسْتَاذُ marfū‘ dan objek الدَّرْسَ manṣūb. Fi‘il yang mendahului fā‘il tetap tunggal dan hanya menyesuaikan jenis (maskulin, seperti الْأُسْتَاذُ).'
 			}
 		],
 		exercise: {
@@ -695,6 +752,56 @@ export const sentenceRules: readonly SentenceRule[] = [
 				],
 				translation: 'Apakah murid itu telah menulis pelajaran tersebut?',
 				explanation: 'هَلْ tidak menghapus pemisahan pelaku marfū‘ dan objek manṣūb.'
+			},
+			{
+				id: 'question-nominal-door',
+				tokens: [
+					{ arabic: 'هَلْ', gloss: 'apakah', role: 'particle', detail: 'Partikel tanya' },
+					{
+						arabic: 'الْبَابُ',
+						gloss: 'pintu itu',
+						role: 'topic',
+						detail: 'Mubtada',
+						irab: 'raf',
+						marker: 'ḍamma'
+					},
+					{
+						arabic: 'مَفْتُوحٌ',
+						gloss: 'terbuka',
+						role: 'predicate',
+						detail: 'Khabar',
+						irab: 'raf',
+						marker: 'tanwin ḍamm'
+					}
+				],
+				translation: 'Apakah pintu itu terbuka?',
+				explanation:
+					'هَلْ mengubah berita menjadi pertanyaan ya/tidak; mubtada dan khabar tetap marfū‘. Saat disambung dengan الْـ, sukūn pada هَلْ dibaca kasrah (هَلِ الْبَابُ), karena hamzah waṣl pada الْـ gugur dan dua sukūn bertemu. Pola yang sama ada pada contoh pertama di atas, هَلِ الْكِتَابُ جَدِيدٌ؟'
+			},
+			{
+				id: 'question-nominal-room',
+				tokens: [
+					{ arabic: 'هَلْ', gloss: 'apakah', role: 'particle', detail: 'Partikel tanya' },
+					{
+						arabic: 'الْغُرْفَةُ',
+						gloss: 'ruangan itu',
+						role: 'topic',
+						detail: 'Mubtada',
+						irab: 'raf',
+						marker: 'ḍamma'
+					},
+					{
+						arabic: 'كَبِيرَةٌ',
+						gloss: 'besar',
+						role: 'predicate',
+						detail: 'Khabar',
+						irab: 'raf',
+						marker: 'tanwin ḍamm'
+					}
+				],
+				translation: 'Apakah ruangan itu besar?',
+				explanation:
+					'Khabar feminin كَبِيرَةٌ mengikuti mubtada feminin الْغُرْفَةُ. Dibaca bersambung, هَلْ menjadi هَلِ الْغُرْفَةُ, seperti pada contoh pertama di atas (apakah buku itu baru?).'
 			}
 		],
 		exercise: {
