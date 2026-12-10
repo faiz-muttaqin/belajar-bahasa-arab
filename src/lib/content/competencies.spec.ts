@@ -14,7 +14,7 @@ describe('RM-02 competency catalog', () => {
 			([, id]) => id
 		);
 		expect(competencies.map((node) => node.id).sort()).toEqual(ids.sort());
-		expect(competencies).toHaveLength(33);
+		expect(competencies).toHaveLength(35);
 	});
 
 	it('preserves all documented graph edges and the three reading extensions', () => {
@@ -38,7 +38,7 @@ describe('RM-02 competency catalog', () => {
 			'CB-23:CB-24:soft'
 		];
 		expect(actual.sort()).toEqual([...documented, ...reading].sort());
-		expect(actual).toHaveLength(55);
+		expect(actual).toHaveLength(58);
 	});
 
 	it('keeps every goal sourced and draft without adding Arabic lesson text', () => {

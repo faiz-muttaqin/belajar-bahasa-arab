@@ -127,9 +127,9 @@ describe('RM-02 path position without inferred understanding', () => {
 			counts: { completed: 1, learning: 0, skipped: 0, not_started: 0 }
 		});
 		expect(summary.stages[2]!).toMatchObject({
-			totalSteps: 3,
-			totalCompetencies: 5,
-			counts: { completed: 0, learning: 1, skipped: 0, not_started: 2 }
+			totalSteps: 4,
+			totalCompetencies: 6,
+			counts: { completed: 0, learning: 1, skipped: 0, not_started: 3 }
 		});
 		expect(summary.stages[0]!).toMatchObject({
 			optional: true,

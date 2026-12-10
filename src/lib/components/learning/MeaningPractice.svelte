@@ -154,7 +154,8 @@
 						href={source.href}
 						target="_blank"
 						rel="external noopener noreferrer"
-						class="block text-sm text-primary underline">Sumber: {source.label}</a
+						class="block text-sm text-primary underline"
+						>Sumber: <MixedText text={source.label} /></a
 					>
 				{/each}
 			</div>
@@ -213,7 +214,8 @@
 								href={source.href}
 								target="_blank"
 								rel="external noopener noreferrer"
-								class="block text-sm text-primary underline">Sumber: {source.label}</a
+								class="block text-sm text-primary underline"
+								>Sumber: <MixedText text={source.label} /></a
 							>
 						{/each}
 					</details>
