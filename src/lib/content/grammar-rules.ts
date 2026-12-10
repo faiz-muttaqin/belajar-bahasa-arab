@@ -73,6 +73,24 @@ export const grammarRules: readonly GrammarRule[] = [
 				],
 				translation: 'Sebuah sekolah besar.',
 				note: 'Kata benda dan sifat sama-sama feminin dan nakirah.'
+			},
+			{
+				id: 'sifat-rumah',
+				tokens: [
+					{ arabic: 'بَيْتٌ', gloss: 'rumah', role: 'manut' },
+					{ arabic: 'جَمِيلٌ', gloss: 'indah', role: 'nat' }
+				],
+				translation: 'Sebuah rumah indah.',
+				note: 'Keduanya nakirah, marfū‘, dan maskulin tunggal. Ini frasa nomina, bukan berita lengkap.'
+			},
+			{
+				id: 'sifat-meja',
+				tokens: [
+					{ arabic: 'طَاوِلَةٌ', gloss: 'meja', role: 'manut' },
+					{ arabic: 'جَدِيدَةٌ', gloss: 'baru', role: 'nat' }
+				],
+				translation: 'Sebuah meja baru.',
+				note: 'Kata benda dan sifat sama-sama feminin dan nakirah, seperti مَدْرَسَةٌ كَبِيرَةٌ di atas.'
 			}
 		],
 		exercise: {
@@ -120,6 +138,24 @@ export const grammarRules: readonly GrammarRule[] = [
 				],
 				translation: 'Sekolah itu besar.',
 				note: 'Khabar berbentuk sifat feminin yang sesuai dengan sekolah; fungsinya berita.'
+			},
+			{
+				id: 'khabar-rumah',
+				tokens: [
+					{ arabic: 'الْبَيْتُ', gloss: 'rumah itu', role: 'mubtada' },
+					{ arabic: 'كَبِيرٌ', gloss: 'besar', role: 'khabar' }
+				],
+				translation: 'Rumah itu besar.',
+				note: 'Khabar maskulin mengikuti mubtada maskulin; keduanya marfū‘, dan bahasa Arab tidak memakai kata seperti “adalah” di sini.'
+			},
+			{
+				id: 'khabar-meja',
+				tokens: [
+					{ arabic: 'الطَّاوِلَةُ', gloss: 'meja itu', role: 'mubtada' },
+					{ arabic: 'جَدِيدَةٌ', gloss: 'baru', role: 'khabar' }
+				],
+				translation: 'Meja itu baru.',
+				note: 'Khabar feminin mengikuti mubtada feminin; keduanya marfū‘.'
 			}
 		],
 		exercise: {
@@ -167,6 +203,24 @@ export const grammarRules: readonly GrammarRule[] = [
 				],
 				translation: 'Pintu rumah itu.',
 				note: 'Iḍāfah juga menyatakan hubungan bagian dan keseluruhan, bukan hanya kepemilikan.'
+			},
+			{
+				id: 'idafah-pintu-sekolah',
+				tokens: [
+					{ arabic: 'بَابُ', gloss: 'pintu', role: 'mudaf' },
+					{ arabic: 'الْمَدْرَسَةِ', gloss: 'sekolah itu', role: 'mudaf-ilaih' }
+				],
+				translation: 'Pintu sekolah itu.',
+				note: 'Muḍāf tanpa tanwin; muḍāf ilaih ma‘rifah dan majrūr dengan kasrah.'
+			},
+			{
+				id: 'idafah-buku-guru',
+				tokens: [
+					{ arabic: 'كِتَابُ', gloss: 'buku', role: 'mudaf' },
+					{ arabic: 'الْأُسْتَاذِ', gloss: 'guru itu', role: 'mudaf-ilaih' }
+				],
+				translation: 'Buku guru itu.',
+				note: 'Muḍāf tidak memakai tanwin; muḍāf ilaih majrūr dengan kasrah.'
 			}
 		],
 		exercise: {

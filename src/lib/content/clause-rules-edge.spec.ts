@@ -30,7 +30,7 @@ describe('G-05 edge cases (issue #18)', () => {
 	});
 
 	it('keeps the six D-05c groups unchanged so their frames and cards stay valid', () => {
-		expect(clauseRules.map((rule) => rule.examples.length)).toEqual([3, 3, 3, 2, 2, 3]);
+		expect(clauseRules.map((rule) => rule.examples.length)).toEqual([3, 3, 3, 4, 4, 3]);
 	});
 
 	it('does not repeat an example id or sentence already on the page', () => {

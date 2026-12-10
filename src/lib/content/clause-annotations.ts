@@ -1254,6 +1254,125 @@ const halAnnotations: readonly AnnotatedSentence[] = [
 	})
 ];
 
+const kb04ClauseAnnotations: readonly AnnotatedSentence[] = [
+	annotate({
+		id: 'cl-talib-farih-li-anna-madrasah-kabir',
+		rule: 'reasons',
+		example: 'because-school-big',
+		sources: [ref('reasons', 0), aj.awamil, aj.mubtada],
+		notes: [noteReasonAnna],
+		links: [links.reasons],
+		tokens: [
+			mubtada('Topik kalimat utama.'),
+			khabar('Khabar kalimat utama: keadaan murid.'),
+			(text) => ({
+				...harf(
+					'harf-nasikh',
+					'Harf nāsikh',
+					'لِأَنَّ terdiri atas لِـ (harf jarr bermakna sebab) dan أَنَّ. أَنَّ adalah saudara إِنَّ: menaṣabkan ism-nya dan merafa‘kan khabar-nya.'
+				),
+				segments: [
+					{
+						text: text.slice(0, 2),
+						kind: 'preposition',
+						note: 'Harf jarr لِـ (lām ta‘līl): “untuk”, “karena”.'
+					},
+					{
+						text: text.slice(2),
+						kind: 'stem',
+						note: 'أَنَّ, saudara إِنَّ: harf nāsikh bertasydid.'
+					}
+				]
+			}),
+			ismNasikh('أَنَّ'),
+			khabarNasikh
+		],
+		relations: [
+			rel('mubtada-khabar', [1], [2], 'Murid itu senang.'),
+			rel('nasikh-ism', [3], [4], 'أَنَّ (dalam لِأَنَّ) menaṣabkan الْمَدْرَسَةَ.'),
+			rel('nasikh-khabar', [4], [5], 'كَبِيرَةٌ adalah kabar tentang الْمَدْرَسَةَ dan marfū‘.')
+		]
+	}),
+	annotate({
+		id: 'cl-mudarris-farih-li-anna-kitab-jadid',
+		rule: 'reasons',
+		example: 'because-teacher-book',
+		sources: [ref('reasons', 0), aj.awamil, aj.mubtada],
+		notes: [noteReasonAnna],
+		links: [links.reasons],
+		tokens: [
+			mubtada('Topik kalimat utama.'),
+			khabar('Khabar kalimat utama: keadaan guru.'),
+			(text) => ({
+				...harf(
+					'harf-nasikh',
+					'Harf nāsikh',
+					'لِأَنَّ terdiri atas لِـ (harf jarr bermakna sebab) dan أَنَّ. أَنَّ adalah saudara إِنَّ: menaṣabkan ism-nya dan merafa‘kan khabar-nya.'
+				),
+				segments: [
+					{
+						text: text.slice(0, 2),
+						kind: 'preposition',
+						note: 'Harf jarr لِـ (lām ta‘līl): “untuk”, “karena”.'
+					},
+					{
+						text: text.slice(2),
+						kind: 'stem',
+						note: 'أَنَّ, saudara إِنَّ: harf nāsikh bertasydid.'
+					}
+				]
+			}),
+			ismNasikh('أَنَّ'),
+			khabarNasikh
+		],
+		relations: [
+			rel('mubtada-khabar', [1], [2], 'Guru itu senang.'),
+			rel('nasikh-ism', [3], [4], 'أَنَّ (dalam لِأَنَّ) menaṣabkan الْكِتَابَ.'),
+			rel('nasikh-khabar', [4], [5], 'جَدِيدٌ adalah kabar tentang الْكِتَابَ dan marfū‘.')
+		]
+	}),
+	annotate({
+		id: 'cl-ghurfah-kecil-lakinna-madrasah-besar',
+		rule: 'contrast',
+		example: 'but-room',
+		sources: [ref('contrast', 0), aj.awamil, aj.mubtada],
+		notes: [noteContrast],
+		links: [links.contrast],
+		tokens: [
+			mubtada(),
+			khabar(),
+			harf('harf-nasikh', 'Harf nāsikh', nasikhNote('لَكِنَّ (dengan tasydid)')),
+			ismNasikh('لَكِنَّ'),
+			khabarNasikh
+		],
+		relations: [
+			rel('mubtada-khabar', [1], [2], 'Ruangan itu kecil.'),
+			rel('nasikh-ism', [3], [4], 'لَكِنَّ menaṣabkan الْمَدْرَسَةَ.'),
+			rel('nasikh-khabar', [4], [5], 'كَبِيرَةٌ adalah kabar tentang الْمَدْرَسَةَ dan marfū‘.')
+		]
+	}),
+	annotate({
+		id: 'cl-madrasah-jadid-lakinna-bayt-kabir',
+		rule: 'contrast',
+		example: 'but-school-house',
+		sources: [ref('contrast', 0), aj.awamil, aj.mubtada],
+		notes: [noteContrast],
+		links: [links.contrast],
+		tokens: [
+			mubtada(),
+			khabar(),
+			harf('harf-nasikh', 'Harf nāsikh', nasikhNote('لَكِنَّ (dengan tasydid)')),
+			ismNasikh('لَكِنَّ'),
+			khabarNasikh
+		],
+		relations: [
+			rel('mubtada-khabar', [1], [2], 'Sekolah itu kecil.'),
+			rel('nasikh-ism', [3], [4], 'لَكِنَّ menaṣabkan الْبَيْتَ.'),
+			rel('nasikh-khabar', [4], [5], 'كَبِيرٌ adalah kabar tentang الْبَيْتَ dan marfū‘.')
+		]
+	})
+];
+
 export const clauseAnnotations: readonly AnnotatedSentence[] = [
 	...coordinationAnnotations,
 	...relativeAnnotations,
@@ -1264,7 +1383,8 @@ export const clauseAnnotations: readonly AnnotatedSentence[] = [
 	...istitsnaAnnotations,
 	...lakinAnnotations,
 	...tamyizAnnotations,
-	...halAnnotations
+	...halAnnotations,
+	...kb04ClauseAnnotations
 ];
 
 /** Annotated examples of one G-05 group, in the order of the group's examples. */

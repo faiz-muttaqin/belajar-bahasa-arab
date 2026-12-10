@@ -1113,7 +1113,28 @@ export const sentenceFrames: readonly SentenceFrame[] = [
 		'Apakah siswi itu telah menulis pelajaran itu?',
 		'Fi‘il feminin mengikuti fā‘il feminin: كَتَبَتْ dibaca كَتَبَتِ karena bertemu ال-. هَلْ tidak mengubah i‘rab.',
 		own('كَتَبَتِ disusun dari كَتَبَ (D-03).')
-	)
+	),
+	// ---- KB-04: contoh baru G-04 (kata kerja dan pertanyaan) ------------------------------
+	original('verbal-open', FAM.vso, 'verbal', 'verbal', [
+		d03('fiil-fataha', 'past'),
+		slot('msa-talib', 'noun', 'm sg def'),
+		slot('bab', 'noun', 'm sg def')
+	]),
+	original('verbal-teacher-writes', FAM.vso, 'verbal', 'verbal', [
+		d03('fiil-kataba', 'present'),
+		slot('msa-ustadh', 'noun', 'm sg def'),
+		slot('curr-dars', 'noun', 'm sg def')
+	]),
+	original('question-nominal-door', FAM.question, 'questions', 'question-nominal', [
+		HARF('curr-hal'),
+		slot('bab', 'noun', 'm sg def'),
+		slot('maftuh', 'adjective', 'm sg indef')
+	]),
+	original('question-nominal-room', FAM.question, 'questions', 'question-nominal', [
+		HARF('curr-hal'),
+		slot('ghurfah', 'noun', 'f sg def'),
+		slot('msa-kabir', 'adjective', 'f sg indef')
+	])
 ];
 
 /** Disabled options that stand for forms the project has not recorded. They never show unattested Arabic. */

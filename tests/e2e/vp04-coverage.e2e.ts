@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-/** Stage 2 has three steps: step-u2, step-u3-01 and step-u3-02. */
+/** Stage 2 has four steps: step-u2, step-u3-01, step-u3-02 and step-l1-tanya. */
 async function seedProgress(page: Page) {
 	await page.goto('/progres/');
 	await expect(page.locator('[data-roadmap-coverage="ready"]')).toBeVisible();
@@ -58,7 +58,7 @@ test('VP-04 shows no evidence and no inflated coverage on a fresh device', async
 	await expect(coverage).toBeVisible();
 	await expect(
 		coverage.locator('[data-coverage-stage="stage-2"] [data-coverage-label]')
-	).toHaveText('0 dari 3 langkah selesai');
+	).toHaveText('0 dari 4 langkah selesai');
 	await expect(coverage.locator('[data-coverage-stage="stage-iqra"]')).toHaveCount(0);
 	const evidence = page.locator('[data-roadmap-evidence="ready"]');
 	await expect(evidence.locator('[data-evidence-empty]')).toHaveText('Belum ada bukti latihan.');
@@ -73,13 +73,13 @@ test('VP-04 draws bars, labels and an equivalent table from stored progress', as
 	const coverage = page.locator('[data-roadmap-coverage="ready"]');
 	const stage = coverage.locator('[data-coverage-stage="stage-2"]');
 	await expect(stage.locator('[data-coverage-label]')).toHaveText(
-		'1 dari 3 langkah selesai · 1 dilewati'
+		'1 dari 4 langkah selesai · 1 dilewati'
 	);
 	await expect(stage).toContainText(
-		'Belum dimulai: 0 · Sedang dipelajari: 1 · Selesai: 1 · Dilewati: 1'
+		'Belum dimulai: 1 · Sedang dipelajari: 1 · Selesai: 1 · Dilewati: 1'
 	);
-	await expect(stage.locator('.coverage-segment')).toHaveCount(3);
-	await expect(stage.locator('.coverage-not_started')).toHaveCount(0);
+	await expect(stage.locator('.coverage-segment')).toHaveCount(4);
+	await expect(stage.locator('.coverage-not_started')).toHaveCount(1);
 	const bar = await stage.locator('.coverage-bar').boundingBox();
 	expect(bar?.height).toBeGreaterThan(8);
 	await expect(coverage.locator('[data-coverage-summary]')).toContainText(
@@ -87,7 +87,7 @@ test('VP-04 draws bars, labels and an equivalent table from stored progress', as
 	);
 
 	const cells = await coverage.locator('[data-coverage-row="stage-2"] td').allTextContents();
-	expect(cells).toEqual(['0', '1', '1', '1', '3']);
+	expect(cells).toEqual(['1', '1', '1', '1', '4']);
 	const total = coverage.locator('[data-coverage-row="total"] td');
 	const stages = await coverage.locator('[data-coverage-stage]').count();
 	expect(stages).toBeGreaterThanOrEqual(6);
@@ -154,7 +154,7 @@ test.describe('VP-04 without JavaScript', () => {
 		expect(html).toContain('Aktifkan JavaScript untuk membaca status langkah');
 		await expect(coverage.locator('[data-coverage-static] li')).toHaveCount(6);
 		await expect(coverage.locator('[data-coverage-static]')).toContainText(
-			'Tahap 2 · Benda dan pertanyaan: 3 langkah'
+			'Tahap 2 · Benda dan pertanyaan: 4 langkah'
 		);
 		await expect(coverage.locator('[data-coverage-label]')).toHaveCount(0);
 		await expect(coverage.getByRole('table')).toHaveCount(0);

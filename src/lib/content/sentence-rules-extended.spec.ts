@@ -157,11 +157,11 @@ describe('G-04 issue #17: ten new rule groups', () => {
 });
 
 describe('G-04 annotations (VP-01) for every card on the page', () => {
-	it('annotate all 56 cards, with the duplicated sentences sharing one annotation', () => {
+	it('annotate all 60 cards, with the duplicated sentences sharing one annotation', () => {
 		const annotated = allSentenceRules.flatMap((item) => annotationsForSentenceRule(item.id));
-		expect(annotated).toHaveLength(56);
+		expect(annotated).toHaveLength(60);
 		const unique = new Set(annotated.map((item) => item.id));
-		expect(unique.size).toBe(54);
+		expect(unique.size).toBe(58);
 		for (const item of allSentenceRules)
 			expect(annotationsForSentenceRule(item.id), item.id).toHaveLength(item.examples.length);
 	});

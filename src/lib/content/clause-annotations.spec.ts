@@ -24,8 +24,8 @@ describe('VP-01 annotations for G-05', () => {
 		for (const item of clauseAnnotations) expect(ids.has(item.id), item.id).toBe(false);
 	});
 
-	it('cover all 28 examples of the ten groups, once each', () => {
-		expect(clauseAnnotations).toHaveLength(28);
+	it('cover all 32 examples of the ten groups, once each', () => {
+		expect(clauseAnnotations).toHaveLength(32);
 		for (const rule of allClauseRules)
 			expect(annotationsForClauseRule(rule.id), rule.id).toHaveLength(rule.examples.length);
 		const keys = clauseAnnotations.flatMap((item) => item.origins.map((o) => JSON.stringify(o)));
