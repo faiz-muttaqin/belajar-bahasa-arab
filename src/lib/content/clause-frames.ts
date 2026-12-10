@@ -1308,7 +1308,36 @@ export const clauseFrames: readonly ClauseFrame[] = [
 		'Murid itu menulis dua puluh surat.',
 		'رِسَالَةً tunggal dan manṣūb sebagai tamyīz; عِشْرِينَ berbentuk sama untuk benda mudzakkar maupun mu’annats, dan di sini manṣūb dengan yā’ sebagai maf‘ūl bih.',
 		own('رِسَالَةً disusun dari الرِّسَالَةَ (nakirah); kata lain adalah token contoh G-05 atau D-03.')
-	)
+	),
+	// ---- KB-04: contoh baru G-05 (sebab dan kontras) --------------------------------------
+	original('because-school-big', FAM.reasonAnna, 'reasons', 'reason-anna', [
+		slot('msa-talib', 'noun', 'm sg def'),
+		slot('curr-farih', 'adjective', 'm sg indef'),
+		nonVerb('curr-li-anna'),
+		slot('msa-madrasah', 'noun', 'f sg def'),
+		slot('msa-kabir', 'adjective', 'f sg indef')
+	]),
+	original('because-teacher-book', FAM.reasonAnna, 'reasons', 'reason-anna', [
+		slot('mudarris', 'noun', 'm sg def'),
+		slot('curr-farih', 'adjective', 'm sg indef'),
+		nonVerb('curr-li-anna'),
+		slot('msa-kitab', 'noun', 'm sg def'),
+		slot('msa-jadid', 'adjective', 'm sg indef')
+	]),
+	original('but-room', FAM.contrastNoun, 'contrast', 'contrast-lakinna', [
+		slot('msa-bayt', 'noun', 'm sg def'),
+		slot('msa-saghir', 'adjective', 'm sg indef'),
+		nonVerb('curr-lakinna'),
+		slot('ghurfah', 'noun', 'f sg def'),
+		slot('msa-kabir', 'adjective', 'f sg indef')
+	]),
+	original('but-school-house', FAM.contrastNoun, 'contrast', 'contrast-lakinna', [
+		slot('msa-madrasah', 'noun', 'f sg def'),
+		slot('msa-saghir', 'adjective', 'f sg indef'),
+		nonVerb('curr-lakinna'),
+		slot('msa-bayt', 'noun', 'm sg def'),
+		slot('msa-kabir', 'adjective', 'm sg indef')
+	])
 ];
 
 export const clauseGaps: readonly FrameGap[] = [

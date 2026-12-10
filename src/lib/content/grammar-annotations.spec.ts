@@ -62,7 +62,7 @@ describe('VP-01 pilot annotations', () => {
 		expect(phraseAnnotations).toHaveLength(10);
 		expect(phraseEdgeAnnotations).toHaveLength(34);
 		// 52 pilot sentences, plus 16 + 38 for /kaidah/kalimat/ (issue #17).
-		expect(grammarAnnotations).toHaveLength(106);
+		expect(grammarAnnotations).toHaveLength(110);
 		expect(annotationsForGrammarRule('nat-manut').map((s) => s.id)).toEqual([
 			'ph-kitab-jadid',
 			'ph-madrasa-kabira'

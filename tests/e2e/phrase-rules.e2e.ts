@@ -16,7 +16,7 @@ test('G-03 presents distinct case labels, word glosses and a clarifying exercise
 	page
 }) => {
 	await page.goto('/kaidah/frasa/');
-	await expect(page.locator('section[id] figure')).toHaveCount(51);
+	await expect(page.locator('section[id] figure')).toHaveCount(53);
 	await expect(page.getByLabel('Legenda i‘rab')).toContainText('Rafa‘');
 	await expect(page.getByLabel('Legenda i‘rab')).toContainText('Naṣb');
 	await expect(page.getByLabel('Legenda i‘rab')).toContainText('Jarr');
@@ -186,8 +186,8 @@ test.describe('G-03 static narrow-screen rendering with JavaScript disabled', ()
 		page
 	}) => {
 		await page.goto('/kaidah/frasa/');
-		await expect(page.locator('section[id] figure')).toHaveCount(51);
-		await expect(page.locator('#marifah-nakirah [data-irab="raf"]')).toHaveCount(2);
+		await expect(page.locator('section[id] figure')).toHaveCount(53);
+		await expect(page.locator('#marifah-nakirah [data-irab="raf"]')).toHaveCount(4);
 		await expect(page.locator('#jumlah-dan-gender [data-irab="nasb"]')).toHaveCount(2);
 		await page.locator('#idafah-jar summary').first().click();
 		await expect(page.locator('#idafah-jar details').first()).toContainText('كِتَابِ');

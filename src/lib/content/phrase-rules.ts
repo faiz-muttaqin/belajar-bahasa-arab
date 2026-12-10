@@ -113,6 +113,35 @@ const basicPhraseRules: readonly PhraseRule[] = [
 				translation: 'Buku itu.',
 				explanation:
 					'Awalan الْـ menjadikan referennya tertentu; akhir rafa‘ di sini memakai ḍamma, bukan tanwin.'
+			},
+			{
+				id: 'indefinite-pen',
+				tokens: [
+					{
+						arabic: 'قَلَمٌ',
+						gloss: 'sebuah pena',
+						role: 'Isim nakirah',
+						irab: 'raf',
+						marker: 'tanwin ḍamm'
+					}
+				],
+				translation: 'Sebuah pena.',
+				explanation: 'Kata benda biasa yang tidak tertentu; tanwin ḍamm dalam contoh marfū‘.'
+			},
+			{
+				id: 'definite-pen',
+				tokens: [
+					{
+						arabic: 'الْقَلَمُ',
+						gloss: 'pena itu',
+						role: 'Isim ma‘rifah',
+						irab: 'raf',
+						marker: 'ḍamma'
+					}
+				],
+				translation: 'Pena itu.',
+				explanation:
+					'Awalan الْـ menjadikan referennya tertentu; akhir rafa‘ memakai ḍamma, bukan tanwin.'
 			}
 		],
 		exercise: {

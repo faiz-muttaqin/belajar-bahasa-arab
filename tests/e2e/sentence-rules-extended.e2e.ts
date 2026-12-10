@@ -4,11 +4,11 @@ const url = '/kaidah/kalimat/';
 
 const groups = [
 	['nominal', 3],
-	['verbal', 2],
+	['verbal', 4],
 	['passive', 4],
 	['negation', 4],
 	['nawasikh', 3],
-	['questions', 2],
+	['questions', 4],
 	['kana-sisters', 4],
 	['inna-sisters', 4],
 	['negation-nominal', 3],
@@ -33,7 +33,7 @@ test('G-04 shows sixteen sourced groups, each with its limit, sources and word-r
 	page
 }) => {
 	await page.goto(url);
-	await expect(page.locator('section[id] figure')).toHaveCount(56);
+	await expect(page.locator('section[id] figure')).toHaveCount(60);
 	for (const [id, count] of groups) {
 		const section = page.locator(`section#${id}`);
 		await expect(section.locator('figure'), id).toHaveCount(count);
@@ -258,11 +258,11 @@ test.describe('G-04 at 375 px with JavaScript', () => {
 test.describe('G-04 without JavaScript at 375 px', () => {
 	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
 
-	test('keeps all 56 cards, the steps and the exercises readable, with answers behind native details', async ({
+	test('keeps all 60 cards, the steps and the exercises readable, with answers behind native details', async ({
 		page
 	}) => {
 		await page.goto(url);
-		await expect(page.locator('section[id] figure')).toHaveCount(56);
+		await expect(page.locator('section[id] figure')).toHaveCount(60);
 		await expect(page.locator('[data-dissection]')).toHaveCount(13);
 		// No tap targets without JavaScript; the exercise says what to find and the answer is a details.
 		await expect(page.locator('[data-dissection] button')).toHaveCount(0);
