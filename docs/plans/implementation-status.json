@@ -9,6 +9,13 @@
 	},
 	"plans": [
 		{
+			"file": "doa-dzikir.md",
+			"status": "planned",
+			"evidence": [],
+			"remaining": "DZ-01 to DZ-05: data contract and validator with required dalil, daily du'a and dhikr content, dhikr roots in the root families, /doa/ pages, meaning practice. Draft pending ustadz review.",
+			"next": "DZ-01, DZ-02, DZ-04 in one session; DZ-03 in the root-family session"
+		},
+		{
 			"file": "dynamic-example-slots.md",
 			"status": "partial",
 			"evidence": [
@@ -66,6 +73,13 @@
 			],
 			"remaining": "LM-02–05: sisa 152 lema belum punya audit klaim, kategori etimologi lain, bacaan dokumen kontekstual, uji pengguna; metadata leksikal penuh belum selesai",
 			"next": "#13"
+		},
+		{
+			"file": "kurikulum-berjenjang.md",
+			"status": "planned",
+			"evidence": [],
+			"remaining": "KB-01 to KB-10: level layer L0-L9 over the learning map, lessons for gaps 1-2, thematic vocabulary, expanded examples, advanced verbal forms, conversation and writing, sharaf and nahwu levels, balaghah, external companion links, listening plan.",
+			"next": "KB-01 to KB-04 in parallel sessions"
 		},
 		{
 			"file": "local-content-import.md",
