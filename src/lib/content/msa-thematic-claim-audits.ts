@@ -51,13 +51,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 5, Numeral, head template',
 				'Lema صِفْر tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L12607',
-				'Leksem Arab dengan lema صِفْر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema صِفْر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n24458', 'Lane memuat entri untuk lema صِفْر.'],
 			[
 				'arabic',
@@ -73,7 +67,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 5, Numeral, sense 1',
 				'Makna “nol” tercatat di Wiktionary.'
 			],
-			['meaning', 'd', 'supports', 'Lexeme L12607, sense 1', 'Makna “nol” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “nol” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'l',
@@ -118,13 +112,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'واحد',
 		rows: [
 			['arabic', 'w', 'supports', 'Numeral, head template', 'Lema وَاحِد tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L7891',
-				'Leksem Arab dengan lema وَاحِد tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema وَاحِد tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n41742', 'Lane memuat entri untuk lema وَاحِد.'],
 			[
 				'arabic',
@@ -134,7 +122,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Numeral, sense 1', 'Makna “satu” tercatat di Wiktionary.'],
-			['meaning', 'd', 'supports', 'Lexeme L7891, sense 1', 'Makna “satu” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “satu” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n41742', 'Lane mencatat makna “satu” untuk lema ini.'],
 			[
 				'meaning',
@@ -168,13 +156,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Numeral, head template', 'Lema اِثْنَان tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43471',
-				'Leksem Arab dengan lema اِثْنَان tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema اِثْنَان tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n4780', 'Lane memuat entri untuk lema اِثْنَان.'],
 			[
 				'arabic',
@@ -184,7 +166,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Numeral, sense 1', 'Makna “dua” tercatat di Wiktionary.'],
-			['meaning', 'd', 'supports', 'Lexeme L43471, sense 1', 'Makna “dua” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “dua” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n4780', 'Lane mencatat makna “dua” untuk lema ini.'],
 			[
 				'meaning',
@@ -194,13 +176,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “dua” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Numeral', 'Kelas kata bilangan tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L43471',
-				'Kategori leksikal bilangan tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal bilangan tercatat di Wikidata.'],
 			['wordClass', 'l', 'supports', 'entry n4780', 'Lane menyebut lema ini sebagai bilangan.'],
 			[
 				'register',
@@ -226,13 +202,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Numeral, head template', 'Lema ثَلَاثَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43472',
-				'Leksem Arab dengan lema ثَلَاثَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema ثَلَاثَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n4629', 'Lane memuat entri untuk lema ثَلَاثَة.'],
 			[
 				'arabic',
@@ -242,7 +212,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Numeral, sense 1', 'Makna “tiga” tercatat di Wiktionary.'],
-			['meaning', 'd', 'supports', 'Lexeme L43472, sense 1', 'Makna “tiga” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “tiga” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n4629', 'Lane mencatat makna “tiga” untuk lema ini.'],
 			[
 				'meaning',
@@ -281,13 +251,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Numeral, head template',
 				'Lema أَرْبَعَة tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43473',
-				'Leksem Arab dengan lema أَرْبَعَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَرْبَعَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n14555', 'Lane memuat entri untuk lema أَرْبَعَة.'],
 			[
 				'meaning',
@@ -296,7 +260,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Numeral, sense 1',
 				'Makna “empat” tercatat di Wiktionary.'
 			],
-			['meaning', 'd', 'supports', 'Lexeme L43473, sense 1', 'Makna “empat” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “empat” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n14555', 'Lane mencatat makna “empat” untuk lema ini.'],
 			[
 				'wordClass',
@@ -418,13 +382,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'تسعة',
 		rows: [
 			['arabic', 'w', 'supports', 'Numeral, head template', 'Lema تِسْعَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43478',
-				'Leksem Arab dengan lema تِسْعَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema تِسْعَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3935', 'Lane memuat entri untuk lema تِسْعَة.'],
 			[
 				'arabic',
@@ -434,13 +392,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Numeral, sense 1', 'Makna “sembilan” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L43478, sense 1',
-				'Makna “sembilan” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “sembilan” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n3935', 'Lane mencatat makna “sembilan” untuk lema ini.'],
 			[
 				'meaning',
@@ -526,13 +478,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Numeral', 'Lema عِشْرُونَ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43469',
-				'Leksem Arab dengan lema عِشْرُونَ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema عِشْرُونَ tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n29201', 'Lane memuat entri untuk lema عِشْرُونَ.'],
 			[
 				'arabic',
@@ -542,13 +488,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Numeral, sense 1', 'Makna “dua puluh” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L43469, sense 1',
-				'Makna “dua puluh” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “dua puluh” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'l',
@@ -564,13 +504,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “dua puluh” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Numeral', 'Kelas kata bilangan tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L43469',
-				'Kategori leksikal bilangan tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal bilangan tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -594,13 +528,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'ألف',
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 2, Numeral', 'Lema أَلْف tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1471730',
-				'Leksem Arab dengan lema أَلْف tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَلْف tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n1063', 'Lane memuat entri untuk lema أَلْف.'],
 			[
 				'arabic',
@@ -616,13 +544,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 2, Numeral, sense 1',
 				'Makna “seribu” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1471730, sense 1',
-				'Makna “seribu” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “seribu” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n1063', 'Lane mencatat makna “seribu” untuk lema ini.'],
 			[
 				'meaning',
@@ -659,13 +581,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 2, Numeral head',
 				'Jamak آلَاف tercatat di Wiktionary.'
 			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1471730, forms',
-				'Bentuk jamak آلَاف tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak آلَاف tercatat di Wikidata.'],
 			['plural', 'l', 'supports', 'entry n1063', 'Lane mencatat bentuk jamak آلَاف.'],
 			[
 				'plural',
@@ -729,13 +645,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1, Adjective', 'Lema أَوَّل tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L13305',
-				'Leksem Arab dengan lema أَوَّل tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَوَّل tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n44417', 'Lane memuat entri untuk lema أَوَّل.'],
 			[
 				'arabic',
@@ -751,13 +661,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective, sense 1',
 				'Makna “pertama” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L13305, sense 1',
-				'Makna “pertama” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “pertama” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n44417', 'Lane mencatat makna “pertama” untuk lema ini.'],
 			[
 				'meaning',
@@ -777,7 +681,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L13305',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -801,13 +705,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective head',
 				'Bentuk feminin أُولَى tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L13305, forms',
-				'Bentuk feminin أُولَى tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'forms', 'Bentuk feminin أُولَى tercatat di Wikidata.'],
 			[
 				'feminine',
 				'a',
@@ -825,13 +723,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema لَوْن tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1498783',
-				'Leksem Arab dengan lema لَوْن tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema لَوْن tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n43441', 'Lane memuat entri untuk lema لَوْن.'],
 			[
 				'arabic',
@@ -850,13 +742,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “warna” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1498783',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -872,13 +758,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head', 'Jamak أَلْوَان tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1498783, forms',
-				'Bentuk jamak أَلْوَان tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak أَلْوَان tercatat di Wikidata.'],
 			[
 				'plural',
 				'a',
@@ -896,13 +776,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.1, Adjective', 'Lema أَحْمَر tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L476048',
-				'Leksem Arab dengan lema أَحْمَر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَحْمَر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n9085', 'Lane memuat entri untuk lema أَحْمَر.'],
 			[
 				'arabic',
@@ -918,13 +792,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective, sense 1',
 				'Makna “merah” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L476048, sense 1',
-				'Makna “merah” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “merah” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n9085', 'Lane mencatat makna “merah” untuk lema ini.'],
 			[
 				'meaning',
@@ -944,7 +812,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L476048',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -968,13 +836,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective head',
 				'Bentuk feminin حَمْرَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L476048, forms',
-				'Bentuk feminin حَمْرَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'forms', 'Bentuk feminin حَمْرَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n9085', 'Lane mencatat bentuk feminin حَمْرَاء.']
 		]
 	},
@@ -986,13 +848,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1, Adjective', 'Lema أَزْرَق tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L476050',
-				'Leksem Arab dengan lema أَزْرَق tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَزْرَق tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n17701', 'Lane memuat entri untuk lema أَزْرَق.'],
 			[
 				'arabic',
@@ -1008,7 +864,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective, sense 2',
 				'Makna “biru” tercatat di Wiktionary.'
 			],
-			['meaning', 'd', 'supports', 'Lexeme L476050, sense 1', 'Makna “biru” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “biru” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n17701', 'Lane mencatat makna “biru” untuk lema ini.'],
 			[
 				'meaning',
@@ -1028,7 +884,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L476050',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1052,13 +908,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective head',
 				'Bentuk feminin زَرْقَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L476050, forms',
-				'Bentuk feminin زَرْقَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'forms', 'Bentuk feminin زَرْقَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n17701', 'Lane mencatat bentuk feminin زَرْقَاء.']
 		]
 	},
@@ -1070,13 +920,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.1, Adjective', 'Lema أَخْضَر tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L298917',
-				'Leksem Arab dengan lema أَخْضَر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَخْضَر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n10888', 'Lane memuat entri untuk lema أَخْضَر.'],
 			[
 				'arabic',
@@ -1092,13 +936,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective, sense 1',
 				'Makna “hijau” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L298917, sense 1',
-				'Makna “hijau” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “hijau” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n10888', 'Lane mencatat makna “hijau” untuk lema ini.'],
 			[
 				'meaning',
@@ -1118,7 +956,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L298917',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1142,13 +980,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective head',
 				'Bentuk feminin خَضْرَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L298917, forms',
-				'Bentuk feminin خَضْرَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'forms', 'Bentuk feminin خَضْرَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n10888', 'Lane mencatat bentuk feminin خَضْرَاء.']
 		]
 	},
@@ -1166,13 +998,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective head',
 				'Lema أَصْفَر tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L476082',
-				'Leksem Arab dengan lema أَصْفَر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَصْفَر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n24483', 'Lane memuat entri untuk lema أَصْفَر.'],
 			[
 				'arabic',
@@ -1188,13 +1014,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective, sense 1',
 				'Makna “kuning” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L476082, sense 1',
-				'Makna “kuning” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “kuning” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'l',
@@ -1220,7 +1040,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L476082',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1244,13 +1064,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Adjective head, f=',
 				'Bentuk feminin صَفْرَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L476082, feminine form',
-				'Bentuk feminin صَفْرَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'feminine form', 'Bentuk feminin صَفْرَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n24483', 'Lane mencatat bentuk feminin صَفْرَاء.']
 		]
 	},
@@ -1268,13 +1082,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective head',
 				'Lema أَسْوَد tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L476047',
-				'Leksem Arab dengan lema أَسْوَد tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَسْوَد tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n21189', 'Lane memuat entri untuk lema أَسْوَد.'],
 			[
 				'arabic',
@@ -1290,13 +1098,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective, sense 1',
 				'Makna “hitam” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L476047, sense 1',
-				'Makna “hitam” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “hitam” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'l',
@@ -1315,7 +1117,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L476047',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1339,13 +1141,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Adjective head, f=',
 				'Bentuk feminin سَوْدَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L476047, feminine form',
-				'Bentuk feminin سَوْدَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'feminine form', 'Bentuk feminin سَوْدَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n21189', 'Lane mencatat bentuk feminin سَوْدَاء.']
 		]
 	},
@@ -1363,13 +1159,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective head',
 				'Lema أَبْيَض tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L476046',
-				'Leksem Arab dengan lema أَبْيَض tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَبْيَض tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3637', 'Lane memuat entri untuk lema أَبْيَض.'],
 			[
 				'arabic',
@@ -1385,13 +1175,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Adjective, sense 1',
 				'Makna “putih” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L476046, sense 1',
-				'Makna “putih” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “putih” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'l',
@@ -1410,7 +1194,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L476046',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1434,32 +1218,18 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Adjective head, f=',
 				'Bentuk feminin بَيْضَاء tercatat di Wiktionary.'
 			],
-			[
-				'feminine',
-				'd',
-				'supports',
-				'Lexeme L476046, feminine form',
-				'Bentuk feminin بَيْضَاء tercatat di Wikidata.'
-			],
+			['feminine', 'd', 'supports', 'feminine form', 'Bentuk feminin بَيْضَاء tercatat di Wikidata.'],
 			['feminine', 'l', 'supports', 'entry n3637', 'Lane mencatat bentuk feminin بَيْضَاء.']
 		]
 	},
 	'msa-ramadi': {
 		w: 'رمادي',
 		d: 'L1478237',
-		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/ur0.xml#L42424',
 		a: 'رمادي',
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective head', 'Lema رَمَادِيّ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1478237',
-				'Leksem Arab dengan lema رَمَادِيّ tercatat di Wikidata.'
-			],
-			['arabic', 'l', 'supports', 'entry n16621', 'Lane memuat entri untuk lema رَمَادِيّ.'],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema رَمَادِيّ tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -1486,7 +1256,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L1478237',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1517,13 +1287,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Adjective head',
 				'Lema بُنِّيّ tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1512706',
-				'Leksem Arab dengan lema بُنِّيّ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بُنِّيّ tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3316', 'Lane memuat entri untuk lema بُنِّيّ.'],
 			[
 				'meaning',
@@ -1543,7 +1307,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L1512706',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1560,13 +1324,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		d: 'L1489511',
 		rows: [
 			['arabic', 'w', 'supports', 'Adjective head', 'Lema بَنَفْسَجِيّ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1489511',
-				'Leksem Arab dengan lema بَنَفْسَجِيّ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بَنَفْسَجِيّ tercatat di Wikidata.'],
 			['meaning', 'w', 'supports', 'Adjective, sense 1', 'Makna “ungu” tercatat di Wiktionary.'],
 			[
 				'wordClass',
@@ -1579,7 +1337,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L1489511',
+				'lemma',
 				'Kategori leksikal sifat (adjektiva) tercatat di Wikidata.'
 			],
 			[
@@ -1599,13 +1357,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.3, Noun head', 'Lema جِسْم tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1348716',
-				'Leksem Arab dengan lema جِسْم tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema جِسْم tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n5804', 'Lane memuat entri untuk lema جِسْم.'],
 			[
 				'arabic',
@@ -1621,13 +1373,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.3, Noun, sense 1',
 				'Makna “tubuh” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1348716, sense 1',
-				'Makna “tubuh” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “tubuh” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n5804', 'Lane mencatat makna “tubuh” untuk lema ini.'],
 			[
 				'meaning',
@@ -1643,13 +1389,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.3, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1348716',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -1670,7 +1410,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الجسم (ج)',
+				'مدخل الجسم',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَجْسَام untuk lema ini.'
 			]
 		]
@@ -1683,13 +1423,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.1, Noun head', 'Lema رَأْس tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L5332',
-				'Leksem Arab dengan lema رَأْس tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema رَأْس tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n14276', 'Lane memuat entri untuk lema رَأْس.'],
 			[
 				'arabic',
@@ -1705,7 +1439,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Noun, sense 1',
 				'Makna “kepala” tercatat di Wiktionary.'
 			],
-			['meaning', 'd', 'supports', 'Lexeme L5332, sense 1', 'Makna “kepala” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “kepala” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n14276', 'Lane mencatat makna “kepala” untuk lema ini.'],
 			[
 				'meaning',
@@ -1721,13 +1455,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.1, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L5332',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -1748,7 +1476,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الرأس (ج)',
+				'مدخل الرأس',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak رُؤُوس untuk lema ini.'
 			]
 		]
@@ -1777,34 +1505,10 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun (Etymology 2)', 'Jamak وُجُوه tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1372636',
-				'Leksem Arab dengan lema وَجْه tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1372636',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1372636, sense 1',
-				'Makna “wajah” tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1372636, forms',
-				'Bentuk jamak وُجُوه tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema وَجْه tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “wajah” tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak وُجُوه tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n44469', 'Lane memuat entri untuk lema وَجْه.'],
 			[
 				'arabic',
@@ -1872,21 +1576,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1.1), first noun',
 				'Jamak عُيُون tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L34390',
-				'Leksem Arab dengan lema عَيْن tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L34390',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			['meaning', 'd', 'supports', 'Lexeme L34390, sense 1', 'Makna “mata” tercatat di Wikidata.'],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema عَيْن tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “mata” tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n31285', 'Lane memuat entri untuk lema عَيْن.'],
 			['meaning', 'l', 'supports', 'entry n31285', 'Lane mencatat makna “mata” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n31285', 'Lane mencatat bentuk jamak عُيُون.'],
@@ -1956,27 +1648,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1.1), first noun',
 				'Jamak آذَان tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491170',
-				'Leksem Arab dengan lema أُذُن tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491170',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1491170, forms',
-				'Bentuk jamak آذَان tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أُذُن tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak آذَان tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n487', 'Lane memuat entri untuk lema أُذُن.'],
 			['meaning', 'l', 'supports', 'entry n487', 'Lane mencatat makna “telinga” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n487', 'Lane mencatat bentuk jamak آذَان.'],
@@ -1984,28 +1658,28 @@ const entries: Readonly<Record<string, Entry>> = {
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الأُذْنُ | الأُذُنُ',
+				'مدخل الأُذْنُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الأُذْنُ | الأُذُنُ',
+				'مدخل الأُذْنُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “telinga” untuk lema ini.'
 			],
 			[
 				'register',
 				'a',
 				'supports',
-				'مدخل الأُذْنُ | الأُذُنُ',
+				'مدخل الأُذْنُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			[
 				'plural',
 				'a',
 				'supports',
-				'مدخل الأُذْنُ | الأُذُنُ',
+				'مدخل الأُذْنُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak آذَان untuk lema ini.'
 			]
 		]
@@ -2034,20 +1708,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun (Etymology 1)', 'Jamak أُنُوف tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491138',
-				'Leksem Arab dengan lema أَنْف tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491138',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَنْف tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n1361', 'Lane memuat entri untuk lema أَنْف.'],
 			['meaning', 'l', 'supports', 'entry n1361', 'Lane mencatat makna “hidung” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n1361', 'Lane mencatat bentuk jamak أُنُوف.'],
@@ -2099,21 +1761,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun', 'Jamak أَفْوَاه tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L43368',
-				'Leksem Arab dengan lema فَم tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L43368',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			['meaning', 'd', 'supports', 'Lexeme L43368, sense 1', 'Makna “mulut” tercatat di Wikidata.'],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema فَم tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “mulut” tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n34609', 'Lane memuat entri untuk lema فَم.'],
 			['meaning', 'l', 'supports', 'entry n34609', 'Lane mencatat makna “mulut” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n34609', 'Lane mencatat bentuk jamak أَفْوَاه.'],
@@ -2164,27 +1814,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun (Etymology 3)', 'Jamak أَسْنَان tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496221',
-				'Leksem Arab dengan lema سِنّ tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496221',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1496221, forms',
-				'Bentuk jamak أَسْنَان tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema سِنّ tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak أَسْنَان tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n20845', 'Lane memuat entri untuk lema سِنّ.'],
 			['meaning', 'l', 'supports', 'entry n20845', 'Lane mencatat makna “gigi” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n20845', 'Lane mencatat bentuk jamak أَسْنَان.'],
@@ -2236,27 +1868,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun', 'Jamak أَلْسِنَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496401',
-				'Leksem Arab dengan lema لِسَان tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496401',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1496401, forms',
-				'Bentuk jamak أَلْسِنَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema لِسَان tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak أَلْسِنَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n43297', 'Lane memuat entri untuk lema لِسَان.'],
 			[
 				'arabic',
@@ -2312,21 +1926,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun (Etymology 1)', 'Jamak أَيْدٍ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L5333',
-				'Leksem Arab dengan lema يَد tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L5333',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			['meaning', 'd', 'supports', 'Lexeme L5333, sense 1', 'Makna “tangan” tercatat di Wikidata.'],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema يَد tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “tangan” tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n44787', 'Lane memuat entri untuk lema يَد.'],
 			[
 				'arabic',
@@ -2436,27 +2038,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun', 'Jamak أَصَابِع tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1478363',
-				'Leksem Arab dengan lema إِصْبَع tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1478363',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1478363, forms',
-				'Bentuk jamak أَصَابِع tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema إِصْبَع tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak أَصَابِع tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n23705', 'Lane memuat entri untuk lema إِصْبَع.'],
 			['meaning', 'l', 'supports', 'entry n23705', 'Lane mencatat makna “jari” untuk lema ini.'],
 			['plural', 'l', 'supports', 'entry n23705', 'Lane mencatat bentuk jamak أَصَابِع.'],
@@ -2464,28 +2048,28 @@ const entries: Readonly<Record<string, Entry>> = {
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الإصْبَعُ | الأُصْبُع',
+				'مدخل الإصْبَعُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الإصْبَعُ | الأُصْبُع',
+				'مدخل الإصْبَعُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jari” untuk lema ini.'
 			],
 			[
 				'register',
 				'a',
 				'supports',
-				'مدخل الإصْبَعُ | الأُصْبُع',
+				'مدخل الإصْبَعُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			[
 				'plural',
 				'a',
 				'supports',
-				'مدخل الإصْبَعُ | الأُصْبُع',
+				'مدخل الإصْبَعُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَصَابِع untuk lema ini.'
 			]
 		]
@@ -2497,13 +2081,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'بطن',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 1.1)', 'Lema بَطْن tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491280, noun',
-				'Leksem Arab dengan lema بَطْن tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema بَطْن tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n2807', 'Lane memuat entri untuk lema بَطْن.'],
 			[
 				'arabic',
@@ -2521,13 +2099,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1.1)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491280',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -2536,13 +2108,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak بُطُون tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1491280, plural forms',
-				'Bentuk jamak بُطُون tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'plural forms', 'Bentuk jamak بُطُون tercatat di Wikidata.'],
 			['plural', 'l', 'supports', 'entry n2807', 'Lane mencatat bentuk jamak بُطُون.'],
 			[
 				'plural',
@@ -2561,13 +2127,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 3)', 'Lema ظَهْر tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L2448, noun',
-				'Leksem Arab dengan lema ظَهْر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema ظَهْر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n27718', 'Lane memuat entri untuk lema ظَهْر.'],
 			[
 				'arabic',
@@ -2604,13 +2164,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 3)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L2448',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -2626,13 +2180,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak ظُهُور tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L2448, plural form',
-				'Bentuk jamak ظُهُور tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'plural form', 'Bentuk jamak ظُهُور tercatat di Wikidata.'],
 			['plural', 'l', 'supports', 'entry n27718', 'Lane mencatat bentuk jamak ظُهُور.'],
 			[
 				'plural',
@@ -2648,16 +2196,9 @@ const entries: Readonly<Record<string, Entry>> = {
 		d: 'L1370542',
 		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L19369',
 		a: 'قلب',
-		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 1)', 'Lema قَلْب tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1370542, noun',
-				'Leksem Arab dengan lema قَلْب tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema قَلْب tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n36066', 'Lane memuat entri untuk lema قَلْب.'],
 			[
 				'arabic',
@@ -2673,21 +2214,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1), sense 2',
 				'Makna “jantung” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1370542, sense S1',
-				'Makna “jantung” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense S1', 'Makna “jantung” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n36066', 'Lane mencatat makna “jantung” untuk lema ini.'],
-			[
-				'meaning',
-				'a',
-				'supports',
-				'مدخل القَلْبُ',
-				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jantung” untuk lema ini.'
-			],
 			[
 				'wordClass',
 				'w',
@@ -2695,13 +2223,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1370542',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -2709,29 +2231,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1), sense 2',
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
-			[
-				'register',
-				'a',
-				'supports',
-				'مدخل القَلْبُ',
-				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
-			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak قُلُوب tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1370542, plural form',
-				'Bentuk jamak قُلُوب tercatat di Wikidata.'
-			],
-			['plural', 'l', 'supports', 'entry n36066', 'Lane mencatat bentuk jamak قُلُوب.'],
-			[
-				'plural',
-				'a',
-				'supports',
-				'مدخل القَلْبُ',
-				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak قُلُوب untuk lema ini.'
-			]
+			['plural', 'd', 'supports', 'plural form', 'Bentuk jamak قُلُوب tercatat di Wikidata.'],
+			['plural', 'l', 'supports', 'entry n36066', 'Lane mencatat bentuk jamak قُلُوب.']
 		]
 	},
 	'msa-shaar': {
@@ -2745,7 +2247,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الشَّعْرُ | الشَّعَرُ',
+				'مدخل الشَّعْرُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
@@ -2760,7 +2262,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الشَّعْرُ | الشَّعَرُ',
+				'مدخل الشَّعْرُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “rambut” untuk lema ini.'
 			],
 			[
@@ -2781,7 +2283,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'مدخل الشَّعْرُ | الشَّعَرُ',
+				'مدخل الشَّعْرُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak أَشْعَار tercatat di Wiktionary.'],
@@ -2789,7 +2291,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الشَّعْرُ | الشَّعَرُ',
+				'مدخل الشَّعْرُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَشْعَار untuk lema ini.'
 			]
 		]
@@ -2866,7 +2368,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الكَتْفُ | الكَتِفُ | الكِتْفُ',
+				'مدخل الكَتْفُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
@@ -2895,7 +2397,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الكَتْفُ | الكَتِفُ | الكِتْفُ',
+				'مدخل الكَتْفُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَكْتَاف untuk lema ini.'
 			]
 		]
@@ -2908,13 +2410,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 1)', 'Lema رُكْبَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491220, noun',
-				'Leksem Arab dengan lema رُكْبَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema رُكْبَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n16460', 'Lane memuat entri untuk lema رُكْبَة.'],
 			[
 				'arabic',
@@ -2945,13 +2441,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491220',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -2967,13 +2457,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak رُكَب tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1491220, plural forms',
-				'Bentuk jamak رُكَب tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'plural forms', 'Bentuk jamak رُكَب tercatat di Wikidata.'],
 			[
 				'plural',
 				'a',
@@ -3031,13 +2515,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 1)', 'Lema كَلْب tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1157083, noun',
-				'Leksem Arab dengan lema كَلْب tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema كَلْب tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n37142', 'Lane memuat entri untuk lema كَلْب.'],
 			[
 				'arabic',
@@ -3068,13 +2546,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1157083',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3107,30 +2579,18 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'حصان',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema حِصَان tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496544',
-				'Leksem Arab dengan lema حِصَان tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema حِصَان tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n8274', 'Lane memuat entri untuk lema حِصَان.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'المعجم الوسيط، مدخل الحصان',
+				'مدخل الحصان',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “kuda” tercatat di Wiktionary.'],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496544, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3156,14 +2616,14 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'd',
 				'supports',
-				'Lexeme L1496544, plural nominative indefinite form',
+				'plural nominative indefinite form',
 				'Bentuk jamak أَحْصِنَة tercatat di Wikidata.'
 			],
 			[
 				'plural',
 				'a',
 				'supports',
-				'مدخل الحصان، ج',
+				'مدخل الحصان',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَحْصِنَة untuk lema ini.'
 			]
 		]
@@ -3179,29 +2639,11 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun head template (ar-sing-noun)',
 				'Lema بَقَرَة tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1557658',
-				'Leksem Arab dengan lema بَقَرَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بَقَرَة tercatat di Wikidata.'],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “sapi” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1557658, sense 1',
-				'Makna “sapi” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “sapi” tercatat di Wikidata.'],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1557658, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3224,19 +2666,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 3, Noun head template',
 				'Lema جَمَل tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L2234',
-				'Leksem Arab dengan lema جَمَل tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema جَمَل tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n6345', 'Lane memuat entri untuk lema جَمَل.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الجمل، الجَمَلُ',
+				'مدخل الجمل',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'l', 'supports', 'entry n6345', 'Lane mencatat makna “unta” untuk lema ini.'],
@@ -3247,13 +2683,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 3, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L2234, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3286,7 +2716,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الجمل، ج',
+				'مدخل الجمل',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak جِمَال untuk lema ini.'
 			]
 		]
@@ -3299,13 +2729,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema فِيل tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1547732',
-				'Leksem Arab dengan lema فِيل tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema فِيل tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n34997', 'Lane memuat entri untuk lema فِيل.'],
 			[
 				'arabic',
@@ -3315,13 +2739,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “gajah” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1547732, sense 1',
-				'Makna “gajah” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “gajah” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n34997', 'Lane mencatat makna “gajah” untuk lema ini.'],
 			[
 				'meaning',
@@ -3331,13 +2749,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “gajah” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1547732, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3364,7 +2776,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الفيل، ج',
+				'مدخل الفيل',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak فِيَلَة untuk lema ini.'
 			]
 		]
@@ -3383,19 +2795,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun head template',
 				'Lema أَسَد tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496511',
-				'Leksem Arab dengan lema أَسَد tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَسَد tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n732', 'Lane memuat entri untuk lema أَسَد.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الأسد، الأَسَدُ',
+				'مدخل الأسد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
@@ -3410,7 +2816,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الأسد، الأَسَدُ',
+				'مدخل الأسد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “singa” untuk lema ini.'
 			],
 			[
@@ -3420,13 +2826,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496511, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3459,7 +2859,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الأسد، ج',
+				'مدخل الأسد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أُسُود untuk lema ini.'
 			]
 		]
@@ -3472,13 +2872,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema طَائِر tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1506693',
-				'Leksem Arab dengan lema طَائِر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema طَائِر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n27460', 'Lane memuat entri untuk lema طَائِر.'],
 			[
 				'arabic',
@@ -3502,13 +2896,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun heading (an Adjective section also exists)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1506693, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3534,7 +2922,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الطائر، ج',
+				'مدخل الطائر',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَطْيَار untuk lema ini.'
 			]
 		]
@@ -3553,19 +2941,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun head template (ar-sing-noun)',
 				'Lema دَجَاجَة tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1550688',
-				'Leksem Arab dengan lema دَجَاجَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema دَجَاجَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n12122', 'Lane memuat entri untuk lema دَجَاجَة.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الدجاجة، الدّجاجةُ مثلثة الدال',
+				'مدخل الدجاجة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “ayam” tercatat di Wiktionary.'],
@@ -3573,17 +2955,11 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الدجاجة، second definition',
+				'مدخل الدجاجة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “ayam” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1550688, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3614,19 +2990,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun head template',
 				'Lema حِمَار tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1694025',
-				'Leksem Arab dengan lema حِمَار tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema حِمَار tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n9068', 'Lane memuat entri untuk lema حِمَار.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الحمار، الحِمارُ',
+				'مدخل الحمار',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			[
@@ -3641,7 +3011,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الحمار، الحِمارُ',
+				'مدخل الحمار',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “keledai” untuk lema ini.'
 			],
 			[
@@ -3651,13 +3021,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1694025, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3696,29 +3060,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun head template (ar-coll-noun)',
 				'Lema فَأْر tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L2451',
-				'Leksem Arab dengan lema فَأْر tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema فَأْر tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n32823', 'Lane memuat entri untuk lema فَأْر.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'مدخل الفأر، الفَأْرُ',
+				'مدخل الفأر',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “tikus” tercatat di Wiktionary.'],
-			['meaning', 'd', 'supports', 'Lexeme L2451, sense 1', 'Makna “tikus” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “tikus” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n32823', 'Lane mencatat makna “tikus” untuk lema ini.'],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الفأر، الفَأْرُ',
+				'مدخل الفأر',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tikus” untuk lema ini.'
 			],
 			[
@@ -3728,13 +3086,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun heading (collective noun)',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L2451, Q1084',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'Q1084', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -3754,7 +3106,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'd',
 				'supports',
-				'Lexeme L2451, plural form (unvocalised)',
+				'plural form (unvocalised)',
 				'Bentuk jamak فِئْرَان tercatat di Wikidata.'
 			],
 			['plural', 'l', 'supports', 'entry n32823, pl.', 'Lane mencatat bentuk jamak فِئْرَان.'],
@@ -3762,7 +3114,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'مدخل الفأر، ج',
+				'مدخل الفأر',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak فِئْرَان untuk lema ini.'
 			]
 		]
@@ -3783,13 +3135,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Leksem Arab dengan lema حَيَّة tercatat di Wikidata.'
 			],
 			['arabic', 'l', 'supports', 'entry n9672', 'Lane memuat entri untuk lema حَيَّة.'],
-			[
-				'arabic',
-				'a',
-				'supports',
-				'المعجم الوسيط الحَيّةُ',
-				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
-			],
+			['arabic', 'a', 'supports', 'مدخل حية', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “ular” tercatat di Wiktionary.'],
 			['meaning', 'd', 'supports', 'L1550860 sense 1', 'Makna “ular” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n9672', 'Lane mencatat makna “ular” untuk lema ini.'],
@@ -3797,7 +3143,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'الحَيّةُ',
+				'مدخل حية',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “ular” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
@@ -3819,7 +3165,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل حية',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			]
 		]
@@ -3840,7 +3186,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Leksem Arab dengan lema قِرْد tercatat di Wikidata.'
 			],
 			['arabic', 'l', 'supports', 'entry n35469', 'Lane memuat entri untuk lema قِرْد.'],
-			['arabic', 'a', 'supports', 'القِرْدُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			['arabic', 'a', 'supports', 'مدخل قرد', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
 			['meaning', 'w', 'supports', 'Noun 1, sense 1', 'Makna “monyet” tercatat di Wiktionary.'],
 			['meaning', 'd', 'supports', 'L1360856 sense 1', 'Makna “monyet” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n35469', 'Lane mencatat makna “monyet” untuk lema ini.'],
@@ -3848,7 +3194,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'القِرْدُ',
+				'مدخل قرد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “monyet” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun 1', 'Kelas kata nomina tercatat di Wiktionary.'],
@@ -3870,7 +3216,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل قرد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun 1 head, pl=', 'Jamak قِرَدَة tercatat di Wiktionary.'],
@@ -3879,7 +3225,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'القِرْدُ, ج',
+				'مدخل قرد',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak قِرَدَة untuk lema ini.'
 			]
 		]
@@ -3900,14 +3246,20 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Leksem Arab dengan lema أَرْنَب tercatat di Wikidata.'
 			],
 			['arabic', 'l', 'supports', 'entry n16760', 'Lane memuat entri untuk lema أَرْنَب.'],
-			['arabic', 'a', 'supports', 'الأَرْنَبُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			[
+				'arabic',
+				'a',
+				'supports',
+				'مدخل أرنب',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
+			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “kelinci” tercatat di Wiktionary.'],
 			['meaning', 'l', 'supports', 'entry n16760', 'Lane mencatat makna “kelinci” untuk lema ini.'],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'الأَرْنَبُ',
+				'مدخل أرنب',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kelinci” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
@@ -3929,7 +3281,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل أرنب',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak أَرَانِب tercatat di Wiktionary.'],
@@ -3938,7 +3290,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'الأَرْنَبُ, ج',
+				'مدخل أرنب',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak أَرَانِب untuk lema ini.'
 			]
 		]
@@ -3989,14 +3341,20 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Leksem Arab dengan lema تِمْسَاح tercatat di Wikidata.'
 			],
 			['arabic', 'l', 'supports', 'entry n38577', 'Lane memuat entri untuk lema تِمْسَاح.'],
-			['arabic', 'a', 'supports', 'التِّمساحُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			[
+				'arabic',
+				'a',
+				'supports',
+				'مدخل تمساح',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
+			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “buaya” tercatat di Wiktionary.'],
 			['meaning', 'l', 'supports', 'entry n38577', 'Lane mencatat makna “buaya” untuk lema ini.'],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'التِّمساحُ',
+				'مدخل تمساح',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “buaya” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
@@ -4018,7 +3376,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل تمساح',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak تَمَاسِيح tercatat di Wiktionary.'],
@@ -4028,7 +3386,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'plural',
 				'a',
 				'supports',
-				'التِّمساحُ, ج',
+				'مدخل تمساح',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak تَمَاسِيح untuk lema ini.'
 			]
 		]
@@ -4047,7 +3405,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'lexeme L1499367',
 				'Leksem Arab dengan lema هِوَايَة tercatat di Wikidata.'
 			],
-			['arabic', 'a', 'supports', 'الهِوايَةُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			[
+				'arabic',
+				'a',
+				'supports',
+				'مدخل هواية',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
+			],
 			[
 				'meaning',
 				'w',
@@ -4059,7 +3423,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'الهِوايَةُ',
+				'مدخل هواية',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hobi” untuk lema ini.'
 			],
 			[
@@ -4087,7 +3451,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل هواية',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			]
 		]
@@ -4105,7 +3469,13 @@ const entries: Readonly<Record<string, Entry>> = {
 				'lexeme L1501435',
 				'Leksem Arab dengan lema رِيَاضَة tercatat di Wikidata.'
 			],
-			['arabic', 'a', 'supports', 'الرِّياضةُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			[
+				'arabic',
+				'a',
+				'supports',
+				'مدخل رياضة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
+			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “olahraga” tercatat di Wiktionary.'],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
 			[
@@ -4138,7 +3508,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'lexeme L713693',
 				'Leksem Arab dengan lema كُرَة tercatat di Wikidata.'
 			],
-			['arabic', 'a', 'supports', 'الكُرةُ', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			['arabic', 'a', 'supports', 'مدخل كرة', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
 			[
 				'meaning',
 				'w',
@@ -4150,7 +3520,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'الكُرةُ',
+				'مدخل كرة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “bola” untuk lema ini.'
 			],
 			[
@@ -4178,7 +3548,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل كرة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			]
 		]
@@ -4199,14 +3569,20 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Leksem Arab dengan lema سِبَاحَة tercatat di Wikidata.'
 			],
 			['arabic', 'l', 'supports', 'entry n18670', 'Lane memuat entri untuk lema سِبَاحَة.'],
-			['arabic', 'a', 'supports', 'السِّباحة', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
+			[
+				'arabic',
+				'a',
+				'supports',
+				'مدخل سباحة',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
+			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “renang” tercatat di Wiktionary.'],
 			['meaning', 'l', 'supports', 'entry n18670', 'Lane mencatat makna “renang” untuk lema ini.'],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'السِّباحة',
+				'مدخل سباحة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “renang” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
@@ -4228,7 +3604,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Wasit entry',
+				'مدخل سباحة',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			]
 		]
@@ -4238,22 +3614,10 @@ const entries: Readonly<Record<string, Entry>> = {
 		d: 'L1496961',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head', 'Lema قِرَاءَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496961',
-				'Leksem Arab dengan lema قِرَاءَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema قِرَاءَة tercatat di Wikidata.'],
 			['meaning', 'w', 'supports', 'Noun, sense 2', 'Makna “bacaan” tercatat di Wiktionary.'],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496961',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4271,37 +3635,19 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head', 'Lema رَسْم tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496190',
-				'Leksem Arab dengan lema رَسْم tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema رَسْم tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n15515', 'Lane memuat entri untuk lema رَسْم.'],
-			[
-				'arabic',
-				'a',
-				'supports',
-				'Entry الرَّسْمُ',
-				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
-			],
+			['arabic', 'a', 'supports', 'مدخل رسم', 'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'],
 			['meaning', 'w', 'supports', 'Noun, sense 2', 'Makna “gambar” tercatat di Wiktionary.'],
 			[
 				'meaning',
 				'a',
 				'supports',
-				'Entry الرَّسْمُ',
+				'مدخل رسم',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “gambar” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496190',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4313,23 +3659,17 @@ const entries: Readonly<Record<string, Entry>> = {
 				'register',
 				'a',
 				'supports',
-				'Entry الرَّسْمُ',
+				'مدخل رسم',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak رُسُوم tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1496190, forms',
-				'Bentuk jamak رُسُوم tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak رُسُوم tercatat di Wikidata.'],
 			['plural', 'l', 'supports', 'entry n15515', 'Lane mencatat bentuk jamak رُسُوم.'],
 			[
 				'plural',
 				'a',
 				'supports',
-				'Entry الرَّسْمُ, ج',
+				'مدخل رسم',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak رُسُوم untuk lema ini.'
 			]
 		]
@@ -4341,13 +3681,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema مُوسِيقَى tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1216271',
-				'Leksem Arab dengan lema مُوسِيقَى tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema مُوسِيقَى tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -4356,13 +3690,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “musik” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1216271, sense 1',
-				'Makna “musik” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “musik” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'a',
@@ -4371,13 +3699,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “musik” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1216271',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4400,13 +3722,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'تصوير',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema تَصْوِير tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1484723',
-				'Leksem Arab dengan lema تَصْوِير tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema تَصْوِير tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -4416,13 +3732,7 @@ const entries: Readonly<Record<string, Entry>> = {
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 3', 'Makna “fotografi” tercatat di Wiktionary.'],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1484723',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4437,13 +3747,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		d: 'L1477591',
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.3, Noun head', 'Lema طَبْخ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1477591',
-				'Leksem Arab dengan lema طَبْخ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema طَبْخ tercatat di Wikidata.'],
 			[
 				'meaning',
 				'w',
@@ -4458,13 +3762,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.3, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1477591',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4482,13 +3780,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema مَلْعَب tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1487117',
-				'Leksem Arab dengan lema مَلْعَب tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema مَلْعَب tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n37797', 'Lane memuat entri untuk lema مَلْعَب.'],
 			[
 				'arabic',
@@ -4513,13 +3805,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “lapangan” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1487117',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4535,13 +3821,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
 			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak مَلَاعِب tercatat di Wiktionary.'],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1487117, forms',
-				'Bentuk jamak مَلَاعِب tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak مَلَاعِب tercatat di Wikidata.'],
 			['plural', 'l', 'supports', 'entry n37797', 'Lane mencatat bentuk jamak مَلَاعِب.'],
 			[
 				'plural',
@@ -4559,13 +3839,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'فريق',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema فَرِيق tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1373988',
-				'Leksem Arab dengan lema فَرِيق tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema فَرِيق tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n33675', 'Lane memuat entri untuk lema فَرِيق.'],
 			[
 				'arabic',
@@ -4575,7 +3849,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 1', 'Makna “tim” tercatat di Wiktionary.'],
-			['meaning', 'd', 'supports', 'Lexeme L1373988, sense 1', 'Makna “tim” tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “tim” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'a',
@@ -4584,13 +3858,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “tim” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1373988',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4617,13 +3885,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Etymology 1.2, Noun head', 'Lema لَاعِب tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1421000',
-				'Leksem Arab dengan lema لَاعِب tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema لَاعِب tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n37794', 'Lane memuat entri untuk lema لَاعِب.'],
 			[
 				'arabic',
@@ -4639,13 +3901,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.2, Noun, sense 1',
 				'Makna “pemain” tercatat di Wiktionary.'
 			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1421000, sense 1',
-				'Makna “pemain” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “pemain” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'a',
@@ -4660,13 +3916,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1.2, Noun heading',
 				'Kelas kata nomina tercatat di Wiktionary.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1421000',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4689,13 +3939,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'مباراة',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head template', 'Lema مُبَارَاة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1411672',
-				'Leksem Arab dengan lema مُبَارَاة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema مُبَارَاة tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -4704,13 +3948,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 2', 'Makna “pertandingan” tercatat di Wiktionary.'],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1411672, sense 1',
-				'Makna “pertandingan” tercatat di Wikidata.'
-			],
+			['meaning', 'd', 'supports', 'sense 1', 'Makna “pertandingan” tercatat di Wikidata.'],
 			[
 				'meaning',
 				'a',
@@ -4719,13 +3957,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “pertandingan” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1411672',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'a',
@@ -4742,31 +3974,19 @@ const entries: Readonly<Record<string, Entry>> = {
 		a: 'سباق',
 		rows: [
 			['arabic', 'w', 'supports', 'Noun head', 'Lema سِبَاق tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1498850',
-				'Leksem Arab dengan lema سِبَاق tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema سِبَاق tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n18792', 'Lane memuat entri untuk lema سِبَاق.'],
 			[
 				'arabic',
 				'a',
 				'supports',
-				'Entry السِّباقُ',
+				'مدخل سباق',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini.'
 			],
 			['meaning', 'w', 'supports', 'Noun, sense 2', 'Makna “lomba” tercatat di Wiktionary.'],
 			['meaning', 'l', 'supports', 'entry n18792', 'Lane mencatat makna “lomba” untuk lema ini.'],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1498850',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4783,13 +4003,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema ثُلَاثَاء tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496899',
-				'Leksem Arab dengan lema ثُلَاثَاء tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema ثُلَاثَاء tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -4806,13 +4020,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hari Selasa” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496899',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4837,13 +4045,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun, Thursday', 'Lema خَمِيس tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496642',
-				'Leksem Arab dengan lema خَمِيس tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema خَمِيس tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n11506', 'Lane memuat entri untuk lema خَمِيس.'],
 			[
 				'arabic',
@@ -4868,13 +4070,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hari Kamis” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496642',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4899,13 +4095,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun', 'Lema جُمُعَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1497091',
-				'Leksem Arab dengan lema جُمُعَة tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema جُمُعَة tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n6314', 'Lane memuat entri untuk lema جُمُعَة.'],
 			[
 				'arabic',
@@ -4930,13 +4120,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hari Jumat” untuk lema ini.'
 			],
 			['wordClass', 'w', 'supports', 'Noun', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1497091',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'w',
@@ -4958,13 +4142,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/us0.xml#L1726',
 		a: 'سبت',
 		rows: [
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491844',
-				'Leksem Arab dengan lema سَبْت tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema سَبْت tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n18645', 'Lane memuat entri untuk lema سَبْت.'],
 			[
 				'arabic',
@@ -4987,13 +4165,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'مدخل السَّبْتُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “hari Sabtu” untuk lema ini.'
 			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491844',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'register',
 				'a',
@@ -5016,20 +4188,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Proper noun, sense 1',
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1549764, lemma',
-				'Leksem Arab dengan lema أَبْرِيل tercatat di Wikidata.'
-			],
-			[
-				'meaning',
-				'd',
-				'supports',
-				'Lexeme L1549764, sense S1',
-				'Makna “April” tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema أَبْرِيل tercatat di Wikidata.'],
+			['meaning', 'd', 'supports', 'sense S1', 'Makna “April” tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -5131,27 +4291,15 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun, head template',
 				'Jamak بُيُوع tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1478868, lemma',
-				'Leksem Arab dengan lema بَيْع tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بَيْع tercatat di Wikidata.'],
 			[
 				'wordClass',
 				'd',
 				'supports',
-				'Lexeme L1478868, lexical category',
+				'lexical category',
 				'Kategori leksikal nomina tercatat di Wikidata.'
 			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1478868, forms',
-				'Bentuk jamak بُيُوع tercatat di Wikidata.'
-			],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak بُيُوع tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3645', 'Lane memuat entri untuk lema بَيْع.'],
 			['plural', 'l', 'supports', 'entry n3645', 'Lane mencatat bentuk jamak بُيُوع.'],
 			[
@@ -5186,20 +4334,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun, head template pl=', 'Jamak بَاعَة tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1504958',
-				'Leksem Arab dengan lema بَائِع tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1504958',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بَائِع tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3652, root بيع', 'Lane memuat entri untuk lema بَائِع.'],
 			[
 				'meaning',
@@ -5235,27 +4371,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Noun, head template pl=', 'Jamak بَضَائِع tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1496518',
-				'Leksem Arab dengan lema بِضَاعَة tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1496518',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1496518, forms',
-				'Bentuk jamak بَضَائِع tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema بِضَاعَة tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak بَضَائِع tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n2708, root بضع', 'Lane memuat entri untuk lema بِضَاعَة.'],
 			[
 				'meaning',
@@ -5338,20 +4456,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Lema خَصْم tercatat di Wiktionary.'
 			],
 			['wordClass', 'w', 'supports', 'Noun heading', 'Kelas kata nomina tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1501867',
-				'Leksem Arab dengan lema خَصْم tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1501867',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema خَصْم tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n10814, root خصم', 'Lane memuat entri untuk lema خَصْم.'],
 			[
 				'arabic',
@@ -5364,7 +4470,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الخَصْمُ, sense in commerce',
+				'مدخل الخَصْمُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “potongan harga” untuk lema ini.'
 			],
 			[
@@ -5412,27 +4518,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun, head template pl=',
 				'Jamak أَكْيَاس tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491265',
-				'Leksem Arab dengan lema كِيس tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491265',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1491265, forms',
-				'Bentuk jamak أَكْيَاس tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema كِيس tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak أَكْيَاس tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n37402, root كيس', 'Lane memuat entri untuk lema كِيس.'],
 			[
 				'meaning',
@@ -5453,7 +4541,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل الكِيسُ, first sense',
+				'مدخل الكِيسُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “kantong” untuk lema ini.'
 			],
 			[
@@ -5500,27 +4588,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 1, Noun, head template pl=',
 				'Jamak مَبَالِغ tercatat di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1486921',
-				'Leksem Arab dengan lema مَبْلَغ tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1486921',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1486921, forms',
-				'Bentuk jamak مَبَالِغ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema مَبْلَغ tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak مَبَالِغ tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n3246, root بلغ', 'Lane memuat entri untuk lema مَبْلَغ.'],
 			[
 				'meaning',
@@ -5541,7 +4611,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل المَبْلَغُ, second sense',
+				'مدخل المَبْلَغُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jumlah uang” untuk lema ini.'
 			],
 			[
@@ -5589,27 +4659,9 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
 			['plural', 'w', 'supports', 'Etymology 1, Noun head', 'Jamak مَحَالّ tercatat di Wiktionary.'],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1491298',
-				'Leksem Arab dengan lema مَحَلّ tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1491298',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
-			[
-				'plural',
-				'd',
-				'supports',
-				'Lexeme L1491298, forms',
-				'Bentuk jamak مَحَالّ tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema مَحَلّ tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
+			['plural', 'd', 'supports', 'forms', 'Bentuk jamak مَحَالّ tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n8764', 'Lane memuat entri untuk lema مَحَلّ.'],
 			['plural', 'l', 'supports', 'entry n8764', 'Lane mencatat bentuk jamak مَحَالّ.'],
 			[
@@ -5663,20 +4715,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Etymology 2, Noun, sense 2',
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1487429',
-				'Leksem Arab dengan lema دَفْع tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1487429',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema دَفْع tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			['arabic', 'l', 'supports', 'entry n12719', 'Lane memuat entri untuk lema دَفْع.'],
 			[
 				'arabic',
@@ -5703,20 +4743,8 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun, sense 1',
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
-			[
-				'arabic',
-				'd',
-				'supports',
-				'Lexeme L1495934',
-				'Leksem Arab dengan lema قَائِمَة tercatat di Wikidata.'
-			],
-			[
-				'wordClass',
-				'd',
-				'supports',
-				'Lexeme L1495934',
-				'Kategori leksikal nomina tercatat di Wikidata.'
-			],
+			['arabic', 'd', 'supports', 'lemma', 'Leksem Arab dengan lema قَائِمَة tercatat di Wikidata.'],
+			['wordClass', 'd', 'supports', 'lemma', 'Kategori leksikal nomina tercatat di Wikidata.'],
 			[
 				'arabic',
 				'a',
@@ -5728,7 +4756,7 @@ const entries: Readonly<Record<string, Entry>> = {
 				'meaning',
 				'a',
 				'supports',
-				'مدخل القائِمَةُ, third sense',
+				'مدخل القائِمَةُ',
 				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “daftar” untuk lema ini.'
 			],
 			[

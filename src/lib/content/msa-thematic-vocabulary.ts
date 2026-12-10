@@ -34,7 +34,7 @@ ishrun|عِشْرُونَ|dua puluh|numbers|numeral|abstract||
 alf|أَلْف|seribu|numbers|numeral|abstract|آلَاف|
 milyun|مِلْيُون|sejuta|numbers|numeral|abstract|مَلَايِين|
 awwal|أَوَّل|pertama|numbers|adjective|abstract||أُولَى
-lawn|لَوْن|warna|colors|noun|abstract|أَلْوَان|
+lawn|لَوْن|warna|colors|noun|concrete|أَلْوَان|
 ahmar|أَحْمَر|merah|colors|adjective|abstract||حَمْرَاء
 azraq|أَزْرَق|biru|colors|adjective|abstract||زَرْقَاء
 akhdar|أَخْضَر|hijau|colors|adjective|abstract||خَضْرَاء
@@ -79,36 +79,36 @@ qird|قِرْد|monyet|animals|noun|concrete|قِرَدَة|
 arnab|أَرْنَب|kelinci|animals|noun|concrete|أَرَانِب|
 nahlah|نَحْلَة|lebah|animals|noun|concrete||
 timsah|تِمْسَاح|buaya|animals|noun|concrete|تَمَاسِيح|
-hiwayah|هِوَايَة|hobi|hobbies|noun|abstract||
-riyadah|رِيَاضَة|olahraga|hobbies|noun|abstract||
-kurah|كُرَة|bola|hobbies|noun|abstract||
-sibahah|سِبَاحَة|renang|hobbies|noun|abstract||
-qiraah|قِرَاءَة|bacaan|hobbies|noun|abstract||
-rasm|رَسْم|gambar|hobbies|noun|abstract|رُسُوم|
-musiqa|مُوسِيقَى|musik|hobbies|noun|abstract||
-tasswir|تَصْوِير|fotografi|hobbies|noun|abstract||
-tabkh|طَبْخ|masakan|hobbies|noun|abstract||
-malab|مَلْعَب|lapangan|hobbies|noun|abstract|مَلَاعِب|
-fariq|فَرِيق|tim|hobbies|noun|abstract|أَفْرِقَة|
-laib|لَاعِب|pemain|hobbies|noun|abstract||
-mubarah|مُبَارَاة|pertandingan|hobbies|noun|abstract||
-sibaq|سِبَاق|lomba|hobbies|noun|abstract||
+hiwayah|هِوَايَة|hobi|hobbies|noun|concrete||
+riyadah|رِيَاضَة|olahraga|hobbies|noun|concrete||
+kurah|كُرَة|bola|hobbies|noun|concrete||
+sibahah|سِبَاحَة|renang|hobbies|noun|concrete||
+qiraah|قِرَاءَة|bacaan|hobbies|noun|concrete||
+rasm|رَسْم|gambar|hobbies|noun|concrete|رُسُوم|
+musiqa|مُوسِيقَى|musik|hobbies|noun|concrete||
+tasswir|تَصْوِير|fotografi|hobbies|noun|concrete||
+tabkh|طَبْخ|masakan|hobbies|noun|concrete||
+malab|مَلْعَب|lapangan|hobbies|noun|concrete|مَلَاعِب|
+fariq|فَرِيق|tim|hobbies|noun|concrete|أَفْرِقَة|
+laib|لَاعِب|pemain|hobbies|noun|concrete||
+mubarah|مُبَارَاة|pertandingan|hobbies|noun|concrete||
+sibaq|سِبَاق|lomba|hobbies|noun|concrete||
 thulatha|ثُلَاثَاء|hari Selasa|calendar|noun|abstract||
 khamis|خَمِيس|hari Kamis|calendar|noun|abstract||
 jumuah|جُمُعَة|hari Jumat|calendar|noun|abstract||
 sabt|سَبْت|hari Sabtu|calendar|noun|abstract||
 abril|أَبْرِيل|April|calendar|noun|abstract||
 disambir|دِيسِمْبِر|Desember|calendar|noun|abstract||
-bay|بَيْع|penjualan|shopping|noun|abstract|بُيُوع|
-baii|بَائِع|penjual|shopping|noun|abstract|بَاعَة|
-bidaah|بِضَاعَة|barang dagangan|shopping|noun|abstract|بَضَائِع|
-nuqud|نُقُود|uang|shopping|noun|abstract||
-khasm|خَصْم|potongan harga|shopping|noun|abstract||
-kis|كِيس|kantong|shopping|noun|abstract|أَكْيَاس|
-mablagh|مَبْلَغ|jumlah uang|shopping|noun|abstract|مَبَالِغ|
-mahall|مَحَلّ|toko|shopping|noun|abstract|مَحَالّ|
-dafi|دَفْع|pembayaran|shopping|noun|abstract||
-qaimah|قَائِمَة|daftar|shopping|noun|abstract||
+bay|بَيْع|penjualan|shopping|noun|concrete|بُيُوع|
+baii|بَائِع|penjual|shopping|noun|concrete|بَاعَة|
+bidaah|بِضَاعَة|barang dagangan|shopping|noun|concrete|بَضَائِع|
+nuqud|نُقُود|uang|shopping|noun|concrete||
+khasm|خَصْم|potongan harga|shopping|noun|concrete||
+kis|كِيس|kantong|shopping|noun|concrete|أَكْيَاس|
+mablagh|مَبْلَغ|jumlah uang|shopping|noun|concrete|مَبَالِغ|
+mahall|مَحَلّ|toko|shopping|noun|concrete|مَحَالّ|
+dafi|دَفْع|pembayaran|shopping|noun|concrete||
+qaimah|قَائِمَة|daftar|shopping|noun|concrete||
 `;
 
 const wiktionary = (bare: string) => `https://en.wiktionary.org/wiki/${bare}`;

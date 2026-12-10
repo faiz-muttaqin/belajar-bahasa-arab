@@ -6,7 +6,7 @@
   "wiktionary": "English Wiktionary, Arabic section (CC BY-SA 4.0 / GFDL); kaikki.org counts as the same upstream.",
   "wikidata": "Wikidata Lexemes, language Q13955 (CC0).",
   "lane": "Lane's Lexicon, Alpheios corpus pinned at commit 7dd04e1182c13a4b0883978867d2a3b04616542a (CC BY-SA 3.0 US); the URL points at the entry line.",
-  "academy": "al-Mu'jam al-Wasit (Majma' al-Lugha al-'Arabiyyah, Cairo), registered as 'wasit' (copyright status unknown, used as evidence only); URLs are per-headword search pages. Reviewer notes on Wasit claims are omitted on purpose: shipped claims state only which field the entry records."
+  "academy": "al-Mu'jam al-Wasit (Majma' al-Lugha al-'Arabiyyah, Cairo), registered as 'wasit' (copyright status unknown, used as evidence only); URLs are per-headword search pages. Claim-level notes on Wasit claims are omitted on purpose and shipped claims state only which field the entry records; free-text collector and refuter remarks may still mention Wasit in short paraphrase."
  },
  "models": {
   "collector": "Claude Sonnet",
@@ -14,11 +14,12 @@
   "refuter": "Claude Sonnet",
   "note": "Fable was not used. All passes are model checks, not a teacher review."
  },
+ "registerRule": "The register field is witnessed by Wiktionary (no dialect, colloquial or archaic label on the sense) and by an unlabelled entry in al-Wasit for the same sense; Lane cannot witness register. Both are absence-of-label observations. See the audit document.",
  "counts": {
   "candidates": 114,
   "included": 90,
-  "verified": 51,
-  "partial": 39,
+  "verified": 50,
+  "partial": 40,
   "notIncluded": 24
  },
  "entries": {
@@ -6196,7 +6197,7 @@
      "labels": [
       "different sense"
      ],
-     "shipped": true,
+     "shipped": false,
      "note": "Lane رَمَادِىٌّ is a grape of dusty black colour: same nisba and root, specialised noun use, not the general colour adjective.",
      "collectorAssertion": "Kamus Lane memuat kepala yang sama tetapi dengan makna lain."
     },
@@ -11081,14 +11082,16 @@
    "topic": "body",
    "wordClass": "noun",
    "included": true,
-   "verified": true,
+   "verified": false,
    "display": {
     "arabic": "قَلْب",
     "plural": "قُلُوب",
     "feminine": null
    },
    "reason": null,
-   "promoteBlockers": null,
+   "promoteBlockers": [
+    "register: ['w']"
+   ],
    "suggestedGloss": null,
    "glossProblems": [],
    "displayProblemsFromVerifier": [],
@@ -11264,7 +11267,7 @@
      ],
      "unsupportedParts": [],
      "labels": [],
-     "shipped": true
+     "shipped": false
     },
     {
      "field": "wordClass",
@@ -11322,7 +11325,7 @@
      "supportedParts": [],
      "unsupportedParts": [],
      "labels": [],
-     "shipped": true
+     "shipped": false
     },
     {
      "field": "plural",
@@ -11380,7 +11383,7 @@
      "supportedParts": [],
      "unsupportedParts": [],
      "labels": [],
-     "shipped": true
+     "shipped": false
     }
    ]
   },
