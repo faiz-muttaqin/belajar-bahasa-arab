@@ -18,8 +18,8 @@
 	{#snippet lead()}
 		<p>
 			{total} bacaan, masing-masing dengan dalilnya. Teks Arab hadits diambil dari sumber dan diperiksa
-			terhadapnya saat situs dibangun; arti dan rincian kata ditulis proyek ini. Teks dan terjemahan Al-Qur’an
-			tidak ditampilkan.
+			terhadapnya saat situs dibangun; arti dan rincian kata ditulis proyek ini. Teks surah dan terjemahan
+			ayat tidak ditampilkan; lafaz ayat yang dikutip dalam hadits tampil sebagai bagian hadits.
 		</p>
 	{/snippet}
 </PageIntro>
@@ -174,6 +174,9 @@
 			Hadits yang sumber datanya tidak mencatat derajat ({data.ungraded.length}):
 			{#each data.ungraded as item, i (item.id + item.label)}{i > 0 ? '; ' : ''}{item.title} ({item.label}){/each}.
 		</li>
+		{#each data.ustadzPoints as item (item.id)}
+			<li><MixedText text={item.title} />: <MixedText text={item.point} /></li>
+		{/each}
 		<li>
 			Kata yang akarnya belum punya keluarga akar:
 			{#each data.pending as item, i (item.root)}{i > 0 ? '; ' : ''}<ArabicText

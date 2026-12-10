@@ -62,6 +62,7 @@ test.describe('DZ-04 /doa/ without JavaScript at 375 px', () => {
 		await expect(page.locator('li#doa-masuk-kamar-kecil')).toContainText('menunggu DZ-03');
 
 		await expect(page.locator('#sumber')).toContainText('tidak ditampilkan');
+		await expect(page.locator('#sumber')).toContainText('QS 43:13–14');
 		await expect(page.locator('#sumber')).toContainText('tidak ada teks');
 		expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
 			375
@@ -91,7 +92,20 @@ test.describe('DZ-04 /doa/ without JavaScript at 375 px', () => {
 	test('states no merit and no hadith grade beyond the source', async ({ page }) => {
 		await page.goto('/doa/');
 		const text = (await page.locator('article').allInnerTexts()).join(' ').toLowerCase();
-		for (const word of ['keutamaan', 'pahala', 'fadilah', 'dijamin', 'surga'])
+		for (const word of [
+			'keutamaan',
+			'fadilah',
+			'fadhilah',
+			'pahala',
+			'ganjaran',
+			'balasan',
+			'dijamin',
+			'surga',
+			'dihapus',
+			'diampuni',
+			'dijaga',
+			'dilindungi'
+		])
 			expect(text.includes(word), word).toBe(false);
 	});
 });

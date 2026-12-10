@@ -38,6 +38,7 @@ const base: Supplication = {
 	occasion: 'Ketika menguji',
 	title: 'Doa uji',
 	arabic: asSource('الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا'),
+	excerpt: { start: 'الْحَمْدُ', end: 'أَحْيَانَا' },
 	translation: 'Segala puji bagi Allah yang menghidupkan kami.',
 	dalil: [
 		{ kind: 'hadith', sourceId: 'hadith-api-arabic', book: 'bukhari', number: '1', role: 'teks' }
@@ -70,6 +71,25 @@ describe('dalil validator', () => {
 		expect(includesWholeWords('وَالْحَمْدُ لِلَّهِ', 'وَالْحَمْدُ')).toBe(true);
 		expect(includesWholeWords('أ ب', '')).toBe(false);
 	});
+	it('rejects an excerpt that drops or adds a word at either end of the recorded range', () => {
+		// Whole words only, so the old substring check would have accepted both of these.
+		const withoutFirst = asSource('لِلَّهِ الَّذِي أَحْيَانَا');
+		expect(issuesOf({ ...base, arabic: withoutFirst }).join()).toMatch(/no longer starts with/);
+		const withoutLast = asSource('الْحَمْدُ لِلَّهِ الَّذِي');
+		expect(issuesOf({ ...base, arabic: withoutLast }).join()).toMatch(/no longer.*ends with/);
+		const longer = asSource('الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا وَإِلَيْهِ');
+		expect(issuesOf({ ...base, arabic: longer }).join()).toMatch(/ends with/);
+		// Changing the record on purpose is allowed, and is visible in review.
+		expect(
+			issuesOf({
+				...base,
+				arabic: withoutFirst,
+				excerpt: { start: asSource('لِلَّهِ'), end: 'أَحْيَانَا' },
+				words: [{ surface: 'لِلَّهِ', gloss: 'bagi Allah' }]
+			})
+		).toEqual([]);
+		expect(issuesOf({ ...base, excerpt: undefined }).join()).toMatch(/must be recorded/);
+	});
 	it('rejects a word breakdown cut inside a word', () => {
 		const cut = { ...word, surface: 'حَمْدُ' };
 		expect(issuesOf({ ...base, words: [cut] }).join()).toMatch(/whole word run/);
@@ -99,6 +119,7 @@ describe('dalil validator', () => {
 			{ note: 'Keutamaannya besar.' },
 			{ note: 'Dosanya dihapus bagi pembacanya.' },
 			{ note: 'Fadhilahnya besar.' },
+			{ ustadz: 'Pahala besar bagi pembacanya.' },
 			{ note: 'Pembacanya dijaga dari bahaya.' },
 			{ translation: 'Pahala besar bagi pembacanya banyak.' },
 			{ occasion: 'Ketika ingin pahala besar' },
@@ -147,6 +168,9 @@ describe('Qur’an policy (ADR-004 D-3)', () => {
 	it('accepts a whole surah only as a reference with no text, translation or words', () => {
 		expect(issuesOf(surah)).toEqual([]);
 		expect(issuesOf({ ...surah, arabic: 'قُلْ هُوَ' }).join()).toMatch(/may not carry/);
+		expect(issuesOf({ ...surah, excerpt: { start: 'قُلْ', end: 'هُوَ' } }).join()).toMatch(
+			/may not carry/
+		);
 		expect(issuesOf({ ...surah, translation: 'Katakanlah: Dialah Allah.' }).join()).toMatch(
 			/may not carry/
 		);

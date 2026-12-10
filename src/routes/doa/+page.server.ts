@@ -61,6 +61,7 @@ export const load = () => {
 			arabic: entry.arabic,
 			translation: entry.translation,
 			note: entry.note,
+			ustadz: entry.ustadz,
 			dalil,
 			words: entry.words.map((word) => ({
 				...word,
@@ -78,6 +79,9 @@ export const load = () => {
 			.filter((d) => d.kind === 'hadith' && !d.gradeKnown)
 			.map((d) => ({ id: r.id, title: r.title, label: d.label }))
 	);
+	const ustadzPoints = readings.flatMap((r) =>
+		r.ustadz ? [{ id: r.id, title: r.title, point: r.ustadz }] : []
+	);
 	return {
 		groups: GROUPS.map((id) => ({
 			id,
@@ -85,6 +89,7 @@ export const load = () => {
 			readings: readings.filter((r) => r.group === id)
 		})),
 		ungraded,
+		ustadzPoints,
 		pending: [...pendingRoots(supplications).entries()].map(([root, uses]) => ({ root, uses }))
 	};
 };
