@@ -128,6 +128,10 @@ Atas temuan verifikator dan sesuai sumber. Kesembilan entri ini tetap `partial` 
 - Data yang dikirim ke situs: `src/lib/content/msa-claim-audits.ts`, dipasang di `msaVocabulary` oleh `withClaimAudit` di `src/lib/content/msa-vocabulary.ts`. Halaman entri spesifik menjadi sumber pertama.
 - Klaim Wiktionary dan Wikidata adalah kalimat Indonesia buatan proyek. Klaim Lane dan Wasīṭ juga ditulis sendiri; klaim Wasīṭ sengaja tidak menerjemahkan definisinya (sumbernya berstatus hak cipta belum jelas).
 
+## Lanjutan
+
+Kosakata tematik KB-03 (90 entri, 10 Desember 2026) memakai metode yang sama dengan empat sumber dan Sonnet: [audit KB-03](./2026-12-10-msa-thematic-vocabulary-audit.md). Angka di dokumen ini hanya untuk 223 entri awal.
+
 ## Celah
 
 - Untuk 67 entri `partial`, arti masih hanya punya satu saksi (setelah putaran kedua), 24 di antaranya hanya kekurangan saksi arti. Kolom lain yang masih satu saksi: register, lema, kelas kata, jamak dan pembentukan (umumnya karena leksem Wikidata tidak ada).

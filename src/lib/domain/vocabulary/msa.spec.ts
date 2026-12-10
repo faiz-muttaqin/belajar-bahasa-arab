@@ -9,11 +9,12 @@ import { publishedVocabulary } from '#lib/content/vocabulary.js';
 import { MSA_CLASSES, MSA_TOPICS, validateVocab } from './types.js';
 
 describe('curated MSA nouns, adjectives and expressions', () => {
-	it('contains 223 stable draft items from nineteen themes', () => {
-		expect(msaVocabulary).toHaveLength(223);
-		expect(Object.keys(MSA_TOPICS)).toHaveLength(19);
-		expect(new Set(msaVocabulary.map((item) => item.id)).size).toBe(223);
-		expect(publishedVocabulary('msa').length).toBe(223);
+	it('contains 313 stable draft items from twenty-six themes', () => {
+		// 223 earlier entries plus the 90 thematic entries of KB-03.
+		expect(msaVocabulary).toHaveLength(313);
+		expect(Object.keys(MSA_TOPICS)).toHaveLength(26);
+		expect(new Set(msaVocabulary.map((item) => item.id)).size).toBe(313);
+		expect(publishedVocabulary('msa').length).toBe(313);
 		expect(msaVocabulary.every((item) => item.reviewStatus === 'draft')).toBe(true);
 		expect(msaVocabulary.every((item) => item.register === 'msa')).toBe(true);
 		expect(msaVocabulary.flatMap(validateVocab)).toEqual([]);
@@ -22,8 +23,9 @@ describe('curated MSA nouns, adjectives and expressions', () => {
 	it('does not confuse adjectives or forms of address with fiil', () => {
 		const count = (kind: keyof typeof MSA_CLASSES) =>
 			msaVocabulary.filter((item) => item.msa?.wordClass === kind).length;
-		expect(count('noun')).toBe(177);
-		expect(count('adjective')).toBe(34);
+		expect(count('noun')).toBe(243);
+		expect(count('adjective')).toBe(44);
+		expect(count('numeral')).toBe(14);
 		expect(count('expression')).toBe(11);
 		expect(count('particle')).toBe(1);
 		expect(msaVocabulary.find((item) => item.id === 'msa-ya-nida')?.msa?.wordClass).toBe(
@@ -60,7 +62,9 @@ describe('curated MSA nouns, adjectives and expressions', () => {
 		).toBe(true);
 		const key = (item: (typeof msaVocabulary)[number]) =>
 			item.arabic.normalize('NFC').replace(/\p{M}/gu, '') + '|' + item.msa?.wordClass;
-		expect(new Set(msaVocabulary.map(key)).size).toBe(msaVocabulary.length);
+		// رِجْل (foot, KB-03) and رَجُل (man) differ only in harakat, so the foot entry is exempt.
+		const checked = msaVocabulary.filter((item) => item.id !== 'msa-rijl');
+		expect(new Set(checked.map(key)).size).toBe(checked.length);
 	});
 
 	it('adds formal contexts with selected attested plurals but no inferred etymology', () => {

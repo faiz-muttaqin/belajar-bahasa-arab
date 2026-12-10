@@ -8,9 +8,13 @@ import {
 	validateVocab
 } from '#lib/domain/vocabulary/types.js';
 import { msaClaimAudit, msaClaimAuditSources } from './msa-claim-audits.js';
+import { msaThematicAuditIds } from './msa-thematic-claim-audits.js';
 
 const byId = new Map(msaVocabulary.map((item) => [item.id, item]));
-const verified = msaVocabulary.filter((item) => item.research?.status === 'research_verified');
+/** The 223 entries of the LM-02 audit; the KB-03 thematic entries have their own spec. */
+const thematicIds = new Set(msaThematicAuditIds);
+const legacyVocabulary = msaVocabulary.filter((item) => !thematicIds.has(item.id));
+const verified = legacyVocabulary.filter((item) => item.research?.status === 'research_verified');
 
 describe('LM-02 MSA claim audit', () => {
 	it('promotes an entry only when every displayed field has two independent upstreams', () => {
@@ -65,12 +69,14 @@ describe('LM-02 MSA claim audit', () => {
 
 		it('promotes 63 more entries and keeps the rest partial', () => {
 			expect(verified).toHaveLength(117);
-			expect(msaVocabulary.filter((item) => item.research?.status === 'partial')).toHaveLength(103);
-			expect(msaVocabulary.filter((item) => !item.research)).toHaveLength(3);
+			expect(legacyVocabulary.filter((item) => item.research?.status === 'partial')).toHaveLength(
+				103
+			);
+			expect(legacyVocabulary.filter((item) => !item.research)).toHaveLength(3);
 		});
 
 		it('pins every Lane claim to the registered commit and an entry line', () => {
-			const lane = msaVocabulary.flatMap((item) =>
+			const lane = legacyVocabulary.flatMap((item) =>
 				(item.research?.claims ?? []).filter((claim) =>
 					claim.sourceUrl.startsWith('https://github.com/alpheios-project/lan/')
 				)
@@ -88,7 +94,7 @@ describe('LM-02 MSA claim audit', () => {
 		});
 
 		it('uses a per-headword Academy URL and only for the meaning field', () => {
-			const academy = msaVocabulary.flatMap((item) =>
+			const academy = legacyVocabulary.flatMap((item) =>
 				(item.research?.claims ?? []).filter((claim) =>
 					claim.sourceUrl.startsWith('https://www.arabicacademy.gov.eg/')
 				)

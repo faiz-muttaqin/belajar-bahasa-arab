@@ -86,7 +86,8 @@ function evidence(
 }
 
 function wordClassForVocabulary(item: VocabularyItem): WordClass {
-	if (item.msa) return item.msa.wordClass;
+	// A numeral is a noun (ism) for this adapter; the vocabulary keeps the finer label.
+	if (item.msa) return item.msa.wordClass === 'numeral' ? 'noun' : item.msa.wordClass;
 	if (item.verbReference) return 'verb';
 	// Many Quran/shalat vocabulary entries lack an explicit POS annotation.
 	// Never label them nouns solely because the item is outside MSA.

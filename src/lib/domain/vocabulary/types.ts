@@ -84,12 +84,20 @@ export const MSA_TOPICS = {
 	health: 'Kesehatan',
 	transport: 'Transportasi',
 	'public-services': 'Layanan publik dan pemerintahan',
-	social: 'Sapaan dan ungkapan'
+	social: 'Sapaan dan ungkapan',
+	numbers: 'Angka dan bilangan',
+	colors: 'Warna',
+	body: 'Anggota tubuh',
+	animals: 'Binatang',
+	hobbies: 'Hobi dan olahraga',
+	calendar: 'Hari dan bulan',
+	shopping: 'Belanja'
 } as const;
 export type MsaTopic = keyof typeof MSA_TOPICS;
 export const MSA_CLASSES = {
 	noun: 'Isim · kata benda',
 	adjective: 'Isim · kata sifat',
+	numeral: 'Isim · bilangan',
 	expression: 'Ungkapan',
 	particle: 'Harf · kata tugas'
 } as const;
@@ -186,8 +194,8 @@ export function validateVocab(item: VocabularyItem): VocabIssue[] {
 		else {
 			if (!Object.hasOwn(MSA_TOPICS, item.msa.topic)) add('Unknown MSA topic');
 			if (!Object.hasOwn(MSA_CLASSES, item.msa.wordClass)) add('Unknown MSA word class');
-			if (item.msa.plural && item.msa.wordClass !== 'noun')
-				add('Only noun entries can have a nominal plural');
+			if (item.msa.plural && item.msa.wordClass !== 'noun' && item.msa.wordClass !== 'numeral')
+				add('Only noun and numeral entries can have a nominal plural');
 			if (item.msa.feminine && item.msa.wordClass !== 'adjective') {
 				add('Feminine adjective belongs to an adjective entry');
 			}

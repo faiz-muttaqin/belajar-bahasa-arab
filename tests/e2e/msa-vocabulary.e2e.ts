@@ -10,7 +10,7 @@ test('MSA collection is independently selectable without changing Quran and pray
 
 	const section = page.locator('#msa');
 	await expect(section.getByRole('heading', { name: 'Kosakata umum MSA' })).toBeVisible();
-	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(223);
+	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(313);
 	await expect(page.getByRole('heading', { name: 'Kosakata Al-Qur’an' })).toHaveCount(0);
 	await expect(page.getByRole('heading', { name: 'Kosakata bacaan shalat' })).toHaveCount(0);
 	await filters.getByRole('button', { name: /^All/ }).click();
@@ -28,11 +28,35 @@ test('word class and semantic topic filters keep adjectives separate from nouns'
 	const section = page.locator('#msa');
 
 	await section.getByRole('button', { name: 'Isim · kata sifat' }).click();
-	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(34);
-	await expect(section.getByText(/34 dari 223 kata cocok/)).toBeVisible();
+	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(44);
+	await expect(section.getByText(/44 dari 313 kata cocok/)).toBeVisible();
 	await section.getByRole('button', { name: 'Sifat dan keadaan' }).click();
 	await expect(section.locator('#kata-msa-saghir')).toBeVisible();
 	await expect(section.locator('#kata-msa-kitab')).toHaveCount(0);
+});
+
+test('the KB-03 theme and numeral filters list the new thematic entries', async ({ page }) => {
+	await page.goto('/kosakata/');
+	await page
+		.getByRole('group', { name: 'Pilih koleksi' })
+		.getByRole('button', { name: /Umum MSA/ })
+		.click();
+	const section = page.locator('#msa');
+
+	await section.getByRole('button', { name: 'Isim · bilangan' }).click();
+	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(14);
+	await expect(section.getByText(/14 dari 313 kata cocok/)).toBeVisible();
+	await section.getByRole('button', { name: 'Semua jenis' }).click();
+	for (const [theme, id] of [
+		['Warna', 'ahmar'],
+		['Anggota tubuh', 'jism'],
+		['Binatang', 'kalb'],
+		['Belanja', 'kis']
+	] as const) {
+		await section.getByRole('button', { name: theme, exact: true }).click();
+		await expect(section.locator(`#kata-msa-${id}`)).toBeVisible();
+		await expect(section.locator('#kata-msa-kitab')).toHaveCount(0);
+	}
 });
 
 test('searches Arabic without harakat, Indonesian meaning and recorded plural', async ({
@@ -86,11 +110,11 @@ test('deep links and original phrase examples remain in static HTML with JavaScr
 
 test.describe('static MSA vocabulary without JavaScript', () => {
 	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
-	test('renders all 223 entries on initial response and avoids horizontal overflow', async ({
+	test('renders all 313 entries on initial response and avoids horizontal overflow', async ({
 		page
 	}) => {
 		await page.goto('/kosakata/#kata-msa-imraah');
-		await expect(page.locator('#msa li[id^="kata-msa-"]')).toHaveCount(223);
+		await expect(page.locator('#msa li[id^="kata-msa-"]')).toHaveCount(313);
 		await expect(page.locator('#kata-msa-imraah')).toContainText('نِسَاءٌ');
 		await expect(page.locator('#kata-msa-kamera')).toContainText('Serapan · draf');
 		await expect(page.locator('#kata-msa-jawaz-safar')).toContainText('paspor');
