@@ -79,7 +79,7 @@ describe('KB-01 definisi jenjang', () => {
 				expect(item.plannedBy, `${item.id} kosong tanpa rencana`).toBeTruthy();
 		}
 		expect(levelById.get('L9')!.plannedBy).toBeUndefined();
-		// KB-02 sudah memberi L3 langkah pertamanya (angka, jam, hari dan bulan).
+		// KB-02 mengisi L3 dengan langkah angka, jam, hari dan bulan.
 		expect(used.has('L3')).toBe(true);
 	});
 });

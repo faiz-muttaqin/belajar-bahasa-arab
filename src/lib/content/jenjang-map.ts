@@ -34,6 +34,7 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u6': 'L1',
 	'step-u7': 'L2',
 	'step-u8': 'L2',
+	'step-l3-angka': 'L3',
 	'step-u9-01': 'L4',
 	'step-u9-02': 'L4',
 	'step-u9-03': 'L5',
@@ -47,8 +48,7 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u11-04': 'L5',
 	'step-u11-05': 'L5',
 	'step-u11-06': 'L5',
-	'step-u12': 'L5',
-	'step-l3-angka': 'L3'
+	'step-u12': 'L5'
 };
 
 /** Cabang peta belajar (`roadmap.branches`) ke jenjang. */
@@ -225,6 +225,8 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Bacaan shalat adalah pintu masuk proyek (ADR-004 D-4); madrasah tidak memulai dari shalat, jadi langkah ini dikelompokkan ke L1.',
 	'step-u4':
 		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1 (ḍamīr munfaṣil) dan L2 (lokasi). Dikelompokkan ke L2 sebagai asumsi penyusun karena langkahnya juga memuat bahan L2; akibatnya L1 belum punya langkah khusus untuk ḍamīr munfaṣil.',
+	'step-l3-angka':
+		'Angka, jam, hari dan bulan adalah bahan L3 pada riset kurikulum (bagian 3.2 dan 4.5). Langkah ini ditaruh di Tahap 3 bersama pelajaran L2, sehingga tahap itu mencakup L2 dan L3.',
 	'step-u6': 'Langkah ini ada di Tahap 3, tetapi kata tunjuk feminin adalah bahan L1 pada riset.',
 	'step-u3-02':
 		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1. Pembagian kalimah yang rinci (aqsām al-kalimah) adalah bahan L7; mengenal tiga jenis kata saja dikelompokkan ke L1.',
@@ -234,8 +236,6 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Riset kurikulum (bagian 3.2) menaruh ma‘lūm dan majhūl di L5, sedangkan bagian 4.3 menaruh langkah ini di L4. Dikelompokkan ke L5 mengikuti bagian 3.2, sebagai asumsi penyusun.',
 	'step-u9-05':
 		'Langkah ini ada di Tahap 4, tetapi isinya (keluarga akar) adalah bahan sharaf sistematis. Riset kurikulum menyebut keluarga akar sebagai perluasan kosakata L6 (bagian 3.4) dan menaruh langkah ini di L4 sebagai tashrif untuk membaca (bagian 4.3). Dikelompokkan ke L6 sebagai asumsi penyusun.',
-	'step-l3-angka':
-		'Langkah ini ada di Tahap 3, tetapi angka, jam, hari dan bulan adalah bahan L3 pada riset kurikulum (bagian 3.2). Ini langkah pertama untuk L3 (KB-02).',
 	'step-u9-06':
 		'Langkah ini ada di Tahap 4, tetapi mengenali mufrad, mutsanna dan jamak adalah bahan L2.',
 	'CB-16':
@@ -257,7 +257,7 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 	'g05.coordination':
 		'Dikelompokkan ke L5 karena riset kurikulum (bagian 4.3) menaruh ‘aṭf pada kaidah klausa di L5. Sandaran lain menunjuk jenjang lebih rendah (‘aṭf di fase E madrasah dan ABY 1A unit 6), dan tawābi‘ dalam pembahasan i‘rab, termasuk i‘rab ma‘ṭūf, adalah bahan L7.',
 	'g05.tamyiz-numbers':
-		'Kaidah ini memuat tamyīz bilangan 3 sampai 10, 11 sampai 99, mi’ah dan alf; riset kurikulum (bagian 4.3) menaruh isi yang sama di L3, yang belum punya langkah di peta, sedangkan ‘adad dan ma‘dūd lengkap ada di L7 (bagian 3.6). Dikelompokkan ke L7 sebagai asumsi penyusun.',
+		'Kaidah ini memuat tamyīz bilangan 3 sampai 10, 11 sampai 99, mi’ah dan alf; riset kurikulum (bagian 4.3) menaruh isi yang sama di L3 (kini dikenalkan di langkah angka, jam, hari dan bulan), sedangkan ‘adad dan ma‘dūd lengkap ada di L7 (bagian 3.6). Dikelompokkan ke L7 sebagai asumsi penyusun.',
 	'g02.masdar-vs-fiil':
 		'Riset kurikulum menaruh maṣdar ṣarīḥ di L4 (bagian 3.2, 4.3 dan 4.5) dan maṣdar sebagai bahan sharaf di L6. Kaidah maṣdar di sini dikelompokkan ke L6 sebagai asumsi penyusun.',
 	'g02.amal-isim-fail':
