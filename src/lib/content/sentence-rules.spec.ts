@@ -8,7 +8,7 @@ import {
 } from './sentence-rules.js';
 
 describe('G-04: complete Arabic sentences', () => {
-	it('covers six scoped topics with 18 sourced and vocalized examples', () => {
+	it('covers six scoped topics with 22 sourced and vocalized examples', () => {
 		expect(sentenceRules.map((rule) => rule.id)).toEqual([
 			'nominal',
 			'verbal',
@@ -17,7 +17,7 @@ describe('G-04: complete Arabic sentences', () => {
 			'nawasikh',
 			'questions'
 		]);
-		expect(sentenceRules.map((rule) => rule.examples.length)).toEqual([3, 2, 4, 4, 3, 2]);
+		expect(sentenceRules.map((rule) => rule.examples.length)).toEqual([3, 4, 4, 4, 3, 4]);
 		expect(sentenceRules.every((rule) => rule.reviewStatus === 'draft')).toBe(true);
 		expect(validateSentenceRules(sentenceRules)).toEqual([]);
 	});

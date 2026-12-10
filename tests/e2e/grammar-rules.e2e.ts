@@ -10,7 +10,7 @@ test('grammar map contrasts phrase, nominal sentence and idafah', async ({ page 
 	await expect(page.locator('#idafah')).toContainText('الطَّالِبِ');
 
 	const tokens = page.locator('#nat-manut figure [data-role]');
-	await expect(tokens).toHaveCount(4);
+	await expect(tokens).toHaveCount(8);
 	await expect(tokens.first()).toContainText('buku');
 	await expect(tokens.first()).toContainText('Man‘ūt');
 	await expect(page.locator('#nat-manut figure').first()).toContainText('Sebuah buku baru.');
@@ -36,7 +36,7 @@ test.describe('no-script grammar reading on narrow screen', () => {
 
 	test('renders word gloss beneath Arabic and exercises without client JS', async ({ page }) => {
 		await page.goto('/kaidah/');
-		await expect(page.locator('section[id="nat-manut"] figure')).toHaveCount(2);
+		await expect(page.locator('section[id="nat-manut"] figure')).toHaveCount(4);
 		await expect(page.locator('#idafah [data-role="mudaf-ilaih"]').first()).toContainText(
 			'murid itu'
 		);
