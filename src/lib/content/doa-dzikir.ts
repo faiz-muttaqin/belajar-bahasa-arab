@@ -94,11 +94,12 @@ export const supplications: readonly SupplicationEntry[] = [
 	entry({
 		id: 'doa-syukur-sebelum-tidur',
 		group: 'harian',
-		occasion: 'Ketika berbaring di tempat tidur',
+		occasion: 'Ketika menuju tempat tidur',
 		title: 'Syukur sebelum tidur',
 		arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا',
 		translation:
 			'Segala puji bagi Allah yang memberi kami makan, memberi kami minum, mencukupi kami, dan memberi kami tempat bernaung.',
+		note: 'Hadits berlanjut dengan kalimat tentang orang yang tidak punya pencukup dan tempat bernaung; kelanjutan itu tidak dikutip.',
 		dalil: [hadith('abudawud', '5053')],
 		words: [
 			w('الْحَمْدُ', 'segala puji', fam('حمد', 'hmd', 'حَمْد')),
@@ -111,7 +112,7 @@ export const supplications: readonly SupplicationEntry[] = [
 	entry({
 		id: 'doa-masuk-kamar-kecil',
 		group: 'harian',
-		occasion: 'Ketika masuk tempat buang hajat (الْخَلَاء)',
+		occasion: 'Ketika masuk tempat buang hajat (الْخَلَاء); riwayat lain: hendak masuk',
 		title: 'Doa masuk kamar kecil',
 		arabic: 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ',
 		translation:
@@ -157,7 +158,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		title: 'Doa sesudah makan',
 		arabic: 'الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ، وَلاَ مُوَدَّعٍ وَلاَ مُسْتَغْنًى عَنْهُ، رَبَّنَا',
 		translation:
-			'Segala puji bagi Allah, pujian yang banyak, baik, dan diberkahi; (yang) tidak dicukupi, tidak ditinggalkan, dan tidak dapat tidak dibutuhkan, wahai Tuhan kami.',
+			'Segala puji bagi Allah, pujian yang banyak, baik, dan diberkahi; (yang) tidak dicukupi, tidak ditinggalkan, dan tidak dianggap tak diperlukan lagi, wahai Tuhan kami.',
 		note: 'Tiga sifat terakhir diterjemahkan menurut bentuk katanya (isim maf‘ūl); siapa yang dimaksud menunggu ustadz.',
 		dalil: [hadith('bukhari', '5458')],
 		words: [
@@ -184,7 +185,7 @@ export const supplications: readonly SupplicationEntry[] = [
 			w('الطَّعَامَ', 'makanan', letters('طعم')),
 			w('وَرَزَقَنِيهِ', 'dan memberikannya kepadaku sebagai rezeki', letters('رزق')),
 			w('حَوْلٍ', 'daya', letters('حول')),
-			w('قُوَّةٍ', 'kekuatan', letters('قوو'))
+			w('قُوَّةٍ', 'kekuatan', letters('قوي'))
 		]
 	}),
 	entry({
@@ -201,7 +202,7 @@ export const supplications: readonly SupplicationEntry[] = [
 			w('الثَّوْبَ', 'pakaian', letters('ثوب')),
 			w('وَرَزَقَنِيهِ', 'dan memberikannya kepadaku sebagai rezeki', letters('رزق')),
 			w('حَوْلٍ', 'daya', letters('حول')),
-			w('قُوَّةٍ', 'kekuatan', letters('قوو'))
+			w('قُوَّةٍ', 'kekuatan', letters('قوي'))
 		]
 	}),
 	entry({
@@ -217,7 +218,7 @@ export const supplications: readonly SupplicationEntry[] = [
 			w('بِسْمِ', 'dengan nama', fam('سمو', 'smw', 'اِسْم')),
 			w('تَوَكَّلْتُ', 'aku bertawakal', letters('وكل')),
 			w('حَوْلَ', 'daya', letters('حول')),
-			w('قُوَّةَ', 'kekuatan', letters('قوو')),
+			w('قُوَّةَ', 'kekuatan', letters('قوي')),
 			w('إِلاَّ', 'kecuali')
 		]
 	}),
@@ -256,6 +257,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		arabic: 'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ',
 		translation:
 			'Mahasuci Yang menundukkan ini bagi kami, padahal kami sebelumnya tidak mampu menguasainya, dan sungguh kepada Tuhan kamilah kami akan kembali.',
+		note: 'Menurut hadits, takbir tiga kali dibaca lebih dulu setelah duduk di atas kendaraan. Susunan kata mirip QS 43:13-14, tetapi dalil yang dikutip hanya hadits ini.',
 		dalil: [hadith('muslim', '1342')],
 		words: [
 			w('سُبْحَانَ', 'Mahasuci', pending('سبح')),
@@ -323,7 +325,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		words: [
 			w('يَهْدِيكُمُ', 'memberi kalian petunjuk', letters('هدي')),
 			w('وَيُصْلِحُ', 'dan memperbaiki', letters('صلح')),
-			w('بَالَكُمْ', 'keadaan kalian', letters('بول'))
+			w('بَالَكُمْ', 'keadaan kalian')
 		]
 	}),
 	entry({
@@ -332,12 +334,12 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika menjenguk orang sakit',
 		title: 'Doa menjenguk orang sakit',
 		arabic: 'لاَ بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ',
-		translation: 'Tidak mengapa; (semoga ini) pembersih, jika Allah menghendaki.',
+		translation: 'Tidak mengapa; (ini) pembersih, jika Allah menghendaki.',
 		dalil: [hadith('bukhari', '3616')],
 		words: [
-			w('بَأْسَ', 'bahaya, kesusahan', letters('بأس')),
+			w('بَأْسَ', 'bahaya, kesusahan', letters('بءس')),
 			w('طَهُورٌ', 'pembersih', letters('طهر')),
-			w('شَاءَ', 'menghendaki', letters('شيأ'))
+			w('شَاءَ', 'menghendaki', letters('شيء'))
 		]
 	}),
 	// Dzikir sesudah shalat
@@ -371,9 +373,10 @@ export const supplications: readonly SupplicationEntry[] = [
 		arabic: 'اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ',
 		translation:
 			'Ya Allah, Engkau as-Salam dan dari-Mu keselamatan. Engkau Mahaberkah, wahai Pemilik keagungan dan kemuliaan.',
+		note: 'Hadits tidak menjelaskan bahwa السَّلاَم di sini adalah salah satu nama Allah; pemahaman itu menunggu ustadz.',
 		dalil: [hadith('muslim', '591')],
 		words: [
-			w('السَّلاَمُ', 'keselamatan; salah satu nama Allah', fam('سلم', 'slm', 'سَلَام')),
+			w('السَّلاَمُ', 'keselamatan, kedamaian', fam('سلم', 'slm', 'سَلَام')),
 			w('تَبَارَكْتَ', 'Engkau Mahaberkah', pending('برك')),
 			w('الْجَلاَلِ', 'keagungan', letters('جلل')),
 			w('وَالإِكْرَامِ', 'dan kemuliaan', letters('كرم'))
@@ -387,8 +390,8 @@ export const supplications: readonly SupplicationEntry[] = [
 		arabic:
 			'لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعْتَ، وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ',
 		translation:
-			'Tidak ada sesembahan yang berhak disembah selain Allah semata; tidak ada sekutu bagi-Nya. Milik-Nya kerajaan dan milik-Nya pujian, dan Dia Mahakuasa atas segala sesuatu. Ya Allah, tidak ada yang dapat menahan apa yang Engkau berikan, tidak ada yang dapat memberi apa yang Engkau tahan, dan al-jadd tidak bermanfaat bagi pemilik al-jadd di hadapan-Mu; al-jadd itu dari-Mu.',
-		note: 'Arti الْجَدّ (kekayaan, kedudukan, atau lainnya) tidak diputuskan di sini dan menunggu ustadz.',
+			'Tidak ada tuhan selain Allah semata; tidak ada sekutu bagi-Nya. Milik-Nya kerajaan dan milik-Nya pujian, dan Dia Mahakuasa atas segala sesuatu. Ya Allah, tidak ada yang dapat menahan apa yang Engkau berikan, tidak ada yang dapat memberi apa yang Engkau tahan, dan al-jadd tidak bermanfaat bagi pemilik al-jadd dari sisi-Mu.',
+		note: 'Bukhari 844 mencatat penjelasan al-Hasan: الْجَدُّ غِنًى (kekayaan). Arti الْجَدّ dan cara membaca مِنْكَ tidak diputuskan di sini dan menunggu ustadz.',
 		dalil: [hadith('bukhari', '844')],
 		words: [
 			w('وَحْدَهُ', 'semata', fam('وحد', 'whd', 'وَحْد')),
@@ -435,14 +438,13 @@ export const supplications: readonly SupplicationEntry[] = [
 	}),
 	entry({
 		id: 'dzikir-al-ikhlas',
-		group: 'sesudah-shalat',
-		alsoIn: ['pagi-petang'],
-		occasion: 'Sesudah setiap shalat; juga ketika sore dan pagi',
+		group: 'pagi-petang',
+		occasion: 'Ketika sore dan pagi',
 		title: 'Surah al-Ikhlas',
 		arabic: 'قُلْ هُوَ ٱللَّهُ أَحَدٌ ٱللَّهُ ٱلصَّمَدُ لَمْ يَلِدْ وَلَمْ يُولَدْ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ',
 		translation:
-			'Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung segala sesuatu. Dia tidak beranak dan tidak diperanakkan. Dan tidak ada seorang pun yang setara dengan-Nya.',
-		note: 'Hadits Abu Dawud 1523 memerintahkan membaca al-Mu‘awwidzat sesudah setiap shalat; Abu Dawud 5082 menyebut {قُلْ هُوَ اللَّهُ أَحَدٌ} dan al-Mu‘awwidzatain ketika sore dan pagi. Teks mengikuti Tanzil.',
+			'Katakanlah: Dialah Allah, Yang Maha Esa. Allah tempat bergantung. Dia tidak beranak dan tidak diperanakkan. Dan tidak ada seorang pun yang setara dengan-Nya.',
+		note: 'Abu Dawud 5082 menyebut {قُلْ هُوَ اللَّهُ أَحَدٌ} bersama al-Mu‘awwidzatain ketika sore dan pagi. Abu Dawud 1523 hanya menyebut بِالْمُعَوِّذَاتِ sesudah shalat tanpa menyebut nama surah; apakah al-Ikhlas termasuk menunggu ustadz. Teks mengikuti Tanzil.',
 		dalil: [
 			quran(112, 1, 4),
 			hadith('abudawud', '1523', 'konteks'),
@@ -452,7 +454,7 @@ export const supplications: readonly SupplicationEntry[] = [
 			w('أَحَدٌ', 'satu, esa', fam('وحد', 'whd', 'أَحَد')),
 			w('ٱلصَّمَدُ', 'tempat bergantung', letters('صمد')),
 			w('يَلِدْ', 'beranak', fam('ولد', 'wld', 'وَلَدَ')),
-			w('كُفُوًا', 'setara', letters('كفأ'))
+			w('كُفُوًا', 'setara', letters('كفء'))
 		]
 	}),
 	entry({
@@ -464,7 +466,8 @@ export const supplications: readonly SupplicationEntry[] = [
 		arabic:
 			'قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ مِن شَرِّ مَا خَلَقَ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ',
 		translation:
-			'Katakanlah: Aku berlindung kepada Tuhan yang menguasai fajar, dari kejahatan apa yang Dia ciptakan, dari kejahatan malam apabila telah gelap gulita, dari kejahatan para peniup pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.',
+			'Katakanlah: Aku berlindung kepada Tuhan yang menguasai fajar, dari kejahatan apa yang Dia ciptakan, dari kejahatan yang gelap apabila telah masuk (umumnya ditafsirkan: malam), dari kejahatan para peniup (bentuk jamak feminin) pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.',
+		note: 'Tafsir غَاسِق sebagai malam menunggu ustadz.',
 		dalil: [
 			quran(113, 1, 5),
 			hadith('abudawud', '1523', 'konteks'),
@@ -509,7 +512,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		arabic:
 			'اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ',
 		translation:
-			'Ya Allah, Engkau Tuhanku; tidak ada sesembahan yang berhak disembah selain Engkau. Engkau menciptakan aku dan aku hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari kejahatan apa yang telah kuperbuat. Aku mengakui nikmat-Mu atasku dan aku mengakui dosaku; maka ampunilah aku, karena tidak ada yang mengampuni dosa-dosa selain Engkau.',
+			'Ya Allah, Engkau Tuhanku; tidak ada tuhan selain Engkau. Engkau menciptakan aku dan aku hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari kejahatan apa yang telah kuperbuat. Aku mengakui nikmat-Mu atasku dan aku mengakui dosaku; maka ampunilah aku, karena tidak ada yang mengampuni dosa-dosa selain Engkau.',
 		note: 'Hadits menyebut siang (مِنَ النَّهَارِ) dan malam (مِنَ اللَّيْلِ); pengelompokan ke pagi dan petang mengikuti rencana proyek. Hadits ini juga memuat keterangan tambahan tentang pembacanya; keterangan itu tidak dikutip di sini.',
 		dalil: [hadith('bukhari', '6306')],
 		words: [
@@ -552,8 +555,8 @@ export const supplications: readonly SupplicationEntry[] = [
 		title: 'Dzikir petang: amsaynā wa amsal-mulku lillāh',
 		arabic: 'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ',
 		translation:
-			'Kami memasuki waktu petang, dan kerajaan pun memasuki waktu petang milik Allah. Segala puji bagi Allah. Tidak ada sesembahan yang berhak disembah selain Allah semata; tidak ada sekutu bagi-Nya.',
-		note: 'Riwayat ini menambahkan kalimat lain setelahnya; hanya bagian di atas yang dikutip.',
+			'Kami memasuki waktu petang, dan kerajaan pun memasuki waktu petang milik Allah. Segala puji bagi Allah. Tidak ada tuhan selain Allah semata; tidak ada sekutu bagi-Nya.',
+		note: 'Teks hadits ini memuat tambahan lain setelah bagian ini, dengan jalur periwayatan yang berbeda; hanya bagian di atas yang dikutip. Status tambahan itu menunggu ustadz.',
 		dalil: [hadith('muslim', '2723.01')],
 		words: [
 			w('أَمْسَيْنَا', 'kami memasuki waktu petang', letters('مسو')),

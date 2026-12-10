@@ -33,6 +33,9 @@ DZ-01, DZ-02, DZ-04 dan DZ-05 dari [rencana doa dan dzikir](../plans/doa-dzikir.
 - Istighfar sesudah shalat: hadits (Muslim 591) hanya menyebut Nabi beristighfar tiga kali; rumusan أَسْتَغْفِرُ اللَّهَ adalah penjelasan perawi. Catatan ini ada di entri.
 - Doa makan bila lupa di awal (Abu Dawud 3767) dan doa hujan (Bukhari 1032) memuat lafaz yang lebih sedikit daripada yang lazim dikenal; entri hanya memuat lafaz hadits.
 - Arti الْخُبُثِ dan الْخَبَائِثِ (Bukhari 142), الْجَدّ (Bukhari 844) dan tiga sifat pada doa sesudah makan (Bukhari 5458) tidak diputuskan di sini.
+- Surah al-Ikhlas masuk dzikir pagi-petang (disebut di Abu Dawud 5082). Abu Dawud 1523 hanya menyebut بِالْمُعَوِّذَاتِ sesudah shalat tanpa menyebut nama surah, jadi al-Ikhlas tidak ditempatkan sesudah shalat; al-Falaq dan an-Nas ditempatkan di keduanya.
+- Pemeriksaan bahasa oleh Sonnet (tanpa Fable) mengoreksi akar قُوَّة (`قوي`), terjemahan tahlil, doa menjenguk orang sakit dan beberapa catatan. Hal yang tetap menunggu ustadz: cara membaca مِنْكَ pada tahlil, tafsir غَاسِق dan ٱلصَّمَدُ, apakah السَّلاَم di sini nama Allah, status tambahan pada Muslim 2723, dan kata keterangan arti.
+- Pemeriksaan itu belum membuka Lane (hanya akar keluarga yang sudah bersumber Lane) dan Wiktionary hanya sebagian karena pembatasan laju.
 - Kata `أَعُوذُ`, `سُبْحَانَ`, `بَرَكَ` belum punya keluarga akar (DZ-03).
 
 ## Belum dikerjakan

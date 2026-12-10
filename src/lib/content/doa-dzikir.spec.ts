@@ -24,7 +24,10 @@ describe('doa dan dzikir (DZ-02)', () => {
 		}
 	});
 	it('stores no grade in content; grades come from the source files only', () => {
-		expect(JSON.stringify(supplications)).not.toMatch(/sahih|shahih|hasan|dhaif|da‘if/i);
+		// The narrator name “al-Hasan” (Bukhari 844) is not a grade.
+		expect(JSON.stringify(supplications).replaceAll('al-Hasan', '')).not.toMatch(
+			/sahih|shahih|hasan|dhaif|da‘if/i
+		);
 		const abuDawud = findHadith(sources, 'abudawud', '5053');
 		expect(abuDawud?.grades.length).toBeGreaterThan(0);
 		expect(findHadith(sources, 'bukhari', '6324')?.grades).toEqual([]);
