@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { Button } from '#lib/components/ui/button/index.js';
+	import JenjangOverview from '#lib/components/learning/JenjangOverview.svelte';
 	import LearningRoadmap from '#lib/components/learning/LearningRoadmap.svelte';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import type { PageProps } from './$types';
@@ -25,6 +26,8 @@
 		{data.map.mainLessons} pelajaran jalur utama · Mulai dari {data.start.title.toLowerCase()}.
 	</p>
 </div>
+
+<JenjangOverview roadmap={data.roadmap} />
 
 <LearningRoadmap
 	map={data.map}

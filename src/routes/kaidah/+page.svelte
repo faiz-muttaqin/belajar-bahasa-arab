@@ -2,6 +2,8 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import JenjangBadge from '#lib/components/learning/JenjangBadge.svelte';
+	import JenjangKaidahList from '#lib/components/learning/JenjangKaidahList.svelte';
 	import GrammarExample from '#lib/components/learning/GrammarExample.svelte';
 	import InlineGrammarGlossary from '#lib/components/learning/InlineGrammarGlossary.svelte';
 	import FormChangeSteps from '#lib/components/learning/FormChangeSteps.svelte';
@@ -12,6 +14,11 @@
 	} from '#lib/content/grammar-annotations.js';
 	import { changeSequencesForGrammarRule } from '#lib/content/change-sequences.js';
 	import { grammarRules } from '#lib/content/grammar-rules.js';
+	import { kaidahLevels } from '#lib/content/jenjang-map.js';
+	import type { LevelId } from '#lib/content/jenjang.js';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
 </script>
 
 <PageIntro
@@ -100,7 +107,7 @@
 	>
 		<span class="text-xs font-semibold text-muted-foreground">G-02 · OER-02 · sharaf</span>
 		<strong class="group-hover:text-primary">Maṣdar untuk memahami dokumen</strong>
-		<span class="text-sm text-muted-foreground">13 pasangan fi‘il–maṣdar, 52 bacaan draf.</span>
+		<span class="text-sm text-muted-foreground">13 pasangan fi‘il dan maṣdar, 52 bacaan draf.</span>
 	</a>
 	<a
 		href={resolve('kaidah/nisbah/')}
@@ -146,6 +153,8 @@
 	</a>
 </nav>
 
+<JenjangKaidahList groups={data.kaidahLevels} />
+
 <div class="mt-12 max-w-5xl space-y-16">
 	{#each grammarRules as rule, i (rule.id)}
 		<section id={rule.id} class="scroll-mt-24 space-y-5" aria-labelledby="{rule.id}-title">
@@ -154,6 +163,7 @@
 					{i + 1} · {rule.kind === 'frasa' ? 'Frasa' : 'Kalimat lengkap'}
 				</span>
 				<ArabicText text={rule.arabicTerm} />
+				<JenjangBadge level={kaidahLevels['g01.' + rule.id] as LevelId} to="belajar" />
 			</div>
 			<h2 id="{rule.id}-title" class="text-2xl font-semibold">{rule.title}</h2>
 			<p class="max-w-3xl">{rule.summary}</p>
