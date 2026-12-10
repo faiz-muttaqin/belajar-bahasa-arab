@@ -28,6 +28,7 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u2': 'L1',
 	'step-u3-01': 'L1',
 	'step-u3-02': 'L1',
+	'step-l1-tanya': 'L1',
 	'step-u4': 'L2',
 	'step-u5': 'L2',
 	'step-u6': 'L1',
@@ -46,7 +47,8 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u11-04': 'L5',
 	'step-u11-05': 'L5',
 	'step-u11-06': 'L5',
-	'step-u12': 'L5'
+	'step-u12': 'L5',
+	'step-l3-angka': 'L3'
 };
 
 /** Cabang peta belajar (`roadmap.branches`) ke jenjang. */
@@ -89,6 +91,8 @@ export const competencyLevels: Readonly<Record<string, LevelId>> = {
 	'CB-22': 'L5',
 	'CB-23': 'L5',
 	'CB-24': 'L5',
+	'CB-25': 'L1',
+	'CB-26': 'L3',
 	'CR-01': 'L6',
 	'CR-02': 'L2',
 	'CR-03': 'L5'
@@ -230,6 +234,8 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Riset kurikulum (bagian 3.2) menaruh ma‘lūm dan majhūl di L5, sedangkan bagian 4.3 menaruh langkah ini di L4. Dikelompokkan ke L5 mengikuti bagian 3.2, sebagai asumsi penyusun.',
 	'step-u9-05':
 		'Langkah ini ada di Tahap 4, tetapi isinya (keluarga akar) adalah bahan sharaf sistematis. Riset kurikulum menyebut keluarga akar sebagai perluasan kosakata L6 (bagian 3.4) dan menaruh langkah ini di L4 sebagai tashrif untuk membaca (bagian 4.3). Dikelompokkan ke L6 sebagai asumsi penyusun.',
+	'step-l3-angka':
+		'Langkah ini ada di Tahap 3, tetapi angka, jam, hari dan bulan adalah bahan L3 pada riset kurikulum (bagian 3.2). Ini langkah pertama untuk L3 (KB-02).',
 	'step-u9-06':
 		'Langkah ini ada di Tahap 4, tetapi mengenali mufrad, mutsanna dan jamak adalah bahan L2.',
 	'CB-16':
