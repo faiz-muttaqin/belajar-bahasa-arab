@@ -133,7 +133,8 @@ export const roadmap: Roadmap = {
 			[
 				step('step-u2', 'Menunjuk dan bertanya', ['lesson-u2-01'], ['CB-03', 'CB-04']),
 				step('step-u3-01', 'Benda tertentu dan kalimat', ['lesson-u3-01'], ['CB-05', 'CB-06']),
-				step('step-u3-02', 'Isim, fi‘il dan harf', ['lesson-u3-02'], ['CB-06', 'CB-16'], ['CB-16'])
+				step('step-u3-02', 'Isim, fi‘il dan harf', ['lesson-u3-02'], ['CB-06', 'CB-16'], ['CB-16']),
+				step('step-l1-tanya', 'Kata tanya dan kata tunjuk jauh', ['lesson-l1-01'], ['CB-25'])
 			],
 			'Tanya dan jawab',
 			['CB-04', 'CB-06']
@@ -147,7 +148,8 @@ export const roadmap: Roadmap = {
 				step('step-u5', 'Hubungan milik', ['lesson-u5-01'], ['CB-09']),
 				step('step-u6', 'Kata tunjuk feminin', ['lesson-u6-01'], ['CB-10']),
 				step('step-u7', 'Sifat atau kabar', ['lesson-u7-01'], ['CB-11']),
-				step('step-u8', 'Kata ganti melekat', ['lesson-u8-01'], ['CB-12'])
+				step('step-u8', 'Kata ganti melekat', ['lesson-u8-01'], ['CB-12']),
+				step('step-l3-angka', 'Angka, jam, hari dan bulan', ['lesson-l3-01'], ['CB-26'])
 			],
 			'Pahami pesan dua sampai tiga kalimat',
 			['CB-07', 'CB-09', 'CB-12']

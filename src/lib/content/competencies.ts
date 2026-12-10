@@ -243,6 +243,18 @@ export const competencies: readonly Competency[] = [
 		prerequisites(['CB-12', 'CB-22', 'CB-23'])
 	),
 	node(
+		'CB-25',
+		'Kata tanya dan kata tunjuk jauh',
+		'Saya bisa memahami kata tanya untuk tempat, asal, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh.',
+		prerequisites(['CB-04'])
+	),
+	node(
+		'CB-26',
+		'Angka, jam, hari dan bulan',
+		'Saya bisa membaca angka 1 sampai 100, urutan, jam, nama hari dan nama bulan pada pesan pendek.',
+		prerequisites(['CB-25', 'CB-11'])
+	),
+	node(
 		'CR-01',
 		'Tabel tashrif istilahi',
 		'Saya bisa menggunakan tabel tashrif sebagai rujukan bentuk yang sudah dipahami.',

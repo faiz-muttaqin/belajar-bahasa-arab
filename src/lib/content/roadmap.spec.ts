@@ -6,11 +6,11 @@ import { roadmap, roadmapReferencePaths } from './roadmap.js';
 import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 
 describe('RM-02 published lesson mapping', () => {
-	it('maps all 29 lessons exactly once into 27 steps and seven stages', () => {
+	it('maps all 31 lessons exactly once into 29 steps and seven stages', () => {
 		const lessons = [...lessonsFor('iqra'), ...lessonsFor('belajar')];
 		const steps = roadmap.stages.flatMap((stage) => stage.steps);
-		expect(lessons).toHaveLength(29);
-		expect(steps).toHaveLength(27);
+		expect(lessons).toHaveLength(31);
+		expect(steps).toHaveLength(29);
 		expect(roadmap.stages).toHaveLength(7);
 		expect(steps.flatMap((step) => step.lessonIds).sort()).toEqual(
 			lessons.map((lesson) => lesson.id).sort()

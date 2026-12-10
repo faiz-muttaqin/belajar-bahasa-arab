@@ -4,33 +4,37 @@ Tersedia sebagai HTML statis pada build website. Setiap halaman memuat teks Arab
 
 ## Jalur utama
 
-| ID            | Pelajaran                                                          | Kompetensi                                                                             |
-| ------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
-| lesson-u1-01  | [Kata inti bacaan shalat](/belajar/kata-inti-shalat/)              | CB-01 · bedakan glos takbir, tasbih rukuk dan sujud, serta salam                       |
-| lesson-u2-01  | [Menunjuk dan bertanya](/belajar/menunjuk-dan-bertanya/)           | CB-03, CB-04 · pilih kata tanya untuk benda atau orang                                 |
-| lesson-u3-01  | [Benda tertentu dan kalimat](/belajar/benda-tertentu-dan-kalimat/) | CB-05, CB-06 · bedakan frasa penunjuk dan informasi baru                               |
-| lesson-u3-02  | [Isim, fi‘il, dan harf](/belajar/isim-fiil-harf/#bedah-kalimat)    | CB-06, CB-16 · bedakan bentuk sharaf dan fungsi nahwu lewat pasangan frasa dan kalimat |
-| lesson-u4-01  | [Kata ganti dan lokasi](/belajar/kata-ganti-dan-lokasi/)           | CB-07, CB-08 · lacak rujukan dan jawab di mana                                         |
-| lesson-u5-01  | [Hubungan milik](/belajar/hubungan-milik/)                         | CB-09 · temukan benda utama dalam frasa dua nomina                                     |
-| lesson-u6-01  | [Kata tunjuk feminin](/belajar/kata-tunjuk-feminin/)               | CB-10 · cocokkan kata tunjuk dengan gender nomina                                      |
-| lesson-u7-01  | [Sifat atau kabar](/belajar/sifat-atau-kabar/)                     | CB-11 · bedakan sifat dalam frasa dan sifat sebagai kabar                              |
-| lesson-u8-01  | [Kata ganti melekat](/belajar/kata-ganti-melekat/)                 | CB-12 · temukan pemilik dari akhiran dan konteks                                       |
-| lesson-u9-01  | [Pelaku, tindakan, dan waktu](/belajar/pelaku-tindakan-dan-waktu/) | CB-13, CB-14, CB-15 · baca pelaku, sasaran dan waktu peristiwa                         |
-| lesson-u9-02  | [Negasi dan waktu](/belajar/negasi-dan-waktu/)                     | CB-15, CB-16 · lacak cakupan negasi dan waktu                                          |
-| lesson-u9-03  | [Klausa “yang”](/belajar/klausa-yang-menjelaskan/)                 | CB-19, CB-20 · pisahkan kabar utama dan keterangan                                     |
-| lesson-u9-04  | [Kalimat aktif dan pasif](/belajar/kalimat-aktif-dan-pasif/)       | CB-14, CB-15 · baca tindakan dan cek apakah pelaku disebut                             |
-| lesson-u9-05  | [Akar dan bentuk kata](/belajar/akar-dan-bentuk-kata/)             | CB-18 · pakai tashrif untuk membaca keluarga kata                                      |
-| lesson-u9-06  | [Tunggal, ganda dan jamak](/belajar/tunggal-dua-dan-jamak/)        | CB-17 · temukan jumlah dari bentuk dan peran kata                                      |
-| lesson-u10-01 | [Hubungan antarkalimat](/belajar/hubungkan-antar-kalimat/)         | CB-22 · jelaskan sebab, akibat, urutan, dan kontras                                    |
-| lesson-u11-01 | [Gagasan utama paragraf](/belajar/gagasan-utama-paragraf/)         | CB-23 · ringkas bacaan bertema pertukaran buku                                         |
-| lesson-u11-02 | [Struktur dokumen pendek](/belajar/struktur-dokumen-pendek/)       | CB-24 · petakan masalah, tindakan dan hasil dalam tiga paragraf                        |
-| lesson-u11-03 | [Bandingkan dua pilihan](/belajar/bandingkan-dua-pilihan/)         | CB-22, CB-23, CB-24 · petakan kriteria, alasan, dan pilihan                            |
-| lesson-u11-04 | [Bedah kalimat dalam cerita](/belajar/bedah-kalimat-bacaan/)       | CB-14, CB-19, CB-23 · tentukan inti, klausa, dan gagasan utama                         |
-| lesson-u11-05 | [Lacak kata ganti antarparagraf](/belajar/lacak-kata-ganti/)       | CB-12, CB-14, CB-23, CB-24 · lacak orang dan benda dari konteks dan peran sintaksis    |
-| lesson-u11-06 | [Rangkum gagasan utama](/belajar/rangkum-gagasan-dokumen/)         | CB-12, CB-22, CB-23, CB-24 · rangkum laporan empat paragraf sesuai bukti               |
-| lesson-u12-01 | [Uji membaca dokumen](/belajar/uji-membaca-dokumen/)               | CB-21, CB-24 · ringkas pengumuman baru dan tunjukkan bukti                             |
+| ID            | Pelajaran                                                                        | Kompetensi                                                                                                        |
+| ------------- | -------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| lesson-u1-01  | [Kata inti bacaan shalat](/belajar/kata-inti-shalat/)                            | CB-01 · bedakan glos takbir, tasbih rukuk dan sujud, serta salam                                                  |
+| lesson-u2-01  | [Menunjuk dan bertanya](/belajar/menunjuk-dan-bertanya/)                         | CB-03, CB-04 · pilih kata tanya untuk benda atau orang                                                            |
+| lesson-u3-01  | [Benda tertentu dan kalimat](/belajar/benda-tertentu-dan-kalimat/)               | CB-05, CB-06 · bedakan frasa penunjuk dan informasi baru                                                          |
+| lesson-u3-02  | [Isim, fi‘il, dan harf](/belajar/isim-fiil-harf/#bedah-kalimat)                  | CB-06, CB-16 · bedakan bentuk sharaf dan fungsi nahwu lewat pasangan frasa dan kalimat                            |
+| lesson-l1-01  | [Tanya di mana, berapa, kapan dan mengapa](/belajar/kata-tanya-dan-tunjuk-jauh/) | CB-25 · pilih kata tanya untuk tempat, asal, jumlah, waktu, sebab dan pemilik; bedakan kata tunjuk dekat dan jauh |
+| lesson-u4-01  | [Kata ganti dan lokasi](/belajar/kata-ganti-dan-lokasi/)                         | CB-07, CB-08 · lacak rujukan dan jawab di mana                                                                    |
+| lesson-u5-01  | [Hubungan milik](/belajar/hubungan-milik/)                                       | CB-09 · temukan benda utama dalam frasa dua nomina                                                                |
+| lesson-u6-01  | [Kata tunjuk feminin](/belajar/kata-tunjuk-feminin/)                             | CB-10 · cocokkan kata tunjuk dengan gender nomina                                                                 |
+| lesson-u7-01  | [Sifat atau kabar](/belajar/sifat-atau-kabar/)                                   | CB-11 · bedakan sifat dalam frasa dan sifat sebagai kabar                                                         |
+| lesson-u8-01  | [Kata ganti melekat](/belajar/kata-ganti-melekat/)                               | CB-12 · temukan pemilik dari akhiran dan konteks                                                                  |
+| lesson-l3-01  | [Baca angka, jam, hari dan bulan](/belajar/angka-jam-hari-dan-bulan/)            | CB-26 · kenali angka 1–100, bilangan urutan, jam, nama hari dan nama bulan                                        |
+| lesson-u9-01  | [Pelaku, tindakan, dan waktu](/belajar/pelaku-tindakan-dan-waktu/)               | CB-13, CB-14, CB-15 · baca pelaku, sasaran dan waktu peristiwa                                                    |
+| lesson-u9-02  | [Negasi dan waktu](/belajar/negasi-dan-waktu/)                                   | CB-15, CB-16 · lacak cakupan negasi dan waktu                                                                     |
+| lesson-u9-03  | [Klausa “yang”](/belajar/klausa-yang-menjelaskan/)                               | CB-19, CB-20 · pisahkan kabar utama dan keterangan                                                                |
+| lesson-u9-04  | [Kalimat aktif dan pasif](/belajar/kalimat-aktif-dan-pasif/)                     | CB-14, CB-15 · baca tindakan dan cek apakah pelaku disebut                                                        |
+| lesson-u9-05  | [Akar dan bentuk kata](/belajar/akar-dan-bentuk-kata/)                           | CB-18 · pakai tashrif untuk membaca keluarga kata                                                                 |
+| lesson-u9-06  | [Tunggal, ganda dan jamak](/belajar/tunggal-dua-dan-jamak/)                      | CB-17 · temukan jumlah dari bentuk dan peran kata                                                                 |
+| lesson-u10-01 | [Hubungan antarkalimat](/belajar/hubungkan-antar-kalimat/)                       | CB-22 · jelaskan sebab, akibat, urutan, dan kontras                                                               |
+| lesson-u11-01 | [Gagasan utama paragraf](/belajar/gagasan-utama-paragraf/)                       | CB-23 · ringkas bacaan bertema pertukaran buku                                                                    |
+| lesson-u11-02 | [Struktur dokumen pendek](/belajar/struktur-dokumen-pendek/)                     | CB-24 · petakan masalah, tindakan dan hasil dalam tiga paragraf                                                   |
+| lesson-u11-03 | [Bandingkan dua pilihan](/belajar/bandingkan-dua-pilihan/)                       | CB-22, CB-23, CB-24 · petakan kriteria, alasan, dan pilihan                                                       |
+| lesson-u11-04 | [Bedah kalimat dalam cerita](/belajar/bedah-kalimat-bacaan/)                     | CB-14, CB-19, CB-23 · tentukan inti, klausa, dan gagasan utama                                                    |
+| lesson-u11-05 | [Lacak kata ganti antarparagraf](/belajar/lacak-kata-ganti/)                     | CB-12, CB-14, CB-23, CB-24 · lacak orang dan benda dari konteks dan peran sintaksis                               |
+| lesson-u11-06 | [Rangkum gagasan utama](/belajar/rangkum-gagasan-dokumen/)                       | CB-12, CB-22, CB-23, CB-24 · rangkum laporan empat paragraf sesuai bukti                                          |
+| lesson-u12-01 | [Uji membaca dokumen](/belajar/uji-membaca-dokumen/)                             | CB-21, CB-24 · ringkas pengumuman baru dan tunjukkan bukti                                                        |
 
 Latihan makna pada pelajaran shalat melatih arti “-ku” dengan kata dari tasbih dan satu contoh dari pelajaran kata ganti melekat. Kedua soal memiliki alasan yang bisa dibuka pada HTML statis. Glos dan soal ditulis untuk proyek, mengikuti rujukan pelajaran, dan berstatus draf untuk ditinjau.
+
+Pelajaran kata tanya (KB-02 · L1) dan pelajaran angka, jam, hari dan bulan (KB-02 · L3) memuat latihan makna 16 dan 19 soal dengan sumber per butir, serta dua pemeriksaan diri tiap pelajaran. Kalimat contoh, soal dan pembahasan ditulis proyek; Madinah Arabic dan Wiktionary dicatat hanya untuk urutan, istilah dan bentuk kata. Angka 3 sampai 10 yang berlawanan jenis dengan benda yang dihitung hanya dikenali, belum dilatih; aturan ‘adad dan ma‘dūd menunggu jenjang lanjut. Keduanya masih draf dan belum ditinjau ustadz.
 
 ## Jalur fondasi Iqra
 

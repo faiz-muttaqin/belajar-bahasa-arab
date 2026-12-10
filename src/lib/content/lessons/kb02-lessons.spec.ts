@@ -1,0 +1,127 @@
+import { describe, expect, it } from 'vitest';
+import { competencies } from '../competencies.js';
+import { evidenceItems, lessonsFor } from './index.js';
+import { roadmap } from '../roadmap.js';
+import { angkaWaktuLesson, angkaWaktuMeaningQuestions } from './angka-waktu.js';
+import { kataTanyaLesson, kataTanyaMeaningQuestions } from './kata-tanya.js';
+
+const kb02 = [
+	{ lesson: kataTanyaLesson, questions: kataTanyaMeaningQuestions, step: 'step-l1-tanya' },
+	{ lesson: angkaWaktuLesson, questions: angkaWaktuMeaningQuestions, step: 'step-l3-angka' }
+] as const;
+
+/** Arabic words are runs of letters; harakat sit between U+064B and U+0652. */
+function undiacritisedWords(text: string) {
+	const diacritic = /[ً-ْٰ]/u;
+	return (text.match(/[ء-ي]+[ً-ْٰ]*(?:[ء-ي][ً-ْٰ]*)*/gu) ?? []).filter((word) => !diacritic.test(word));
+}
+
+describe('KB-02 lessons L1 and L3', () => {
+	it('are published draft lessons in the main track with an exact route and one competency each', () => {
+		const published = lessonsFor('belajar');
+		for (const { lesson } of kb02) {
+			expect(published.map((item) => item.id)).toContain(lesson.id);
+			expect(lesson).toMatchObject({ track: 'belajar', reviewStatus: 'draft', register: 'msa' });
+			expect(lesson.competencies).toHaveLength(1);
+		}
+		expect(kataTanyaLesson.competencies).toEqual(['CB-25']);
+		expect(angkaWaktuLesson.competencies).toEqual(['CB-26']);
+	});
+
+	it('introduces two new competencies, each homed once and each with a draft goal', () => {
+		for (const id of ['CB-25', 'CB-26']) {
+			const node = competencies.find((item) => item.id === id);
+			expect(node).toMatchObject({ reviewStatus: 'draft', track: 'B' });
+			const homes = roadmap.stages.flatMap((stage) =>
+				stage.steps.filter((step) => step.primaryCompetencyIds.includes(id))
+			);
+			expect(homes).toHaveLength(1);
+		}
+	});
+
+	it('registers L1 after the word-class step in Tahap 2 and L3 after attached pronouns in Tahap 3', () => {
+		const tahap2 = roadmap.stages[2]!.steps.map((step) => step.id);
+		const tahap3 = roadmap.stages[3]!.steps.map((step) => step.id);
+		expect(tahap2.slice(-2)).toEqual(['step-u3-02', 'step-l1-tanya']);
+		expect(tahap3.slice(-2)).toEqual(['step-u8', 'step-l3-angka']);
+		for (const { lesson, step } of kb02) {
+			const found = roadmap.stages.flatMap((stage) => stage.steps).find((item) => item.id === step);
+			expect(found?.lessonIds).toEqual([lesson.id]);
+			expect(found?.competencyIds).toEqual(lesson.competencies);
+		}
+	});
+
+	it('is read in order: L1 follows the word-class lesson and L3 follows attached pronouns', () => {
+		const order = lessonsFor('belajar').map((lesson) => lesson.id);
+		expect(order.indexOf('lesson-l1-01')).toBe(order.indexOf('lesson-u3-02') + 1);
+		expect(order.indexOf('lesson-l3-01')).toBe(order.indexOf('lesson-u8-01') + 1);
+	});
+
+	it('records a source for the lesson and for every meaning question', () => {
+		for (const { lesson, questions } of kb02) {
+			expect(lesson.references.length).toBeGreaterThanOrEqual(5);
+			expect(new Set(lesson.references.map((item) => item.href)).size).toBe(
+				lesson.references.length
+			);
+			for (const question of questions) {
+				expect(question.sources.length).toBeGreaterThan(0);
+				for (const source of question.sources) {
+					expect(source.href.startsWith('https://')).toBe(true);
+					// Everything is written by the project; nothing is copied from a source.
+					expect(source.usageType).toBe('independent-original');
+				}
+			}
+		}
+	});
+
+	it('has distinct, balanced meaning practice with new transfer items', () => {
+		for (const { lesson, questions } of kb02) {
+			expect(questions.length).toBeGreaterThanOrEqual(14);
+			expect(new Set(questions.map((item) => item.id)).size).toBe(questions.length);
+			expect(new Set(questions.map((item) => item.arabic.normalize('NFC'))).size).toBe(
+				questions.length
+			);
+			expect(questions.filter((item) => item.kind === 'transfer').length).toBeGreaterThanOrEqual(8);
+			for (const question of questions) {
+				expect(question.id.startsWith(lesson.id.includes('l1') ? 'l1-' : 'l3-')).toBe(true);
+				expect(new Set(question.choices).size).toBe(3);
+			}
+			// The right answer must not always sit in the same place.
+			expect(new Set(questions.map((item) => item.correct)).size).toBe(3);
+		}
+	});
+
+	it('feeds the evidence catalogue under stable IDs, including the self-checks', () => {
+		for (const { lesson, questions } of kb02) {
+			const items = evidenceItems.filter((item) => item.lessonId === lesson.id);
+			expect(
+				items.filter((item) => item.skill === 'meaning' && item.kind !== 'self-assessment')
+			).toHaveLength(questions.length);
+			expect(items.filter((item) => item.kind === 'self-assessment').length).toBe(
+				lesson.selfChecks?.length
+			);
+			for (const item of items) expect(item.competencyIds).toEqual(lesson.competencies);
+		}
+	});
+
+	it('writes every Arabic word with harakat', () => {
+		for (const { lesson, questions } of kb02) {
+			const arabic = [
+				...lesson.examples.map((item) => item.arabic),
+				...lesson.exercises.flatMap((item) => (item.arabic ? [item.arabic] : [])),
+				...questions.flatMap((item) => [
+					item.arabic,
+					...item.choices.filter((c) => /[؀-ۿ]/u.test(c))
+				])
+			];
+			for (const text of arabic) expect(undiacritisedWords(text), text).toEqual([]);
+		}
+	});
+
+	it('keeps the lesson text free of marketing, certainty and CEFR claims', () => {
+		for (const { lesson } of kb02) {
+			const text = JSON.stringify(lesson);
+			expect(text).not.toMatch(/CEFR|dijamin|pasti lancar|tanpa usaha/iu);
+		}
+	});
+});
