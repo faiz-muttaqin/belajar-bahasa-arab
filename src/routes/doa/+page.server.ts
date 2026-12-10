@@ -62,6 +62,11 @@ export const load = () => {
 			translation: entry.translation,
 			note: entry.note,
 			ustadz: entry.ustadz,
+			ustadzRefs: (entry.ustadzRefs ?? []).map((ref) => ({
+				label: hadithLabel(ref.book, ref.number),
+				href: hadithHref(ref.book, ref.number),
+				grades: [...sourceGrades(findHadith(sources, ref.book, ref.number))]
+			})),
 			dalil,
 			words: entry.words.map((word) => ({
 				...word,
@@ -80,7 +85,7 @@ export const load = () => {
 			.map((d) => ({ id: r.id, title: r.title, label: d.label }))
 	);
 	const ustadzPoints = readings.flatMap((r) =>
-		r.ustadz ? [{ id: r.id, title: r.title, point: r.ustadz }] : []
+		r.ustadz ? [{ id: r.id, title: r.title, point: r.ustadz, refs: r.ustadzRefs }] : []
 	);
 	return {
 		groups: GROUPS.map((id) => ({

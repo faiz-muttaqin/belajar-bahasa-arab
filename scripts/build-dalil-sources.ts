@@ -29,6 +29,10 @@ for (const entry of supplications) {
 			wanted.get(dalil.book)!.add(dalil.number);
 		}
 	}
+	for (const ref of entry.ustadzRefs ?? []) {
+		if (!wanted.has(ref.book)) wanted.set(ref.book, new Set());
+		wanted.get(ref.book)!.add(ref.number);
+	}
 }
 
 const hadiths: unknown[] = [];

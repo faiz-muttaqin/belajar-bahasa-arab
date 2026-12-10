@@ -90,6 +90,16 @@ describe('dalil validator', () => {
 		).toEqual([]);
 		expect(issuesOf({ ...base, excerpt: undefined }).join()).toMatch(/must be recorded/);
 	});
+	it('checks that the hadiths an ustadz point cites exist in the source', () => {
+		const ok = { ustadz: 'Titik.', ustadzRefs: [{ book: 'bukhari', number: '1' }] } as const;
+		expect(issuesOf({ ...base, ...ok })).toEqual([]);
+		expect(
+			issuesOf({ ...base, ...ok, ustadzRefs: [{ book: 'bukhari', number: '404' }] }).join()
+		).toMatch(/ustadz ref.*not found/);
+		expect(issuesOf({ ...base, ustadzRefs: ok.ustadzRefs }).join()).toMatch(
+			/needs an ustadz point/
+		);
+	});
 	it('rejects a word breakdown cut inside a word', () => {
 		const cut = { ...word, surface: 'حَمْدُ' };
 		expect(issuesOf({ ...base, words: [cut] }).join()).toMatch(/whole word run/);

@@ -598,6 +598,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		note: 'Abu Dawud 5082 menyebut al-Mu‘awwidzatain, tiga kali, ketika sore dan pagi, tanpa menyebut nama surahnya. Teks surah belum ditampilkan (ADR-004 D-3).',
 		ustadz:
 			'Apakah al-Mu‘awwidzatain pada Abu Dawud 5082 berarti al-Falaq dan an-Nas. Abu Dawud 1523 menyebut بِالْمُعَوِّذَاتِ sesudah setiap shalat tanpa nama surah, sehingga kedua surah tidak ditempatkan sesudah shalat.',
+		ustadzRefs: [{ book: 'abudawud', number: '1523' }],
 		dalil: [quran(113, 1, 5, 'rujukan'), hadith('abudawud', '5082', 'konteks')],
 		words: []
 	}),

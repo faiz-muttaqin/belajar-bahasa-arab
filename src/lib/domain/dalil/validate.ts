@@ -150,6 +150,14 @@ export function validateSupplications(
 			}
 		}
 
+		for (const ref of entry.ustadzRefs ?? []) {
+			if (!entry.ustadz) issues.push(`${at}: ustadzRefs needs an ustadz point`);
+			if (!findHadith(sources, ref.book, ref.number))
+				issues.push(
+					`${at} ustadz ref ${hadithKey(ref.book, ref.number)}: hadith not found in the source snapshot`
+				);
+		}
+
 		if (reference) {
 			// A whole surah: name, dalil and link only. No Qur'an text, translation or words (D-3).
 			if (entry.arabic || entry.excerpt || entry.translation || entry.words.length)

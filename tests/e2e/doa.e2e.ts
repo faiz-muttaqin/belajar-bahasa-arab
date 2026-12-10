@@ -63,6 +63,9 @@ test.describe('DZ-04 /doa/ without JavaScript at 375 px', () => {
 
 		await expect(page.locator('#sumber')).toContainText('tidak ditampilkan');
 		await expect(page.locator('#sumber')).toContainText('QS 43:13–14');
+		await expect(
+			page.locator('#sumber').getByRole('link', { name: 'Sunan Abi Dawud 1523' })
+		).toHaveAttribute('href', 'https://sunnah.com/abudawud:1523');
 		await expect(page.locator('#sumber')).toContainText('tidak ada teks');
 		expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
 			375

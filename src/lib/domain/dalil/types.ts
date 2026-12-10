@@ -108,6 +108,8 @@ export type Supplication = {
 	note?: string;
 	/** A point that waits for the ustadz; listed on the page under “Untuk ustadz”. */
 	ustadz?: string;
+	/** Hadiths the `ustadz` point cites (book and number), so the page can link them and show their grade. */
+	ustadzRefs?: readonly { book: HadithBook; number: string }[];
 	reviewStatus: 'draft';
 	awaitsUstadz: true;
 };
