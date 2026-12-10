@@ -67,9 +67,9 @@ describe('KB-03 thematic MSA vocabulary', () => {
 		expect(archive.counts).toMatchObject({ candidates: 114, included: 90, notIncluded: 24 });
 	});
 
-	it('promotes 51 entries and keeps 39 partial, with nothing published unverified', () => {
-		expect(verified).toHaveLength(51);
-		expect(archive.counts).toMatchObject({ verified: 51, partial: 39 });
+	it('promotes 50 entries and keeps 40 partial, with nothing published unverified', () => {
+		expect(verified).toHaveLength(50);
+		expect(archive.counts).toMatchObject({ verified: 50, partial: 40 });
 		for (const item of shipped) {
 			expect(isPublishableVocab(item), item.id).toBe(item.research?.status === 'research_verified');
 		}
@@ -188,6 +188,66 @@ describe('KB-03 thematic MSA vocabulary', () => {
 				out.some(([key]) => key === id),
 				id
 			).toBe(true);
+		}
+	});
+
+	it('ties every claim URL to its own entry and writes clean section labels', () => {
+		const norm = (text: string) =>
+			text
+				.normalize('NFC')
+				.replace(/\p{M}/gu, '')
+				.replace(/[أإآٱ]/gu, 'ا');
+		const seen = new Map<string, string>();
+		for (const item of shipped) {
+			for (const claim of item.research!.claims) {
+				const upstream = upstreamOf(claim.sourceUrl);
+				if (upstream === 'w') {
+					const title = decodeURIComponent(claim.sourceUrl.split('/wiki/')[1]!);
+					expect(norm(title), item.id).toBe(norm(item.arabic));
+				}
+				// Lane and Wikidata are entry-level pages; no two entries may share one.
+				if (upstream === 'l' || upstream === 'd') {
+					const owner = seen.get(claim.sourceUrl);
+					expect(owner === undefined || owner === item.id, claim.sourceUrl).toBe(true);
+					seen.set(claim.sourceUrl, item.id);
+				}
+				if (upstream === 'd') expect(claim.section, item.id).not.toMatch(/Lexeme L\d+ > Lexeme/u);
+			}
+		}
+	});
+
+	it('witnesses register only through Wiktionary, Wikidata or an unlabelled Wasit entry, as ADR-005 states', () => {
+		const adr = readFileSync('docs/decisions/0005-research-verification.md', 'utf8');
+		expect(adr).toContain('register witness rule');
+		for (const item of shipped) {
+			const register = new Set(
+				item
+					.research!.claims.filter((claim) => claim.field === 'register')
+					.map((claim) => upstreamOf(claim.sourceUrl))
+			);
+			expect(register.has('l'), item.id).toBe(false);
+			if (item.research?.status === 'research_verified') {
+				expect(register.size, item.id).toBeGreaterThanOrEqual(2);
+			}
+		}
+		// A Wasit block without the relevant sense is no witness: قَلْب has no heart sense there.
+		const qalb = shipped.find((item) => item.id === 'msa-qalb')!;
+		expect(qalb.research?.status).toBe('partial');
+		expect(
+			qalb
+				.research!.claims.filter((claim) => upstreamOf(claim.sourceUrl) === 'a')
+				.map((c) => c.field)
+		).toEqual(['arabic']);
+	});
+
+	it('follows the earlier concreteness rule: nouns are concrete except days and months', () => {
+		for (const item of shipped) {
+			const wordClass = item.msa?.wordClass;
+			const expected =
+				wordClass === 'adjective' || wordClass === 'numeral' || item.msa?.topic === 'calendar'
+					? 'abstract'
+					: 'concrete';
+			expect(item.concreteness, item.id).toBe(expected);
 		}
 	});
 });

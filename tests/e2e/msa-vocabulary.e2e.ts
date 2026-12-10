@@ -35,6 +35,30 @@ test('word class and semantic topic filters keep adjectives separate from nouns'
 	await expect(section.locator('#kata-msa-kitab')).toHaveCount(0);
 });
 
+test('the KB-03 theme and numeral filters list the new thematic entries', async ({ page }) => {
+	await page.goto('/kosakata/');
+	await page
+		.getByRole('group', { name: 'Pilih koleksi' })
+		.getByRole('button', { name: /Umum MSA/ })
+		.click();
+	const section = page.locator('#msa');
+
+	await section.getByRole('button', { name: 'Isim · bilangan' }).click();
+	await expect(section.locator('li[id^="kata-msa-"]')).toHaveCount(14);
+	await expect(section.getByText(/14 dari 313 kata cocok/)).toBeVisible();
+	await section.getByRole('button', { name: 'Semua jenis' }).click();
+	for (const [theme, id] of [
+		['Warna', 'ahmar'],
+		['Anggota tubuh', 'jism'],
+		['Binatang', 'kalb'],
+		['Belanja', 'kis']
+	] as const) {
+		await section.getByRole('button', { name: theme, exact: true }).click();
+		await expect(section.locator(`#kata-msa-${id}`)).toBeVisible();
+		await expect(section.locator('#kata-msa-kitab')).toHaveCount(0);
+	}
+});
+
 test('searches Arabic without harakat, Indonesian meaning and recorded plural', async ({
 	page
 }) => {
