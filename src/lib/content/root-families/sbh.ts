@@ -43,7 +43,7 @@ export const sbh: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId: 'menyatakan Allah jauh dari segala kekurangan; mengucapkan سُبْحَانَ ٱللّٰهِ',
-			link: 'Bentuk II (فَعَّلَ/تَفْعِيل) sering menyatakan membuat atau menyatakan, dan arti di sumber mengikuti arah itu: Lane mencatat سَبَّحَ ٱللّٰهَ sebagai menyatakan Allah jauh dari segala kekurangan (تَنْزِيه), dan Ibnu Fāris menulis bahwa التَّسْبِيح adalah تَنْزِيه الله dari segala keburukan, sedangkan التَّنْزِيه adalah التَّبْعِيد. Lane juga mencatat arti shalat untuk kata kerja ini.',
+			link: 'Bentuk II (فَعَّلَ/تَفْعِيل) sering menyatakan membuat atau menyatakan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu. Lane mencatat سَبَّحَ ٱللّٰهَ sebagai menyatakan Allah jauh dari segala kekurangan (تَنْزِيه), dan Ibnu Fāris menulis bahwa التَّسْبِيح adalah تَنْزِيه الله dari segala keburukan, sedangkan التَّنْزِيه adalah التَّبْعِيد. Lane juga mencatat arti shalat untuk kata kerja ini.',
 			note: 'Arti ibadah dijelaskan secara bahasa saja; makna keagamaannya menunggu ustadz.',
 			senseIndex: 0,
 			awaitsUstadz: true,
@@ -58,7 +58,7 @@ export const sbh: RootFamily = {
 			verbForm: 2,
 			glossId:
 				'pernyataan bahwa Allah jauh dari segala kekurangan; ucapan سُبْحَانَ ٱللّٰهِ; menurut Lane juga shalat',
-			link: 'Maṣdar سَبَّحَ. Lane menulis تَسْبِيح sebagai pernyataan bahwa Allah jauh dari segala kekurangan atau keburukan, sepadan dengan تَنْزِيه dan تَقْدِيس, dan mencatat bahwa kata ini juga berarti shalat. Ibnu Fāris memasukkan التَّسْبِيح dalam asal pertama.',
+			link: 'Maṣdar سَبَّحَ. Maṣdar bentuk II (تَفْعِيل) sering menyatakan membuat atau menyatakan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber mengikuti arah itu. Lane menulis تَسْبِيح sebagai pernyataan bahwa Allah jauh dari segala kekurangan atau keburukan, sepadan dengan تَنْزِيه dan تَقْدِيس, dan mencatat bahwa kata ini juga berarti shalat. Ibnu Fāris memasukkan التَّسْبِيح dalam asal pertama.',
 			note: 'Penjelasan di sini arti bahasa dari kamus; istilah ibadahnya menunggu ustadz.',
 			senseIndex: 0,
 			awaitsUstadz: true,
@@ -163,7 +163,7 @@ export const sbh: RootFamily = {
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
 			glossId: 'perenang ulung; orang yang banyak berenang',
-			link: 'فَعَّال pada umumnya sifat yang kuat atau berulang, dan sumber sejalan: Lane mencatat سَبَّاح dan سَبُوح sebagai kata sifat dari سَبَحَ dengan makna intensif, bentuk سَبَّاح bermakna perenang yang banyak berenang. Wiktionary mendaftarkan سَبَّاح di antara kata benda akar ini.',
+			link: 'فَعَّال pada umumnya sifat yang kuat atau berulang (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Sumber sejalan: Lane mencatat سَبَّاح dan سَبُوح sebagai kata sifat dari سَبَحَ dengan makna intensif, bentuk سَبَّاح bermakna perenang yang banyak berenang. Wiktionary mendaftarkan سَبَّاح di antara kata benda akar ini.',
 			senseIndex: 1,
 			sources: [L(128), w],
 			confidence: 'high'
@@ -175,7 +175,7 @@ export const sbh: RootFamily = {
 			pattern: 'فَعُول',
 			glossId:
 				'yang sangat banyak berenang; (kuda) yang bagus merentangkan kaki depan saat berlari',
-			link: 'فَعُول pada umumnya sifat yang kuat atau berulang. Lane mencatat سَبُوح bersama سَابِح dan سَبَّاح sebagai kata sifat dari سَبَحَ, dan menerangkan bahwa bentuk ini bermakna intensif, termasuk untuk kuda. Lane mengarahkan entri سَبُوح ke سَابِح.',
+			link: 'فَعُول pada umumnya sifat yang kuat atau berulang (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane mencatat سَبُوح bersama سَابِح dan سَبَّاح sebagai kata sifat dari سَبَحَ, dan menerangkan bahwa bentuk ini bermakna intensif, termasuk untuk kuda. Lane mengarahkan entri سَبُوح ke سَابِح.',
 			note: 'Bukan سُبُّوح, sebutan untuk Allah di atas. Wiktionary mendaftarkan keduanya terpisah.',
 			kindEvidence: L(128),
 			senseIndex: 1,
@@ -212,7 +212,7 @@ export const sbh: RootFamily = {
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَل',
 			glossId: 'tempat berenang',
-			link: 'مَفْعَل pada umumnya nama tempat. Lane menulis مَسْبَح dalam kurung siku, yaitu tambahan Lane sendiri: tempat berenang, dengan jamak مَسَابِح. Wiktionary mendaftarkannya di antara kata benda akar ini.',
+			link: 'مَفْعَل pada umumnya nama tempat (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane menulis مَسْبَح dalam kurung siku, yaitu tambahan Lane sendiri: tempat berenang, dengan jamak مَسَابِح. Wiktionary mendaftarkannya di antara kata benda akar ini.',
 			kindEvidence: L(130),
 			senseIndex: 1,
 			sources: [L(130), w],
@@ -237,7 +237,7 @@ export const sbh: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'membuat (seseorang) berenang',
-			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan menyebabkan sesuatu demikian, dan arti di sumber mengikuti arah itu: Lane mencatat اسبحه sebagai “ia membuatnya berenang” di dalam air atau di atas air, dan Wiktionary menulis “membuat (seseorang) berenang”.',
+			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan menyebabkan sesuatu demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu. Lane mencatat اسبحه sebagai “ia membuatnya berenang” di dalam air atau di atas air, dan Wiktionary menulis “membuat (seseorang) berenang”.',
 			senseIndex: 1,
 			sources: [L(119), w],
 			confidence: 'high'

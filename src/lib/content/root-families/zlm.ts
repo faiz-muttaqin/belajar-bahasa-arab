@@ -67,7 +67,7 @@ export const zlm: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId: 'menyatakan seseorang berbuat zalim; menisbatkan kezaliman kepada seseorang',
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan. Dua arti pertama di sumber mengikuti arah itu: Lane mencatat ظَلَّمَهُ sebagai ia mengatakan bahwa orang itu zalim, atau menisbatkan kezaliman kepadanya, dan Wiktionary memberi arti serupa. Lane juga mencatat arti seorang hakim yang menuntutkan keadilan bagi seseorang dari orang yang menzaliminya dan menolongnya melawan orang itu; arti ini tidak mengikuti arah menyatakan dan arahnya tidak dipaksakan.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Dua arti pertama di sumber mengikuti arah itu: Lane mencatat ظَلَّمَهُ sebagai ia mengatakan bahwa orang itu zalim, atau menisbatkan kezaliman kepadanya, dan Wiktionary memberi arti serupa. Lane juga mencatat arti seorang hakim yang menuntutkan keadilan bagi seseorang dari orang yang menzaliminya dan menolongnya melawan orang itu; arti ini tidak mengikuti arah menyatakan dan arahnya tidak dipaksakan.',
 			senseIndex: 1,
 			sources: [L(156), w],
 			confidence: 'high'
@@ -79,7 +79,7 @@ export const zlm: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'menjadi gelap; memasuki kegelapan; menggelapkan',
-			link: 'Cabang asal pertama. Ibnu Fāris menulis وقد أظلم المكان إظلاما, tempat menjadi gelap. Lane mencatat أَظْلَمَ untuk malam yang menjadi gelap atau datang dengan kegelapannya, dan أَظْلَمُوا untuk orang yang memasuki kegelapan awal malam. Wiktionary mencatat menjadi gelap dan membuat gelap. Bentuk IV (أَفْعَلَ) pada umumnya menyatakan menjadikan sesuatu demikian atau memasuki suatu keadaan, dan arti di sumber mengikuti arah itu.',
+			link: 'Cabang asal pertama. Ibnu Fāris menulis وقد أظلم المكان إظلاما, tempat menjadi gelap. Lane mencatat أَظْلَمَ untuk malam yang menjadi gelap atau datang dengan kegelapannya, dan أَظْلَمُوا untuk orang yang memasuki kegelapan awal malam. Wiktionary mencatat menjadi gelap dan membuat gelap. Bentuk IV (أَفْعَلَ) pada umumnya menyatakan menjadikan sesuatu demikian atau memasuki suatu keadaan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber mengikuti arah itu.',
 			senseIndex: 0,
 			sources: [L(158), verb('أظلم-IV-1', true), M468, w],
 			confidence: 'high'
@@ -91,7 +91,7 @@ export const zlm: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'mengadukan kezaliman seseorang (kepada hakim); mengadu karena dizalimi',
-			link: 'Lane mencatat تَظَلَّمَ مِنْهُ sebagai ia mengadukan kezaliman orang itu kepada hakim. Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi; arti di sumber ini (mengadu karena dizalimi) tidak mengikuti arah umum itu dengan jelas, jadi arahnya tidak dipaksakan.',
+			link: 'Lane mencatat تَظَلَّمَ مِنْهُ sebagai ia mengadukan kezaliman orang itu kepada hakim. Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber ini (mengadu karena dizalimi) tidak mengikuti arah umum itu dengan jelas, jadi arahnya tidak dipaksakan.',
 			senseIndex: 1,
 			sources: [L(159), verb('تظلم-V-1', true), w],
 			confidence: 'medium'
@@ -103,7 +103,7 @@ export const zlm: RootFamily = {
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
 			glossId: 'saling menzalimi; berlaku zalim satu sama lain',
-			link: 'Lane mencatat تظالم القوم: orang-orang itu saling berlaku zalim, yang ia terangkan dengan ظَلَمَ بَعْضُهُمْ بَعْضًا. Wiktionary memberi arti serupa. Arti ini mengikuti arah umum bentuk VI (تَفَاعَلَ), yaitu perbuatan timbal balik.',
+			link: 'Lane mencatat تظالم القوم: orang-orang itu saling berlaku zalim, yang ia terangkan dengan ظَلَمَ بَعْضُهُمْ بَعْضًا. Wiktionary memberi arti serupa. Arti ini mengikuti arah umum bentuk VI (تَفَاعَلَ), yaitu perbuatan timbal balik (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris).',
 			senseIndex: 1,
 			sources: [L(160), w],
 			confidence: 'high'
@@ -224,7 +224,7 @@ export const zlm: RootFamily = {
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
 			glossId: 'sangat zalim; sering berbuat zalim',
-			link: 'فَعَّال pada umumnya sifat yang kuat atau berulang. Lane menerangkan ظَلَّام sebagai orang yang berbuat zalim banyak atau sering, sama dengan كَثِيرُ الظُّلْمِ. Lane dan Ibnu Fāris sama-sama memuat ظَلَّامُونَ لِلْجُزُرِ dari sebuah bait, yang Lane artikan sebagai orang yang sering menyembelih unta tanpa sakit.',
+			link: 'فَعَّال pada umumnya sifat yang kuat atau berulang (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane menerangkan ظَلَّام sebagai orang yang berbuat zalim banyak atau sering, sama dengan كَثِيرُ الظُّلْمِ. Lane dan Ibnu Fāris sama-sama memuat ظَلَّامُونَ لِلْجُزُرِ dari sebuah bait, yang Lane artikan sebagai orang yang sering menyembelih unta tanpa sakit.',
 			senseIndex: 1,
 			sources: [L(179), M469, w],
 			confidence: 'high'
@@ -235,7 +235,7 @@ export const zlm: RootFamily = {
 			kind: 'mubalaghah',
 			pattern: 'فَعُول',
 			glossId: 'sangat zalim; suka berbuat zalim',
-			link: 'فَعُول pada umumnya sifat yang kuat atau berulang. Lane merujuk ظَلُوم ke ظَلَّام, dan menambahkan dalam kurung siku bahwa walau beberapa kamus menyebutnya bersama ظَالِم seakan-akan sama artinya, ia adalah sifat yang bermakna sangat. Jenis dipilih dari keterangan itu, karena pola فَعُول bisa juga maṣdar atau jenis lain.',
+			link: 'فَعُول pada umumnya sifat yang kuat atau berulang (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane merujuk ظَلُوم ke ظَلَّام, dan menambahkan dalam kurung siku bahwa walau beberapa kamus menyebutnya bersama ظَالِم seakan-akan sama artinya, ia adalah sifat yang bermakna sangat. Jenis dipilih dari keterangan itu, karena pola فَعُول bisa juga maṣdar atau jenis lain.',
 			kindEvidence: L(179),
 			senseIndex: 1,
 			sources: [L(179), L(175), w],

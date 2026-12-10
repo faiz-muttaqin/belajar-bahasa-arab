@@ -57,7 +57,7 @@ export const brk: RootFamily = {
 			verbForm: 2,
 			glossId:
 				'berlutut (unta) menurut Lane; membuat (unta) berlutut menurut data kata kerja Wiktionary; mendoakan keberkahan',
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan. Arti “membuat berlutut” dari data kata kerja Wiktionary mengikuti arah itu, tetapi Lane mencatat بَرَّكَ untuk unta dengan arti yang sama dengan بَرَكَ, yaitu berlutut (tidak membuat berlutut), sehingga kedua sumber tidak sejalan. Lane juga mencatat بَرَّكْتُ عَلَيْهِ sebagai mengucapkan kepadanya doa berkah (بَارَكَ ٱللّٰهَ عَلَيْكَ); arah wazan tidak diterangkan Lane untuk arti kedua itu.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti “membuat berlutut” dari data kata kerja Wiktionary mengikuti arah itu, tetapi Lane mencatat بَرَّكَ untuk unta dengan arti yang sama dengan بَرَكَ, yaitu berlutut (tidak membuat berlutut), sehingga kedua sumber tidak sejalan. Lane juga mencatat بَرَّكْتُ عَلَيْهِ sebagai mengucapkan kepadanya doa berkah (بَارَكَ ٱللّٰهَ عَلَيْكَ); arah wazan tidak diterangkan Lane untuk arti kedua itu.',
 			awaitsUstadz: true,
 			sources: [L(753), L(752), verb('برك-II-1', true)],
 			confidence: 'medium'
@@ -81,7 +81,7 @@ export const brk: RootFamily = {
 			pattern: 'فَاعَلَ',
 			verbForm: 3,
 			glossId: 'memberkahi; mendoakan keberkahan; menyetujui; tekun pada sesuatu',
-			link: 'Bentuk III (فَاعَلَ) pada umumnya menyatakan perbuatan terhadap pihak lain. Lane mencatat بَارَكَ اللّٰهُ فِيكَ (dan لَكَ, عَلَيْكَ), yaitu Allah menaruh atau memberimu بَرَكَة. Lane juga mencatat بَارَكَ عَلَيْهِ sebagai tekun terhadap sesuatu; Ibnu Fāris mengutip Ya‘qūb: يقال: برك فلان على الأمر وبارك، جميعا: إذا واظب عليه (tekun padanya), yang searah dengan asal ثبات (tetap). Arti “menyetujui” hanya ada di data kata kerja Wiktionary.',
+			link: 'Bentuk III (فَاعَلَ) pada umumnya menyatakan perbuatan terhadap pihak lain (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane mencatat بَارَكَ اللّٰهُ فِيكَ (dan لَكَ, عَلَيْكَ), yaitu Allah menaruh atau memberimu بَرَكَة. Lane juga mencatat بَارَكَ عَلَيْهِ sebagai tekun terhadap sesuatu; Ibnu Fāris mengutip Ya‘qūb: يقال: برك فلان على الأمر وبارك، جميعا: إذا واظب عليه (tekun padanya), yang searah dengan asal ثبات (tetap). Arti “menyetujui” hanya ada di data kata kerja Wiktionary.',
 			awaitsUstadz: true,
 			sources: [L(754), verb('بارك-III-1', true), M(229)],
 			confidence: 'high'
@@ -106,7 +106,7 @@ export const brk: RootFamily = {
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
 			glossId: 'menjadi sangat berkah dan tinggi (hanya dipakai tentang Allah)',
-			link: 'Lane mencatat bahwa menurut Zj تَبَارَكَ adalah تَفَاعَلَ dari البَرَكَة; perbandingan dengan تَبَاعَدَ dari بَاعَدَ ada di kurung siku Lane, yaitu tambahan Lane. Lane mengumpulkan beberapa tafsir: suci dan jauh dari kekurangan (K); sangat tinggi dan dimuliakan (Abu-l-‘Abbās); berlimpah kebaikan (Bd); kekal, dari berlututnya burung di air (Bd), dan menurut Bd kata ini hanya dipakai tentang Allah. Ibnu Fāris menulis {تبارك الله} تمجيد وتجليل (pujian dan pengagungan), lalu menambahkan bahwa ia ditafsirkan dengan تعالى الله; teksnya tidak memisahkan siapa yang berkata.',
+			link: 'Lane mencatat bahwa menurut Zj تَبَارَكَ adalah تَفَاعَلَ dari البَرَكَة; perbandingan dengan تَبَاعَدَ dari بَاعَدَ ada di kurung siku Lane, yaitu tambahan Lane. Lane mengumpulkan beberapa tafsir: suci dan jauh dari kekurangan (K); sangat tinggi dan dimuliakan (Abu-l-‘Abbās); berlimpah kebaikan (Bd); kekal, dari berlututnya burung di air (Bd), dan menurut Bd kata ini hanya dipakai tentang Allah. Ibnu Fāris menulis {تبارك الله} تمجيد وتجليل (pujian dan pengagungan), lalu menambahkan bahwa ia ditafsirkan dengan تعالى الله; teksnya tidak memisahkan siapa yang berkata. Bentuk VI (تَفَاعَلَ) sering menyatakan perbuatan timbal balik (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti تَبَارَكَ di sumber tidak jelas mengikuti arah itu: menurut S dalam Lane, تَبَارَكَ sama dengan بَارَكَ, seperti تَقَاتَلَ terhadap قَاتَلَ, hanya saja تَبَارَكَ tidak berobjek; Lane tidak menyebut arti saling. Menurut Lth dalam Lane, ia ungkapan pengagungan dan pemuliaan.',
 			awaitsUstadz: true,
 			sources: [L(757), verb('تبارك-VI-1', true), M(231)],
 			confidence: 'medium'
@@ -118,7 +118,7 @@ export const brk: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'mengharap berkah dari sesuatu; menganggapnya pertanda baik',
-			link: 'Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi. Lane mencatat تَبَرَّكَ بِهِ sebagai sama dengan تَيَمَّنَ بِهِ; dalam kurung siku Lane menambahkan bahwa arti yang sangat sering adalah mencari berkah dengan perantaraan sesuatu, dan contohnya تَبَرَّكَ بِاسْمِ اللّٰهِ. Arti itu searah dengan “berusaha mendapat”.',
+			link: 'Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane mencatat تَبَرَّكَ بِهِ sebagai sama dengan تَيَمَّنَ بِهِ; dalam kurung siku Lane menambahkan bahwa arti yang sangat sering adalah mencari berkah dengan perantaraan sesuatu, dan contohnya تَبَرَّكَ بِاسْمِ اللّٰهِ. Arti itu searah dengan “berusaha mendapat”.',
 			awaitsUstadz: true,
 			sources: [L(756), verb('تبرك-V-1', true)],
 			confidence: 'high'
@@ -142,7 +142,7 @@ export const brk: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'menderumkan unta, membuatnya berlutut',
-			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan membuat sesuatu demikian, dan arti di sumber mengikuti arah itu: Lane mencatat أَبْرَكَهُ sebagai membuat unta berlutut dan menempelkan dadanya ke tanah, dan Ibnu Fāris mengutip al-Khalīl أبركت الناقة فبركت. Lane menyebut bentuk ini jarang; yang lebih lazim أَنَخْتُهُ.',
+			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan membuat sesuatu demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris), dan arti di sumber mengikuti arah itu: Lane mencatat أَبْرَكَهُ sebagai membuat unta berlutut dan menempelkan dadanya ke tanah, dan Ibnu Fāris mengutip al-Khalīl أبركت الناقة فبركت. Lane menyebut bentuk ini jarang; yang lebih lazim أَنَخْتُهُ.',
 			sources: [L(755), M(228)],
 			confidence: 'high'
 		},
@@ -163,9 +163,9 @@ export const brk: RootFamily = {
 			kind: 'isim-maful',
 			pattern: 'مَفْعُول',
 			verbForm: 1,
-			glossId: 'partisip pasif بَرَكَ (arti tersendiri tidak diberikan sumber)',
+			glossId: 'belum bersumber',
 			link: 'Data kata kerja Wiktionary hanya mendaftarkannya sebagai partisip pasif kata kerja dasar بَرَكَ (berlutut). Sumber akar ini tidak memberi arti tersendiri untuk مَبْرُوك, sehingga arti yang lazim dipakai kini tidak dimuat di sini.',
-			note: 'Sumber tidak menyebut arti مَبْرُوك; jangan membacanya sebagai “yang diberkahi” hanya dari data ini. Mintalah sumber arti sebelum dipakai.',
+			note: 'Sumber tidak menyebut arti مَبْرُوك; jangan membacanya sebagai “yang diberkahi” hanya dari data ini. Arti kata ini belum bersumber.',
 			sources: [verb('برك-1')],
 			confidence: 'low'
 		},

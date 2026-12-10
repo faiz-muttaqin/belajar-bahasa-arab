@@ -19,7 +19,7 @@ export const wqy: RootFamily = {
 	slug: 'wqy',
 	core: {
 		short:
-			'Menjaga dan melindungi: menolak sesuatu dari sesuatu dengan perantaraan yang lain; dari situ perlindungan, menjaga diri, dan kewaspadaan.',
+			'Menjaga dan melindungi: menolak sesuatu dari sesuatu dengan perantaraan yang lain; kata-katanya antara lain perlindungan, menjaga diri, dan kewaspadaan.',
 		id: 'Ibnu Fāris menyebut akar و ق ي (judul entrinya وقى) satu kata (كلمة واحدة) yang menunjukkan دفع شيء عن شيء بغيره, yakni menolak sesuatu dari sesuatu dengan perantaraan yang lain. Contohnya ووقيته أقيه وقيا (aku menjaganya), dan والوقاية: ما يقي الشيء (yang melindungi sesuatu). Ia menerangkan اتق الله dengan توقه، أي اجعل بينك وبينه كالوقاية, yakni jadikan di antaramu dan Dia seperti pelindung; ini keterangan kebahasaan Ibnu Fāris, dan penjelasan keagamaannya menunggu ustadz. Lane (artikelnya berejaan وقى) mencatat وَقَاهُ ٱللّٰهُ السُّوْءَ, Allah menjaganya dari keburukan (Msb), dan اِتَّقَى sebagai menjaga diri dengan sangat sungguh-sungguh (Ksh, Bd). Wiktionary tidak punya halaman akar untuk و ق ي, tetapi entri وقى mencatat arti menjaga, memelihara, dan melindungi dari, dan entri وقاية mencatat arti perlindungan dan penjagaan. Akar ini lemah (huruf pertama و dan terakhir ي), sehingga pola kata ditulis eksplisit di sini dan tidak dibaca otomatis dari hurufnya. Kata keagamaan seperti تَقْوَى dan اِتَّقَى dijelaskan secara bahasa saja. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'دَفْعُ شَيْءٍ عَنْ شَيْءٍ بِغَيْرِهِ',
 		quotes: [
@@ -129,7 +129,7 @@ export const wqy: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'menjaga diri dari sesuatu; waspada terhadapnya',
-			link: 'Lane mencatat تَوَقَّاهُ sebagai menjaga diri darinya dan berhati-hati terhadapnya (S, K), dan menyebut قِ dan تَوَقَّ sebagai perintah “berhati-hatilah” (JK). Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi; arti di Lane dapat dibaca searah (berusaha menjaga diri), tetapi Lane tidak menyatakannya. Ibnu Fāris menerangkan اتق الله dengan توقه.',
+			link: 'Lane mencatat تَوَقَّاهُ sebagai menjaga diri darinya dan berhati-hati terhadapnya (S, K), dan menyebut قِ dan تَوَقَّ sebagai perintah “berhati-hatilah” (JK). Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di Lane dapat dibaca searah (berusaha menjaga diri), tetapi Lane tidak menyatakannya. Ibnu Fāris menerangkan اتق الله dengan توقه.',
 			sources: [L(308), L(307), verb('توقى-V-1', true), M],
 			confidence: 'high'
 		},
@@ -140,7 +140,7 @@ export const wqy: RootFamily = {
 			pattern: 'اِسْتَفْعَلَ',
 			verbForm: 10,
 			glossId: 'meminta perlindungan; mencari penjagaan',
-			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta. Arti di sumber mengikuti arah itu: data kata kerja Wiktionary mencatat arti meminta atau mencari perawatan, perlindungan, pemeliharaan, dan penjagaan. Kata ini tidak ada di Lane dan Ibnu Fāris.',
+			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: data kata kerja Wiktionary mencatat arti meminta atau mencari perawatan, perlindungan, pemeliharaan, dan penjagaan. Kata ini tidak ada di Lane dan Ibnu Fāris.',
 			sources: [verb('استوقى-X-1', true)],
 			confidence: 'medium'
 		},

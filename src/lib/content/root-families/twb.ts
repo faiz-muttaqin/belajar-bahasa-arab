@@ -17,7 +17,7 @@ export const twb: RootFamily = {
 	slug: 'twb',
 	core: {
 		short:
-			'Kembali, khususnya kembali dari dosa kepada ketaatan; dari situ bertobat, orang yang bertobat, dan yang banyak menerima tobat.',
+			'Kembali, khususnya kembali dari dosa kepada ketaatan; kata-katanya antara lain bertobat, orang yang bertobat, dan yang banyak menerima tobat.',
 		id: 'Ibnu Fāris menyebut akar ت و ب sebagai satu kata (كلمة واحدة) yang menunjukkan الرجوع (kembali), dan memberi contoh تاب من ذنبه، أي رجع عنه: bertobat dari dosanya berarti kembali darinya; maṣdar-nya (dalam contoh Ibnu Fāris) توبة dan متابا, dan pelakunya تائب. Lane memuat تَابَ dan menyebut arti asalnya kembali kepada Allah (T, TA), atau kembali dari dosa atau kedurhakaan kepada ketaatan (M, K), dan mencatat bahwa تَابَ اللّٰهُ عَلَيْهِ berarti Allah kembali kepadanya dengan pengampunan, atau menerima tobatnya. Wiktionary tidak punya halaman akar untuk ت و ب, tetapi entri توبة, تواب, dan تاب menerjemahkannya dengan arti bertobat dan menerima tobat. Entri توبة di Wiktionary juga mencantumkan keterangan asal-usul yang berbeda dari kitab klasik (dipinjam dari bahasa Aram sebelum Islam, dan kembaran bentuk akar ث و ب); proyek ini tidak menilai keterangan itu dan hanya mengikuti kata-kata yang tertulis di sumber. Kata keagamaan seperti تَوْبَة dan تَوَّاب dijelaskan secara bahasa saja. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الرُّجُوع',
 		quotes: [
@@ -110,7 +110,7 @@ export const twb: RootFamily = {
 			kind: 'mubalaghah',
 			pattern: 'فَعَّال',
 			glossId: 'yang banyak bertobat; (tentang Allah) yang banyak menerima tobat',
-			link: 'Wazan فَعَّال pada umumnya menyatakan sifat yang kuat atau berulang. Arti di sumber mengikuti arah itu: Lane mencatat تَوَّاب untuk manusia sebagai yang kembali dari kedurhakaan kepada ketaatan berulang kali (M, K, TA; dalam kurung siku Lane, “yang banyak bertobat”), dan untuk Allah sebagai yang kembali kepada hamba-Nya dengan ampunan (T; “banyak atau sering” di kurung siku adalah tambahan Lane), atau yang banyak mengampuni (Msb). Wiktionary mencatat arti “sering mengampuni; penerima tobat” (untuk Allah) dan “sering kembali; mereka yang bertobat”. Penjelasan keagamaannya (Asmaul Husna) menunggu ustadz.',
+			link: 'Wazan فَعَّال pada umumnya menyatakan sifat yang kuat atau berulang (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: Lane mencatat تَوَّاب untuk manusia sebagai yang kembali dari kedurhakaan kepada ketaatan berulang kali (M, K, TA; dalam kurung siku Lane, “yang banyak bertobat”), dan untuk Allah sebagai yang kembali kepada hamba-Nya dengan ampunan (T; “banyak atau sering” di kurung siku adalah tambahan Lane), atau yang banyak mengampuni (Msb). Wiktionary mencatat arti “sering mengampuni; penerima tobat” (untuk Allah) dan “sering kembali; mereka yang bertobat”. Penjelasan keagamaannya (Asmaul Husna) menunggu ustadz.',
 			awaitsUstadz: true,
 			sources: [L(512), wTawwab],
 			confidence: 'high'
@@ -123,7 +123,7 @@ export const twb: RootFamily = {
 			verbForm: 2,
 			glossId: 'membuat bertobat',
 			awaitsUstadz: true,
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu menjadi demikian. Arti di sumber mengikuti arah itu: Wiktionary mencantumkan تَوَّبَ di antara kata turunan توبة dengan arti “membuat bertobat”. Kata ini hanya tertulis di entri lema Wiktionary; Lane dan Maqāyīs tidak menyebutnya.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu menjadi demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: Wiktionary mencantumkan تَوَّبَ di antara kata turunan توبة dengan arti “membuat bertobat”. Kata ini hanya tertulis di entri lema Wiktionary; Lane dan Maqāyīs tidak menyebutnya.',
 			sources: [wTaubah],
 			confidence: 'low'
 		},
@@ -135,7 +135,7 @@ export const twb: RootFamily = {
 			verbForm: 10,
 			glossId: 'meminta (seseorang) bertobat',
 			awaitsUstadz: true,
-			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta. Arti di sumber mengikuti arah itu: Lane mencatat اِسْتَتَابَهُ sebagai mengajaknya kembali kepada ketaatan dan bertobat dari perbuatannya (T, A), atau memintanya kembali dari dosa (S, K), atau memintanya berhenti dari dosanya (Msb).',
+			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: Lane mencatat اِسْتَتَابَهُ sebagai mengajaknya kembali kepada ketaatan dan bertobat dari perbuatannya (T, A), atau memintanya kembali dari dosa (S, K), atau memintanya berhenti dari dosanya (Msb).',
 			sources: [L(510), verb('استتاب-X-1', true), wTaubah],
 			confidence: 'high'
 		},
@@ -145,7 +145,7 @@ export const twb: RootFamily = {
 			kind: 'masdar',
 			verbForm: 10,
 			glossId: 'permintaan agar bertobat',
-			link: 'Maṣdar اِسْتَتَابَ menurut data kata kerja Wiktionary. Sumber tidak memberi arti tersendiri; artinya diturunkan dari arti kata kerjanya.',
+			link: 'Maṣdar اِسْتَتَابَ menurut data kata kerja Wiktionary. Sumber tidak memberi arti tersendiri; artinya diturunkan dari arti kata kerjanya. Wazan اِسْتِفْعَال (اِسْتِفَالَة pada akar ini) pada umumnya menyatakan meminta (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti kata kerja bentuk X di Lane (memintanya bertobat) mengikuti arah itu.',
 			pattern: 'اِسْتِفَالَة',
 			note: 'Pada akar lemah, huruf و hilang dan digantikan ة di akhir, sehingga pola tampak sebagai اِسْتِفَالَة.',
 			kindEvidence: verb('استتاب-X-1', true),

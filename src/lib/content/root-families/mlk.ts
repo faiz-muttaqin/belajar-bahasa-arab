@@ -59,7 +59,7 @@ export const mlk: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId: 'menjadikan (seseorang) memiliki sesuatu; mengangkat menjadi raja',
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan. Arti di sumber mengikuti arah itu: Lane mencatat مَلَّكَهُ sebagai membuatnya memiliki sesuatu, dan membuatnya menjadi raja atau memegang kuasa; Wiktionary memberi arti serupa, termasuk mengalihkan hak milik.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat atau menyatakan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: Lane mencatat مَلَّكَهُ sebagai membuatnya memiliki sesuatu, dan membuatnya menjadi raja atau memegang kuasa; Wiktionary memberi arti serupa, termasuk mengalihkan hak milik.',
 			senseIndex: 0,
 			sources: [L(227), verb('ملك-II-1', true), WL, w],
 			confidence: 'high'
@@ -71,7 +71,7 @@ export const mlk: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'menjadikan (seseorang) memiliki sesuatu; menguleni adonan dengan kuat',
-			link: 'Bentuk IV (أَفْعَلَ) pada umumnya menyatakan menyebabkan sesuatu demikian. Lane mencatat أَمْلَكَهُ sebagai membuatnya memiliki sesuatu, sama dengan مَلَّكَهُ, dan أَمْلَكَ العَجِينَ sebagai menguleni adonan dengan baik. Ibnu Fāris menyebut أملك عجينه sebagai menguatkan dan mengencangkan adonannya, dan menjadikannya contoh asal makna kekuatan. Arti menguleni adonan tidak mengikuti arah bentuk IV dan arahnya tidak dipaksakan.',
+			link: 'Bentuk IV (أَفْعَلَ) pada umumnya menyatakan menyebabkan sesuatu demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane mencatat أَمْلَكَهُ sebagai membuatnya memiliki sesuatu, sama dengan مَلَّكَهُ, dan أَمْلَكَ العَجِينَ sebagai menguleni adonan dengan baik. Ibnu Fāris menyebut أملك عجينه sebagai menguatkan dan mengencangkan adonannya, dan menjadikannya contoh asal makna kekuatan. Arti menguleni adonan tidak mengikuti arah bentuk IV dan arahnya tidak dipaksakan.',
 			senseIndex: 0,
 			sources: [L(227), L(229), M352, w],
 			confidence: 'high'
@@ -83,7 +83,7 @@ export const mlk: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'mengambil kepemilikan atas sesuatu; mengambil alih',
-			link: 'Lane mencatat تَمَلَّكَ sebagai mengambil milik atas sesuatu, secara mutlak (tambahan Lane dalam kurung siku) atau dengan paksa (menurut Miṣbāḥ). Wiktionary mencatat mengambil alih dan menjadi raja. Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi; arti “menjadi raja” sejalan dengan arah itu, tetapi arti Lane (mengambil milik) tidak menyatakan arah itu dengan jelas, jadi tidak dipaksakan.',
+			link: 'Lane mencatat تَمَلَّكَ sebagai mengambil milik atas sesuatu, secara mutlak (tambahan Lane dalam kurung siku) atau dengan paksa (menurut Miṣbāḥ). Wiktionary mencatat mengambil alih dan menjadi raja. Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti “menjadi raja” sejalan dengan arah itu, tetapi arti Lane (mengambil milik) tidak menyatakan arah itu dengan jelas, jadi tidak dipaksakan.',
 			senseIndex: 0,
 			sources: [L(230), w],
 			confidence: 'medium'
@@ -95,7 +95,7 @@ export const mlk: RootFamily = {
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
 			glossId: 'menahan diri; mengendalikan diri',
-			link: 'Lane mencatat مَا تَمَالَكَ أَنْ فَعَلَ sebagai ia tidak dapat menahan diri dari melakukannya, sama dengan مَا تَمَاسَكَ. Data kata kerja Wiktionary mencatat menguasai (sesuatu), mengendalikan diri, dan menahan diri dari sesuatu. Arti di sumber (menahan diri) tidak mengikuti arah umum bentuk VI (perbuatan timbal balik), jadi arahnya tidak dipaksakan.',
+			link: 'Lane mencatat مَا تَمَالَكَ أَنْ فَعَلَ sebagai ia tidak dapat menahan diri dari melakukannya, sama dengan مَا تَمَاسَكَ. Data kata kerja Wiktionary mencatat menguasai (sesuatu), mengendalikan diri, dan menahan diri dari sesuatu. Arti di sumber (menahan diri) tidak mengikuti arah umum bentuk VI, yaitu perbuatan timbal balik (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris), jadi arahnya tidak dipaksakan.',
 			senseIndex: 0,
 			sources: [L(231), verb('تمالك-VI-1', true), w],
 			confidence: 'high'
@@ -218,7 +218,7 @@ export const mlk: RootFamily = {
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَلَة',
 			glossId: 'kerajaan; wilayah kekuasaan',
-			link: 'مَفْعَل pada umumnya nama tempat: tempat berlakunya kekuasaan seorang raja. Lane mencatat مَمْلَكَة sebagai kerajaan atau wilayah kekuasaan, dan Wiktionary menggolongkannya sebagai kata tempat dari akar ini.',
+			link: 'مَفْعَل pada umumnya nama tempat (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane mencatat مَمْلَكَة sebagai kerajaan atau wilayah kekuasaan, sejalan dengan arah itu, dan Wiktionary menggolongkannya sebagai kata tempat dari akar ini.',
 			kindEvidence: wiktLemma('mlk', 'مملكة'),
 			senseIndex: 0,
 			sources: [L(244), wiktLemma('mlk', 'مملكة'), w],

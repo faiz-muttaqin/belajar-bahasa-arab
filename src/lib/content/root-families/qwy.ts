@@ -73,7 +73,7 @@ export const qwy: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId: 'menguatkan; memperkuat',
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu menjadi demikian. Arti di sumber mengikuti arah itu: data kata kerja Wiktionary dan baris ar-verb forms di Wiktionary mencatat arti menguatkan atau memperkuat. Lane hanya merujukkan قَوَّاهُ ke شَدَّهُ tanpa menguraikan artinya.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu menjadi demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu: data kata kerja Wiktionary dan baris ar-verb forms di Wiktionary mencatat arti menguatkan atau memperkuat. Lane hanya merujukkan قَوَّاهُ ke شَدَّهُ tanpa menguraikan artinya.',
 			senseIndex: 0,
 			sources: [verb('قوى-II-1', true), wVerbs, L(422)],
 			confidence: 'medium'
@@ -121,7 +121,7 @@ export const qwy: RootFamily = {
 			kind: 'isim-tafdil',
 			pattern: 'أَفْعَل',
 			glossId: 'lebih kuat; paling kuat',
-			link: 'Wiktionary mencatat أَقْوَى sebagai bentuk lebih (elatif) dari قَوِيّ dan mencantumkannya sebagai kata turunan akar ini. Wazan أَفْعَل pada umumnya menyatakan lebih atau paling.',
+			link: 'Wiktionary mencatat أَقْوَى sebagai bentuk lebih (elatif) dari قَوِيّ dan mencantumkannya sebagai kata turunan akar ini. Wazan أَفْعَل pada umumnya menyatakan lebih atau paling (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti dari Wiktionary mengikuti arah itu.',
 			kindEvidence: wQawiy,
 			senseIndex: 0,
 			sources: [wQawiy, wTerms],
@@ -134,7 +134,7 @@ export const qwy: RootFamily = {
 			pattern: 'أَفْعَلَ',
 			verbForm: 4,
 			glossId: 'menjadi kosong atau tanpa penghuni; berada di tanah kosong',
-			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan membuat sesuatu demikian, tetapi arti di sumber tidak mengikuti arah umum wazan itu: Lane mencatat أَقْوَتِ الدَّارُ sebagai rumah yang menjadi kosong, dan Ibnu Fāris menyebut وأقوى القوم: صاروا بالقواء والقي, mereka berada di tanah kosong. Data kata kerja Wiktionary mencatat bentuknya tanpa arti; arti diambil dari Lane dan Ibnu Fāris. Ibnu Fāris menyebut المقوي sebagai orang yang tidak membawa bekal; sumber tidak menyebutnya sebagai arti kata kerja ini.',
+			link: 'Bentuk IV (أَفْعَلَ) sering menyatakan membuat sesuatu demikian (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris), tetapi arti di sumber tidak mengikuti arah umum wazan itu: Lane mencatat أَقْوَتِ الدَّارُ sebagai rumah yang menjadi kosong, dan Ibnu Fāris menyebut وأقوى القوم: صاروا بالقواء والقي, mereka berada di tanah kosong. Data kata kerja Wiktionary mencatat bentuknya tanpa arti; arti diambil dari Lane dan Ibnu Fāris. Ibnu Fāris menyebut المقوي sebagai orang yang tidak membawa bekal; sumber tidak menyebutnya sebagai arti kata kerja ini.',
 			senseIndex: 1,
 			sources: [verb('أقوى-IV-1', true), L(424), M(37)],
 			confidence: 'medium'
@@ -146,7 +146,7 @@ export const qwy: RootFamily = {
 			pattern: 'تَفَعَّلَ',
 			verbForm: 5,
 			glossId: 'menguatkan diri; berusaha menjadi kuat; menjadi lebih kuat',
-			link: 'Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi. Sebagian arti di sumber mengikuti arah itu: Lane mencatat تَقَوَّى sebagai menguatkan diri, memaksa diri menjadi kuat, atau berusaha memperoleh kekuatan, dan juga menjadi kuat (S, K). Data kata kerja Wiktionary menambahkan arti menguat dan memberanikan diri.',
+			link: 'Bentuk V (تَفَعَّلَ) sering menyatakan menerima atau berusaha menjadi (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Sebagian arti di sumber mengikuti arah itu: Lane mencatat تَقَوَّى sebagai menguatkan diri, memaksa diri menjadi kuat, atau berusaha memperoleh kekuatan, dan juga menjadi kuat (S, K). Data kata kerja Wiktionary menambahkan arti menguat dan memberanikan diri.',
 			senseIndex: 0,
 			sources: [L(425), L(421), verb('تقوى-V-1', true)],
 			confidence: 'high'
@@ -170,7 +170,7 @@ export const qwy: RootFamily = {
 			pattern: 'اِسْتَفْعَلَ',
 			verbForm: 10,
 			glossId: 'menjadi kuat atau berdaya',
-			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta atau menganggap, tetapi arti di sumber tidak mengikuti arah umum wazan ini: data kata kerja Wiktionary hanya mencatat arti menjadi kuat atau berdaya. Kata ini tidak ada di Lane dan Ibnu Fāris.',
+			link: 'Bentuk X (اِسْتَفْعَلَ) pada umumnya menyatakan meminta atau menganggap (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris), tetapi arti di sumber tidak mengikuti arah umum wazan ini: data kata kerja Wiktionary hanya mencatat arti menjadi kuat atau berdaya. Kata ini tidak ada di Lane dan Ibnu Fāris.',
 			senseIndex: 0,
 			sources: [verb('استقوى-X-1', true)],
 			confidence: 'medium'

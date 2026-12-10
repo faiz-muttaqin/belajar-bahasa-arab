@@ -85,7 +85,7 @@ export const kfy: RootFamily = {
 			pattern: 'اِفْتَعَلَ',
 			verbForm: 8,
 			glossId: 'merasa cukup dengan sesuatu; puas dengan',
-			link: 'Bentuk VIII (اِفْتَعَلَ) sering menyatakan perbuatan yang mengenai diri pelaku, dan arti di sumber mengikuti arah itu: Lane mencatat اِكْتَفَى بِالشَّىْءِ sebagai “ia menjadi tercukupi oleh sesuatu itu sehingga tidak membutuhkan yang lain, atau puas dengannya”. Data kata kerja Wiktionary memberi arti “merasa cukup dengan”.',
+			link: 'Bentuk VIII (اِفْتَعَلَ) sering menyatakan perbuatan yang mengenai diri pelaku (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Arti di sumber mengikuti arah itu. Lane mencatat اِكْتَفَى بِالشَّىْءِ sebagai “ia menjadi tercukupi oleh sesuatu itu sehingga tidak membutuhkan yang lain, atau puas dengannya”. Data kata kerja Wiktionary memberi arti “merasa cukup dengan”.',
 			sources: [L(143), verb('اكتفى-VIII-1', true)],
 			confidence: 'high'
 		},
@@ -128,7 +128,7 @@ export const kfy: RootFamily = {
 			kind: 'isim-tafdil',
 			pattern: 'أَفْعَل',
 			glossId: 'lebih atau paling mencukupi',
-			link: 'أَفْعَل pada umumnya bentuk “lebih” atau “paling”. Lane menulis أَكْفَى dalam kurung siku sebagai “lebih dan paling memuaskan”, tambahan Lane sendiri dengan rujukan Mgh.',
+			link: 'أَفْعَل pada umumnya bentuk “lebih” atau “paling” (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Lane menulis أَكْفَى dalam kurung siku sebagai “lebih dan paling memuaskan”, tambahan Lane sendiri dengan rujukan Mgh.',
 			note: 'Lane hanya mencatatnya dalam satu kalimat pendek; arti itu tidak disertai contoh.',
 			kindEvidence: L(145),
 			sources: [L(145)],
