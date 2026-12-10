@@ -34,7 +34,7 @@ Read [`docs/arabic-learning-stack-guide-sveltekit.md`](./docs/arabic-learning-st
 
 - Toolchain: Node from `.nvmrc` (`nvm use`), Bun from `packageManager` in `package.json`.
 - `bun run check` (svelte-check), `bun run lint` (Prettier + ESLint), `bun run test:unit` (Vitest), `bun run test:e2e` (build + Playwright), `bun run build`.
-- `bun run verify` runs the whole gate. Playwright and Vitest browser tests need `bun run browsers:install` once.
+- `bun run verify` runs the whole gate; `bun run verify:local` runs it queued with capped workers and is required before pushing (see Quality checks). Playwright and Vitest browser tests need `bun run browsers:install` once.
 
 ## Peta konteks graphify (repo ini saja)
 
@@ -57,13 +57,15 @@ Sebelum membaca banyak file untuk memahami arsitektur atau mencari keterkaitan, 
 - **Learning map (peta belajar):** design, decisions and the next task (RM-06) are in [`docs/plans/peta-belajar.md`](./docs/plans/peta-belajar.md) §10; the evidence is in the [comparison study](./docs/research/2026-11-15-studi-komparasi-peta-belajar.md).
 - Research basis: [`docs/arabic-learning-pedagogy-ux-research-reissued.md`](./docs/arabic-learning-pedagogy-ux-research-reissued.md). Design rules: [`docs/design/taste.md`](./docs/design/taste.md).
 
-## Quality checks and PR delivery (CI-first)
+## Quality checks and PR delivery (local gate, then CI)
 
 Aikido scanning is disabled by the product owner. Do not run, require, or reintroduce Aikido in this repository's development or CI process.
 
-**Owner decision (16 November 2026):** Push implementation and open a PR promptly. Do **not** block PR creation behind long local `bun run verify`, Playwright E2E, static-build, or flow tests. Fast local checks are optional when convenient; state explicitly which checks ran. Use stacked PRs for related roadmap tasks and separate PRs for independent work.
+**Owner decision (10 December 2026, replaces the 16 November CI-first rule):** Before opening a PR and before every push that updates one, run `bun run verify:local` and push only when it passes. The script runs the same checks as `bun run verify` as four parallel jobs (svelte-check, lint, unit, build plus E2E) and stops at the first failure (`--all` lets every job finish), queues runs across all worktrees of this clone so only one uses the machine at a time, caps Playwright at 4 workers, and refuses a symlinked `node_modules` (run `bun install` in each worktree). On the owner's machine a passing run takes about 1.5 to 2 minutes against about 6 minutes in CI, and a type, lint or unit failure shows within about 30 seconds. Never run Playwright or `bun run verify` outside this script while other sessions are working: unqueued runs overload the machine and make E2E time out. After merging `main` into a branch, run it again before pushing. State in the PR which checks ran. If a test fails and passes on rerun, name it as flaky in the PR instead of retrying silently. Documentation-only changes may run `bun run lint` instead. Use stacked PRs for related roadmap tasks and separate PRs for independent work.
 
-GitHub Actions [`Verify learning roadmap`](./.github/workflows/learning-roadmap-pr.yml) is the primary automated gate. It runs `bun run verify` on pull requests, including Svelte/TypeScript checks, Prettier/ESLint, Vitest and Playwright E2E/static build. Let CI execute while subsequent work proceeds. An assigned reviewer/fix agent must inspect failures, push corrections and rely on Actions to rerun; **do not merge with failing or unverified required checks**. Passing CI never substitutes for Arabic expert review.
+**Owner decision (10 December 2026): sessions work directly.** A delegated session does its task in its own context. Do not split it across writer or reviewer subagents: each new agent starts without memory and re-reads the same files. Independent review is done by the main session. Use a subagent only when a task cannot fit in one context, and say why in the PR.
+
+GitHub Actions [`Verify learning roadmap`](./.github/workflows/learning-roadmap-pr.yml) remains the final automated gate. It runs `bun run verify` on pull requests, including Svelte/TypeScript checks, Prettier/ESLint, Vitest and Playwright E2E/static build. An assigned reviewer/fix agent must inspect failures, push corrections and rely on Actions to rerun; **do not merge with failing or unverified required checks**. Passing CI never substitutes for Arabic expert review.
 
 1. In every PR description, summarize scope, provenance, new dependencies and known verification gaps; link official API/adapter docs for changes that need them.
 2. Inspect GitHub Actions results before merge. Never claim a check passed when it was not executed.
