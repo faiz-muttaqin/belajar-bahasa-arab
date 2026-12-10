@@ -2196,6 +2196,7 @@ const entries: Readonly<Record<string, Entry>> = {
 		d: 'L1370542',
 		l: 'https://github.com/alpheios-project/lan/blob/7dd04e1182c13a4b0883978867d2a3b04616542a/db/lexica/ara/lan/uq0.xml#L19369',
 		a: 'قلب',
+		verified: true,
 		rows: [
 			['arabic', 'w', 'supports', 'Noun (Etymology 1)', 'Lema قَلْب tercatat di Wiktionary.'],
 			['arabic', 'd', 'supports', 'noun', 'Leksem Arab dengan lema قَلْب tercatat di Wikidata.'],
@@ -2217,6 +2218,13 @@ const entries: Readonly<Record<string, Entry>> = {
 			['meaning', 'd', 'supports', 'sense S1', 'Makna “jantung” tercatat di Wikidata.'],
 			['meaning', 'l', 'supports', 'entry n36066', 'Lane mencatat makna “jantung” untuk lema ini.'],
 			[
+				'meaning',
+				'a',
+				'supports',
+				'مدخل القَلْبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat arti “jantung” untuk lema ini.'
+			],
+			[
 				'wordClass',
 				'w',
 				'supports',
@@ -2231,9 +2239,23 @@ const entries: Readonly<Record<string, Entry>> = {
 				'Noun (Etymology 1), sense 2',
 				'Makna ini tidak berlabel dialek, kolokial atau arkais di Wiktionary.'
 			],
+			[
+				'register',
+				'a',
+				'supports',
+				'مدخل القَلْبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) memuat lema ini tanpa label ragam khusus.'
+			],
 			['plural', 'w', 'supports', 'Noun head, pl=', 'Jamak قُلُوب tercatat di Wiktionary.'],
 			['plural', 'd', 'supports', 'plural form', 'Bentuk jamak قُلُوب tercatat di Wikidata.'],
-			['plural', 'l', 'supports', 'entry n36066', 'Lane mencatat bentuk jamak قُلُوب.']
+			['plural', 'l', 'supports', 'entry n36066', 'Lane mencatat bentuk jamak قُلُوب.'],
+			[
+				'plural',
+				'a',
+				'supports',
+				'مدخل القَلْبُ',
+				'al-Mu‘jam al-Wasīṭ (Majma‘ Kairo) mencatat bentuk jamak قُلُوب untuk lema ini.'
+			]
 		]
 	},
 	'msa-shaar': {

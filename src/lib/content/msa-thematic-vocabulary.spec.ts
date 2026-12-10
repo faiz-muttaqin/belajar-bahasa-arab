@@ -67,9 +67,9 @@ describe('KB-03 thematic MSA vocabulary', () => {
 		expect(archive.counts).toMatchObject({ candidates: 114, included: 90, notIncluded: 24 });
 	});
 
-	it('promotes 50 entries and keeps 40 partial, with nothing published unverified', () => {
-		expect(verified).toHaveLength(50);
-		expect(archive.counts).toMatchObject({ verified: 50, partial: 40 });
+	it('promotes 51 entries and keeps 39 partial, with nothing published unverified', () => {
+		expect(verified).toHaveLength(51);
+		expect(archive.counts).toMatchObject({ verified: 51, partial: 39 });
 		for (const item of shipped) {
 			expect(isPublishableVocab(item), item.id).toBe(item.research?.status === 'research_verified');
 		}
@@ -230,14 +230,9 @@ describe('KB-03 thematic MSA vocabulary', () => {
 				expect(register.size, item.id).toBeGreaterThanOrEqual(2);
 			}
 		}
-		// A Wasit block without the relevant sense is no witness: قَلْب has no heart sense there.
+		// قَلْب: Wasit has a separate unlabelled block for the heart (organ), with plural أَقْلَاب and قُلُوب.
 		const qalb = shipped.find((item) => item.id === 'msa-qalb')!;
-		expect(qalb.research?.status).toBe('partial');
-		expect(
-			qalb
-				.research!.claims.filter((claim) => upstreamOf(claim.sourceUrl) === 'a')
-				.map((c) => c.field)
-		).toEqual(['arabic']);
+		expect(qalb.research?.status).toBe('research_verified');
 	});
 
 	it('follows the earlier concreteness rule: nouns are concrete except days and months', () => {

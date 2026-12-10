@@ -1,6 +1,6 @@
 # Audit klaim kosakata tematik MSA (KB-03) — 10 Desember 2026
 
-**Cakupan:** 114 kata kandidat untuk tujuh tema yang dipakai buku MI dan MTs tetapi belum ada di `/kosakata/`. **Hasil:** 90 entri dimasukkan (50 `research_verified`, 40 `partial`), 24 tidak dimasukkan. Semua entri `draft`; verifikasi riset menurut ADR-005 bukan tinjauan pengajar.
+**Cakupan:** 114 kata kandidat untuk tujuh tema yang dipakai buku MI dan MTs tetapi belum ada di `/kosakata/`. **Hasil:** 90 entri dimasukkan (51 `research_verified`, 39 `partial`), 24 tidak dimasukkan. Semua entri `draft`; verifikasi riset menurut ADR-005 bukan tinjauan pengajar.
 
 ## Dasar pemilihan kata
 
@@ -14,14 +14,14 @@ Pola LM-02 ([audit 4 Desember](./2026-12-04-msa-claim-audit.md)) dengan empat su
 - **Lane** (Alpheios, commit `7dd04e1182c13a4b0883978867d2a3b04616542a`, CC BY-SA 3.0 US; URL menunjuk baris entri) untuk lema, arti, jamak dan feminin. Lane tidak dipakai untuk register: kamus klasik tidak bisa menunjukkan bahwa kata itu MSA biasa.
 - **al-Mu‘jam al-Wasīṭ** (Majma‘ Kairo; status hak cipta belum jelas, `wasit` di registry; hanya bukti). Klaimnya berupa pernyataan singkat milik proyek ("mencatat arti X untuk lema ini") tanpa menerjemahkan definisi, dan catatan tingkat klaim untuk Wasīṭ tidak disimpan di arsip (catatan bebas pengumpul dan pemeriksa tolak-ulang masih bisa menyebut Wasīṭ secara singkat). URL klaim adalah halaman pencarian per lema, bukan tautan permanen per entri.
 
-Sumber diambil pada 10 Desember 2026 lewat API MediaWiki dan Wikidata, korpus Lane yang dikunci dan dicocokkan dengan hash blob manifest, serta halaman pencarian tepat Majma‘. Tahapan: tiga belas kelompok pengumpul (Sonnet) menilai tiap sumber per kolom; verifikator Sonnet menilai ulang tiap klaim secara independen dari teks sumber; pemeriksa tolak-ulang Sonnet mencari alasan menolak. **Fable tidak dipakai.** Hasil: 1.384 klaim dinilai, 1.237 didukung oleh pengumpul dan 147 tidak ditemukan; verifikator mengonfirmasi 1.355, menolak 6 dan menyatakan 23 belum jelas; 1.027 klaim dari 90 entri dikirim ke situs (Wiktionary 398, Wasīṭ 251, Wikidata 207, Lane 171; klaim untuk 24 kandidat yang tidak dimasukkan hanya ada di arsip).
+Sumber diambil pada 10 Desember 2026 lewat API MediaWiki dan Wikidata, korpus Lane yang dikunci dan dicocokkan dengan hash blob manifest, serta halaman pencarian tepat Majma‘. Tahapan: tiga belas kelompok pengumpul (Sonnet) menilai tiap sumber per kolom; verifikator Sonnet menilai ulang tiap klaim secara independen dari teks sumber; pemeriksa tolak-ulang Sonnet mencari alasan menolak. **Fable tidak dipakai.** Hasil: 1.384 klaim dinilai, 1.237 didukung oleh pengumpul dan 147 tidak ditemukan; verifikator mengonfirmasi 1.355, menolak 6 dan menyatakan 23 belum jelas; 1.030 klaim dari 90 entri dikirim ke situs (Wiktionary 398, Wasīṭ 254, Wikidata 207, Lane 171; klaim untuk 24 kandidat yang tidak dimasukkan hanya ada di arsip).
 
 ## Aturan
 
 1. **Bentuk yang ditampilkan** adalah bentuk kepala Wiktionary untuk makna itu, tanpa akhiran i‘rab atau tanwin editorial (kartu lama memakai tanwin). Bentuk yang kepalanya tidak bertanda harakat penuh tidak dimasukkan. Jamak hanya tampil bila dua sumber mengonfirmasinya; jamak bawaan Wiktionary (`pl=+`), jamak adjektiva dan jamak nama hari tidak ditampilkan. Feminin tampil hanya untuk adjektiva dengan `f=` eksplisit dan dua sumber.
 2. **Dimasukkan** bila lema didukung dua sumber dan glos didukung minimal satu sumber. Selain itu entri tidak dimasukkan agar harakat atau arti yang belum terbukti tidak tampil.
 3. **`research_verified`** bila setiap kolom yang ditampilkan didukung dua sumber hulu yang dikonfirmasi, setiap bagian glos (dipisah koma) didukung dua sumber yang benar-benar dikirim sebagai klaim, dan pemeriksa tolak-ulang tidak menolak. Aturan bagian glos ditegakkan oleh `msa-thematic-vocabulary.spec.ts` dari arsip.
-4. **Saksi register.** Register ("MSA biasa, bukan kolokial, dialek, klasik saja atau arkais") disaksikan oleh Wiktionary (makna tanpa label itu) dan oleh entri al-Wasīṭ yang tidak berlabel untuk makna yang sama. Lane tidak bisa menjadi saksi register. Pada audit LM-02 saksinya Wiktionary dan Wikidata; di KB-03 klaim register Wikidata tidak dikumpulkan, jadi **kelima puluh `research_verified` bergantung pada aturan ini**: tanpa al-Wasīṭ sebagai saksi register tidak satu pun lolos. Alasannya: al-Wasīṭ adalah kamus umum bahasa Arab baku kontemporer yang menandai entri kolokial, serapan, istilah khusus dan arkais, sehingga entri tanpa label menunjukkan pemakaian baku. Kedua saksi adalah pengamatan ketiadaan label, dan al-Wasīṭ juga memuat kosakata klasik; karena itu aturan ini asumsi yang dicatat di ADR-005 dan menunggu tinjauan ustadz akhir. Entri qalb diturunkan ke `partial` setelah tinjauan: blok al-Wasīṭ untuk قَلْب tidak memuat arti jantung, jadi baris register, arti dan jamaknya dari al-Wasīṭ dihapus.
+4. **Saksi register.** Register ("MSA biasa, bukan kolokial, dialek, klasik saja atau arkais") disaksikan oleh Wiktionary (makna tanpa label itu) dan oleh entri al-Wasīṭ yang tidak berlabel untuk makna yang sama. Lane tidak bisa menjadi saksi register. Pada audit LM-02 saksinya Wiktionary dan Wikidata; di KB-03 klaim register Wikidata tidak dikumpulkan, jadi **kelima puluh satu `research_verified` bergantung pada aturan ini**: tanpa al-Wasīṭ sebagai saksi register tidak satu pun lolos. Alasannya: al-Wasīṭ adalah kamus umum bahasa Arab baku kontemporer yang menandai entri kolokial, serapan, istilah khusus dan arkais, sehingga entri tanpa label menunjukkan pemakaian baku. Kedua saksi adalah pengamatan ketiadaan label, dan al-Wasīṭ juga memuat kosakata klasik; karena itu aturan ini asumsi yang dicatat di ADR-005 dan menunggu tinjauan ustadz akhir.
 5. Kelas baru **bilangan** (`numeral`, "Isim · bilangan") mengikuti judul Wiktionary. Wikidata umumnya menggolongkan angka sebagai nomina, jadi kolom kelas kata untuk angka sering hanya punya satu sumber; itu alasan terbanyak sepuluh angka tetap `partial`.
 
 ## Hasil per tema
@@ -44,10 +44,10 @@ Sumber diambil pada 10 Desember 2026 lewat API MediaWiki dan Wikidata, korpus La
 
 ### Anggota tubuh
 
-19 dari 19 kandidat dimasukkan: 13 `research_verified` dan 6 `partial`.
+19 dari 19 kandidat dimasukkan: 14 `research_verified` dan 5 `partial`.
 
-- **research_verified:** جِسْم (tubuh)، رَأْس (kepala)، وَجْه (wajah)، عَيْن (mata)، أُذُن (telinga)، أَنْف (hidung)، فَم (mulut)، سِنّ (gigi)، لِسَان (lidah)، يَد (tangan)، إِصْبَع (jari)، ظَهْر (punggung)، رُكْبَة (lutut)
-- **partial:** رِجْل (kaki)، بَطْن (perut)، قَلْب (jantung)، شَعْر (rambut)، عُنُق (leher)، كَتِف (bahu)
+- **research_verified:** جِسْم (tubuh)، رَأْس (kepala)، وَجْه (wajah)، عَيْن (mata)، أُذُن (telinga)، أَنْف (hidung)، فَم (mulut)، سِنّ (gigi)، لِسَان (lidah)، يَد (tangan)، إِصْبَع (jari)، ظَهْر (punggung)، قَلْب (jantung)، رُكْبَة (lutut)
+- **partial:** رِجْل (kaki)، بَطْن (perut)، شَعْر (rambut)، عُنُق (leher)، كَتِف (bahu)
 
 ### Binatang
 
