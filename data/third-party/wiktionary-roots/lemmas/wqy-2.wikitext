@@ -1,0 +1,60 @@
+{{also|تقوي}}
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|و ق ي}}
+{{ar-rootbox|ت ق و}}
+{{etymon|ar|id=piety|:root|ar:و ق ي<id:root>}}
+
+====Pronunciation====
+{{ar-pr|تَقْوَى}}
+
+====Noun====
+{{ar-noun|تَقْوَى|f}}
+
+# the causing of oneself to be wary or aware, being consciously cautious, the state of being on one's guard or actively watching out.
+# [[piety]], [[godliness]], [[taqwa]]
+#* {{RQ|ar|Quran|96|12|passage=أَوْ أَمَرَ '''بِالتَّقْوَى'''|t=or encourages '''righteousness'''?}}
+
+=====Declension=====
+{{ar-decl-noun|تَقْوَى}}
+
+=====Descendants=====
+* {{desc|az|təqva|bor=1}}
+* {{desc|en|taqwa|bor=1}}
+* {{desc|kk|тақуа|bor=1}}
+* {{desc|ms|takwa|bor=1}}
+** {{desc|id|takwa|bor=1}}
+** {{desc|tft|takua|bor=1}}
+* {{desc|fa|تقوی|تقوا|tr=taqvâ|bor=1}}
+* {{desc|ota|تقوی|tr=takvâ|bor=1}}
+** {{desc|tr|takva|bor=1}}
+* {{desc|tk|takwa|bor=1}}
+* {{desc|ug|تەقۋا|bor=1}}
+* {{desc|uz|taqvo|bor=1}}
+
+===Etymology 2===
+{{ar-rootbox|ق و ي}}
+
+====Pronunciation====
+{{ar-pr|تَقَوَّى}}
+
+====Verb====
+{{ar-verb|V.III:ي.nopass}}
+
+# to be or get strong or stronger
+# to [[intensify]]
+# to [[take heart]] or courage
+
+=====Conjugation=====
+{{ar-conj|V.III:ي.nopass}}
+
+===Etymology 3===
+
+====Verb====
+{{ar-verb form|+قوى<II>}}
+
+===Etymology 4===
+
+====Verb====
+{{ar-verb form|+قوي<I>}}

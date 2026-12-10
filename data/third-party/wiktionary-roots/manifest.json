@@ -793,6 +793,105 @@
 			"revisionId": 93158498,
 			"fetchedOn": "2026-12-08",
 			"sha256": "3b7bf0adec284f7bdde60d13c5a63a5afaabeb737e320d25b8d53e307d98b19a"
+		},
+		"sbh": {
+			"root": "سبح",
+			"slug": "sbh",
+			"title": "Appendix:Arabic roots/س ب ح",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D8%A8_%D8%AD",
+			"revisionId": 93157858,
+			"fetchedOn": "2026-12-10",
+			"sha256": "caa39e3f6fe529fb0dd631fa558279100b53cc683cc5b1371b14ba13784e5014"
+		},
+		"awdh": {
+			"root": "عوذ",
+			"slug": "awdh",
+			"title": "Appendix:Arabic roots/ع و ذ",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%88_%D8%B0",
+			"revisionId": 93158290,
+			"fetchedOn": "2026-12-10",
+			"sha256": "813c7a14ec17ae324d3466c9564145dc7cd00a85036df0a1a5a83c352f607e78"
+		},
+		"brk": {
+			"root": "برك",
+			"slug": "brk",
+			"title": "Appendix:Arabic roots/ب ر ك",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A8_%D8%B1_%D9%83",
+			"revisionId": 93157180,
+			"fetchedOn": "2026-12-10",
+			"sha256": "05ee536842f88859d09177de0fecfd5fecd39fac48d981162ca88913f237649f"
+		},
+		"hwl": {
+			"root": "حول",
+			"slug": "hwl",
+			"title": "Appendix:Arabic roots/ح و ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D9%88_%D9%84",
+			"revisionId": 91634051,
+			"fetchedOn": "2026-12-10",
+			"sha256": "beaae1efb8e63083bff2691a44f6cf3d8472b66c575b31e754b080e5c81628d5"
+		},
+		"qwy": {
+			"root": "قوي",
+			"slug": "qwy",
+			"title": "Appendix:Arabic roots/ق و ي",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D9%88_%D9%8A",
+			"revisionId": 93158518,
+			"fetchedOn": "2026-12-10",
+			"sha256": "a12133c61a6e73a3a82b1b646b31ba4468bae4b4d8d19c1e66c979944aec71c6"
+		},
+		"afw": {
+			"root": "عفو",
+			"slug": "afw",
+			"title": "Appendix:Arabic roots/ع ف و",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%81_%D9%88",
+			"revisionId": 93158262,
+			"fetchedOn": "2026-12-10",
+			"sha256": "4c5db849b437c295fc17c9753a1dc8fa13cf3b3e7c1712953c1ae3f0dc947b1a"
+		},
+		"wkl": {
+			"root": "وكل",
+			"slug": "wkl",
+			"title": "Appendix:Arabic roots/و ك ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%88_%D9%83_%D9%84",
+			"revisionId": 93158862,
+			"fetchedOn": "2026-12-10",
+			"sha256": "8e8b18567c61a05e4f59b2ea36f035715d9629683de53d962cec77277def03b3"
+		},
+		"hsb": {
+			"root": "حسب",
+			"slug": "hsb",
+			"title": "Appendix:Arabic roots/ح س ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D8%B3_%D8%A8",
+			"revisionId": 95868626,
+			"fetchedOn": "2026-12-10",
+			"sha256": "afce11a7957819be8511bc37595b1d8487ea1cbc9520e14dab067f49554801cd"
+		},
+		"zlm": {
+			"root": "ظلم",
+			"slug": "zlm",
+			"title": "Appendix:Arabic roots/ظ ل م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B8_%D9%84_%D9%85",
+			"revisionId": 93158088,
+			"fetchedOn": "2026-12-10",
+			"sha256": "79de5b9d12d3eb9e7afa8f4e89bb91285fe3ddeedbde1335bcf3ee536b2c7133"
+		},
+		"mlk": {
+			"root": "ملك",
+			"slug": "mlk",
+			"title": "Appendix:Arabic roots/م ل ك",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%85_%D9%84_%D9%83",
+			"revisionId": 93158642,
+			"fetchedOn": "2026-12-10",
+			"sha256": "970b92256d6a5105b3d673faed233940b5368389a46aa9d625724d9d913f47f1"
+		},
+		"qdr": {
+			"root": "قدر",
+			"slug": "qdr",
+			"title": "Appendix:Arabic roots/ق د ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%AF_%D8%B1",
+			"revisionId": 93760393,
+			"fetchedOn": "2026-12-10",
+			"sha256": "8dd5b816b66a3989b11a6dfcac53678d415b3d6367d54e953548fb8a961fad9a"
 		}
 	},
 	"lemmas": {
@@ -1036,6 +1135,198 @@
 				"revisionId": 93324261,
 				"fetchedOn": "2026-12-09",
 				"sha256": "b9067936cc4fbf523c26f8626c680447f01599d009e3551b6d7659d54dc1e383"
+			}
+		],
+		"hll": [
+			{
+				"title": "هلل",
+				"url": "https://en.wiktionary.org/wiki/%D9%87%D9%84%D9%84",
+				"file": "lemmas/hll-1.wikitext",
+				"revisionId": 95967809,
+				"fetchedOn": "2026-12-10",
+				"sha256": "6ec9f0344d37b02b328aa4405b1f972408c9f5a28a75f7d2f954bd68475ff738"
+			},
+			{
+				"title": "تهليل",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%87%D9%84%D9%8A%D9%84",
+				"file": "lemmas/hll-2.wikitext",
+				"revisionId": 93324096,
+				"fetchedOn": "2026-12-10",
+				"sha256": "32c28447b0ce97689bf3f25d42193a858b6951657708ac8ff70a2f167f196fdd"
+			}
+		],
+		"slw": [
+			{
+				"title": "صلاة",
+				"url": "https://en.wiktionary.org/wiki/%D8%B5%D9%84%D8%A7%D8%A9",
+				"file": "lemmas/slw-1.wikitext",
+				"revisionId": 95942305,
+				"fetchedOn": "2026-12-10",
+				"sha256": "5d960ffc90be1c4d051294ea083d24090906585ea3ffa3e0c1efb57628e87a5c"
+			},
+			{
+				"title": "مصلى",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D8%B5%D9%84%D9%89",
+				"file": "lemmas/slw-2.wikitext",
+				"revisionId": 93331462,
+				"fetchedOn": "2026-12-10",
+				"sha256": "79b524937bafc402825a1b9a36b3fa6917db2e5a8d87c60aec4c50e62b8332b5"
+			},
+			{
+				"title": "صلى",
+				"url": "https://en.wiktionary.org/wiki/%D8%B5%D9%84%D9%89",
+				"file": "lemmas/slw-3.wikitext",
+				"revisionId": 95942433,
+				"fetchedOn": "2026-12-10",
+				"sha256": "008f6cbfc94617caaa6609d12c1baa32a2950c3749890a0ccde470277a584d70"
+			}
+		],
+		"twb": [
+			{
+				"title": "توبة",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%A8%D8%A9",
+				"file": "lemmas/twb-1.wikitext",
+				"revisionId": 93324134,
+				"fetchedOn": "2026-12-10",
+				"sha256": "b310264a87bec20fe379980c66e5f09d0e37e97156be1dc98064cbfa61566e54"
+			},
+			{
+				"title": "تواب",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D8%A7%D8%A8",
+				"file": "lemmas/twb-2.wikitext",
+				"revisionId": 95943569,
+				"fetchedOn": "2026-12-10",
+				"sha256": "b5f7a450c7e09496a07fdfb3f354f9626a5c8a7f47368a555c53deaebcea021d"
+			},
+			{
+				"title": "تاب",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D8%A7%D8%A8",
+				"file": "lemmas/twb-3.wikitext",
+				"revisionId": 95942451,
+				"fetchedOn": "2026-12-10",
+				"sha256": "3ba89e3d190833c11c804edd6c3d1596c65a159f80c9974d65e306271569b1f7"
+			}
+		],
+		"kfy": [
+			{
+				"title": "كفى",
+				"url": "https://en.wiktionary.org/wiki/%D9%83%D9%81%D9%89",
+				"file": "lemmas/kfy-1.wikitext",
+				"revisionId": 93329803,
+				"fetchedOn": "2026-12-10",
+				"sha256": "b124f6af39aa835f3dbf7065d1337255ef85575b7a730a0b4ba66c7b5bec45a5"
+			},
+			{
+				"title": "كاف",
+				"url": "https://en.wiktionary.org/wiki/%D9%83%D8%A7%D9%81",
+				"file": "lemmas/kfy-2.wikitext",
+				"revisionId": 91161262,
+				"fetchedOn": "2026-12-10",
+				"sha256": "8985324048ac2ccc9ae59d32454a552f04755195bf20c2f6a21ca4ab2d4cb519"
+			},
+			{
+				"title": "كفاية",
+				"url": "https://en.wiktionary.org/wiki/%D9%83%D9%81%D8%A7%D9%8A%D8%A9",
+				"file": "lemmas/kfy-3.wikitext",
+				"revisionId": 93329796,
+				"fetchedOn": "2026-12-10",
+				"sha256": "0e381def898955afd918fbe32aaee17be2d6f42769aed2f7918a474d3eba48fc"
+			}
+		],
+		"wqy": [
+			{
+				"title": "وقاية",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D9%82%D8%A7%D9%8A%D8%A9",
+				"file": "lemmas/wqy-1.wikitext",
+				"revisionId": 95866248,
+				"fetchedOn": "2026-12-10",
+				"sha256": "e5845ea93da15299edb70408306051c66b06d2cd04eb3c0cfe76040616124fa4"
+			},
+			{
+				"title": "تقوى",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%82%D9%88%D9%89",
+				"file": "lemmas/wqy-2.wikitext",
+				"revisionId": 95942951,
+				"fetchedOn": "2026-12-10",
+				"sha256": "b78997c55dae89675ec12bd3e04f86239137ad3fdfe394be9f6174856292ce2a"
+			},
+			{
+				"title": "وقى",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D9%82%D9%89",
+				"file": "lemmas/wqy-3.wikitext",
+				"revisionId": 95942740,
+				"fetchedOn": "2026-12-10",
+				"sha256": "e695323d754b62dd980785d1fbd1e7307c94404ea8c119fffac8510cc567b136"
+			}
+		],
+		"qwy": [
+			{
+				"title": "قوة",
+				"url": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D8%A9",
+				"file": "lemmas/qwy-1.wikitext",
+				"revisionId": 93774812,
+				"fetchedOn": "2026-12-10",
+				"sha256": "e8520b716dedf88f1654e4bc774f1833965ee8d2562138d12a216718925a9d68"
+			},
+			{
+				"title": "قوي",
+				"url": "https://en.wiktionary.org/wiki/%D9%82%D9%88%D9%8A",
+				"file": "lemmas/qwy-2.wikitext",
+				"revisionId": 93008623,
+				"fetchedOn": "2026-12-10",
+				"sha256": "678907ab4084462e825773f1db4405daff1befc560b5390ec17b1166c23acdf3"
+			}
+		],
+		"wkl": [
+			{
+				"title": "وكيل",
+				"url": "https://en.wiktionary.org/wiki/%D9%88%D9%83%D9%8A%D9%84",
+				"file": "lemmas/wkl-1.wikitext",
+				"revisionId": 93333329,
+				"fetchedOn": "2026-12-10",
+				"sha256": "60a6859b33b304479221a982f6cc43a54a828a65733fd98d793162854d0709e1"
+			},
+			{
+				"title": "توكل",
+				"url": "https://en.wiktionary.org/wiki/%D8%AA%D9%88%D9%83%D9%84",
+				"file": "lemmas/wkl-2.wikitext",
+				"revisionId": 93421384,
+				"fetchedOn": "2026-12-10",
+				"sha256": "3ed6e0f021232ec92acb9917a9200c77eaf982034a8e44c035b2c0f989b96543"
+			},
+			{
+				"title": "متوكل",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D8%AA%D9%88%D9%83%D9%84",
+				"file": "lemmas/wkl-3.wikitext",
+				"revisionId": 93330621,
+				"fetchedOn": "2026-12-10",
+				"sha256": "45015c092610bce22e7cddfe501632ac1635b6d4f9b84f89cd30cd2bb1144bd9"
+			}
+		],
+		"mlk": [
+			{
+				"title": "ملك",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%84%D9%83",
+				"file": "lemmas/mlk-1.wikitext",
+				"revisionId": 95942353,
+				"fetchedOn": "2026-12-10",
+				"sha256": "7c1a63f715bf51a7b5e049fafd5a785a1d05f3216335f58d0a32d61d35bc1b42"
+			},
+			{
+				"title": "مالك",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D8%A7%D9%84%D9%83",
+				"file": "lemmas/mlk-2.wikitext",
+				"revisionId": 93330366,
+				"fetchedOn": "2026-12-10",
+				"sha256": "04caf5b698b3a81b1ccb4dc8ab3affb20599f66cb6f30de1cf9360a7c282b976"
+			},
+			{
+				"title": "مملكة",
+				"url": "https://en.wiktionary.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9",
+				"file": "lemmas/mlk-3.wikitext",
+				"revisionId": 93332067,
+				"fetchedOn": "2026-12-10",
+				"sha256": "d5bbe6696aa43f513ae543063d236eae5096dac449ac0e9e8826a6da7875349f"
 			}
 		]
 	}

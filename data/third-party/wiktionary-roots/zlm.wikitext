@@ -1,0 +1,55 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|Related to [[injustice]]}}
+# {{n-g|Related to [[darkness]]}}
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to [[wrong]]
+|I-vn-head=ظُلْم،ظَلْم،مَظْلَمَة،مَظْلِمَة
+|I-vn=[[injustice]]
+|I-pp=+
+|I2-pv=i
+|I2=to be [[dark]]
+|I2-vn-head=ظَلَم
+|I2-ap=-
+|I2-pp=-
+|II=to attribute [[injustice]] to
+|III=+
+|III-vn=+
+|IV=to be [[dark]]; to make [[dark]]; to enter upon [[darkness]]
+|IV-ap=[[dark]]
+|V=+
+|VI=to [[wrong]] each other
+|VI-vn=+
+|VII=+
+|VIII=+
+|VIII-head=اِظَّلَمَ،اِظْطَلَمَ،اِطَّلَمَ
+|VIII-vn-head=اِظِّلَام،اِظْطِلَام،اِطِّلَام
+|VIII-ap-head=مُظَّلِم،مُظْطَلِم،مُطَّلِم
+|VIII-pp=-
+}}
+
+; Nouns and adjectives
+* {{l|ar|ظَلَام|t=[[darkness]]}}
+** {{l|ar|ظَلَامِيَّة|pos=noun}}
+* {{l|ar|مَظْلَمَة|pos=noun}}
+* {{l|ar|ظُلَامَة|pos=noun}}
+* {{l|ar|ظَلَّام|pos=adjective}}
+* {{l|ar|ظَلِم|t=[[dark]]|pos=adjective}}
+* {{l|ar|ظَلْمَاء|g=f|t=[[dark]]|pos=adjective}}
+* {{l|ar|ظَلْمَة|g=f|pos=adjective|t=[[dark]]}}
+* {{l|ar|ظُلْمَة|g=f|pos=noun|t=[[darkness]]}}
+* {{l|ar|ظَلُوم|g=c|pos=adjective}}
+* {{l|ar|ظَلِيم|g=m|pos=noun}}
+* {{l|ar|ظَلِيم|pos=adjective}}
+* {{l|ar|ظِلِّيم|pos=adjective}}
+* {{l|ar|مِظْلَام|pos=adjective}}
+* {{l|ar|مَظْلَمَة}}
+* {{l|ar|مَظْلِمَة}}
+* {{l|ar|غُرْفَةٌ مُظْلِمَة}}
+* {{l|ar|اَلْعُصُورُ الْمُظْلِمَةُ}}

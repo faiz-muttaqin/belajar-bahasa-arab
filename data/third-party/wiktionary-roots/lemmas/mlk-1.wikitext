@@ -1,0 +1,390 @@
+{{also|ملک}}
+==Arabic==
+{{was fwotd|ar|2025|August|20}}
+
+===Etymology 1.1===
+Shortened version of {{m|ar|مَلْأَك}}. {{ety|ar|id=angel}}
+
+====Pronunciation====
+{{ar-pr|مَلَك}}
+
+====Noun====
+{{ar-noun|مَلَك|m|pl=مَلَائِكَة,مَلَائِك}}
+
+# [[angel]]
+#* {{quote-book|ar|year=a. 538|title=ديوان الهذليين|author=أبو جندب الهُذَليّ المشؤوم|passage=مَنْ مُبْلِغٌ '''مَلَائِكِي''' حُبْشِيًّا أَخَا <br> بَنِي زُلَيْفَةَ الصُّبْحِيَّا؟}}
+#* {{RQ|ar|Quran|12|31|passage=فَلَمَّا سَمِعَتْ بِمَكْرِهِنَّ أَرْسَلَتْ إِلَيْهِنَّ وَأَعْتَدَتْ لَهُنَّ مُتَّكَأً وَآتَتْ كُلَّ وَاحِدَةٍ مِّنْهُنَّ سِكِّينًا وَقَالَتِ ٱخْرُجْ عَلَيْهِنَّ فَلَمَّا رَأَيْنَهُ أَكْبَرْنَهُ وَقَطَّعْنَ أَيْدِيَهُنَّ وَقُلْنَ حَاشَ لِلّٰهِ مَا هَٰذَا بَشَرًا إِنْ هَٰذَا إِلَّا '''مَلَكٌ''' كَرِيمٌ|t=When she heard about their gossip, she invited them and set a banquet for them. She gave each one a knife, then said [to Joseph], “Come out before them.” When they saw him, they were so stunned [by his beauty] that they cut their hands, and exclaimed, “Good God! This cannot be human; this must be a noble '''angel'''!”|subst=فَلَمَّا/فَ-لَمَّا,بِمَكْرِهِنَّ/بِ-مَكْرِهِنَّ,وَأَعْتَدَتْ/وَ-أَعْتَدَتْ,وَآتَتْ/وَ-آتَتْ,وَقَالَتِ/وَ-قَالَتِ,وَقَطَّعْنَ/وَ-قَطَّعْنَ,وَقُلْنَ/وَ-قُلْنَ,لِلّٰهِ/لِ-لّٰهِ}}
+#* {{RQ|ar|Quran|17|95|passage=قُل لَّوْ كَانَ فِي الْأَرْضِ '''مَلَائِكَةٌ''' يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِم مِّنَ السَّمَاءِ '''مَلَكًا''' رَّسُولًا|t=Say, “Had there been '''angels''' walking the earth, well settled, We would have surely sent down for them an '''angel''' from heaven as a messenger.”|subst=لَنَزَّلْنَا/لَ-نَزَّلْنَا}}
+
+=====Declension=====
+{{ar-decl-noun|مَلَك|pl=مَلَائِكَة|pl2=مَلَائِك}}
+
+=====Descendants=====
+{{top3}}
+* {{desc|abq|мальаикь|bor=1}}
+* {{desc|ab|амаалықь|bor=1}}
+* {{desc|ady|мэлэӏич|bor=1}}
+* {{desc|hy|մալաք|bor=1}}
+* {{desc|av|малаик|bor=1}}
+* {{desc|az|mələk|bor=1}}
+* {{desc|ce|малик|bor=1}}
+* {{desc|fa-cls|مَلَک|bor=1}}
+* {{desc|dar|малайк|bor=1}}
+* {{desc|gag|melek|bor=1}}
+* {{desc|gur|malɛka|bor=1}}
+* {{desc|fa|ملک|tr=malak|bor=1}}
+* {{desc|ff|maleyka|bor=1}}
+* {{desc|ha|mala'ika|bor=1}}
+* {{desc|inh|малайк|bor=1}}
+* {{desc|jv|ꦩꦭꦲꦺꦏꦠ꧀|tr=malaékat|bor=1}}
+* {{desc|kbd|мэлэӏыч|bor=1}}
+* {{desc|xco|ملك|tr=mlk|bor=1}}<ref>{{R:xco:Benzing|mlk|410}}</ref>
+* {{desc|kum|малайик|bor=1}}
+* {{desc|kmr|melek|milyaket|bor=1}}
+* {{desc|lez|малаик|bor=1}}
+* {{desc|ms|malak|malaikat|bor=1}}
+** {{desc|id|malaikat}}
+* {{desc|mrw|mala'ikat|bor=1}}
+* {{desc|mos|malɛka|bor=1}}
+* {{desc|niy|bor=1|màlàyikà}}
+* {{desctree|ota|ملك|tr=melek|bor=1|id=angel}}
+* {{desc|so|malag|malaaiga|bor=1}}
+* {{desc|sw|malaika|bor=1}}
+** {{desc|ttj|malaika}}
+* {{desc|tab|малайик|bor=1}}
+* {{desc|ttt|малах|bor=1}}
+* {{desc|tsg|malāikat|bor=1}}
+* {{desc|tk|melek|bor=1}}
+* {{desc|yo|bor=1|màlékà}}
+{{bottom}}
+
+====References====
+{{reflist}}
+* {{R:ar:Geiger|page=59}}
+* {{R:ar:Jeffery-Foreign|pages=269–270}}
+* {{R:Nöldeke:Neue Beitr.|page=34}}
+
+===Etymology 2.1===
+{{ety|ar|id=king}}
+From {{inh|ar|sem-pro|*malk-}}. The insertion of the vowel ''i'' is irregular, leading, though it could be a prop vowel as in {{m|ar|إِبِل}}, to the suggestion that it is instead borrowed from an archaic Aramaic predecessor to {{cog|arc|מַלְכָּא||king|tr=malkā}}, along with the clear borrowing {{m|ar|مَلَكُوت}}.
+
+====Pronunciation====
+{{ar-pr|مَلِك}}
+
+====Noun====
+{{ar-noun+|مَلِك|m|pl=مُلُوك,أَمْلَاك}}
+
+# [[king]], [[sovereign]], [[monarch]]
+#* {{quote-web|ar
+|work=هسبريس
+|archiveurl=https://web.archive.org/web/20231124013646/https://www.hespress.com/%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D9%88%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%85%D9%86-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A5%D9%84-1220321.html
+|title=ثورة الملك والشعب..
+|author=فؤاد بنبشينة
+|date=24 August 2023
+|passage={{...}} أَيْضًا هِيَ ذَاكِرَةٌ مُؤَرْشَفَةٌ لُغَةً وَصُورَةً، فَذِكْرَى حَدَثِ ثَوْرَةِ '''ٱلْمَلِكِ''' وَٱلشَّعْبِ يُحَقِّقُ دِينَامِيَّةً وِفْقَ ذَاكِرَةٍ فَرْدِيَّةٍ وَذَاكِرَةٍ جَمَاعِيَّةٍ مِنْ مَنْظُورِ ٱلذَّاكِرَةِ ٱلتَّوْلِيدِيَّةِ بِصِفَتِهَا ذَاكِرَةً تَارِيخِيَّةً وَأَرْشِيفِيَّةً {{...}}
+|t={{...}} It is also a memory archived in language and image. The commemoration of the Revolution of '''the King''' and the People generates a dynamic between individual memory and collective memory, from the perspective of generative memory as a historical and archival memory; {{...}}
+}}
+# {{lb|ar|video gaming}} a [[boss]]
+
+=====Declension=====
+{{ar-decl-noun|مَلِك|pl=مُلُوك|pl2=أَمْلَاك}}
+
+=====Descendants=====
+{{top2}}
+* {{desc|afb|مَلِك|tr=malik}}
+* {{desc|mt|malek}}
+* {{desctree|hy|մելիք|bor=1}}
+* {{desc|fa-cls|bor=1|مَلِک}}
+** {{desc|fa-ira|ملک|tr=malek|id=king}}
+** {{desc|tg|малик}}
+* {{desc|ms|malik|bor=1}}
+** {{desc|id|malik}}
+* {{desc|mrw|malik|bor=1}}
+* {{desctree|ota|ملك|tr=melik|bor=1|id=king}}
+* {{desc|ps|ملک|tr=malik|bor=1}}
+* {{desc|sa|मलिक|bor=1}}
+{{bottom}}
+
+===Etymology 2.2===
+
+====Pronunciation====
+{{ar-pr|مُلْك}}
+
+====Noun====
+{{ar-noun|مُلْك|m}}
+
+# {{ar-verbal noun of|مَلَكَ|form=I}}
+# [[rule]], [[reign]], supreme [[authority]], [[dominion]], [[dominance]], [[sway]], [[power]]
+# [[sovereignty]], [[kingship]], [[royalty]]
+# [[monarchy]]
+
+=====Declension=====
+{{ar-decl-noun|مُلْك}}
+
+=====Descendants=====
+{{top2}}
+* {{desc|av|милк|bor=1}}
+* {{desc|az|mülk|bor=1}}
+* {{desc|fa-cls|مُلْک|bor=1|id=kingdom}} {{see desc}}
+* {{desc|ms|muluk|bor=1}}
+** {{desc|id|muluk}}
+* {{desc|sw|milki|bor=1}}
+* {{desc|tr|mülk|bor=1}}
+* {{desc|uz|mulk|bor=1}}
+{{bottom}}
+
+===Etymology 2.3===
+
+====Pronunciation====
+{{ar-pr|مِلْك}}
+
+====Noun====
+{{ar-noun|مِلْك|m|pl=أَمْلَاك}}
+
+# {{ar-verbal noun of|مَلَكَ|form=I}}
+# [[property]], [[possession]], [[goods]] and [[chattel]]s, [[fortune]], [[wealth]]
+# [[estate]]
+# [[real estate]], landed [[property]]
+
+=====Declension=====
+{{ar-decl-noun|مِلْك|pl=أَمْلَاك}}
+
+=====Descendants=====
+{{top2}}
+* {{desctree|az|mülk|bor=1}}
+* {{desc|kk|мүлік|bor=1}}
+* {{desc|ms|milik|bor=1}}
+** {{desc|id|milik}}
+* {{desc|fa-cls|مِلْک|bor=1}}
+** {{desc|fa-ira|مِلْک}}
+** {{desc|tg|милк}}
+* {{desctree|ota|ملك|tr=milk, mülk|bor=1|id=possession}}
+* {{desc|uz|mulk|bor=1}}
+* {{desc|ug|مۈلك|bor=1}}
+{{bottom}}
+
+===Etymology 2.4===
+{{ar-rootbox|م ل ك}}
+
+====Pronunciation====
+{{ar-pr|مَلَكَ}}
+
+====Verb====
+{{ar-verb|I/a~i.pass.vn:مَلْك,مِلْك,مُلْك,مَلَكَة,مَمْلُكَة,مَمْلِكَة,مَمْلَكَة}}
+
+# to take in [[possession]], to take over, to [[acquire]], to [[seize]]
+# to [[possess]], to lay hold, to [[own]], to [[have]], to be the [[owner]]
+#: {{uxa|ar|'''يَمْلِكُ''' ٱلرَّجُلُ سَيَّارَةً جَدِيدَةً.|The man '''owns''' a new car.}}
+# to [[dominate]], to [[control]]
+# to be the [[master]]
+# to be [[capable]], to be [[able]], to be in a position to
+#* Hadith
+#*: {{quote|ar|لَيْسَ الشَّدِيدُ بِالصُّرَعَةِ؛ إِنَّمَا الشَّدِيدُ الَّذِي '''يَمْلِكُ''' نَفْسَهُ عِنْدَ الْغَضَبِ.}}
+# to [[rule]], to [[reign]], to exercise [[authority]], to hold sway, to [[lord]] over
+
+=====Conjugation=====
+{{ar-conj|I/a~i.pass.vn:مَلْك,مِلْك,مُلْك,مَلَكَة,مَمْلُكَة,مَمْلِكَة,مَمْلَكَة}}
+
+===Etymology 2.5===
+
+====Pronunciation====
+{{ar-pr|مَلَّكَ}}
+
+====Verb====
+{{ar-verb|II}}
+
+# to make the [[owner]]
+# to put in [[possession]]
+# to transfer [[ownership]], to assign, to make over, to convey
+# to make king
+
+=====Conjugation=====
+{{ar-conj|II}}
+
+===Etymology 2.6===
+
+====Pronunciation====
+{{ar-pr|مَلَك}}
+
+====Noun====
+{{ar-noun|مَلَك|m|pl=مُلُك}}
+
+# [[possession]], [[property]]
+# [[food]] and [[water]], [[resource]]s; anything which [[regulate]]s, [[maintain]]s, or [[sustain]]s; [[essentials]], [[supplies]], [[utilities]]
+# [[foundation]] of ones [[existence]]
+## [[agent]] or [[effective]] [[cause]]
+
+=====Declension=====
+{{ar-decl-noun|مَلَكٌ|m|pl=مُلُك}}
+
+===Etymology 2.7===
+
+====Pronunciation====
+{{ar-pr|مَلْك}}
+
+====Noun====
+{{ar-noun|مَلْك|m}}
+
+# {{ar-verbal noun of|مَلَكَ|form=I}}
+
+=====Declension=====
+{{ar-decl-noun|مَلْك}}
+
+===Etymology 2.8===
+
+====Pronunciation====
+{{ar-pr|مُلَّك}}
+
+====Noun====
+{{ar-head|nounf|مُلَّك|m-p}}
+
+# {{plural of|ar|مَالِك}}
+
+====Adjective====
+{{ar-head|adjf|مُلَّك}}
+
+# {{masculine plural of|ar|مَالِك}}
+
+====References====
+* {{R:ar:Dozy|volume=2|pages=613–614}}
+* {{R:ar:Freytag|volume=4|pages=208–209}}
+* van Putten, Marijn (2020), "Classical and Modern Standard Arabic", in ''Arabic and Contact-induced Change'' (eds. Manfredi and Lucas)
+* {{R:ar:Wehr-4|page=1081}}
+
+{{C|ar|Heads of state|Monarchy}}
+
+==Ottoman Turkish==
+[[File:'Angel Blowing a Woodwind', ink and opaque watercolor painting from Iran, c. 1500, Honolulu Academy of Arts.JPG|thumb|right|{{lang|ota|ملك}}]]
+
+===Etymology 1===
+{{ety|ota|id=angel|:bor|ar:مَلَك<id:angel>|tree=1|text=++}}
+
+====Noun====
+{{head|ota|noun|tr=melek|definite accusative|ملكی|plural|ملائك|or|ملائكه|f1tr=meleği|f2tr=melâʼik|f3tr=melâʼike}}
+
+# {{lb|ota|religion}} [[angel]], an incorporeal and holy [[messenger]] from a [[deity]], traditionally depicted as a youthful, winged [[figure]]
+#: {{syn|ota|فرشته|tr=ferişte}}
+
+=====Derived terms=====
+{{col3|ota
+|ملك الصیانه<tr:meleküʼs-siyâne><t:guardian angel>
+|ملك الموت<tr:meleküʼl-mevt><t:angel of death>
+|ملك اوتی<tr:melek otu><t:angelica>
+|ملك كوكی<tr:melek kökü><t:garden angelica>
+|ملكی<tr:melekî><t:angelic>
+}}
+
+=====Descendants=====
+* {{desc|tr|melek}}
+* {{desc|sq|meleq|bor=1}}
+* {{desc|lzz|მელაეღი|bor=1|alts=1}}
+* {{desc|ro|melec|bor=1}}
+* {{desc|sh|mèlek//мѐлек|bor=1}}
+
+====Further reading====
+{{col-top|2|click to expand}}
+* {{R:ota:BdM|ملك|vol=II|page=785}}
+* {{R:tr:OTK|melek1|vol=1|page=3123}}
+* {{R:ota:Devellioğlu|melek|page=726}}
+* {{R:ota:Kelekian|page=1221}}
+* {{R:ota:Meninski|C|column=61|Angelus}}
+* {{R:ota:Meninski|T|column=4895}}
+* {{R:tr:Nishanyan|melek}}
+* {{R:ota:Redhouse|page=1971}}
+{{col-bottom}}
+
+===Etymology 2===
+{{ety|ota|id=king|:bor|ar:مَلِك<t:king>|text=+|tree=1}}
+
+====Noun====
+{{head|ota|noun|tr=melik|feminine|ملكه|definite accusative|ملكی|plural|ملوك|f1tr=melike|f2tr=meliği|f3tr=mülûk}}
+
+# [[king]], [[sovereign]], [[monarch]], a man who heads a [[monarchy]], the supreme [[ruler]] of his [[nation]]
+#: {{syn|ota|شاه|tr1=şâh|قرال|tr2=kral}}
+# {{lb|ota|by extension}} [[Lord]], the [[Abrahamic]] [[deity]] worshipped by the [[Jewish]], [[Christian]] and [[Islamic]] faiths
+#: {{syn|ota|الله|tr1=allâh|رب|tr2=rab}}
+# [[pirate]], [[corsair]], [[buccaneer]], [[sea-robber]], a [[criminal]] who plunders [[vessel]]s at sea or [[port]] towns
+#: {{syn|ota|قرصان|tr=korsan}}
+
+=====Derived terms=====
+{{col3|ota
+|ملك اوتی<tr:melik otu><t:snapdragon>
+|ملكانه<tr:melikâne><t:royally>
+|ملكی<tr:melikî><t:kingly>
+}}
+
+=====Descendants=====
+* {{desc|tr|melik}}
+* {{desc|sh|mèlik//мѐлик|bor=1}}
+
+====Further reading====
+{{col-top|2|click to expand}}
+* {{R:ota:BdM|ملك|vol=II|page=785}}
+* {{R:tr:OTK|melik4|vol=1|page=3127}}
+* {{R:ota:Devellioğlu|melik|page=728}}
+* {{R:ota:Kelekian|page=1221}}
+* {{R:ota:Meninski|C|column=1483|Rex}}
+* {{R:ota:Meninski|T|column=4895}}
+* {{R:ota:Redhouse|page=1971}}
+{{col-bottom}}
+
+===Etymology 3===
+{{ety|ota|id=possession|:bor|ar:مُلْك<t:property>|text=++|tree=1}}
+
+====Noun====
+{{head|ota|noun|tr=milk, mülk|plural|f1tr=emlâk|املاك}}
+
+# [[possession]], [[property]]
+# [[sovereignty]], [[dominion]]
+# [[God]]'s supreme sovereignty and dominion
+# the whole [[creation]], as the domain of God
+
+=====Descendants=====
+* {{desc|tr|mülk}}
+* {{desc|sq|mylk|bor=1}}
+* {{desc|el|μούλκι|bor=1}}
+* {{desc|lad|mulk|bor=1}}
+
+===Etymology 4===
+{{nl}}
+
+====Noun====
+{{head|ota|noun form|tr=müllek}}
+
+# {{infl of|ota|مالك||p}}
+
+{{C|ota|Mythological creatures|Heads of state|Nautical occupations}}
+
+==South Levantine Arabic==
+{{ajp-root|م ل ك}}
+
+===Etymology 1===
+{{ety|ajp|:inh|ar:مَلَكَ|text=+|tree=1}}
+
+====Pronunciation====
+* {{ajp-IPA|malak<p:ˈma.lak>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-مَلَك.wav|a=al-Lidd}}
+
+====Verb====
+{{ajp-verb|I|tr=malak|pres=بملك|prestr=bimlik}}
+
+# to [[own]]
+# to [[control]]
+
+=====Conjugation=====
+{{ajp-conj/A1|م|ل|ك|m|l|k}}
+
+===Etymology 2===
+{{ety|ajp|:inh|ar:مَلِك|text=+|tree=1}}
+
+====Pronunciation====
+* {{ajp-IPA|malik<p:ˈma.lɪk>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-مَلِك.wav|a=Ramallah}}
+
+====Noun====
+{{ajp-noun|g=m|tr=malik|pl=ملوك|pltr=mlūk|f=ملكة|ftr=malike}}
+
+# [[king]]
+
+=====See also=====
+{{table:chess pieces/ajp}}

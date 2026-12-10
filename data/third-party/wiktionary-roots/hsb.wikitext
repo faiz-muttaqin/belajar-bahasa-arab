@@ -1,0 +1,48 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare the following, all relating to the concept of thinking or calculating:
+* {{cog|am|-}} {{am-root|ሐ-ሰ-በ|nocat=1}} 
+* {{cog|syc|-}} root {{m|syc|ܚ-ܫ-ܒ|tr=ħ-ʃ-b}}
+* {{cog|gez|ሓሳብ}}
+* {{cog|egy|ḥsb}}
+* {{cog|he|-}} root {{l|he|ח־שׁ־ב}} 
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|Related to counting, estimation, or thinking}}
+# {{non-gloss|Related to computing}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms|ح|س|ب|i|I=+|I-vn-head=حَسْب, حِسَاب, حِسْبَان, حُسْبَان|I-ap=+|I-pp=+}}
+{{ar-verb forms|ح|س|ب|u|I=+|I-vn-head=حَسَب, حَسَابَة|I-ap=+|I-pp=+}}
+{{ar-verb forms|ح|س|ب|a|i
+|I=+|I-vn-head=حِسْبَان, مَحْسَبَة, مَحْسِبَة|I-ap=+|I-pp=+
+|III=+|III-vn=+|III-ap=+|III-pp=+
+|V=+|V-vn=+|V-ap=+
+|VI=+|VI-vn=+|VI-ap=+
+|VIII=+|VIII-vn=+|VIII-ap=+|VIII-pp=+
+}}
+{{ar-verb forms|ح|و|س|ب|Iq=to computerize}}
+
+; Nouns and other parts of speech
+* {{l|ar|حَسْبِيّ}}
+* {{l|ar|حَسَبَمَا}}
+* {{l|ar|حِسْبَة}}
+* {{l|ar|حَسِيب}}
+* {{l|ar|حِسَابِيّ}}
+* {{l|ar|حِسَابِيَّات}}
+* {{l|ar|مَحْسُيبِيَّة}}
+* {{l|ar|حَاسُوب|t=computer}}
+** {{l|ar|حَاسُوبِيّ|t=computational}}
+* {{l|ar|حَوْسَبَة|t=computing}}
+
+===See also===
+{{rootsee|ar}}
+
+===References===
+* {{R:ar:Wehr-4|حسب}}
+* {{R:ar:Doha|حسب|accessdate=2026-11-28}}

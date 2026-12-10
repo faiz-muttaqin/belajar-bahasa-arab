@@ -1,0 +1,107 @@
+{{also|بوته|توبہ}}
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=repentance|:root|ث و ب<id:root>|tree=1}}
+Borrowed before Islam from {{bor|ar|arc|תְּתוּבְתָּא|tr=tǝṯūḇtā}} in the [[Judaic]] [[circle]]. Forms {{doublet|ar|nocap=1}}s of the forms under the Arabic root {{ar-root|ث و ب|nocat=1}} related to returning.
+
+===Pronunciation===
+{{ar-pr|تَوْبَة}}
+** {{IPA|ar|/ˈto.bɐ/|a=Kuwait,Persian Gulf}}
+
+===Noun===
+{{ar-noun|تَوْبَة|f}}
+
+# {{ar-verbal noun of|تَابَ|form=I}}
+# {{ar-instance noun of|تَابَ}}
+#* Al-Nawawi
+#*: {{quote|ar|ولو تاب عن الجميع '''توبة''' واحدة بعد جميعها صحت توبته |And if he turned away from all of his sins in one go, after doing all of what he is repenting from, that is an acceptable repentance.}}
+# [[repentance]]
+#* Mark 1:4, {{w|lang=en|Bible translations into Arabic|Van Dyck version}}
+#*: {{quote|ar|كان يوحنا يعمد في البرية ويكرز بمعمودية التوبة لمغفرة الخطايا.|John baptized in the wilderness, and preached the baptism of '''repentance''' for the remission of sins.}}
+
+====Declension====
+{{ar-decl-noun|تَوْبَة}}
+
+====Derived terms====
+* {{l|ar|تَابَ|t=to repent}}
+* {{l|ar|تَوَّبَ|t=to make repentant}}
+* {{l|ar|اِسْتَتَابَ|t=to propose that he repent}}
+* {{l|ar|تَوَّاب|t=repentant}}
+
+====Descendants====
+* {{desc|mt|tewba}}
+* {{desc|hy|թոբա|թեբա|թուբա|bor=1}}
+* {{desc|az|tövbə|bor=1}}
+* {{desc|ba|тәүбә|bor=1}}
+* {{desc|ha|tuba|bor=1}}
+* {{desc|kmr|tobe|bor=1}}
+* {{desc|ota|توبه|tr=tevbe|bor=1}}
+** {{desc|tr|tövbe|töbe}}
+* {{desctree|fa-cls|bor=1|توبه|tr=tawba}}
+* {{desc|sw|toba|kitubio|bor=1}}
+* {{desc|tk|toba|bor=1}}
+* {{desc|yo|túḿbá|bor=1}}
+* {{desc|ug|توۋا|bor=1}}
+* {{desc|uz|tavba|bor=1}}
+
+===References===
+* {{R:ar:Ahrens-Christliches|part=1|page=27}}
+* {{R:ar:Fraenkel-V|page=22}}
+
+==Egyptian Arabic==
+{{arz-root|ت و ب}}
+
+===Etymology===
+{{ety|arz|:slbor|ar:تَوْبَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|arz|/toː.ba/|[toːbæ]}}
+
+===Noun===
+{{arz-noun|g=f|tr=tōba|pl=توبات|pltr=tobāt}}
+
+# [[repentance]]
+
+===Adverb===
+{{arz-adverb|tr=tōba}}
+
+# [[never]]
+
+==Persian==
+
+===Pronunciation===
+{{fa-IPA|cls=taw`bat,taw`ba}}
+
+===Noun===
+{{fa-noun|tr=tawbat|tr2=tawba}} {{tlb|fa|cls}}
+
+# {{alt form|fa|توبه|from=archaic}}
+
+==South Levantine Arabic==
+{{ajp-root|ت و ب}}
+{{wp|Thawb}}
+[[File:Ramla Dress (Palestinian Thobe).jpg|thumb|right|{{lang|ajp|[[ثوبة]] [[فلسطيني|فلسطينية]]}} – ''Palestinian [[thobe]]''|upright=1.5]]
+
+===Alternative forms===
+* {{alter|ajp|ثوبة|tr=ṯōbe}}
+
+===Etymology===
+{{ety|ajp|:inh|ar:ثَوْبَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|tōbe<p:ˈtoː.be>|tōba<p:ˈtoː.ba>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-توبة.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-sing-noun|tr=tōbe|coll=توب|colltr=tōb|pauc=أتواب|pauctr=ʔatwāb|pl=تياب|pltr=tyāb}}
+
+# a [[garment]], [[dress]], [[robe]]
+#: {{syn|ajp|فستان|tr=fustān}}
+
+===Noun===
+{{ajp-noun|g=f|tr=tōbe|pl=أتواب|pltr=ʔatwāb}}
+
+# [[thobe]] {{gloss|an ankle-length [[robe]] with long sleeves traditionally worn by [[Palestinian]] women}}
+
+{{c|ajp|Clothing}}

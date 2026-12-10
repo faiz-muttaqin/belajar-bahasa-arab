@@ -1,0 +1,59 @@
+{{also|توکل|تؤكل}}
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|و ك ل}}
+Compare {{m|ar|وَكَلَ||to [[trust]], to [[rely]] on}}. Appears to be related to {{cog|he|יכול|יכל|tr=yakhól|t=to be [[capable]]}}. The definitions of both roots also appear to be conceptually related as trust is a product of perceived capability. From {{inh|ar|sem-pro|*wakal-}}.
+
+====Pronunciation====
+{{ar-pr|تَوَكَّلَ}}
+
+====Verb====
+{{ar-verb|V.ipass}}
+
+# to [[act]] or be [[appoint]]ed {{q|as a [[legal]] [[representative]], [[agent]], etc.}} {{+obj|ar|:فِي<in something>}}
+# to [[rely]], to [[depend]] {{+obj|ar|:عَلَى<on someone>}}
+# to [[trust]], to [[have]] [[confidence]] {{+obj|ar|:عَلَى<in someone>}}
+# to be [[responsible]] for, to [[vouch]] for, to [[guarantee]] {{+obj|ar|:بِ<something> + :لِ<to someone>}}
+# to [[take charge]] {{+obj|ar|:بِ<of something>}}
+# to be [[entrust]]ed {{+obj|ar|:بِ<with something>}}
+
+=====Conjugation=====
+{{ar-conj|V.ipass}}
+
+===Etymology 2===
+
+====Pronunciation====
+{{ar-pr|تَوَكُّل}}
+
+====Noun====
+{{ar-noun|تَوَكُّل|m}}
+
+# {{ar-verbal noun of|تَوَكَّلَ|form=V}}
+
+=====Declension=====
+{{ar-decl-noun|تَوَكُّل}}
+
+=====Descendants=====
+* {{desc|az|təvəkkül|bor=1}}
+* {{desc|kk|тәуекел|bor=1}}
+* {{desc|fa|توکل|bor=1}}
+* {{desc|ota|توكل|tr=tevekkül|bor=1}}
+** {{desc|tr|tevekkül|bor=1}}
+* {{desc|tk|töwekgel|bor=1}}
+* {{desc|ug|تەۋەككۈل|bor=1}}
+* {{desc|uz|tavakkal|bor=1}}
+
+=====References=====
+* {{R:ar:Haywood}}
+* {{R:ar:Steingass|وكل}}
+
+===Etymology 3===
+
+====Verb====
+{{ar-verb form|+أوكل<IV>}}
+
+===Etymology 4===
+
+====Verb====
+{{ar-verb form|+وكل<II>}}

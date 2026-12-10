@@ -103,9 +103,25 @@ import { khyr } from './khyr.js';
 import { ghyr } from './ghyr.js';
 import { thlj } from './thlj.js';
 import { qdy } from './qdy.js';
+import { sbh } from './sbh.js';
+import { awdh } from './awdh.js';
+import { hll } from './hll.js';
+import { slw } from './slw.js';
+import { brk } from './brk.js';
+import { twb } from './twb.js';
+import { hwl } from './hwl.js';
+import { qwy } from './qwy.js';
+import { kfy } from './kfy.js';
+import { wqy } from './wqy.js';
+import { afw } from './afw.js';
+import { wkl } from './wkl.js';
+import { hsb } from './hsb.js';
+import { zlm } from './zlm.js';
+import { mlk } from './mlk.js';
+import { qdr } from './qdr.js';
 
 /**
- * The curated root families: the KA-03 pilot, then KA-05 waves 1 to 3 (roots of verbs and
+ * The curated root families: the KA-03 pilot, then KA-05 waves 1 to 3 and DZ-03 (roots of verbs and
  * words used in the lessons, in the order of data/roots/ka05-candidates.json). Everything is
  * `draft` (ADR-004 D-9).
  */
@@ -213,7 +229,23 @@ export const rootFamilies: readonly RootFamily[] = [
 	khyr,
 	ghyr,
 	thlj,
-	qdy
+	qdy,
+	sbh,
+	awdh,
+	hll,
+	slw,
+	brk,
+	twb,
+	hwl,
+	qwy,
+	kfy,
+	wqy,
+	afw,
+	wkl,
+	hsb,
+	zlm,
+	mlk,
+	qdr
 ];
 
 const bySlug = new Map(rootFamilies.map((family) => [family.slug, family]));

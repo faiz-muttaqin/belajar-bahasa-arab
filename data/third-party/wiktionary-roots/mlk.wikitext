@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to possession and authority
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|I=to take possession, acquire, seize|II=to transfer to; to assign|IV=to transfer to; to assign|V=to take over; to become king; to take root|VI=to gain control; to restrain|VIII=to possess; to have; to acquire|X=to appropriate; to dominate; to own; to master}}
+; Nouns
+* {{l|ar|مَالِك}}
+* {{l|ar|مَلِك}}
+* {{l|ar|مَلَك}}
+* {{l|ar|مُلْكِيَّة}}
+* {{l|ar|مِلْكِيَّة}}
+* {{l|ar|مَمْلَكَة}}
+; Adjectives
+* {{l|ar|أَمْلَك}}
+* {{l|ar|مَلَكِيّ|t=royal}}
+
+===References===
+* {{R:ar:Wehr-3}}

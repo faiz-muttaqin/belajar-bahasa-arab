@@ -1,0 +1,57 @@
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|ك ف ي}}
+{{ar-active participle}} of {{m|ar|كَفَى||to be [[enough]]}}.
+
+====Pronunciation====
+{{ar-pr|كَافٍ}}
+
+====Adjective====
+{{ar-adj+|كَافٍ|pl=+,كُفَاة|fpl=+,كَوَافٍ}}
+
+# [[enough]], [[sufficient]]
+# [[suitable]], [[fit]]
+# [[capable]], [[efficient]]
+
+=====Declension=====
+{{ar-decl-adj|كَافٍ|pl=كُفَاة|pl2=كَافُونَ|fpl=كَافِيَات|fpl2=كَوَافٍ}}
+
+===Etymology 2===
+{{rfe|ar}}
+
+====Pronunciation====
+{{ar-pr|كَاف}}
+
+====Noun====
+{{ar-noun|كَاف|f|pl=+}}
+
+# Name of the 22nd letter of the Arabic alphabet ({{l|ar|ك}}), representing the sound {{IPAchar|/k/}}.
+
+=====Declension=====
+{{ar-decl-noun|كَاف|pl=كَافَات}}
+
+=====Descendants=====
+* {{desc|az|kaf|bor=1}}
+* {{desc|fa-cls|کَاف|bor=1}}
+** {{desc|fa-ira|کاف}}
+** {{desc|tg|коф}}
+* {{desc|ota|كاف|tr=kâf|bor=1}}
+** {{desc|tr|kef|inh=1}}
+* {{desc|uz|kof|bor=1}}
+
+{{C|ar|Arabic letter names}}
+
+==Moroccan Arabic==
+
+===Etymology===
+{{ety|ary|:inh|ar:كَهْف|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|ary|/kaːf/}}
+
+===Noun===
+{{ary-noun|g=m|tr=kāf|pl=كيفان|pltr=kīfān}}
+
+# [[cave]]
+#: {{syn|ary|كهف|tr=kahf|غار|tr2=ḡār}}

@@ -1,0 +1,43 @@
+==Arabic==
+{{ar-rootbox|ك ف ي}}
+{{ety|ar|id=sufficiency|:root|ك ف ي<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|كِفَايَة}}
+
+===Noun===
+{{ar-noun|كِفَايَة|f}}
+
+# {{ar-verbal noun of|كَفَى|form=I}}
+# [[sufficiency]]
+# [[competence]]
+
+====Declension====
+{{ar-decl-noun|كِفَايَة}}
+
+====Descendants====
+* {{desc|az|kifayət|bor=1}}
+* {{desc|fa|کفایت|tr=kefâyat|bor=1}}
+** {{desc|bn|কেফায়ত|tr=kefayot}}
+** {{desc|hi|किफ़ायत}}
+* {{desc|ota|كفایت|bor=1}}
+** {{desc|tr|kifayet|bor=1}}
+* {{desc|uz|kifoya|bor=1}}
+
+===Adverb===
+{{ar-adv|كِفَايَة}}
+
+# [[enough]]
+
+==North Levantine Arabic==
+
+===Etymology===
+{{ety|apc|:inh|ar:كِفَايَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|apc|/k(ɪ).faː.je/}}
+
+===Adverb===
+{{apc-adverb|tr=kfāye}}
+
+# [[enough]]

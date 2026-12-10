@@ -216,7 +216,7 @@
 			"license": "CC BY-SA 4.0",
 			"usage": "verbatim",
 			"path": "data/third-party/wiktionary-roots",
-			"caveat": "Raw wikitext of 88 root appendix pages (12 pilot, 30 KA-05 wave 1, 20 wave 2, 26 wave 3) and of 28 Wiktionary entries of single words (lemmas/, for eight roots without an appendix page and for one word of a root that has one) at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
+			"caveat": "Raw wikitext of 99 root appendix pages (12 pilot, 30 KA-05 wave 1, 20 wave 2, 26 wave 3, 11 DZ-03) and of 50 Wiktionary entries of single words (lemmas/, for thirteen roots without an appendix page and for words of four roots that have one) at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
 		},
 		{
 			"id": "maqayis",

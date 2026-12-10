@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04 dan KA-05 gelombang 1 sampai 3 diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04, KA-05 gelombang 1 sampai 3, dan DZ-03 diimplementasikan**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
@@ -124,3 +124,9 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - 30 akar baru (463 cabang), sehingga ada 104 akar dan 1.579 cabang. Daftar dan slug: `KA05_WAVE3_ROOTS` di `src/lib/domain/roots/pilot-roots.ts`. Akar dipilih manual dari `data/roots/ka05-candidates.json` (dijalankan ulang) karena pemeringkat salah membaca sebagian akar (فيد sebagai `أفاد`, ندو sebagai `نادى`, لقي sebagai `لاقى`).
 - Aturan sumber sama dengan gelombang 2: halaman Appendix atau entri lema Wiktionary per kata, ditambah artikel Lane; `confidence` diturunkan untuk cabang satu sumber; akar tanpa sumber terbuka (حيي) tidak ditampilkan. Empat akar tanpa halaman Appendix (فيد، وقع، تجر، طفل) memakai 13 entri lema, dan satu entri lema (`ثلاجة`) melengkapi ثلج yang punya halaman Appendix; هتف tidak punya artikel Lane.
 - Pembagian kerja pemeriksaan bahasa berubah karena biaya: pemeriksaan yang bisa dicek ke referensi dikerjakan Sonnet dengan mencocokkan ke referensi; Fable hanya untuk butir yang tidak bisa diselesaikan referensi, satu agen sekali jalan. Rinciannya dan akar yang ditunda ada di [audit gelombang 3](../research/2026-12-09-keluarga-akar-ka05-gelombang-3-audit.md).
+
+## 11. Catatan DZ-03: akar kata doa dan dzikir (10 Desember 2026)
+
+- 16 akar baru (254 cabang) untuk kata bacaan doa dan dzikir ([doa-dzikir.md](./doa-dzikir.md) §3), sehingga ada 120 akar dan 1.833 cabang. Daftar dan slug: `DZ03_ROOTS` di `src/lib/domain/roots/pilot-roots.ts` (sbh، awdh، hll، slw، brk، twb، hwl، qwy، kfy، wqy، afw، wkl، hsb، zlm، mlk، qdr). Akar dari contoh rencana yang sudah ada (ذكر، غفر، حمد، كبر) tidak diulang.
+- Aturan sumber sama dengan gelombang sebelumnya; lima akar tanpa halaman Appendix (hll، slw، twb، kfy، wqy) memakai artikel Lane dan entri lema Wiktionary, dan tiga akar dengan artikel Lane pendek (qwy، wkl، mlk) juga memakai entri lema.
+- Arah makna wazan di `link` ditulis hanya bila arti sumber mengikuti arah umum wazannya, dan dinyatakan terang-terangan bila tidak. Pemeriksaan bahasa oleh Sonnet dengan referensi, tanpa Fable. Rincian dan celah: [audit DZ-03](../research/2026-12-10-keluarga-akar-dz03-audit.md).

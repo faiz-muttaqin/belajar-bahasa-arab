@@ -1,0 +1,17 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[forgiveness]]}}
+
+====Derived terms====
+;Verbs and verbal derivatives
+{{ar-verb forms|ع ف و|a|I=to obliterate, to eliminate the past mistakes, to forgive, to excuse, to desist|I-vn=pardon, forgiveness, remission of sins, amnesty, absolution|I-vn-head=عَفْو|X=to request a pardon; to resign|IV=to exempt|IV-vn=exemption|III=to heal (someone)}}
+
+;Nouns
+* {{l|ar|عَافِيَة}}
+
+===References===
+* {{R:ar:Wehr-3|عفو}}

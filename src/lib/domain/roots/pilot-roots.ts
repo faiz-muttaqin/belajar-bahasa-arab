@@ -161,12 +161,39 @@ export const KA05_WAVE3_ROOTS: readonly ListedRoot[] = [
 	{ root: 'قضي', slug: 'qdy', lane: 'قضى' }
 ];
 
-/** Every root with curated content: pilot, wave 1, wave 2, wave 3. */
+/**
+ * DZ-03: roots of the words of the daily supplications and dhikr (docs/plans/doa-dzikir.md §3) that
+ * had no root family yet, chosen by hand from the key words of those texts. Five of them have no
+ * Wiktionary appendix page and rest on Lane's article and the Wiktionary entries of single words;
+ * three more (قوي، وكل، ملك) have an appendix page and a short Lane article, and also get entries of single words.
+ * Lane writes the root هلل under the two-letter heading هل, and the roots قوي and كفي with a final ى.
+ */
+export const DZ03_ROOTS: readonly ListedRoot[] = [
+	{ root: 'سبح', slug: 'sbh' },
+	{ root: 'عوذ', slug: 'awdh' },
+	{ root: 'هلل', slug: 'hll', lane: 'هل', appendix: false, lemmas: ['هلل', 'تهليل'] },
+	{ root: 'صلو', slug: 'slw', appendix: false, lemmas: ['صلاة', 'مصلى', 'صلى'] },
+	{ root: 'برك', slug: 'brk' },
+	{ root: 'توب', slug: 'twb', appendix: false, lemmas: ['توبة', 'تواب', 'تاب'] },
+	{ root: 'حول', slug: 'hwl' },
+	{ root: 'قوي', slug: 'qwy', lane: 'قوى', lemmas: ['قوة', 'قوي'] },
+	{ root: 'كفي', slug: 'kfy', lane: 'كفى', appendix: false, lemmas: ['كفى', 'كاف', 'كفاية'] },
+	{ root: 'وقي', slug: 'wqy', lane: 'وقى', appendix: false, lemmas: ['وقاية', 'تقوى', 'وقى'] },
+	{ root: 'عفو', slug: 'afw' },
+	{ root: 'وكل', slug: 'wkl', lemmas: ['وكيل', 'توكل', 'متوكل'] },
+	{ root: 'حسب', slug: 'hsb' },
+	{ root: 'ظلم', slug: 'zlm' },
+	{ root: 'ملك', slug: 'mlk', lemmas: ['ملك', 'مالك', 'مملكة'] },
+	{ root: 'قدر', slug: 'qdr' }
+];
+
+/** Every root with curated content: pilot, KA-05 waves 1 to 3, then DZ-03. */
 export const ALL_ROOTS: readonly ListedRoot[] = [
 	...PILOT_ROOTS,
 	...KA05_WAVE1_ROOTS,
 	...KA05_WAVE2_ROOTS,
-	...KA05_WAVE3_ROOTS
+	...KA05_WAVE3_ROOTS,
+	...DZ03_ROOTS
 ];
 
 /** The roots whose Wiktionary appendix page is fetched and stored. */

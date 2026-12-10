@@ -1,0 +1,39 @@
+{{also|كفي}}
+==Arabic==
+{{ar-rootbox|ك ف ي}}
+{{ety|ar|id=to suffice|:root|ك ف ي<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|كَفَى}}
+
+===Verb===
+{{ar-verb|I.pass.vn:كِفَايَة}}
+
+# to be [[enough]] for {{qualifier|someone}}
+# to [[protect]]
+# to [[spare]]
+
+====Conjugation====
+{{ar-conj|I.pass.vn:كِفَايَة}}
+
+==South Levantine Arabic==
+{{ajp-root|ك ف ي}}
+
+===Etymology===
+{{rfe|ajp}}
+
+===Pronunciation===
+* {{ajp-IPA|kaffa<p:ˈkaf.fa>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-كَفّى.wav|a=al-Lidd}}
+
+===Verb===
+{{ajp-verb|head=كفّى|II|tr=kaffa|pres=بكفّي|prestr=bikaffi}}
+
+# to [[suffice]], to be [[enough]]
+#: {{uxa|ajp|[[كفى|بكفّي]]!|tr=bikaffi!|t=That's enough!}}
+
+====Conjugation====
+{{ajp-conj/2B|ك|ف|k|f}}
+
+====See also====
+* {{l|ajp|كافي|tr=kāfi|t=sufficient, enough}}

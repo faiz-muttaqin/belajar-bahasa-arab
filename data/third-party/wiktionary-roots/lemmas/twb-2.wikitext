@@ -1,0 +1,21 @@
+==Arabic==
+{{ar-rootbox|ت و ب}}
+
+===Etymology===
+{{ety|ar|id=forgiving|:root|ت و ب<id:root>|tree=1}}
+{{ar-characteristic adjective}} from the root {{ar-root|ت و ب}}.
+
+===Pronunciation===
+{{ar-pr|تَوَّاب}}
+* {{rhymes|ar|aːb|s=2}}
+
+===Adjective===
+{{ar-adj+|تَوَّاب}}
+
+# [[oft-forgiving]], [[acceptor|Acceptor]] of [[repentance|Repentance]] {{q|God}}
+#* {{RQ|ar|Quran|110|3|passage=فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ إِنَّهُ كَانَ '''تَوَّابًا'''|t=then glorify the praises of your Lord and seek His forgiveness, for certainly He is '''ever Accepting of Repentance'''.}}
+# [[oft-returning]], those who turn in repentance
+#* {{RQ|ar|Quran|2|222|passage=إِنَّ اللَّهَ يُحِبُّ '''التَّوَّابِينَ''' وَيُحِبُّ الْمُتَطَهِّرِينَ|t=Surely Allah loves those '''who always turn to Him in repentance''' and those who purify themselves.}}
+
+====Declension====
+{{ar-decl-adj|تَوَّاب|pl=smp}}

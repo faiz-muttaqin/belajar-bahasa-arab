@@ -1,0 +1,56 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=kingdom|:root|م ل ك<id:root>|tree=1}}
+{{ar-noun of place}} from the root {{ar-root|م ل ك}}. Cognate with {{cog|he|מַמְלָכָה|tr=mamlakhá}}.
+
+===Noun===
+{{ar-noun|مَمْلَكَة|f|pl=+,مَمَالِك}}
+
+# [[kingdom]]
+# {{lb|ar|taxonomy}} [[kingdom]]
+
+====Declension====
+{{ar-decl-noun|مَمْلَكَة|pl=مَمَالِك}}
+
+====Descendants====
+* {{desc|ckb|مەملەکەت|bor=1}}
+* {{desctree|fa-cls|مَمْلَکَت|bor=1|tr=mamlekat}}
+
+{{C|ar|Monarchy}}
+
+==Egyptian Arabic==
+{{arz-root|م ل ك}}
+
+===Etymology===
+{{ety|arz|:inh|ar:مَمْلَكَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|arz|/mam.la.ka/|[mæmˈlækæ]}}
+
+===Noun===
+{{arz-noun|g=f|tr=mamlaka|pl=ممالك|pltr=mamālik}}
+
+# [[kingdom]]
+
+===References===
+* {{R:arz:HindsBadawi|entry=م ل ك|page=832}}
+
+{{C|arz|Monarchy}}
+
+==South Levantine Arabic==
+{{ajp-root|م ل ك}}
+
+===Etymology===
+{{ety|ajp|:inh|ar:مَمْلَكَة|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|mamlake<p:ˈmam.la.ke>|mamlaka<p:ˈmam.la.ka>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-مملكة.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-noun|g=f|tr=mamlake|pl=ممالك|pltr=mamālek}}
+
+# [[kingdom]]
+
+{{c|ajp|Monarchy}}

@@ -1,0 +1,21 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare {{cog|akk|waklum|𒉺|tr=waklum}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to agency or trust
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|I=to entrust, assign, charge|II=to authorize, empower|III=to trust; to mutually trust|IV=to entrust, assign|V=to be appointed as agent; to act as agent; to guarantee; to depend on|VIII=to rely on; to trust in}}
+
+; Nouns
+* {{l|ar|وِكَالَة}}
+* {{l|ar|وَكِيل}}
+
+===References===
+* {{R:ar:Wehr-3|وكل}}

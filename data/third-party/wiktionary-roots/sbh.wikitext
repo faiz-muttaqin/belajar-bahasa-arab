@@ -1,0 +1,27 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# To be free of any [[imperfection]], to be [[perfect]]
+# Related to [[swimming]]
+
+====Derived terms====
+; Verbs:
+{{ar-verb forms
+|I=to [[swim]]
+|I-vn-head=سِبَاحَة,سَبْح
+|II=to [[glorify]], to [[praise]]
+|IV=to make (someone) [[swim]]
+}}
+
+; Nouns
+* {{l|ar|سُبْحَان}}
+* {{l|ar|سُبُّوح}}
+* {{l|ar|سَبُوح}}
+* {{l|ar|سَبَّاح}}
+* {{l|ar|سُبْحَة}}
+* {{l|ar|سُبُحَات}}
+* {{l|ar|مِسْبَحَة}}
+* {{l|ar|مَسْبَح}}

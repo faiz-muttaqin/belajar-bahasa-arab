@@ -1,0 +1,34 @@
+==Arabic==
+{{wp|ar:}}
+
+===Etymology===
+{{ar-rootbox|ص ل و}}
+{{ety|ar|id=prayer place|:root|ص ل و<id:root>|tree=1}}
+{{ar-noun of place}} from the verb {{m|ar|صَلَّى||to [[pray]]}}.
+
+===Pronunciation===
+{{ar-pr|مُصَلًّى}}
+** {{a|ary|Moroccan}} {{ary-IPA|mṣalla}}
+
+===Noun===
+{{ar-noun|مُصَلًّى|m|pl=+f}}
+
+# a place of [[prayer]], prayer hall, prayer room, [[oratory]]
+
+====Declension====
+{{ar-decl-noun|مُصَلًّى|pl=sfp}}
+
+====Descendants====
+{{top2}}
+* {{desc|az|müsəlla|bor=1}}
+* {{desctree|fa-cls|مُصَلَّا|bor=1}}
+* {{desc|en|musalla|bor=1}}
+* {{desc|ms|musala|bor=1}}
+** {{desc|id|musala}}
+** {{desc|mqs|musala|bor=1}}
+* {{desc|es|almozala|almuzala|almocela|bor=1}}
+* {{desc|sw|msala|bor=1}}
+* {{desc|tr|musalla|bor=1}}
+{{bottom}}
+
+{{C|ar|Islam|Places of worship}}

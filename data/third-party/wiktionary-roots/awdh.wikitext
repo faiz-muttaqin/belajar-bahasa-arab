@@ -1,0 +1,23 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[protection]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|u|I=to [[seek]] [[refuge]] or [[protection]]|I-ap=+
+|I-vn-head=عَوْذ،عِيَاذ،مَعَاذ|I-vn=
+|II=+
+|X=+
+}}
+
+; Nouns
+* {{l|ar|عَوْذ|g=m}}
+* {{l|ar|عِيَاذ|g=m}}
+* {{l|ar|مَعَاذ|g=m}}
+* {{l|ar|اِسْتِعَاذَة|g=m}}
+* {{l|ar|مَعَاذَة|g=f}}
+* {{l|ar|تَعْوِيذَة|g=f}}

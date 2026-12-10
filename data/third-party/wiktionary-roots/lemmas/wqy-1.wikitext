@@ -1,0 +1,46 @@
+==Arabic==
+{{ar-rootbox|و ق ي}}
+
+===Etymology===
+{{ety|ar|id=protection|:root|و ق ي<id:root>}}
+Derived from the {{ar-verbal noun|nocap=1}} of {{m|ar|وَقَى}}.
+
+===Pronunciation===
+{{ar-pr|وِقَايَة}}
+
+===Noun===
+{{ar-noun|وِقَايَة|f}}
+
+# {{ar-verbal noun of|وَقَى|form=I}}
+# [[protection]], [[guard]], [[preservation]], [[care]], [[solicitude]]
+#* {{quote-web
+|ar
+|date=2018 July 7
+|url=https://www.bbc.com/arabic/science-and-tech-44748747
+|archiveurl=https://web.archive.org/web/20250601000000*/https://www.bbc.com/arabic/science-and-tech-44748747
+|archivedate=2025 June 1
+|work={{w|BBC Arabic}}
+|passage=وَانْتَقَلَتْ تَجَارِبُ اللِّقَاحِ إِلَى الْمَرْحَلَةِ التَّالِيَةِ مِنَ الْإِجْرَاءَاتِ التَّجْرِيبِيَّةِ قَبْلَ الْمُوَافَقَةِ عَلَيْهِ، وَذٰلِكَ بَعْدَمَا أَثْبَتَ الْعَقَّارُ أَنَّهُ آمِنٌ عَلَى الْبَشَرِ، وَسَيَجْرِي اخْتِبَارُهُ عَلَى ٢٦٠٠ امْرَأَةٍ فِي جَنُوبِ أَفْرِيقِيَا لِبَحْثِ مَا إِذَا كَانَ سَيَنْجَحُ فِي الْ'''وِقَايَةِ''' مِنَ الْإِيدْزِ أَمْ لَا.
+|subst=وَان//وَ-ٱن,أَنَّهُ//أَنَّهُو,وَسَيَجْرِي اخ//وَ-سَيَجْرِ ٱخْ,رُهُ//رُهُو,٢٦٠٠//أَلْفَيْنِ وَ-سِتِّمِئَةِ,امْر//ٱمْر,لِبَح//لِ-بَح,فِي ال//فِ ٱلْ
+|t=The vaccine trials have moved on to the next stage of the experimental process before approval, after the drug proved safe for humans, and it will be tested on 2600 women in South Africa to determine whether or not it will succeed in '''preventing''' AIDS.
+}}
+
+====Declension====
+{{ar-decl-noun|وِقَايَة}}
+
+====Derived terms====
+{{col|ar
+|وِقَائِيّ
+|الْوِقَايَةُ خَيْرٌ مِنَ الْعِلَاجِ
+}}
+
+====Descendants====
+* {{desc|fa-cls|وقایت<tr:wiqāyat>|وقایه<tr:wiqāya>|bor=1}}
+* {{desc|ota|وقایه|bor=1}}
+** {{desc|tr|vikaye}}
+
+===References===
+* {{R:ar:Almaany}}
+* {{R:ar:Baalbaki}}
+* {{R:ar:Oxford}}
+* {{R:ar:Steingass}}

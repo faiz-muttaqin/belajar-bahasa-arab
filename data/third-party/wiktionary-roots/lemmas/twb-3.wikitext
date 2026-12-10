@@ -1,0 +1,101 @@
+{{also|تأب|تأت|پاپ|باب|بات|باپ|ثاب}}
+
+==Arabic==
+{{ar-rootbox|ت و ب}}
+
+===Etymology===
+{{ety|ar|:denominal|تَوْبَة|text=+|tree=1|doublet=ثَابَ}}
+
+===Pronunciation===
+{{ar-pr|تَابَ}}
+
+===Verb===
+{{ar-verb|I/a~u.ipass.vn:تَوْب,تَوْبَة,مَتَاب}}
+
+# to [[repent]], to be [[penitent]] {{+obj|ar|:إِلَى<to God> + :عَنْ/:مِنْ<of a sin>}}
+#: {{synonyms|ar|ثَابَ|رَجَعَ|آبَ|أَنَابَ|نَابَ}}
+#* {{RQ|ar|Quran|7|143|passage=فَلَمَّآ أَفَاقَ قَالَ سُبۡحَـٰنَكَ '''تُبۡتُ''' إِلَيۡكَ وَأَنَا۠ أَوَّلُ ٱلۡمُؤۡمِنِينَ|t=And when he (Moses) awoke, he said: "Exalted are You! '''I have repented''' to You, and I am the first of believers!"|subst=آ/ا,ۡ/ْ,وَأَنَا۠/وَأَنَ}}
+# to [[accept]] [[repentance]] {{+obj|ar|:عَلَى}}
+#* {{RQ|ar|Quran|4|17|passage=إِنَّمَا ٱلتَّوْبَةُ عَلَى اللَّهِ لِلَّذِينَ يَعْمَلُونَ ٱلسُّوءَ بِجَهَالَةٍ ثُمَّ يَتُوبُونَ مِن قَرِيبٍ فَأُولَٰئِكَ '''يَتُوبُ ٱللَّهُ عَلَيْهِمْ''' وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا}}
+
+====Conjugation====
+{{ar-conj|I/a~u.ipass.vn:تَوْب,تَوْبَة,مَتَاب}}
+
+====Derived terms====
+* {{l|ar|تَوَّاب}}
+
+{{C|ar|Religion|Theology}}
+
+==Gawar-Bati==
+
+===Etymology===
+{{bor+|gwt|fa|تاب}}.
+
+===Noun===
+{{head|gwt|noun|g=|tr=tāb}}
+
+# [[endurance]], [[tolerance]], [[patience]]
+
+==Persian==
+
+===Etymology 1===
+{{ety|fa|id=glow|:inh|ira-pro:*tāp-<ety:inh<iir-pro:*tāpás<ety:inh<ine-pro:*tep->>>>|text=++}}<ref>{{R:ira:Cheung|page=379}}</ref>
+
+====Pronunciation====
+{{fa-IPA|tāb|kbl=tāw|haz=tāw}}
+* {{audio|fa|Fa-تاب.ogg|a=Iran}}
+
+====Verb====
+{{head|fa|verb form|tr=tâb}}
+
+# {{verb form of|fa|تافتن|tr=tâftan||pres|stem|form|t=to glow, to be warm}}
+
+====Noun====
+{{fa-regional|تاب|تاب|тоб}}
+{{fa-noun|tr=tâb}}
+
+# [[heat]], [[warmth]]
+# [[glow]], [[radiance]]
+# [[burning]], [[illumination]]
+
+=====Related terms=====
+{{col|fa
+|آفتاب<tr:âftâb><t:sun, sunlight>
+|مهتاب<tr:mahtâb><t:moonlight>
+|تابه<tr:tâbe><t:frying pan>
+|تب<tr:tab><t:fever>
+}}
+
+===Etymology 2===
+{{inh+|fa|ira-pro||*tāp-}}, possibly from {{der|fa|ine-pro|*temp-}}, extended form of {{m|ine-pro|*ten-|t=to stretch}}.<ref>{{R:ira:Cheung|page=390}}</ref>
+
+====Verb====
+{{head|fa|verb form|tr=tâb}}
+
+# {{verb form of|fa|تافتن|tr=tâftan||pres|stem|form|t=to twist, to turn away}}
+
+====Noun====
+{{fa-noun|tr=tâb}}
+
+# [[swing]] (hanging seat)
+# {{lb|fa|poetic}} [[curly]] [[lock]] of [[hair]]
+
+===Etymology 3===
+{{rfe|fa}}
+
+====Noun====
+{{fa-regional|تاب|تاب|тоб}}
+{{fa-noun|tr=tâb}}
+
+# [[strength]], [[ability]]
+#* {{RQ:fa:Selim Divan|216
+|گفت و گوی او کنم تا صبح هر شب در خیال<br>'''تاب''' وصلش چون ندارم از خیال خود خوشم
+|گُفْت و گویِ او کُنَم تَا صُبْح هَر شَب دَر خَیَال<br>'''تَابِ''' وَصْلَش چُون نَ-دَارَم اَز خَیَالِ خْوَد خْوَشَم
+|Every night, I converse with her until dawn in my dreams;<br>As I do not have the '''strength''' to meet her, I am pleased with my dreams.
+}}
+
+====References====
+{{reflist}}
+
+====Further reading====
+* {{R:fa:Steingass|تاب}}

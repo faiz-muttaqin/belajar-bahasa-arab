@@ -1,0 +1,33 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare {{cog|aii|-}} {{aii-root|ܩ ܕ ܪ|nocat=1}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[preparing]], [[measuring]], [[aiming]], [[calculating]]
+# related to being [[powerful]], having [[ability]], or being [[capable]]
+
+====Derived terms====
+{{ar-verb forms|ق|د|ر|a|I=to have power over, to be equal to, to be up to (doing something), to be able to (do something)
+|I-vn-head=قُدْرَة,مَقْدُرَة,مَقْدَرَة,مَقْدِرَة
+|I2-pv=i|I2=to have power over, to be equal to, to be up to (doing something), to be able to (do something)
+|I2-vn-head=قَدَر
+|II=to determine, to fix, to estimate, to assess, to forecast, to foresee, to wager, to enable someone to something
+|IV=+
+|V=+
+|VIII=+}}
+
+; Nouns and adjectives
+* {{l|ar|قَادِر|t=powerful}}
+* {{l|ar|أَقْدَر|t=more powerful; most powerful}}
+* {{l|ar|قَدِير|t=possessing power, possessing strength, powerful, potent}}
+* {{l|ar|مِقْدَار|t=amount, quantity}}
+
+===See also===
+{{rootsee|ar}}
+
+===References===
+* {{cite-web|ar|work={{w|The Doha Historical Dictionary of Arabic}}|publisher={{w|Arab Center for Research and Policy Studies}}|accessdate=21 October 2026|url=https://www.dohadictionary.org/root/%D9%82%D8%AF%D8%B1|title=جذر قدر}}
