@@ -163,7 +163,7 @@ export const levels: readonly Level[] = [
 				'Membaca jadwal atau pengumuman berisi waktu dan jumlah; menyebut siapa melakukan apa, kapan dan berapa.',
 			hours: { min: 30, max: 50 },
 			vocabulary: '450 sampai 600 kata',
-			plannedBy: 'KB-02 dan KB-03'
+			plannedBy: 'KB-03 untuk kosakata tematik'
 		}
 	),
 	level(
