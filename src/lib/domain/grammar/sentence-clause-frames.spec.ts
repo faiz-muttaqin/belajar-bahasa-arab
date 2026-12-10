@@ -136,7 +136,7 @@ describe('D-05b/c registries stay complete, sourced and draft', () => {
 describe('D-05b cards that become interactive and cards that stay static', () => {
 	it('makes every original G-04 sentence card interactive', () => {
 		const ids = sentenceRules.flatMap((rule) => rule.examples.map((example) => example.id));
-		expect(ids).toHaveLength(18);
+		expect(ids).toHaveLength(22);
 		for (const id of ids) expect(canEditFrameExample('sentence', id), id).toBe(true);
 	});
 
@@ -166,8 +166,8 @@ describe('D-05b cards that become interactive and cards that stay static', () =>
 			'number-tamyiz'
 		])
 			expect(canEditFrameExample('clause', id), id).toBe(true);
-		// Together with the eight cards above, all 16 original G-05 cards are interactive.
-		expect(clauseRules.flatMap((rule) => rule.examples)).toHaveLength(16);
+		// Together with the eight cards above, all 20 original G-05 cards are interactive.
+		expect(clauseRules.flatMap((rule) => rule.examples)).toHaveLength(20);
 		for (const rule of clauseRules)
 			for (const example of rule.examples)
 				expect(canEditFrameExample('clause', example.id), example.id).toBe(true);
@@ -638,7 +638,8 @@ describe('D-05b/c lineage: forms come from recorded data', () => {
 			readFileSync('docs/data/dynamic-clauses-d05bc-audit.md', 'utf8') +
 			readFileSync('docs/data/g05-static-card-frames-audit.md', 'utf8') +
 			readFileSync('docs/data/dynamic-paradigm-frames-audit.md', 'utf8') +
-			readFileSync('docs/data/dynamic-remaining-audit.md', 'utf8');
+			readFileSync('docs/data/dynamic-remaining-audit.md', 'utf8') +
+			readFileSync('docs/data/kb04-contoh-audit.md', 'utf8');
 		for (const kind of ['sentence', 'clause'] as const)
 			for (const frame of frameRegistry(kind))
 				expect(audit, frame.id).toContain('`' + frame.id + '`');

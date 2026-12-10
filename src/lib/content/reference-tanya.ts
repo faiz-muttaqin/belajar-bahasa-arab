@@ -6,8 +6,8 @@ export const questionWords: ReferenceTableData = {
 	caption: 'Delapan kata tanya yang paling sering dipakai.',
 	reviewStatus: 'draft',
 	sources: [
-		'https://corpus.quran.com/documentation/interrogative.jsp',
-		'https://madinaharabic.com/free-content/grammar'
+		'https://madinaharabic.com/free-content/grammar/lesson-41/part-1',
+		'https://madinaharabic.com/free-content/grammar/lesson-42/part-1'
 	],
 	columns: [
 		{ key: 'arabic', label: 'Bentuk', lang: 'ar', hideable: true },
@@ -26,7 +26,7 @@ export const questionWords: ReferenceTableData = {
 			'كَمْ',
 			'berapa',
 			'كَمْ كِتَابًا عِنْدَكَ؟',
-			'Berapa buku yang kamu punya? Kata benda sesudah كَمْ berakhiran tanwin fathah.'
+			'Berapa buku yang kamu punya? Bila yang ditanyakan jumlah benda, benda itu umumnya tidak bertanda tertentu dan berakhiran tanwin fathah. Bila yang ditanyakan besaran seperti umur, kata sesudahnya bertanda tertentu atau dimiliki dan berharakat damma, seperti كَمْ عُمْرُكَ؟.'
 		],
 		[
 			'hal',

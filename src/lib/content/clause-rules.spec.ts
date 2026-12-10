@@ -7,7 +7,7 @@ import {
 } from './clause-rules.js';
 
 describe('G-05: connected clauses and syntax', () => {
-	it('covers six grouped topics with 16 sourced examples in draft status', () => {
+	it('covers six grouped topics with 20 sourced examples in draft status', () => {
 		expect(clauseRules.map((rule) => rule.id)).toEqual([
 			'coordination',
 			'relative-clauses',
@@ -16,7 +16,7 @@ describe('G-05: connected clauses and syntax', () => {
 			'contrast',
 			'adjuncts'
 		]);
-		expect(clauseRules.map((rule) => rule.examples.length)).toEqual([3, 3, 3, 2, 2, 3]);
+		expect(clauseRules.map((rule) => rule.examples.length)).toEqual([3, 3, 3, 4, 4, 3]);
 		expect(clauseRules.every((rule) => rule.reviewStatus === 'draft')).toBe(true);
 		expect(validateClauseRules(clauseRules)).toEqual([]);
 	});

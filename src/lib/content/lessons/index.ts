@@ -1,8 +1,10 @@
+import { angkaWaktuLesson } from './angka-waktu.js';
 import { beginnerLessons } from './beginner.js';
 import { numberLesson } from './document-reading.js';
 import { foundationLessons } from './foundation.js';
 import { sentenceReadingLessons } from './sentence-reading.js';
 import { intermediateLessons } from './intermediate.js';
+import { kataTanyaLesson } from './kata-tanya.js';
 import { validateLessons, type LessonSummary, type LessonTrack } from './types.js';
 import { wordClassesLesson } from './word-classes.js';
 import type { ProgressLesson } from '#lib/progress/lessons.js';
@@ -26,7 +28,11 @@ import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 const lessons = [
 	...foundationLessons,
 	...beginnerLessons.flatMap((lesson) =>
-		lesson.id === 'lesson-u3-01' ? [lesson, wordClassesLesson] : [lesson]
+		lesson.id === 'lesson-u3-01'
+			? [lesson, wordClassesLesson, kataTanyaLesson]
+			: lesson.id === 'lesson-u8-01'
+				? [lesson, angkaWaktuLesson]
+				: [lesson]
 	),
 	...sentenceReadingLessons,
 	numberLesson,

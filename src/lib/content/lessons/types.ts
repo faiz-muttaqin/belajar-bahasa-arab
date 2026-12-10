@@ -9,6 +9,7 @@ type RelatedPage =
 	| 'rujukan/isim/'
 	| 'rujukan/kata-tanya/'
 	| 'rujukan/bacaan-shalat/'
+	| 'kaidah/klausa/'
 	| 'rujukan/'
 	| 'sharaf/'
 	| 'kosakata/'

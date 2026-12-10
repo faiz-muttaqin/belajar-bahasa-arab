@@ -679,6 +679,105 @@ export const clauseRules: readonly ClauseRule[] = [
 				],
 				translation: 'Murid itu tidak hadir karena sakit.',
 				explanation: 'بِسَبَبِ الْمَرَضِ adalah frasa sebab; الْمَرَضِ majrūr sebagai muḍāf ilaih.'
+			},
+			{
+				id: 'because-school-big',
+				spans: [
+					{
+						id: 'main',
+						kind: 'main',
+						note: 'Keadaan utama',
+						tokens: [
+							{
+								arabic: 'الطَّالِبُ',
+								gloss: 'murid itu',
+								role: 'Mubtada',
+								irab: 'raf',
+								marker: 'ḍamma'
+							},
+							{ arabic: 'فَرِحٌ', gloss: 'senang', role: 'Khabar', irab: 'raf', marker: 'tanwin ḍamm' }
+						]
+					},
+					{
+						id: 'link',
+						kind: 'link',
+						note: 'لِـ + أَنَّ memperkenalkan sebab',
+						tokens: [{ arabic: 'لِأَنَّ', gloss: 'karena', role: 'Harf ta‘līl + nāsikh' }]
+					},
+					{
+						id: 'reason',
+						kind: 'reason',
+						note: 'Jumlah sebab',
+						tokens: [
+							{
+								arabic: 'الْمَدْرَسَةَ',
+								gloss: 'sekolah itu',
+								role: 'Ism anna',
+								irab: 'nasb',
+								marker: 'fatḥa'
+							},
+							{
+								arabic: 'كَبِيرَةٌ',
+								gloss: 'besar',
+								role: 'Khabar anna',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					}
+				],
+				translation: 'Murid itu senang karena sekolah itu besar.',
+				explanation:
+					'Ism anna الْمَدْرَسَةَ manṣūb dan khabar-nya كَبِيرَةٌ marfū‘; khabar feminin mengikuti ism feminin.'
+			},
+			{
+				id: 'because-teacher-book',
+				spans: [
+					{
+						id: 'main',
+						kind: 'main',
+						note: 'Keadaan utama',
+						tokens: [
+							{
+								arabic: 'الْمُدَرِّسُ',
+								gloss: 'guru itu',
+								role: 'Mubtada',
+								irab: 'raf',
+								marker: 'ḍamma'
+							},
+							{ arabic: 'فَرِحٌ', gloss: 'senang', role: 'Khabar', irab: 'raf', marker: 'tanwin ḍamm' }
+						]
+					},
+					{
+						id: 'link',
+						kind: 'link',
+						note: 'لِـ + أَنَّ memperkenalkan sebab',
+						tokens: [{ arabic: 'لِأَنَّ', gloss: 'karena', role: 'Harf ta‘līl + nāsikh' }]
+					},
+					{
+						id: 'reason',
+						kind: 'reason',
+						note: 'Jumlah sebab',
+						tokens: [
+							{
+								arabic: 'الْكِتَابَ',
+								gloss: 'buku itu',
+								role: 'Ism anna',
+								irab: 'nasb',
+								marker: 'fatḥa'
+							},
+							{
+								arabic: 'جَدِيدٌ',
+								gloss: 'baru',
+								role: 'Khabar anna',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					}
+				],
+				translation: 'Guru itu senang karena buku itu baru.',
+				explanation: 'Ism anna الْكِتَابَ manṣūb dan khabar-nya جَدِيدٌ marfū‘; keduanya maskulin tunggal.'
 			}
 		],
 		exercise: {
@@ -796,6 +895,118 @@ export const clauseRules: readonly ClauseRule[] = [
 				],
 				translation: 'Pelajaran itu panjang, tetapi bermanfaat.',
 				explanation: 'Dhamir ـهُ pada لَكِنَّهُ berfungsi sebagai ism lakinna; مُفِيدٌ tetap marfū‘.'
+			},
+			{
+				id: 'but-room',
+				spans: [
+					{
+						id: 'main',
+						kind: 'main',
+						note: 'Informasi pertama',
+						tokens: [
+							{
+								arabic: 'الْغُرْفَةُ',
+								gloss: 'ruangan itu',
+								role: 'Mubtada',
+								irab: 'raf',
+								marker: 'ḍamma'
+							},
+							{
+								arabic: 'صَغِيرَةٌ',
+								gloss: 'kecil',
+								role: 'Khabar',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					},
+					{
+						id: 'link',
+						kind: 'link',
+						note: 'Harf nāsikh untuk kontras',
+						tokens: [{ arabic: 'لَكِنَّ', gloss: 'tetapi', role: 'Harf nāsikh' }]
+					},
+					{
+						id: 'contrast',
+						kind: 'contrast',
+						note: 'Informasi pembanding',
+						tokens: [
+							{
+								arabic: 'الْمَدْرَسَةَ',
+								gloss: 'sekolah itu',
+								role: 'Ism lakinna',
+								irab: 'nasb',
+								marker: 'fatḥa'
+							},
+							{
+								arabic: 'كَبِيرَةٌ',
+								gloss: 'besar',
+								role: 'Khabar lakinna',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					}
+				],
+				translation: 'Ruangan itu kecil, tetapi sekolah itu besar.',
+				explanation:
+					'لَكِنَّ menashabkan الْمَدْرَسَةَ; khabar-nya كَبِيرَةٌ marfū‘ dan feminin mengikuti الْمَدْرَسَةَ.'
+			},
+			{
+				id: 'but-school-house',
+				spans: [
+					{
+						id: 'main',
+						kind: 'main',
+						note: 'Informasi pertama',
+						tokens: [
+							{
+								arabic: 'الْمَدْرَسَةُ',
+								gloss: 'sekolah itu',
+								role: 'Mubtada',
+								irab: 'raf',
+								marker: 'ḍamma'
+							},
+							{
+								arabic: 'صَغِيرَةٌ',
+								gloss: 'kecil',
+								role: 'Khabar',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					},
+					{
+						id: 'link',
+						kind: 'link',
+						note: 'Harf nāsikh untuk kontras',
+						tokens: [{ arabic: 'لَكِنَّ', gloss: 'tetapi', role: 'Harf nāsikh' }]
+					},
+					{
+						id: 'contrast',
+						kind: 'contrast',
+						note: 'Informasi pembanding',
+						tokens: [
+							{
+								arabic: 'الْبَيْتَ',
+								gloss: 'rumah itu',
+								role: 'Ism lakinna',
+								irab: 'nasb',
+								marker: 'fatḥa'
+							},
+							{
+								arabic: 'كَبِيرٌ',
+								gloss: 'besar',
+								role: 'Khabar lakinna',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
+						]
+					}
+				],
+				translation: 'Sekolah itu kecil, tetapi rumah itu besar.',
+				explanation:
+					'لَكِنَّ menashabkan الْبَيْتَ; khabar-nya كَبِيرٌ marfū‘ dan maskulin, mengikuti ism-nya.'
 			}
 		],
 		exercise: {

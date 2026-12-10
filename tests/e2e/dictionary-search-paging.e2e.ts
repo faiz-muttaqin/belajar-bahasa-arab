@@ -25,12 +25,33 @@ async function serveWideIndex(
 	});
 }
 
+/**
+ * Opens the dictionary and waits until the page has hydrated. Going offline or typing earlier
+ * races with hydration: with the JavaScript chunks cut off the input does nothing and the status
+ * stays empty. The probe is client-side only (it filters the pilot by register), so it makes no
+ * request to the dictionary files and leaves every loader cache empty.
+ */
+async function gotoKamus(page: Page) {
+	await page.goto('/sharaf/kamus/');
+	const register = page.getByLabel('Register');
+	// Before hydration the choice is applied to the DOM only and then reset by the framework, so
+	// the probe is repeated until the page itself reacts to it.
+	await expect(async () => {
+		await register.selectOption('historical');
+		await expect(page.getByRole('heading', { name: '1 lema', exact: true })).toBeVisible({
+			timeout: 500
+		});
+	}).toPass({ timeout: 15_000 });
+	await register.selectOption('all');
+	await expect(page.getByRole('heading', { name: '5 lema', exact: true })).toBeVisible();
+}
+
 test('a broad query shows the first page and loads the rest from a keyboard-reachable button', async ({
 	page
 }) => {
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('ك');
 	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
 	await expect(page.locator('#dictionary-status')).toContainText('Mungkin masih ada hasil lain');
@@ -67,7 +88,7 @@ test('a narrow query on the wide index needs no paging and finds the one match',
 }) => {
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('zzunik');
 	await expect(page.getByRole('heading', { name: '1 lema', exact: true })).toBeVisible();
 	await expect(page.getByRole('button', { name: 'Muat hasil berikutnya' })).toHaveCount(0);
@@ -82,7 +103,7 @@ test('losing the connection keeps shown results and offers a retry that resumes'
 }) => {
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('ك');
 	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
 
@@ -108,7 +129,7 @@ test('a first search that fails offline falls back to the pilot and recovers on 
 }) => {
 	const state = { failing: true, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await context.setOffline(true);
 	await page.getByRole('searchbox').fill('kantor');
 	await expect(page.locator('#dictionary-status')).toContainText('koneksi internet');
@@ -149,7 +170,7 @@ test('the generated pilot index is a tiny manifest plus buckets, and shards load
 	page.on('request', (request) => {
 		if (request.url().includes('/dictionary-generated/')) requests.push(request.url());
 	});
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	expect(requests).toEqual([]);
 	const manifest = await page.evaluate(async () => {
 		const response = await fetch('/data/dictionary-generated/manifest-v2.json');
@@ -165,7 +186,7 @@ test('a search paused at the shard limit with no result yet never says nothing m
 }) => {
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state, 'tests/e2e/.generated/dictionary-crowded');
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('antor');
 	await expect(page.getByRole('heading', { name: 'Belum ada lema yang ditemukan' })).toBeVisible();
 	await expect(page.locator('#dictionary-status')).toContainText('Pencarian belum selesai');
@@ -182,7 +203,7 @@ test('a search paused at the shard limit with no result yet never says nothing m
 test('a missing file after a redeploy offers a restart from the first page', async ({ page }) => {
 	const state = { failing: false, missing: false, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('ك');
 	await expect(page.getByRole('heading', { name: '20 lema pertama' })).toBeVisible();
 
@@ -211,7 +232,7 @@ test('a failed continuation with no results yet does not claim results stayed', 
 }) => {
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state, 'tests/e2e/.generated/dictionary-crowded');
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('antor');
 	await expect(page.getByRole('heading', { name: 'Belum ada lema yang ditemukan' })).toBeVisible();
 	state.failing = true;
@@ -241,7 +262,7 @@ test('changing the query cancels the shard downloads of the superseded search', 
 			body: await readFile('tests/e2e/.generated/dictionary-crowded/' + name, 'utf8')
 		});
 	});
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	await page.getByRole('searchbox').fill('antor');
 	await expect.poll(() => held.length).toBeGreaterThan(0);
 	await page.getByRole('searchbox').fill('zzz');
@@ -256,7 +277,7 @@ test('search still works in browsers without AbortSignal.any (iOS 16.4, Chrome 1
 	});
 	const state = { failing: false, requests: [] as string[] };
 	await serveWideIndex(page, state);
-	await page.goto('/sharaf/kamus/');
+	await gotoKamus(page);
 	expect(await page.evaluate(() => typeof (AbortSignal as { any?: unknown }).any)).toBe(
 		'undefined'
 	);
