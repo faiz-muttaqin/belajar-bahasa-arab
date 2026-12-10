@@ -9,13 +9,7 @@
  * or is marked `rootPending` when DZ-03 plans the family but it does not exist yet. Other
  * roots are given as letters only.
  */
-import type {
-	Dalil,
-	HadithBook,
-	Supplication,
-	SupplicationGroup,
-	SupplicationWord
-} from '#lib/domain/dalil/types.js';
+import type { Dalil, HadithBook, Supplication, SupplicationWord } from '#lib/domain/dalil/types.js';
 
 const hadith = (book: HadithBook, number: string, role: 'teks' | 'konteks' = 'teks'): Dalil => ({
 	kind: 'hadith',
@@ -51,7 +45,7 @@ const pending = (root: string, note?: string): Opts => ({
 });
 const letters = (root: string, note?: string): Opts => ({ root, ...(note ? { note } : {}) });
 
-type Entry = Omit<Supplication, 'reviewStatus' | 'awaitsUstadz'> & { alsoIn?: SupplicationGroup[] };
+type Entry = Omit<Supplication, 'reviewStatus' | 'awaitsUstadz'>;
 const entry = (e: Entry): Entry & { reviewStatus: 'draft'; awaitsUstadz: true } => ({
 	...e,
 	reviewStatus: 'draft',

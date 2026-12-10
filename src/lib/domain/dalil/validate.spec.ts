@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { DalilSources, Supplication } from './types.js';
+import type { DalilSources, Supplication, SupplicationWord } from './types.js';
 import { pendingRoots, publishable, quranText, validateSupplications } from './validate.js';
 
 const sources: DalilSources = {
@@ -73,7 +73,13 @@ describe('dalil validator', () => {
 		expect(issuesOf({ ...quran, arabic: 'قُلْ هُوَ ٱللَّهُ وَاحِدٌ' }).join()).toMatch(/does not match/);
 	});
 	it('rejects a word that links to an unknown root or lemma', () => {
-		const word = base.words[0];
+		const word: SupplicationWord = {
+			surface: 'الْحَمْدُ',
+			gloss: 'segala puji',
+			root: 'حمد',
+			rootFamilySlug: 'hmd',
+			lemma: 'حَمْد'
+		};
 		expect(issuesOf({ ...base, words: [{ ...word, rootFamilySlug: 'xxx' }] }).join()).toMatch(
 			/unknown root/
 		);

@@ -1,3 +1,4 @@
+import { HADITH_BOOK_LABELS } from './types.js';
 import type { Dalil, DalilSources, SourceHadith, Supplication, SupplicationWord } from './types.js';
 
 /** The basmala that the Tanzil file prints in front of ayah 1 of every surah except 1 and 9. */
@@ -150,3 +151,12 @@ export const pendingRoots = (entries: readonly Supplication[]) => {
 			}
 	return pending;
 };
+
+/** The number as sunnah.com prints it: the source's `713.01` is `713a` there. */
+export const sunnahNumber = (number: string) =>
+	number.replace(/\.(\d{2})$/, (_, n: string) => String.fromCharCode(96 + Number(n)));
+
+export const hadithLabel = (book: keyof typeof HADITH_BOOK_LABELS, number: string) =>
+	`${HADITH_BOOK_LABELS[book]} ${sunnahNumber(number)}`;
+export const hadithHref = (book: string, number: string) =>
+	`https://sunnah.com/${book}:${sunnahNumber(number)}`;

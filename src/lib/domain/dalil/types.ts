@@ -73,6 +73,8 @@ export type Supplication = {
 	/** Stable, for example `doa-bangun-tidur`. */
 	id: string;
 	group: SupplicationGroup;
+	/** Other groups the reading also belongs to (shown as a remark, listed once). */
+	alsoIn?: readonly SupplicationGroup[];
 	/** When it is read, in the words of the dalil as far as possible. */
 	occasion: string;
 	title: string;

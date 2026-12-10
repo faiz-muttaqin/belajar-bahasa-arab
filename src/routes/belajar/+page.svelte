@@ -47,6 +47,12 @@
 	>
 		Bacaan dokumen formal: pengumuman, surat, jadwal, formulir, berita
 	</a>
+	<a
+		href={resolve('doa/')}
+		class="inline-flex min-h-11 items-center font-medium text-primary underline"
+	>
+		Doa harian dan dzikir berdalil
+	</a>
 </aside>
 
 <a
