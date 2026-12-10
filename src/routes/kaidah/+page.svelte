@@ -163,7 +163,7 @@
 					{i + 1} · {rule.kind === 'frasa' ? 'Frasa' : 'Kalimat lengkap'}
 				</span>
 				<ArabicText text={rule.arabicTerm} />
-				<JenjangBadge level={kaidahLevels['g01.' + rule.id] as LevelId} to="belajar" />
+				<JenjangBadge level={kaidahLevels['g01.' + rule.id] as LevelId} />
 			</div>
 			<h2 id="{rule.id}-title" class="text-2xl font-semibold">{rule.title}</h2>
 			<p class="max-w-3xl">{rule.summary}</p>

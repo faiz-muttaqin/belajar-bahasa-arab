@@ -1,6 +1,24 @@
 import { readFile } from 'node:fs/promises';
 import { expect, test, type Page } from '@playwright/test';
 
+/** Every run of Arabic letters inside the scope sits in an element with lang="ar" and dir="rtl". */
+async function arabicOutsideLangAr(page: Page, selector: string) {
+	return page.evaluate((scope) => {
+		const root = document.querySelector(scope);
+		if (!root) return ['scope missing'];
+		const bad: string[] = [];
+		const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+		for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+			const text = node.textContent ?? '';
+			if (!/\p{Script=Arabic}/u.test(text)) continue;
+			const holder = node.parentElement?.closest('[lang]');
+			if (holder?.getAttribute('lang') !== 'ar' || holder.getAttribute('dir') !== 'rtl')
+				bad.push(text.trim().slice(0, 40));
+		}
+		return bad;
+	}, selector);
+}
+
 const overflow = () => document.documentElement.scrollWidth - document.documentElement.clientWidth;
 async function noOverflow(page: Page) {
 	expect(await page.evaluate(overflow)).toBeLessThanOrEqual(0);
@@ -43,7 +61,7 @@ for (const width of [320, 375, 1280]) {
 			await expect(page.locator('[data-jenjang-card="L9"]')).toContainText('tidak diusulkan');
 			// Checkpoints sit in a native disclosure that works without JavaScript.
 			const l1 = page.locator('[data-jenjang-card="L1"]');
-			await l1.getByText('Isi dan titik cek', { exact: true }).click();
+			await l1.getByText('Isi, titik cek, jam dan langkah', { exact: true }).click();
 			await expect(l1.getByText('Titik cek usulan')).toBeVisible();
 			await expect(l1).toContainText('30 sampai 50 jam');
 			await noOverflow(page);
@@ -58,6 +76,13 @@ for (const width of [320, 375, 1280]) {
 			await expect(page).toHaveURL(/\/belajar\/#jenjang-l2$/);
 			await expect(page.locator('#jenjang-l2')).toBeInViewport();
 			await expect(page.locator('[data-stage-jenjang="stage-4"]')).toContainText('L2 sampai L6');
+			await expect(page.locator('[data-stage-jenjang="stage-4"]')).toContainText(
+				'satu tahap dapat mencakup beberapa jenjang'
+			);
+			// Steps that leave their stage's level carry a visible note.
+			await expect(page.locator('#step-u9-06 [data-jenjang-note]')).toContainText('L2');
+			await expect(page.locator('#step-u4 [data-jenjang-note]')).toContainText('ḍamīr munfaṣil');
+			expect(await arabicOutsideLangAr(page, '[data-jenjang-overview]')).toEqual([]);
 		});
 
 		test('/kaidah/ groups every kaidah by level and links to its section', async ({ page }) => {
@@ -73,12 +98,40 @@ for (const width of [320, 375, 1280]) {
 			// The G-01 sections carry a level badge.
 			await expect(page.locator('#idafah [data-jenjang]')).toHaveText(/Jenjang L2/);
 			await noOverflow(page);
+			// Arabic in kaidah titles (ruba‘i, tamyiz numbers) and notes is tagged lang="ar" dir="rtl".
+			expect(await arabicOutsideLangAr(page, '[data-kaidah-jenjang]')).toEqual([]);
+			await expect(
+				page.locator('[data-kaidah-link="g02.ruba-i-mujarrad"] [lang="ar"]')
+			).toHaveCount(1);
+			await expect(page.locator('[data-kaidah-note="g03.jumlah-dan-gender"]')).toContainText('L5');
 			await page.locator('[data-kaidah-link="g04.verbal"]').click();
 			await expect(page).toHaveURL(/\/kaidah\/kalimat\/#verbal$/);
 			await expect(page.locator('#verbal')).toBeVisible();
 		});
 	});
 }
+
+test.describe('KB-01 phone width', () => {
+	test.use({ javaScriptEnabled: false, viewport: { width: 320, height: 800 } });
+
+	test('the level overview sits below the roadmap and stays short', async ({ page }) => {
+		await page.goto('/belajar/');
+		const geometry = await page.evaluate(() => {
+			const stage = document.querySelector('[data-roadmap-stage]')!.getBoundingClientRect();
+			const overview = document.querySelector('[data-jenjang-overview]')!.getBoundingClientRect();
+			return {
+				stageTop: stage.top + scrollY,
+				overviewTop: overview.top + scrollY,
+				height: overview.height
+			};
+		});
+		expect(geometry.overviewTop).toBeGreaterThan(geometry.stageTop);
+		expect(geometry.height).toBeLessThan(4500);
+		await page.getByRole('link', { name: 'Lihat jenjang L0 sampai L9' }).click();
+		await expect(page).toHaveURL(/#jenjang$/);
+		await expect(page.locator('#jenjang')).toBeInViewport();
+	});
+});
 
 test.describe('KB-01 with JavaScript', () => {
 	test.use({ viewport: { width: 375, height: 812 } });

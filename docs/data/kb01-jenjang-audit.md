@@ -28,9 +28,19 @@ Semua butir putaran 1 selesai. Temuan baru yang diterapkan:
 - Catatan `g03.muannath-salim`, `g05.coordination`, `step-u3-02`, `CB-16`, `step-u9-05` dan `g02.amal-*` diberi label asumsi penyusun dan dasar di riset.
 - Inversi prasyarat `CB-16` (L1, prasyarat lunak di L2 dan L4) dan arti `CR-03` sebagai rujukan pada kaidah L2 dan L4 dicatat.
 
+## Putaran 3 (setelah tinjauan PR)
+
+Tinjauan PR menemukan huruf Arab pada judul kaidah tanpa `lang="ar"`, daftar kaidah yang dibuat ulang, catatan pemetaan yang tidak tampil, klaim "satu-satunya inversi" yang salah (ada tiga: CB-16 ke CB-07, CB-16 ke CB-14, `g02.tashrif-lughawi` ke `g02.akar-dan-wazan`), langkah `step-u4` tanpa catatan, dan ringkasan jenjang yang mendorong peta jauh ke bawah di ponsel. Diperbaiki: judul lewat `MixedText` dengan uji e2e Arab berlang `ar`; daftar kaidah diturunkan dari registry G-06; catatan tampil pada langkah dan kaidah; uji unit mendeteksi inversi prasyarat dan hanya menerima daftar `allowedInversions`; ringkasan dipindah di bawah peta dengan kartu berdisclosure.
+
+Pemeriksaan Sonnet putaran 3 atas teks yang berubah:
+
+- Catatan `g05.tamyiz-numbers` dan `g03.zharf-makan-zaman` salah menggambarkan isi kaidah; ditulis ulang dengan isi sebenarnya dan label asumsi.
+- Catatan `step-u4`, `step-u9-04`, `g02.masdar-vs-fiil` dan `g05.coordination` diberi dasar riset 4.3 dan label asumsi. Pengenal internal dihapus dari teks yang tampil.
+- Pengantar daftar kaidah menyebut jenjang kosong tidak ditampilkan; teks tahap tidak lagi menyiratkan tiap langkah punya catatan; ringkasan L9 mengikuti riset.
+- Tidak diterapkan: memindahkan `g02.masdar-vs-fiil` ke L4 (tetap L6, berlabel asumsi); "isim maushul" di deskripsi meta `/kaidah/klausa/` (di luar perubahan ini).
+
 Tidak diterapkan:
 
-- Tautan ke `docs/plans/kurikulum-berjenjang.md` di `jenjang.ts` baru berfungsi setelah PR #123 masuk main.
 - Setelah putaran 2 tidak ada putaran ketiga; perubahannya diperiksa lewat uji unit pemetaan dan e2e.
 
 ## Batas klaim

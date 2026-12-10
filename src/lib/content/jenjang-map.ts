@@ -203,35 +203,72 @@ export const msaTopicLevels: Readonly<Record<string, LevelId>> = {
 	social: 'L1'
 };
 
-/** Catatan untuk butir yang isinya melewati batas jenjang; hanya yang mencolok. */
+/** Catatan untuk butir yang isinya melewati batas jenjang. Tampil ke pelajar, jadi tanpa ID internal. */
 export const mappingNotes: Readonly<Record<string, string>> = {
 	'step-u1':
 		'Bacaan shalat adalah pintu masuk proyek (ADR-004 D-4); madrasah tidak memulai dari shalat, jadi langkah ini dikelompokkan ke L1.',
-	'step-u9-05':
-		'Berada di Tahap 4 tetapi isinya (keluarga akar) adalah bahan sharaf sistematis, jadi dikelompokkan ke L6. Ini asumsi penyusun: riset 3.4 hanya menyebut keluarga akar sebagai perluasan kosakata L6.',
-	'step-u9-06': 'Berada di Tahap 4 tetapi mengenali mufrad, mutsanna dan jamak adalah bahan L2.',
-	'step-u9-04': 'Kalimat pasif (ma‘lūm dan majhūl) adalah bahan L5 pada riset.',
-	'step-u6': 'Berada di Tahap 3 tetapi kata tunjuk feminin adalah bahan L1 pada riset.',
+	'step-u4':
+		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1 (ḍamīr munfaṣil) dan L2 (lokasi). Dikelompokkan ke L2 sebagai asumsi penyusun karena langkahnya juga memuat bahan L2; akibatnya L1 belum punya langkah khusus untuk ḍamīr munfaṣil.',
+	'step-u6': 'Langkah ini ada di Tahap 3, tetapi kata tunjuk feminin adalah bahan L1 pada riset.',
 	'step-u3-02':
-		'Mengenal tiga jenis kata (isim, fi‘il, ḥarf) di L1 adalah asumsi penyusun: riset menaruh taqsim al-kalimah di MA X bab 1 dan aqsām al-kalimah yang rinci di L7.',
+		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1. Pembagian kalimah yang rinci (aqsām al-kalimah) adalah bahan L7; mengenal tiga jenis kata saja dikelompokkan ke L1.',
+	'step-u9-03':
+		'Klausa yang menjelaskan memakai alladzī dan allatī (isim mawṣūl), bahan L5 pada riset kurikulum (bagian 3.2 dan 4.3). Langkah ini ada di Tahap 4 yang dimulai di L4.',
+	'step-u9-04':
+		'Riset kurikulum (bagian 3.2) menaruh ma‘lūm dan majhūl di L5, sedangkan bagian 4.3 menaruh langkah ini di L4. Dikelompokkan ke L5 mengikuti bagian 3.2, sebagai asumsi penyusun.',
+	'step-u9-05':
+		'Langkah ini ada di Tahap 4, tetapi isinya (keluarga akar) adalah bahan sharaf sistematis. Riset kurikulum menyebut keluarga akar sebagai perluasan kosakata L6 (bagian 3.4) dan menaruh langkah ini di L4 sebagai tashrif untuk membaca (bagian 4.3). Dikelompokkan ke L6 sebagai asumsi penyusun.',
+	'step-u9-06':
+		'Langkah ini ada di Tahap 4, tetapi mengenali mufrad, mutsanna dan jamak adalah bahan L2.',
 	'CB-16':
-		'Mengenal tiga jenis kata di L1 adalah asumsi penyusun: riset menaruh taqsim al-kalimah di MA X bab 1 dan aqsām al-kalimah yang rinci di L7. Prasyarat lunaknya (CB-07 di L2, CB-14 di L4) berjenjang lebih tinggi; ini satu-satunya inversi prasyarat di peta.',
+		'Mengenal tiga jenis kata dikelompokkan ke L1 (riset kurikulum, bagian 4.3); pembagian kalimah yang rinci adalah bahan L7. Prasyarat lunaknya, lokasi dengan ḥarf jarr (L2) dan pelaku dan tindakan (L4), berjenjang lebih tinggi.',
 	'CR-03':
-		'Empat keadaan akhir kata adalah dasar i‘rab dan dikelompokkan ke L5 (awal i‘rab); i‘rab lengkap dan ‘alāmat far‘iyyah adalah bahan L7. Kaidah L2 dan L4 yang menaut CR-03 memakainya sebagai rujukan, bukan prasyarat.',
+		'Empat keadaan akhir kata adalah dasar i‘rab dan dikelompokkan ke L5 (awal i‘rab); i‘rab lengkap dan ‘alāmat far‘iyyah adalah bahan L7. Kaidah L2 dan L4 yang menaut kompetensi ini memakainya sebagai rujukan, bukan prasyarat.',
 	'branch-reference':
-		'Cabang rujukan yang kompetensinya berada di L2 (CR-02), L5 (CR-03) dan L6 (CR-01); satu jenjang di sini hanya penanda rujukan tashrif, bukan batas isinya.',
+		'Cabang rujukan yang kompetensinya berada di L2, L5 dan L6; satu jenjang di sini hanya penanda rujukan tashrif, bukan batas isinya.',
 	'g04.ism-istifham':
 		'Memuat kata tanya L1 (apa, siapa, di mana) dan kata tanya lanjutan L3 (mengapa, kapan, berapa); dikelompokkan ke L1.',
-	'g02.tashrif-lughawi': 'Tashrif lughawi dipakai sejak kalimat verbal, jadi L4 dan bukan L6.',
+	'g02.tashrif-lughawi':
+		'Tashrif lughawi dipakai sejak kalimat verbal, jadi L4 dan bukan L6 (riset kurikulum, bagian 3.6). Akibatnya kaidah ini berjenjang lebih rendah daripada prasyaratnya, kaidah akar dan wazan (L6).',
 	'g03.jumlah-dan-gender':
 		'Isinya tanda i‘rab mutsanna dan jamak mudzakkar salim, yang pada riset termasuk awal i‘rab (L5) dan ‘alāmat far‘iyyah (L7); mengenali bentuk tunggal, ganda dan jamak saja adalah bahan L2. Pengelompokan ke L5 adalah asumsi penyusun.',
 	'g03.muannath-salim':
 		'Dikelompokkan ke L5 karena kaidahnya terutama tanda i‘rab (asumsi penyusun); pasangan mudzakkar dan mu’annats adalah L1 sampai L2, dan kasrah pada naṣb jamak mu’annats salim termasuk ‘alāmat far‘iyyah (L7).',
+	'g03.zharf-makan-zaman':
+		'Kaidah ini mencakup ẓarf makān (L2) dan ẓarf zamān (L5 menurut riset kurikulum, bagian 4.3). Karena satu kaidah hanya mendapat satu jenjang, dikelompokkan ke L2 sebagai asumsi penyusun.',
 	'g05.coordination':
-		'Di sini ‘aṭf dipakai sebagai penghubung klausa (wa, tsumma); dikelompokkan ke L5 sebagai asumsi penyusun, bersandar pada ‘aṭf di Fase E dan ABY 1A unit 6. Riset 3.2 hanya memuat tawābi‘ di L7, termasuk i‘rab ma‘ṭūf.',
+		'Dikelompokkan ke L5 karena riset kurikulum (bagian 4.3) menaruh ‘aṭf pada kaidah klausa di L5. Sandaran lain menunjuk jenjang lebih rendah (‘aṭf di fase E madrasah dan ABY 1A unit 6), dan tawābi‘ dalam pembahasan i‘rab, termasuk i‘rab ma‘ṭūf, adalah bahan L7.',
+	'g05.tamyiz-numbers':
+		'Kaidah ini memuat tamyīz bilangan 3 sampai 10, 11 sampai 99, mi’ah dan alf; riset kurikulum (bagian 4.3) menaruh isi yang sama di L3, yang belum punya langkah di peta, sedangkan ‘adad dan ma‘dūd lengkap ada di L7 (bagian 3.6). Dikelompokkan ke L7 sebagai asumsi penyusun.',
+	'g02.masdar-vs-fiil':
+		'Riset kurikulum menaruh maṣdar ṣarīḥ di L4 (bagian 3.2, 4.3 dan 4.5) dan maṣdar sebagai bahan sharaf di L6. Kaidah maṣdar di sini dikelompokkan ke L6 sebagai asumsi penyusun.',
 	'g02.amal-isim-fail':
-		'Pengamalan isim fā‘il dan isim maf‘ūl (kaidah g02.amal-*) tidak ada di tabel riset; keempatnya dikelompokkan ke L7 sebagai tambahan penyusun tanpa dasar langsung.'
+		'Pengamalan isim fā‘il dan isim maf‘ūl (empat kaidah ‘amal) tidak ada di tabel riset; keempatnya dikelompokkan ke L7 sebagai tambahan penyusun tanpa dasar langsung.'
 };
+
+/**
+ * Pasangan yang sengaja berjenjang lebih rendah dari prasyaratnya. Uji unit membandingkan daftar ini
+ * dengan prasyarat di `competencies.ts` dan `g02-rules.ts`; inversi baru gagal sampai dicatat di sini.
+ */
+export const allowedInversions: readonly { item: string; needs: string; reason: string }[] = [
+	{
+		item: 'CB-16',
+		needs: 'CB-07',
+		reason:
+			'Mengenal tiga jenis kata cukup di L1; lokasi dengan ḥarf jarr di L2 hanya prasyarat lunak.'
+	},
+	{
+		item: 'CB-16',
+		needs: 'CB-14',
+		reason: 'Mengenal tiga jenis kata cukup di L1; pelaku dan tindakan di L4 hanya prasyarat lunak.'
+	},
+	{
+		item: 'g02.tashrif-lughawi',
+		needs: 'g02.akar-dan-wazan',
+		reason:
+			'Tashrif lughawi dipakai sejak kalimat verbal (L4); akar dan wazan sistematis baru di L6.'
+	}
+];
 
 export function levelOfStep(stepId: string): LevelId | undefined {
 	return stepLevels[stepId];

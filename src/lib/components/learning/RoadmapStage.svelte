@@ -7,7 +7,7 @@
 	import type { StepMark, StepStatus } from '#lib/domain/roadmap/types.js';
 	import JenjangBadge from './JenjangBadge.svelte';
 	import { levelRange, type LevelId } from '#lib/content/jenjang.js';
-	import { stepLevels } from '#lib/content/jenjang-map.js';
+	import { mappingNotes, stepLevels } from '#lib/content/jenjang-map.js';
 	import RoadmapStepDetails from './RoadmapStepDetails.svelte';
 	import RoadmapSources from './RoadmapSources.svelte';
 	let {
@@ -52,9 +52,13 @@
 		<p class="max-w-[65ch] text-muted-foreground">{stage.canDo}</p>
 		{#if stageLevels}
 			<p class="text-base text-muted-foreground" data-stage-jenjang={stage.id}>
-				Jenjang {stageLevels.from === stageLevels.to
-					? stageLevels.from
-					: `${stageLevels.from} sampai ${stageLevels.to}`}
+				{#if stageLevels.from === stageLevels.to}
+					Jenjang {stageLevels.from}
+				{:else}
+					Jenjang {stageLevels.from} sampai {stageLevels.to}: satu tahap dapat mencakup beberapa
+					jenjang. Tiap langkah menunjukkan jenjangnya, dan catatan muncul bila isinya melewati
+					batas jenjang.
+				{/if}
 			</p>
 		{/if}
 	</header>
@@ -81,8 +85,16 @@
 				<h4 class="mt-1 text-xl font-semibold">{step.title}</h4>
 				{#if stepLevels[step.id]}
 					<p class="mt-2">
-						<JenjangBadge level={stepLevels[step.id] as LevelId} to="belajar" />
+						<JenjangBadge level={stepLevels[step.id] as LevelId} />
 					</p>
+					{#if mappingNotes[step.id]}
+						<p
+							class="mt-1 max-w-[65ch] text-base text-muted-foreground"
+							data-jenjang-note={step.id}
+						>
+							Catatan jenjang: {mappingNotes[step.id]}
+						</p>
+					{/if}
 				{/if}
 				{#if status}
 					<p class="mt-2 text-base font-medium" data-step-status={status}>

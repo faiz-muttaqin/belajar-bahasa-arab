@@ -62,7 +62,7 @@ export type Level = {
 	hours?: HoursEstimate;
 	/** Kosakata kumulatif; asumsi penyusun, ditulis apa adanya dari riset. */
 	vocabulary?: string;
-	/** Tugas rencana yang akan mengisi jenjang bila isinya belum ada di peta. */
+	/** Tugas rencana yang akan mengisi jenjang bila isinya belum ada di peta; kosong bila tidak diusulkan. */
 	plannedBy?: string;
 	sources: readonly RoadmapSource[];
 	reviewStatus: 'draft';
@@ -192,7 +192,7 @@ export const levels: readonly Level[] = [
 		'Membaca teks pendek beberapa paragraf, mengenali kalimat pasif dan hubungan antarkalimat, lalu meringkasnya.',
 		[
 			'kāna dan saudaranya, inna dan saudaranya',
-			'isim mauṣūl',
+			'isim mawṣūl',
 			'fi‘il mazīd (mengenali pola dan makna dasar)',
 			'isim tafḍīl dan munādā',
 			'i‘rab na‘at dan muḍāf ilaih',
@@ -214,7 +214,7 @@ export const levels: readonly Level[] = [
 		'Menebak akar, wazan, bab dan arti dasar kata baru, lalu membentuk isim fā‘il, isim maf‘ūl dan maṣdar.',
 		[
 			'mīzān ṣarfī',
-			'ṣaḥīḥ (sālim, mahmūz, muḍa‘‘af) dan mu‘tall (mitsāl, ajwaf, nāqiṣ, lafīf)',
+			'ṣaḥīḥ (sālim, mahmūz, muḍa‘‘af) dan mu‘tal (mitsāl, ajwaf, nāqiṣ, lafīf)',
 			'lāzim dan muta‘addī',
 			'bab tsulatsi mujarrad dan tashrif istilahi',
 			'mazīd dan fawā’idnya',
@@ -272,7 +272,7 @@ export const levels: readonly Level[] = [
 	level(
 		9,
 		'Opsional lanjutan',
-		'Pilihan sesudah jalur utama; tidak diusulkan untuk jalur utama dan tidak ada di madrasah.',
+		'Di luar cakupan jalur utama dan tidak ada di madrasah; riset tidak mengusulkannya.',
 		[
 			'‘arūḍ dan qawāfī',
 			'fiqh al-lughah',
@@ -281,7 +281,7 @@ export const levels: readonly Level[] = [
 			'tarjamah dua arah',
 			'Alfiyyah dan Mughnī al-Labīb'
 		],
-		{ plannedBy: 'KB-08' }
+		{}
 	)
 ];
 

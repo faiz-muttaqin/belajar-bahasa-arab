@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { MSA_TOPICS } from '#lib/domain/vocabulary/types.js';
+import { COLLECTION_LABELS, MSA_TOPICS } from '#lib/domain/vocabulary/types.js';
+import { g02Rules } from './g02-rules.js';
 import { competencies } from './competencies.js';
 import {
 	formatHours,
@@ -13,6 +14,7 @@ import {
 } from './jenjang.js';
 import { kaidahByLevel, kaidahRefs } from './jenjang-kaidah.js';
 import {
+	allowedInversions,
 	branchLevels,
 	competencyLevels,
 	kaidahLevels,
@@ -54,7 +56,7 @@ describe('KB-01 definisi jenjang', () => {
 		expect(last.hours).toBeUndefined();
 	});
 
-	it('menjumlah jam sama dengan baris total di riset (asumsi)', () => {
+	it('menjumlah jam mendekati baris total di riset (asumsi; riset membulatkan 445 ke 450)', () => {
 		expect(sumHours(['L1', 'L2', 'L3', 'L4', 'L5'])).toEqual({ min: 220, max: 350 });
 		expect(sumHours(['L0', 'L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8'])).toEqual({
 			min: 445,
@@ -72,9 +74,11 @@ describe('KB-01 definisi jenjang', () => {
 	it('menandai jenjang yang belum punya langkah dengan tugas rencana yang mengisinya', () => {
 		const used = new Set(Object.values(stepLevels));
 		for (const item of levels) {
-			if (!used.has(item.id))
+			// L9 tidak diusulkan untuk jalur utama, jadi tanpa langkah dan tanpa rencana.
+			if (!used.has(item.id) && item.id !== 'L9')
 				expect(item.plannedBy, `${item.id} kosong tanpa rencana`).toBeTruthy();
 		}
+		expect(levelById.get('L9')!.plannedBy).toBeUndefined();
 		expect(used.has('L3')).toBe(false);
 		expect(levelById.get('L3')!.plannedBy).toContain('KB-02');
 	});
@@ -128,7 +132,7 @@ describe('KB-01 pemetaan ke jenjang', () => {
 
 	it('memberi jenjang pada setiap koleksi dan tema kosakata', () => {
 		expectCovers(msaTopicLevels, Object.keys(MSA_TOPICS), 'tema MSA');
-		expectCovers(vocabularyCollectionLevels, ['harian', 'shalat', 'quran', 'msa'], 'koleksi');
+		expectCovers(vocabularyCollectionLevels, Object.keys(COLLECTION_LABELS), 'koleksi');
 	});
 
 	it('menurunkan rentang tiap tahap dari langkahnya, naik dari tahap ke tahap', () => {
@@ -172,5 +176,42 @@ describe('KB-01 pemetaan ke jenjang', () => {
 		expect(kaidahLevels['g04.verbal']).toBe('L4');
 		expect(kaidahLevels['g02.akar-dan-wazan']).toBe('L6');
 		expect(kaidahLevels['g01.mubtada-khabar']).toBe('L1');
+	});
+
+	const number = (id: string) => Number(id.slice(1));
+
+	it('mencatat setiap inversi prasyarat antarjenjang dan tidak menerima yang baru', () => {
+		const found: string[] = [];
+		for (const item of competencies)
+			for (const need of item.prerequisites)
+				if (number(competencyLevels[need.id]!) > number(competencyLevels[item.id]!))
+					found.push(`${item.id}>${need.id}`);
+		for (const rule of g02Rules)
+			for (const need of rule.prerequisites.rules)
+				if (number(kaidahLevels[need]!) > number(kaidahLevels[rule.id]!))
+					found.push(`${rule.id}>${need}`);
+		expect(found.sort()).toEqual(
+			allowedInversions.map((item) => `${item.item}>${item.needs}`).sort()
+		);
+		for (const item of allowedInversions) expect(item.reason.length).toBeGreaterThan(20);
+	});
+
+	it('tidak menaruh langkah lebih awal dari kompetensi utamanya, dan mencatat langkah lintas jenjang', () => {
+		for (const step of allSteps) {
+			const own = number(stepLevels[step.id]!);
+			const primary = step.primaryCompetencyIds.map((id) => number(competencyLevels[id]!));
+			if (!primary.length) continue;
+			expect(own, step.id).toBeGreaterThanOrEqual(Math.max(...primary));
+			if (new Set(primary).size > 1) expect(mappingNotes[step.id], step.id).toBeTruthy();
+		}
+	});
+
+	it('memberi catatan pada setiap langkah yang berjenjang lain dari langkah pertama tahapnya', () => {
+		for (const stage of roadmap.stages) {
+			const first = number(stepLevels[stage.steps[0]!.id]!);
+			for (const step of stage.steps)
+				if (number(stepLevels[step.id]!) !== first)
+					expect(mappingNotes[step.id], `${step.id} lintas jenjang tanpa catatan`).toBeTruthy();
+		}
 	});
 });
