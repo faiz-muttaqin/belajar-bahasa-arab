@@ -37,6 +37,12 @@ export function createRootCardLoader(read: RootAssetReader) {
 	}
 
 	return {
+		/** Whether the root is curated. Reads only the map, never a card file. */
+		async isCurated(root: string | undefined): Promise<boolean> {
+			const key = root ? normalizeRoot(root) : '';
+			return !!key && Object.hasOwn((await getMap()).roots, key);
+		},
+
 		/** The card data of a curated root, or `undefined` when the root is not curated. */
 		async cardFor(root: string | undefined): Promise<RootCard | undefined> {
 			const key = root ? normalizeRoot(root) : '';

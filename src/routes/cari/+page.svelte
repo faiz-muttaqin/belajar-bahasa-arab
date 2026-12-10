@@ -40,6 +40,11 @@
 	let index = $derived(
 		catalogState.catalog ? indexCatalog(catalogState.catalog, allSharaf, rootSearchState.rows) : []
 	);
+	/** Root results come from a separate file: until it has loaded, “0 hasil” would be wrong. */
+	let rootsPending = $derived(
+		(category === 'akar' || (category === 'all' && query.trim() !== '')) &&
+			rootSearchState.rows.length === 0
+	);
 	let results = $derived(searchCatalog(index, query, category === 'all' ? undefined : category));
 
 	onMount(() => {
@@ -119,6 +124,23 @@
 				Sambungkan ke internet untuk mengunduh materi pertama kali.
 			{/if}
 		</p>
+		{#if rootsPending}
+			<p role="status">
+				{rootSearchState.error
+					? 'Hasil keluarga akar belum bisa dimuat.'
+					: 'Hasil keluarga akar sedang dimuat…'}
+			</p>
+			{#if rootSearchState.error}
+				<Button
+					size="sm"
+					variant="outline"
+					aria-label="Coba lagi memuat hasil keluarga akar"
+					onclick={() => void prepareRootSearch()}
+				>
+					Coba lagi
+				</Button>
+			{/if}
+		{/if}
 		{#if bulkSharafState.busy}
 			<p>Kamus sharaf besar sedang diunduh…</p>
 		{:else if bulkSharafState.data}
@@ -145,7 +167,7 @@
 		</a>
 	</div>
 
-	{#if query.trim() && catalogState.catalog}
+	{#if query.trim() && catalogState.catalog && !(category === 'akar' && rootsPending)}
 		<p role="status" class="text-muted-foreground">{results.length} hasil</p>
 		{#if results.length}
 			<ul class="grid grid-cols-[repeat(auto-fill,minmax(min(100%,20rem),1fr))] gap-4">

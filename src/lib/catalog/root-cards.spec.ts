@@ -47,6 +47,15 @@ describe('root card loader', () => {
 		expect(requests).toEqual([ROOT_MAP_PATH]);
 	});
 
+	it('answers whether a root is curated from the map alone', async () => {
+		const { read, requests } = host();
+		const loader = createRootCardLoader(read);
+		expect(await loader.isCurated('غ ف ر')).toBe(true);
+		expect(await loader.isCurated('ضرب')).toBe(false);
+		expect(await loader.isCurated(undefined)).toBe(false);
+		expect(requests).toEqual([ROOT_MAP_PATH]);
+	});
+
 	it('shares an in-flight read between cards of the same root', async () => {
 		const { read, requests } = host();
 		const loader = createRootCardLoader(read);

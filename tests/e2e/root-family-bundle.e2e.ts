@@ -7,6 +7,9 @@ import { expect, test } from '@playwright/test';
  * browser downloads: the /akar/ pages are static HTML, and cards and search read small static
  * files under data/akar/ when they need them (see src/lib/catalog/root-cards.ts).
  */
+// Mocked routes and request counts must see the network, not the service worker's precache.
+test.use({ serviceWorkers: 'block' });
+
 const BUILD = 'build';
 const IMMUTABLE = join(BUILD, '_app/immutable');
 
@@ -125,7 +128,8 @@ test.describe('root assets are read only when needed', () => {
 		await page.goto('/rujukan/fiil/kata-kerja/2/');
 		await page.getByRole('button', { name: /ضَرَبَ/ }).first().click();
 		await expect(page.getByRole('dialog')).toBeVisible();
-		await expect.poll(() => requested.length).toBeGreaterThan(0);
+		// Let the whole request chain settle: a stray card request would follow the map.
+		await page.waitForLoadState('networkidle');
 		expect(requested.map((path) => path.split('/').pop())).toEqual(['roots.json']);
 		await expect(page.locator('[data-root-family-card]')).toHaveCount(0);
 		expect(failed).toEqual([]);
