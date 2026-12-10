@@ -57,7 +57,11 @@ for (const width of [320, 375, 1280]) {
 			await expect(page.locator('[data-jenjang-card]')).toHaveCount(10);
 			const l3 = page.locator('[data-jenjang-card="L3"]');
 			await expect(l3.getByRole('heading', { name: 'Angka, waktu dan rutinitas' })).toBeVisible();
-			await expect(l3.locator('[data-jenjang-empty="L3"]')).toContainText('KB-02');
+			// KB-02 filled L3 with the numbers, time, days and months step.
+			await expect(l3.locator('[data-jenjang-empty="L3"]')).toHaveCount(0);
+			await expect(
+				page.locator('[data-jenjang-card="L8"]').locator('[data-jenjang-empty="L8"]')
+			).toContainText('KB-08');
 			await expect(page.locator('[data-jenjang-card="L9"]')).toContainText('tidak diusulkan');
 			// Checkpoints sit in a native disclosure that works without JavaScript.
 			const l1 = page.locator('[data-jenjang-card="L1"]');
