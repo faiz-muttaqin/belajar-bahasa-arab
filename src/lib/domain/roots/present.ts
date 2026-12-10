@@ -14,7 +14,9 @@ import {
 export type BranchGroup = { kind: WordKind; branches: RootBranch[] };
 
 /** Branches grouped by kind, in the order of the taxonomy; empty groups are left out. */
-export function groupBranches(family: RootFamily): BranchGroup[] {
+export function groupBranches<B extends { kind: WordKind }>(family: {
+	branches: readonly B[];
+}): { kind: WordKind; branches: B[] }[] {
 	return WORD_KINDS.map((kind) => ({
 		kind,
 		branches: family.branches.filter((branch) => branch.kind === kind)
@@ -31,12 +33,16 @@ export function kindsOf(family: RootFamily): WordKind[] {
  * the card shows different kinds of word instead of six maṣdar. The word the card belongs to is
  * left out (compared without harakat).
  */
-export function previewBranches(family: RootFamily, lemma?: string, limit = 6): RootBranch[] {
+export function previewBranches<B extends { kind: WordKind; lemma: string }>(
+	family: { branches: readonly B[] },
+	lemma?: string,
+	limit = 6
+): B[] {
 	const own = lemma ? stripHarakat(lemma) : undefined;
 	const rest = groupBranches(family).map((group) =>
 		group.branches.filter((branch) => stripHarakat(branch.lemma) !== own)
 	);
-	const picked: RootBranch[] = [];
+	const picked: B[] = [];
 	for (let round = 0; picked.length < limit; round++) {
 		let added = false;
 		for (const branches of rest) {
