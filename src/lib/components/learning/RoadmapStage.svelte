@@ -5,6 +5,9 @@
 	import type { RoadmapStageView } from '#lib/domain/roadmap/presentation.js';
 	import type { CompetencyUnderstanding } from '#lib/domain/roadmap/evidence.js';
 	import type { StepMark, StepStatus } from '#lib/domain/roadmap/types.js';
+	import JenjangBadge from './JenjangBadge.svelte';
+	import { levelRange, type LevelId } from '#lib/content/jenjang.js';
+	import { mappingNotes, stepLevels } from '#lib/content/jenjang-map.js';
 	import RoadmapStepDetails from './RoadmapStepDetails.svelte';
 	import RoadmapSources from './RoadmapSources.svelte';
 	let {
@@ -26,6 +29,13 @@
 		onMark?: (stepId: string, mark: StepMark['mark']) => void;
 		savingStepId?: string;
 	} = $props();
+	const stageLevels = $derived(
+		levelRange(
+			stage.steps
+				.map((step) => stepLevels[step.id])
+				.filter((level): level is LevelId => level !== undefined)
+		)
+	);
 </script>
 
 <section
@@ -40,6 +50,17 @@
 		</p>
 		<h3 id={`${stage.id}-title`} class="text-2xl font-semibold">{stage.title}</h3>
 		<p class="max-w-[65ch] text-muted-foreground">{stage.canDo}</p>
+		{#if stageLevels}
+			<p class="text-base text-muted-foreground" data-stage-jenjang={stage.id}>
+				{#if stageLevels.from === stageLevels.to}
+					Jenjang {stageLevels.from}
+				{:else}
+					Jenjang {stageLevels.from} sampai {stageLevels.to}: satu tahap dapat mencakup beberapa
+					jenjang. Tiap langkah menunjukkan jenjangnya, dan catatan muncul bila isinya melewati
+					batas jenjang.
+				{/if}
+			</p>
+		{/if}
 	</header>
 	<ol class="space-y-5 border-s-2 ps-4 sm:ps-6" aria-label={`Langkah ${stage.title}`}>
 		{#each stage.steps as step, index (step.id)}
@@ -62,6 +83,19 @@
 					Langkah {index + 1} dari {stage.steps.length} · ± {step.minutes} menit
 				</p>
 				<h4 class="mt-1 text-xl font-semibold">{step.title}</h4>
+				{#if stepLevels[step.id]}
+					<p class="mt-2">
+						<JenjangBadge level={stepLevels[step.id] as LevelId} />
+					</p>
+					{#if mappingNotes[step.id]}
+						<p
+							class="mt-1 max-w-[65ch] text-base text-muted-foreground"
+							data-jenjang-note={step.id}
+						>
+							Catatan jenjang: {mappingNotes[step.id]}
+						</p>
+					{/if}
+				{/if}
 				{#if status}
 					<p class="mt-2 text-base font-medium" data-step-status={status}>
 						{status === 'completed'

@@ -4,8 +4,7 @@ import { KAIDAH_STAGE_LABELS, type KaidahPage } from '#lib/content/kaidah-compet
 import type { Catalog } from './types.js';
 import type { SharafEntry } from '#lib/domain/sharaf/lexicon.js';
 import { QURAN_GROUPS } from '#lib/domain/vocabulary/types.js';
-import { rootFamilies } from '#lib/content/root-families/index.js';
-import { WORD_KIND_LABELS } from '#lib/domain/roots/types.js';
+import { rootSearchText, type RootSearchRow } from '#lib/domain/roots/card-data.js';
 
 export const searchKinds = {
 	word: 'Kamus',
@@ -61,7 +60,9 @@ function buildEntry(entry: Entry, extra: string[] = []): SearchEntry {
 
 export function indexCatalog(
 	catalog: Catalog,
-	sharafEntries: readonly SharafEntry[] = catalog.sharaf ?? []
+	sharafEntries: readonly SharafEntry[] = catalog.sharaf ?? [],
+	/** From data/akar/search.json; the root data itself is not part of the page's JavaScript. */
+	roots: readonly RootSearchRow[] = []
 ): SearchEntry[] {
 	const entries: SearchEntry[] = [];
 
@@ -230,28 +231,18 @@ export function indexCatalog(
 	}
 
 	// KA-04: one result per curated root. The branches are searchable text, not separate results.
-	for (const family of rootFamilies) {
-		const letters = [...family.root].join(' ');
+	for (const row of roots) {
 		entries.push(
 			buildEntry(
 				{
-					key: `akar:${family.slug}`,
+					key: `akar:${row.slug}`,
 					kind: 'akar',
-					href: `akar/${family.slug}/`,
-					title: family.core.short,
-					arabic: letters,
-					context: `Keluarga akar · ${family.branches.length} cabang kata`
+					href: `akar/${row.slug}/`,
+					title: row.short,
+					arabic: [...row.root].join(' '),
+					context: `Keluarga akar · ${row.count} cabang kata`
 				},
-				[
-					family.root,
-					family.core.keyAr ?? '',
-					...family.branches.flatMap((branch) => [
-						branch.lemma,
-						branch.glossId ?? '',
-						branch.glossEn ?? '',
-						WORD_KIND_LABELS[branch.kind]
-					])
-				]
+				rootSearchText(row)
 			)
 		);
 	}

@@ -125,7 +125,26 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - Aturan sumber sama dengan gelombang 2: halaman Appendix atau entri lema Wiktionary per kata, ditambah artikel Lane; `confidence` diturunkan untuk cabang satu sumber; akar tanpa sumber terbuka (حيي) tidak ditampilkan. Empat akar tanpa halaman Appendix (فيد، وقع، تجر، طفل) memakai 13 entri lema, dan satu entri lema (`ثلاجة`) melengkapi ثلج yang punya halaman Appendix; هتف tidak punya artikel Lane.
 - Pembagian kerja pemeriksaan bahasa berubah karena biaya: pemeriksaan yang bisa dicek ke referensi dikerjakan Sonnet dengan mencocokkan ke referensi; Fable hanya untuk butir yang tidak bisa diselesaikan referensi, satu agen sekali jalan. Rinciannya dan akar yang ditunda ada di [audit gelombang 3](../research/2026-12-09-keluarga-akar-ka05-gelombang-3-audit.md).
 
-## 11. Catatan DZ-03: akar kata doa dan dzikir (10 Desember 2026)
+## 11. Pemisahan data akar dari bundle klien (10 Desember 2026)
+
+**Masalah.** Seluruh array `rootFamilies` (104 akar, sekitar 1,25 MB mentah, 223 kB gzip) diimpor oleh kode klien (`RootFamilyCard`, `search.ts`, `/akar/`), sehingga satu chunk bersama berukuran 819 kB mentah (211 kB gzip) ikut dimuat di banyak halaman.
+
+**Keputusan.** Data lengkap hanya dibaca saat build. Klien hanya mengenal tiga berkas statis kecil di bawah `data/akar/` (endpoint prerender `src/routes/data/akar/`, bentuknya di `src/lib/domain/roots/card-data.ts`):
+
+| Berkas        | Isi                                                                                       | Pembaca                                    | Ukuran sekarang              |
+| ------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------ | ---------------------------- |
+| `roots.json`  | huruf akar ke slug                                                                        | kartu "Keluarga kata" (sekali per halaman) | 1,6 kB                       |
+| `<slug>.json` | `RootCard`: makna inti satu kalimat dan cabang yang dipakai kartu (ID, lema, jenis, arti) | kartu, hanya untuk akar yang tampil        | sampai sekitar 3 kB per akar |
+| `search.json` | baris per akar: slug, akar, kalimat inti, kunci Arab, jumlah, jenis, lema dan arti cabang | `/cari/` saja                              | 125 kB (36 kB gzip)          |
+
+- `/akar/` (daftar) dan `/akar/<slug>/` mengambil datanya dari `+page.server.ts`, yaitu saat build, sehingga HTML statis tetap lengkap tanpa JavaScript dan JavaScript halaman tidak membawa data akar.
+- Kartu memeriksa `roots.json` lebih dulu, jadi akar yang belum dikurasi tidak menimbulkan permintaan 404. Kegagalan baca tidak di-cache; bila gagal, kartu tidak muncul dan tidak ada galat bagi pengguna.
+- Hasil: tidak ada chunk klien yang memuat data akar; total JavaScript klien turun dari sekitar 2,99 MB menjadi 2,17 MB mentah. Isi data akar tidak berubah (diuji: pratinjau kartu dan hasil pencarian sama dengan sebelum pemisahan).
+- Anggaran (tes): kartu sampai 6 kB, `roots.json` 8 kB, `search.json` 220 kB (unit, `card-data.spec.ts`); tidak ada ID cabang di chunk JavaScript mana pun, dan chunk yang membaca `data/akar/` paling besar 40 kB (e2e `root-family-bundle.e2e.ts`, memindai `build/`).
+- **Perubahan perilaku.** Bagian "Keluarga kata" pada kartu kosakata tidak lagi ada di HTML statis; ia muncul setelah halaman dimuat (perlu JavaScript). Halaman `/akar/<slug>/` tidak berubah.
+- Menambah akar tidak memerlukan langkah lain: endpoint dan indeks diturunkan dari `rootFamilies`.
+
+## 12. Catatan DZ-03: akar kata doa dan dzikir (10 Desember 2026)
 
 - 16 akar baru (254 cabang) untuk kata bacaan doa dan dzikir ([doa-dzikir.md](./doa-dzikir.md) §3), sehingga ada 120 akar dan 1.833 cabang. Daftar dan slug: `DZ03_ROOTS` di `src/lib/domain/roots/pilot-roots.ts` (sbh، awdh، hll، slw، brk، twb، hwl، qwy، kfy، wqy، afw، wkl، hsb، zlm، mlk، qdr). Akar dari contoh rencana yang sudah ada (ذكر، غفر، حمد، كبر) tidak diulang.
 - Aturan sumber sama dengan gelombang sebelumnya; lima akar tanpa halaman Appendix (hll، slw، twb، kfy، wqy) memakai artikel Lane dan entri lema Wiktionary, dan tiga akar dengan artikel Lane pendek (qwy، wkl، mlk) juga memakai entri lema.

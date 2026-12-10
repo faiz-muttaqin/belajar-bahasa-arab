@@ -84,5 +84,5 @@ Contoh temuan terberat putaran 1 dan 2:
 - **Cabang yang bersandar pada partisip dari data kata kerja saja** berkepercayaan sedang; kebijakan `confidence` untuk partisip tanpa arti sendiri belum dibakukan.
 - **Wiktionary `صلو`:** halaman akar tidak ada, dan Wiktionary menaruh cabang api (صَلَى، اِصْطَلَى، صِلَاء) pada akar ص ل ي, sedangkan Ibnu Fāris memuatnya di judul yang sama (صلى); cabang api tetap ada di `slw` dengan catatan itu.
 - **Kata Asmaul Husna, sifat Allah, dan istilah ibadah** hanya dijelaskan secara bahasa dan menunggu ustadz (79 cabang bertanda). Teks bacaan, terjemahan, dan dalil bukan bagian PR ini.
-- **Ukuran data akar di klien** bertambah lagi: tinjauan gelombang 3 mengukur sekitar 1,25 MB mentah (sekitar 223 KB gzip) setelah gelombang itu, dan DZ-03 menambah sekitar 0,2 MB mentah (perkiraan dari jumlah cabang, bukan ukuran chunk hasil build). Pemisahan bundle ada di PR terpisah.
+- **Ukuran data akar di klien:** data lengkap kini hanya dibaca saat build dan klien memakai berkas statis kecil di `data/akar/` (rencana keluarga akar §11); akar baru ikut otomatis. `search.json` bertambah sekitar 20 kB seiring 16 akar baru (di bawah anggaran 220 kB yang diuji).
 - **Seluruh pemeriksaan dilakukan model** (Sonnet). Tinjauan ustadz menyeluruh di akhir jalur tetap diperlukan (ADR-004 D-9).

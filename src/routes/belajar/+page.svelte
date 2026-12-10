@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { Button } from '#lib/components/ui/button/index.js';
+	import JenjangOverview from '#lib/components/learning/JenjangOverview.svelte';
 	import LearningRoadmap from '#lib/components/learning/LearningRoadmap.svelte';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import type { PageProps } from './$types';
@@ -24,6 +25,11 @@
 	<p class="mt-2 text-base text-muted-foreground">
 		{data.map.mainLessons} pelajaran jalur utama · Mulai dari {data.start.title.toLowerCase()}.
 	</p>
+	<a
+		href="#jenjang"
+		class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
+		>Lihat jenjang L0 sampai L9</a
+	>
 </div>
 
 <LearningRoadmap
@@ -32,6 +38,8 @@
 	lessons={data.roadmapLessons}
 	evidenceItems={data.evidenceItems}
 />
+
+<JenjangOverview roadmap={data.roadmap} />
 
 <aside class="mt-8 space-y-2 border-t pt-6">
 	<h2 class="text-lg font-semibold">Pendalaman</h2>
