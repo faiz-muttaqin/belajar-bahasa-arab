@@ -26,6 +26,7 @@
 		"test": "node --test scripts/build-wiktionary-nonverbs.test.mjs && vitest --run && bun run test:e2e",
 		"browsers:install": "playwright install --only-shell chromium",
 		"verify": "bun run check && bun run lint && bun run test",
+		"verify:local": "sh scripts/verify-local.sh",
 		"graph": "sh scripts/graphify/graph.sh",
 		"graph:setup": "sh scripts/graphify/install.sh"
 	},

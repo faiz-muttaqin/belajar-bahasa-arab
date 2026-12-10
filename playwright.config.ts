@@ -10,6 +10,8 @@ export default defineConfig({
 	testMatch: '**/*.e2e.ts',
 	forbidOnly: !!process.env.CI,
 	retries: process.env.CI ? 2 : 0,
+	// `bun run verify:local` caps workers so several worktrees can share the machine.
+	workers: process.env.PLAYWRIGHT_WORKERS ? Number(process.env.PLAYWRIGHT_WORKERS) : undefined,
 	use: {
 		baseURL: `http://localhost:${port}`,
 		trace: 'on-first-retry'
