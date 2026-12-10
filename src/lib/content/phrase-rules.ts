@@ -126,7 +126,8 @@ const basicPhraseRules: readonly PhraseRule[] = [
 					}
 				],
 				translation: 'Sebuah pena.',
-				explanation: 'Kata benda biasa yang tidak tertentu; tanwin ḍamm dalam contoh marfū‘.'
+				explanation:
+					'Tanpa الْـ, kata ini nakirah. Tanwin pada akhirnya menandai ketidaktentuan, dan ḍamma-nya menandai rafa‘, seperti pada قَلَمٌ.'
 			},
 			{
 				id: 'definite-pen',
@@ -141,7 +142,7 @@ const basicPhraseRules: readonly PhraseRule[] = [
 				],
 				translation: 'Pena itu.',
 				explanation:
-					'Awalan الْـ menjadikan referennya tertentu; akhir rafa‘ memakai ḍamma, bukan tanwin.'
+					'Dengan الْـ, kata ini tertentu. Rafa‘-nya memakai ḍamma tunggal; tanwin tidak muncul bersama awalan ini.'
 			}
 		],
 		exercise: {

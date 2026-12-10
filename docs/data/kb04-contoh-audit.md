@@ -28,24 +28,24 @@ Untuk G-04 dan G-05, setiap contoh baru juga mendapat:
 
 ## Contoh baru
 
-| ID contoh                 | Kaidah · pola              | Arab (token dipisah spasi)   | Terjemahan                                 | Jenjang usulan |
-| ------------------------- | -------------------------- | ---------------------------- | ------------------------------------------ | -------------- |
-| `sifat-rumah`             | G-01 na‘at · frasa nakirah | بَيْتٌ جَمِيلٌ                     | Sebuah rumah indah.                        | L2             |
-| `sifat-meja`              | G-01 na‘at · feminin       | طَاوِلَةٌ جَدِيدَةٌ                  | Sebuah meja baru.                          | L2             |
-| `khabar-rumah`            | G-01 khabar · ma‘rifah     | الْبَيْتُ كَبِيرٌ                   | Rumah itu besar.                           | L1             |
-| `khabar-meja`             | G-01 khabar · feminin      | الطَّاوِلَةُ جَدِيدَةٌ                | Meja itu baru.                             | L1             |
-| `idafah-pintu-sekolah`    | G-01 iḍāfah                | بَابُ الْمَدْرَسَةِ                  | Pintu sekolah itu.                         | L2             |
-| `idafah-buku-guru`        | G-01 iḍāfah                | كِتَابُ الْأُسْتَاذِ                 | Buku guru itu.                             | L2             |
-| `indefinite-pen`          | G-03 nakirah               | قَلَمٌ                          | Sebuah pena.                               | L1             |
-| `definite-pen`            | G-03 ma‘rifah              | الْقَلَمُ                        | Pena itu.                                  | L1             |
-| `verbal-open`             | G-04 fi‘il māḍī · VSO      | فَتَحَ الطَّالِبُ الْبَابَ             | Murid itu telah membuka pintu itu.         | L4             |
-| `verbal-teacher-writes`   | G-04 fi‘il muḍāri‘ · VSO   | يَكْتُبُ الْأُسْتَاذُ الدَّرْسَ           | Guru itu sedang menulis pelajaran itu.     | L4             |
-| `question-nominal-door`   | G-04 هَلْ · nominal          | هَلْ الْبَابُ مَفْتُوحٌ؟              | Apakah pintu itu terbuka?                  | L1             |
-| `question-nominal-school` | G-04 هَلْ · nominal          | هَلْ الْمَدْرَسَةُ كَبِيرَةٌ؟            | Apakah sekolah itu besar?                  | L1             |
-| `because-school-big`      | G-05 لِأَنَّ · nominal         | الطَّالِبُ فَرِحٌ لِأَنَّ الْمَدْرَسَةَ كَبِيرَةٌ | Murid itu senang karena sekolah itu besar. | L5             |
-| `because-teacher-book`    | G-05 لِأَنَّ · nominal         | الْمُدَرِّسُ فَرِحٌ لِأَنَّ الْكِتَابَ جَدِيدٌ   | Guru itu senang karena buku itu baru.      | L5             |
-| `but-room`                | G-05 لَكِنَّ · nominal         | الْبَيْتُ صَغِيرٌ لَكِنَّ الْغُرْفَةَ كَبِيرَةٌ  | Rumah itu kecil, tetapi ruangan itu besar. | L5             |
-| `but-school-house`        | G-05 لَكِنَّ · nominal         | الْمَدْرَسَةُ صَغِيرَةٌ لَكِنَّ الْبَيْتَ كَبِيرٌ | Sekolah itu kecil, tetapi rumah itu besar. | L5             |
+| ID contoh               | Kaidah · pola              | Arab (token dipisah spasi)     | Terjemahan                                   | Jenjang usulan |
+| ----------------------- | -------------------------- | ------------------------------ | -------------------------------------------- | -------------- |
+| `sifat-rumah`           | G-01 na‘at · frasa nakirah | بَيْتٌ جَمِيلٌ                       | Sebuah rumah indah.                          | L2             |
+| `sifat-meja`            | G-01 na‘at · feminin       | طَاوِلَةٌ جَدِيدَةٌ                    | Sebuah meja baru.                            | L2             |
+| `khabar-rumah`          | G-01 khabar · ma‘rifah     | الْبَيْتُ كَبِيرٌ                     | Rumah itu besar.                             | L1             |
+| `khabar-meja`           | G-01 khabar · feminin      | الطَّاوِلَةُ جَدِيدَةٌ                  | Meja itu baru.                               | L1             |
+| `idafah-pintu-sekolah`  | G-01 iḍāfah                | بَابُ الْمَدْرَسَةِ                    | Pintu sekolah itu.                           | L2             |
+| `idafah-buku-guru`      | G-01 iḍāfah                | كِتَابُ الْأُسْتَاذِ                   | Buku guru itu.                               | L2             |
+| `indefinite-pen`        | G-03 nakirah               | قَلَمٌ                            | Sebuah pena.                                 | L1             |
+| `definite-pen`          | G-03 ma‘rifah              | الْقَلَمُ                          | Pena itu.                                    | L1             |
+| `verbal-open`           | G-04 fi‘il māḍī · VSO      | فَتَحَ الطَّالِبُ الْبَابَ               | Murid itu telah membuka pintu itu.           | L4             |
+| `verbal-teacher-writes` | G-04 fi‘il muḍāri‘ · VSO   | يَكْتُبُ الْأُسْتَاذُ الدَّرْسَ             | Guru itu sedang menulis pelajaran itu.       | L4             |
+| `question-nominal-door` | G-04 هَلْ · nominal          | هَلْ الْبَابُ مَفْتُوحٌ؟                | Apakah pintu itu terbuka?                    | L1             |
+| `question-nominal-room` | G-04 هَلْ · nominal          | هَلْ الْغُرْفَةُ كَبِيرَةٌ؟               | Apakah ruangan itu besar?                    | L1             |
+| `because-school-big`    | G-05 لِأَنَّ · nominal         | الطَّالِبُ فَرِحٌ لِأَنَّ الْمَدْرَسَةَ كَبِيرَةٌ   | Murid itu senang karena sekolah itu besar.   | L5             |
+| `because-teacher-book`  | G-05 لِأَنَّ · nominal         | الْمُدَرِّسُ فَرِحٌ لِأَنَّ الْكِتَابَ جَدِيدٌ     | Guru itu senang karena buku itu baru.        | L5             |
+| `but-room`              | G-05 لَكِنَّ · nominal         | الْغُرْفَةُ صَغِيرَةٌ لَكِنَّ الْمَدْرَسَةَ كَبِيرَةٌ | Ruangan itu kecil, tetapi sekolah itu besar. | L5             |
+| `but-school-house`      | G-05 لَكِنَّ · nominal         | الْمَدْرَسَةُ صَغِيرَةٌ لَكِنَّ الْبَيْتَ كَبِيرٌ   | Sekolah itu kecil, tetapi rumah itu besar.   | L5             |
 
 Catatan jenjang: lapisan L0 sampai L9 **belum ada di `main`** (KB-01 belum digabung). Karena itu jenjang di atas hanya usulan yang dicatat di sini, sesuai tabel 3.2 riset: na‘at dan iḍāfah di L2; kalimat nominal dan هَلْ di L1; ma‘rifah–nakirah di L1; fi‘il dan negasi di L4; kāna, inna dan لِأَنَّ/لَكِنَّ di L5. Bila KB-01 sudah masuk, tanda ini dipindah ke data jenjang.
 
@@ -73,10 +73,12 @@ Temuan dan penanganannya:
 - **Salah, diperbaiki:** `but-room` memakai glos "ruangannya" untuk الْغُرْفَةَ yang tidak memuat kata ganti; kini "ruangan itu" dan terjemahan "ruangan itu besar".
 - **Menyesatkan, diperbaiki:** `verbal-teacher-writes` menulis "fi‘il tetap tunggal karena fā‘il-nya tunggal". Kini: fi‘il yang mendahului fā‘il tetap tunggal dan hanya menyesuaikan jenis.
 - **Menyesatkan, diperbaiki:** `question-nominal-door` dan penjelasan هَلْ: kini menyebut alasan kasrah (hamzah waṣl pada الْـ gugur dan dua sukūn bertemu), tidak lagi "berkasrah karena bertemu الْـ".
-- **Diperbaiki (tautan internal):** catatan yang menyebut id internal (`sifat-feminin`, `question-nominal`) kini merujuk contoh Arab yang dapat dilihat pelajar.
+- **Diperbaiki (tautan internal):** catatan yang menyebut id internal (`sifat-feminin`, `question-nominal`) kini merujuk contoh Arab yang dapat dilihat pelajar, termasuk `question-nominal-door`.
 - **Diperbaiki (sumber):** `verbal-open` memakai الطَّالِبُ, bukan الْوَلَدُ. Entri `msa-walad` berlabel konflik (Wiktionary mencatat makna "boy" sebagai kolokial), sehingga tidak dipakai untuk kalimat MSA baru.
 - **Diperbaiki (kontras):** `but-school-house` memakai صَغِيرَةٌ dan كَبِيرٌ, supaya dua informasi benar-benar berlawanan. Sebelumnya "baru" dan "besar" tidak berlawanan.
 - **Diperbaiki:** "bermaskulin" menjadi "maskulin".
+- **Diperbaiki (putaran kedua, peninjauan PR #126):** anotasi `because-teacher-book` kini menulis "keadaan guru", bukan "keadaan murid"; `question-nominal-school` yang menduplikasi bingkai `q-school` diganti `question-nominal-room` (هَلْ الْغُرْفَةُ كَبِيرَةٌ؟); `but-room` kini memakai ruangan kecil dan sekolah besar (pasangan rumah dan ruangan dihapus, karena ruangan yang lebih besar daripada rumahnya sendiri terbaca janggal); penjelasan `verbal-teacher-writes` menyebut "menulis" sebagai pembacaan lain dari muḍāri‘; penjelasan `khabar-rumah` dan dua contoh pena tidak lagi disalin dari kartu lain.
+- **Belum diubah:** kartu G-01 dan G-03 yang masih statis (tanpa bingkai dinamis atau anotasi VP-01), serta dua contoh iḍāfah G-01 (`idafah-pintu-sekolah`, `idafah-buku-guru`) yang sama dengan frasa iḍāfah G-03. Dicatat untuk PR lanjutan.
 - **Tidak diubah:** "sedang menulis" untuk يَكْتُبُ. Pola ini sudah dipakai di kartu lain, dan bentuk يَكْتُبُ sudah dipastikan dari sel tabel; kalimat "sedang" adalah salah satu pembacaan muḍāri‘.
 - **Tidak diubah:** glos كَتَبَ "menulis" didukung Lane (root كتب), bukan ekstrak Form I; catatan itu hanya soal kutipan sumber.
 - **Tidak diubah (di luar KB-04):** judul aturan G-05 "li’anna, bukan bisabab" (aturan yang sudah ada; `clause-rules.ts`). Usulan perbaikan dicatat untuk tinjauan ustadz, karena judulnya terbaca seolah بِسَبَبِ salah.
@@ -85,4 +87,8 @@ Temuan dan penanganannya:
 
 ## Uji
 
-- Unit: `grammar-rules.spec.ts`, `phrase-rules.spec.ts`, `sentence-rules.spec.ts`, `clause-rules.spec.ts` (jumlah contoh diperbarui), `grammar-annotations.spec.ts`, `clause-annotations.spec.ts`, `sentence-rules-extended.spec.ts`, `clause-rules-edge.spec.ts`, `sentence-clause-frames.spec.ts` (jumlah bingkai dan daftar dokumen audit).
+- Unit, jumlah contoh diperbarui: `phrase-rules.spec.ts`, `sentence-rules.spec.ts`, `clause-rules.spec.ts`, `clause-rules-edge.spec.ts`, `sentence-rules-extended.spec.ts`, `sentence-clause-frames.spec.ts` (jumlah bingkai dan daftar dokumen audit), `clause-annotations.spec.ts`. `grammar-annotations.spec.ts` hanya mengubah komentar.
+- `grammar-rules.spec.ts` tidak diubah. Uji itu hanya memeriksa dua token per contoh, sehingga contoh G-01 baru tidak diuji jumlahnya di unit.
+- E2E, jumlah diperbarui: `grammar-rules.e2e.ts` (empat figur dan delapan token peran untuk nat-manut), `phrase-rules.e2e.ts` (53 figur), `sentence-rules.e2e.ts` dan `sentence-rules-extended.e2e.ts` (60 figur), `clause-rules.e2e.ts` (20 figur), `dynamic-sentence-clause.e2e.ts` (60 contoh inline).
+- Belum diuji secara otomatis: contoh khabar dan iḍāfah G-01 yang baru, serta kartu G-01 dan G-03 yang statis.
+- Uji `kata-kerja.e2e.ts` gagal sekitar satu dari tiga kali pada `origin/main` juga (flaky yang sudah ada, tidak terkait PR ini).

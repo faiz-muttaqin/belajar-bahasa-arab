@@ -341,7 +341,7 @@ export const sentenceRules: readonly SentenceRule[] = [
 				],
 				translation: 'Guru itu sedang menulis pelajaran itu.',
 				explanation:
-					'Fi‘il muḍāri‘ marfū‘ dengan ḍamma; fā‘il الْأُسْتَاذُ marfū‘ dan objek الدَّرْسَ manṣūb. Fi‘il yang mendahului fā‘il tetap tunggal dan hanya menyesuaikan jenis (maskulin, seperti الْأُسْتَاذُ).'
+					'Fi‘il muḍāri‘ marfū‘ dengan ḍamma, dapat bermakna “sedang menulis”, “menulis”, atau “akan menulis” menurut konteks; fā‘il الْأُسْتَاذُ marfū‘ dan objek الدَّرْسَ manṣūb. Fi‘il yang mendahului fā‘il tetap tunggal dan hanya menyesuaikan jenis (maskulin, seperti الْأُسْتَاذُ).'
 			}
 		],
 		exercise: {
@@ -776,15 +776,15 @@ export const sentenceRules: readonly SentenceRule[] = [
 				],
 				translation: 'Apakah pintu itu terbuka?',
 				explanation:
-					'هَلْ mengubah berita menjadi pertanyaan ya/tidak; mubtada dan khabar tetap marfū‘. Saat disambung dengan الْـ, sukūn pada هَلْ dibaca kasrah (هَلِ الْبَابُ), karena hamzah waṣl pada الْـ gugur dan dua sukūn bertemu, seperti pada question-nominal.'
+					'هَلْ mengubah berita menjadi pertanyaan ya/tidak; mubtada dan khabar tetap marfū‘. Saat disambung dengan الْـ, sukūn pada هَلْ dibaca kasrah (هَلِ الْبَابُ), karena hamzah waṣl pada الْـ gugur dan dua sukūn bertemu. Pola yang sama ada pada contoh pertama di atas, هَلِ الْكِتَابُ جَدِيدٌ؟'
 			},
 			{
-				id: 'question-nominal-school',
+				id: 'question-nominal-room',
 				tokens: [
 					{ arabic: 'هَلْ', gloss: 'apakah', role: 'particle', detail: 'Partikel tanya' },
 					{
-						arabic: 'الْمَدْرَسَةُ',
-						gloss: 'sekolah itu',
+						arabic: 'الْغُرْفَةُ',
+						gloss: 'ruangan itu',
 						role: 'topic',
 						detail: 'Mubtada',
 						irab: 'raf',
@@ -799,9 +799,9 @@ export const sentenceRules: readonly SentenceRule[] = [
 						marker: 'tanwin ḍamm'
 					}
 				],
-				translation: 'Apakah sekolah itu besar?',
+				translation: 'Apakah ruangan itu besar?',
 				explanation:
-					'Khabar feminin كَبِيرَةٌ mengikuti mubtada feminin; pola pertanyaannya sama dengan contoh هَلِ الْكِتَابُ جَدِيدٌ؟ di atas.'
+					'Khabar feminin كَبِيرَةٌ mengikuti mubtada feminin الْغُرْفَةُ. Dibaca bersambung, هَلْ menjadi هَلِ الْغُرْفَةُ, seperti pada contoh pertama di atas (apakah buku itu baru?).'
 			}
 		],
 		exercise: {

@@ -146,7 +146,7 @@ export const grammarRules: readonly GrammarRule[] = [
 					{ arabic: 'كَبِيرٌ', gloss: 'besar', role: 'khabar' }
 				],
 				translation: 'Rumah itu besar.',
-				note: 'Mubtada ma‘rifah, khabar nakirah. Kedua kata marfū‘; tidak perlu kata “adalah”.'
+				note: 'Khabar maskulin mengikuti mubtada maskulin; keduanya marfū‘, dan bahasa Arab tidak memakai kata seperti “adalah” di sini.'
 			},
 			{
 				id: 'khabar-meja',

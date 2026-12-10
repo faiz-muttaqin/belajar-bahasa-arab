@@ -1130,9 +1130,9 @@ export const sentenceFrames: readonly SentenceFrame[] = [
 		slot('bab', 'noun', 'm sg def'),
 		slot('maftuh', 'adjective', 'm sg indef')
 	]),
-	original('question-nominal-school', FAM.question, 'questions', 'question-nominal', [
+	original('question-nominal-room', FAM.question, 'questions', 'question-nominal', [
 		HARF('curr-hal'),
-		slot('msa-madrasah', 'noun', 'f sg def'),
+		slot('ghurfah', 'noun', 'f sg def'),
 		slot('msa-kabir', 'adjective', 'f sg indef')
 	])
 ];

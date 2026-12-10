@@ -1302,7 +1302,7 @@ const kb04ClauseAnnotations: readonly AnnotatedSentence[] = [
 		links: [links.reasons],
 		tokens: [
 			mubtada('Topik kalimat utama.'),
-			khabar('Khabar kalimat utama: keadaan murid.'),
+			khabar('Khabar kalimat utama: keadaan guru.'),
 			(text) => ({
 				...harf(
 					'harf-nasikh',
@@ -1332,7 +1332,7 @@ const kb04ClauseAnnotations: readonly AnnotatedSentence[] = [
 		]
 	}),
 	annotate({
-		id: 'cl-bayt-saghir-lakinna-ghurfah-kabir',
+		id: 'cl-ghurfah-kecil-lakinna-madrasah-besar',
 		rule: 'contrast',
 		example: 'but-room',
 		sources: [ref('contrast', 0), aj.awamil, aj.mubtada],
@@ -1346,9 +1346,9 @@ const kb04ClauseAnnotations: readonly AnnotatedSentence[] = [
 			khabarNasikh
 		],
 		relations: [
-			rel('mubtada-khabar', [1], [2], 'Rumah itu kecil.'),
-			rel('nasikh-ism', [3], [4], 'لَكِنَّ menaṣabkan الْغُرْفَةَ.'),
-			rel('nasikh-khabar', [4], [5], 'كَبِيرَةٌ adalah kabar tentang الْغُرْفَةَ dan marfū‘.')
+			rel('mubtada-khabar', [1], [2], 'Ruangan itu kecil.'),
+			rel('nasikh-ism', [3], [4], 'لَكِنَّ menaṣabkan الْمَدْرَسَةَ.'),
+			rel('nasikh-khabar', [4], [5], 'كَبِيرَةٌ adalah kabar tentang الْمَدْرَسَةَ dan marfū‘.')
 		]
 	}),
 	annotate({

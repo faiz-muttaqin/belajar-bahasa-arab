@@ -905,13 +905,19 @@ export const clauseRules: readonly ClauseRule[] = [
 						note: 'Informasi pertama',
 						tokens: [
 							{
-								arabic: 'الْبَيْتُ',
-								gloss: 'rumah itu',
+								arabic: 'الْغُرْفَةُ',
+								gloss: 'ruangan itu',
 								role: 'Mubtada',
 								irab: 'raf',
 								marker: 'ḍamma'
 							},
-							{ arabic: 'صَغِيرٌ', gloss: 'kecil', role: 'Khabar', irab: 'raf', marker: 'tanwin ḍamm' }
+							{
+								arabic: 'صَغِيرَةٌ',
+								gloss: 'kecil',
+								role: 'Khabar',
+								irab: 'raf',
+								marker: 'tanwin ḍamm'
+							}
 						]
 					},
 					{
@@ -926,8 +932,8 @@ export const clauseRules: readonly ClauseRule[] = [
 						note: 'Informasi pembanding',
 						tokens: [
 							{
-								arabic: 'الْغُرْفَةَ',
-								gloss: 'ruangan itu',
+								arabic: 'الْمَدْرَسَةَ',
+								gloss: 'sekolah itu',
 								role: 'Ism lakinna',
 								irab: 'nasb',
 								marker: 'fatḥa'
@@ -942,9 +948,9 @@ export const clauseRules: readonly ClauseRule[] = [
 						]
 					}
 				],
-				translation: 'Rumah itu kecil, tetapi ruangan itu besar.',
+				translation: 'Ruangan itu kecil, tetapi sekolah itu besar.',
 				explanation:
-					'لَكِنَّ menashabkan الْغُرْفَةَ; khabar-nya كَبِيرَةٌ marfū‘ dan feminin mengikuti ism-nya.'
+					'لَكِنَّ menashabkan الْمَدْرَسَةَ; khabar-nya كَبِيرَةٌ marfū‘ dan feminin mengikuti الْمَدْرَسَةَ.'
 			},
 			{
 				id: 'but-school-house',

@@ -404,9 +404,9 @@ export const sentenceOriginalAnnotations: readonly AnnotatedSentence[] = [
 		relations: [rel('mubtada-khabar', [2], [3], 'Yang ditanyakan: apakah pintu itu terbuka.')]
 	}),
 	annotate({
-		id: 'sn-hal-madrasah-kabirah',
+		id: 'sn-hal-ghurfah-kabirah',
 		rule: 'questions',
-		example: 'question-nominal-school',
+		example: 'question-nominal-room',
 		sources: [md.q3, aj.mubtada, aj.marfuat],
 		links: [links.questions],
 		tokens: [
@@ -414,9 +414,9 @@ export const sentenceOriginalAnnotations: readonly AnnotatedSentence[] = [
 				'harf-istifham',
 				'Harf istifhām: membuat kalimat tanya ya atau tidak. Ia tidak mengubah kasus isim sesudahnya.'
 			),
-			mubtada('sekolah', 'مَدْرَسَةٌ berarti “sekolah”.'),
-			khabarTanwin('Informasi yang ditanyakan: apakah sekolah itu besar.', 'كَبِيرَةٌ berarti “besar”.')
+			mubtada('ruangan', 'غُرْفَةٌ berarti “ruangan”.'),
+			khabarTanwin('Informasi yang ditanyakan: apakah ruangan itu besar.', 'كَبِيرَةٌ berarti “besar”.')
 		],
-		relations: [rel('mubtada-khabar', [2], [3], 'Yang ditanyakan: apakah sekolah itu besar.')]
+		relations: [rel('mubtada-khabar', [2], [3], 'Yang ditanyakan: apakah ruangan itu besar.')]
 	})
 ];

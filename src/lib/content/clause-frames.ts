@@ -1325,10 +1325,10 @@ export const clauseFrames: readonly ClauseFrame[] = [
 		slot('msa-jadid', 'adjective', 'm sg indef')
 	]),
 	original('but-room', FAM.contrastNoun, 'contrast', 'contrast-lakinna', [
-		slot('msa-bayt', 'noun', 'm sg def'),
-		slot('msa-saghir', 'adjective', 'm sg indef'),
-		nonVerb('curr-lakinna'),
 		slot('ghurfah', 'noun', 'f sg def'),
+		slot('msa-saghir', 'adjective', 'f sg indef'),
+		nonVerb('curr-lakinna'),
+		slot('msa-madrasah', 'noun', 'f sg def'),
 		slot('msa-kabir', 'adjective', 'f sg indef')
 	]),
 	original('but-school-house', FAM.contrastNoun, 'contrast', 'contrast-lakinna', [
