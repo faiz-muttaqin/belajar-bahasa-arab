@@ -90,6 +90,11 @@ Riset yang tetap di sesi utama: audit klaim 152 lema (#13), crosswalk OER-01 dan
 
 Saat sebuah PR menyelesaikan bagian dari tabel ini, perbarui baris issue-nya di sini dan tulis komentar singkat di issue GitHub. Tutup issue hanya bila semua kriterianya terpenuhi, termasuk bagian [manusia].
 
+### Plan tambahan, 10 Desember 2026
+
+- [kurikulum-berjenjang.md](./kurikulum-berjenjang.md): **planned**. jenjang L0 sampai L9 dari riset buku madrasah, perguruan tinggi dan pesantren, perluasan contoh, dan kursus YouTube sebagai pendamping tautan (ADR-004 D-11).
+- [doa-dzikir.md](./doa-dzikir.md): **planned**. doa harian dan dzikir dengan dalil wajib dari sumber terdaftar, arah makna kata turunan lewat keluarga akar, draf menunggu tinjauan ustadz.
+
 ### Plan tambahan — 1 Desember 2026
 
 - [keluarga-akar.md](./keluarga-akar.md) — **partial** — makna inti akar dan cabang kata turunan, jenis isim di kartu detail kata dan halaman `/akar/`. Pilot KA-01–KA-04 ([#100](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/100), 12 akar) dan KA-05 gelombang 1 ([#107](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/107), 30 akar baru, total 42 akar dan 637 cabang, diagram SVG desktop) sudah di `main`, semua `draft`. Sisa: KA-05 gelombang berikutnya (akar yang belum punya halaman Wiktionary atau artikel Lane dicatat di audit KA-05), KA-06 terjemahan glos Inggris, pencocokan halaman Maqāyīs dengan edisi Hārūn, cek perangkat seluler, dan tinjauan ustadz menyeluruh.

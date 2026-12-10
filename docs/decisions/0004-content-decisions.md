@@ -1,4 +1,4 @@
-# ADR-004: Content decisions D-1 to D-10
+# ADR-004: Content decisions D-1 to D-11
 
 **Status:** accepted by the product owner, 14 November 2026
 **Context:** [curriculum re-research](../research/2026-11-14-riset-ulang-kurikulum.md) §7 and [content tracker](../content/tracker.md). Licensing and regulatory points are background, not legal advice; confirm with an IP or legal adviser before launch.
@@ -85,3 +85,12 @@ Disetujui pemilik produk pada 20 November 2026, berdasarkan riset hak cipta per 
 
 - Tracker items V-01 (still needs an MSA source, RS-01), V-03, V-04 and V-05 are unblocked or re-scoped as noted in the tracker.
 - The vocabulary schema gains `concreteness` and `reviews`; the reference-table schema gains `reviews`.
+
+## D-11 Kurikulum berjenjang dan doa berdalil (10 Desember 2026)
+
+Keputusan pemilik produk:
+
+1. Jalur utama mengikuti jenjang L0 sampai L9 dari [riset kurikulum](../research/2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md), termasuk sharaf sistematis, nahwu i‘rab dan balāghah. Ini memperluas batas "hingga tingkat menengah" di D-8. Bacaan tingkat mahir tetap disertai catatan bahwa pendampingan pengajar dianjurkan. Rencana: [kurikulum berjenjang](../plans/kurikulum-berjenjang.md).
+2. Buku pelajaran madrasah, perguruan tinggi dan pesantren dipakai sebagai urutan dan pembanding. Teks, latihan dan gambar dari buku itu tidak disalin ke build publik (D-10 tetap berlaku).
+3. Doa harian dan dzikir boleh terbit sebagai `draft` bila setiap bacaan punya dalil dari sumber terdaftar, dengan label "menunggu tinjauan ustadz", tanpa audio, mengikuti preseden bacaan shalat. Rencana: [doa dan dzikir](../plans/doa-dzikir.md).
+4. Pemeriksaan bahasa memakai Sonnet terhadap dokumen sumber yang sudah disunting. Butir tanpa rujukan dicatat untuk tinjauan ustadz akhir (D-9).
