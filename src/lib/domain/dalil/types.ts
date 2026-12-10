@@ -53,7 +53,10 @@ export type HadithDalil = {
 export type Dalil = QuranDalil | HadithDalil;
 
 export type SupplicationWord = {
-	/** The word exactly as written in `arabic` (a verbatim part of it). */
+	/**
+	 * A whole-word run of `arabic`. It is the project's own segmentation, so it is compared after
+	 * NFC normalisation (the sources write shadda before the vowel); `arabic` itself is byte-exact.
+	 */
 	surface: string;
 	gloss: string;
 	/** Root letters without spaces, for example `غفر`. */
@@ -91,12 +94,22 @@ export type Supplication = {
 	display?: 'teks' | 'rujukan';
 	/** Verbatim from the hadith-api matn; absent for `rujukan`. */
 	arabic?: string;
+	/**
+	 * The recorded first and last word of the excerpt, as the matn writes them. Required with
+	 * `arabic`. Dropping or adding a word at either end changes the text but not this record, so
+	 * the validator refuses it until the record is changed on purpose.
+	 */
+	excerpt?: { start: string; end: string };
 	/** Indonesian meaning written by the project; absent for `rujukan` and for Qur'an `kutipan`. */
 	translation?: string;
 	dalil: readonly [Dalil, ...Dalil[]];
 	words: readonly SupplicationWord[];
 	/** A short remark on wording or on how the dalil is read; never a claim of merit. */
 	note?: string;
+	/** A point that waits for the ustadz; listed on the page under “Untuk ustadz”. */
+	ustadz?: string;
+	/** Hadiths the `ustadz` point cites (book and number), so the page can link them and show their grade. */
+	ustadzRefs?: readonly { book: HadithBook; number: string }[];
 	reviewStatus: 'draft';
 	awaitsUstadz: true;
 };

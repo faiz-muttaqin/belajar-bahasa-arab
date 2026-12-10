@@ -63,6 +63,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika bangun dari tidur',
 		title: 'Doa bangun tidur',
 		arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا، وَإِلَيْهِ النُّشُورُ',
+		excerpt: { start: 'الْحَمْدُ', end: 'النُّشُورُ' },
 		translation:
 			'Segala puji bagi Allah yang menghidupkan kami setelah mematikan kami, dan kepada-Nyalah kebangkitan.',
 		dalil: [hadith('bukhari', '6324')],
@@ -79,6 +80,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika hendak tidur',
 		title: 'Doa sebelum tidur',
 		arabic: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا',
+		excerpt: { start: 'بِاسْمِكَ', end: 'وَأَحْيَا' },
 		translation: 'Dengan nama-Mu, ya Allah, aku mati dan aku hidup.',
 		dalil: [hadith('bukhari', '6324')],
 		words: [
@@ -94,6 +96,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika menuju tempat tidur',
 		title: 'Syukur sebelum tidur',
 		arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَكَفَانَا وَآوَانَا',
+		excerpt: { start: 'الْحَمْدُ', end: 'وَآوَانَا' },
 		translation:
 			'Segala puji bagi Allah yang memberi kami makan, memberi kami minum, mencukupi kami, dan memberi kami tempat bernaung.',
 		note: 'Hadits berlanjut dengan kalimat tentang orang yang tidak punya pencukup dan tempat bernaung; kelanjutan itu tidak dikutip.',
@@ -112,6 +115,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika masuk tempat buang hajat (الْخَلَاء); riwayat lain: hendak masuk',
 		title: 'Doa masuk kamar kecil',
 		arabic: 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'وَالْخَبَائِثِ' },
 		translation:
 			'Ya Allah, sungguh aku berlindung kepada-Mu dari yang jahat (jamak maskulin) dan yang jahat (jamak feminin).',
 		note: 'Siapa yang dimaksud الْخُبُثِ dan الْخَبَائِثِ tidak ditetapkan di sini dan menunggu ustadz.',
@@ -128,6 +132,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika keluar dari tempat buang hajat (الْغَائِط)',
 		title: 'Doa keluar kamar kecil',
 		arabic: 'غُفْرَانَكَ',
+		excerpt: { start: 'غُفْرَانَكَ', end: 'غُفْرَانَكَ' },
 		translation: '(Aku memohon) ampunan-Mu.',
 		note: 'Satu kata benda; kata kerja permohonan tidak tertulis dalam hadits.',
 		dalil: [hadith('abudawud', '30')],
@@ -139,6 +144,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika makan, bila lupa menyebut nama Allah di awalnya',
 		title: 'Doa makan bila lupa di awal',
 		arabic: 'بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ',
+		excerpt: { start: 'بِسْمِ', end: 'وَآخِرَهُ' },
 		translation: 'Dengan nama Allah pada awalnya dan pada akhirnya.',
 		note: 'Hadits memerintahkan menyebut nama Allah ketika makan (فَلْيَذْكُرِ اسْمَ اللَّهِ تَعَالَى); kalimat ini disebut untuk yang lupa di awal.',
 		dalil: [hadith('abudawud', '3767')],
@@ -154,6 +160,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika selesai makan (mengangkat hidangan)',
 		title: 'Doa sesudah makan',
 		arabic: 'الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ، وَلاَ مُوَدَّعٍ وَلاَ مُسْتَغْنًى عَنْهُ، رَبَّنَا',
+		excerpt: { start: 'الْحَمْدُ', end: 'رَبَّنَا' },
 		translation:
 			'Segala puji bagi Allah, pujian yang banyak, baik, dan diberkahi; (yang) tidak dicukupi, tidak ditinggalkan, dan tidak dapat dianggap tak diperlukan, wahai Tuhan kami.',
 		note: 'Tiga sifat terakhir diterjemahkan menurut bentuk katanya (isim maf‘ūl); siapa yang dimaksud menunggu ustadz.',
@@ -175,6 +182,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika selesai makan (riwayat lain)',
 		title: 'Doa sesudah makan, riwayat Abu Dawud',
 		arabic: 'الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا الطَّعَامَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ',
+		excerpt: { start: 'الْحَمْدُ', end: 'قُوَّةٍ' },
 		translation:
 			'Segala puji bagi Allah yang memberiku makan makanan ini dan memberikannya kepadaku sebagai rezeki, tanpa daya dan kekuatan dariku.',
 		dalil: [hadith('abudawud', '4023')],
@@ -192,6 +200,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika mengenakan pakaian',
 		title: 'Doa memakai pakaian',
 		arabic: 'الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا الثَّوْبَ وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ',
+		excerpt: { start: 'الْحَمْدُ', end: 'قُوَّةٍ' },
 		translation:
 			'Segala puji bagi Allah yang memakaikan aku pakaian ini dan memberikannya kepadaku sebagai rezeki, tanpa daya dan kekuatan dariku.',
 		dalil: [hadith('abudawud', '4023')],
@@ -209,6 +218,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika keluar dari rumah',
 		title: 'Doa keluar rumah',
 		arabic: 'بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ',
+		excerpt: { start: 'بِسْمِ', end: 'بِاللَّهِ' },
 		translation:
 			'Dengan nama Allah; aku bertawakal kepada Allah. Tidak ada daya dan tidak ada kekuatan kecuali dengan Allah.',
 		dalil: [hadith('abudawud', '5095')],
@@ -226,6 +236,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika masuk masjid',
 		title: 'Doa masuk masjid',
 		arabic: 'اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'رَحْمَتِكَ' },
 		translation: 'Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.',
 		dalil: [hadith('muslim', '713.01')],
 		words: [
@@ -240,6 +251,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika keluar dari masjid',
 		title: 'Doa keluar masjid',
 		arabic: 'اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'فَضْلِكَ' },
 		translation: 'Ya Allah, sungguh aku memohon kepada-Mu sebagian dari karunia-Mu.',
 		dalil: [hadith('muslim', '713.01')],
 		words: [
@@ -253,7 +265,10 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika berangkat dalam perjalanan di atas kendaraan',
 		title: 'Doa naik kendaraan',
 		arabic: 'سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ',
+		excerpt: { start: 'سُبْحَانَ', end: 'لَمُنْقَلِبُونَ' },
 		note: 'Kalimat ini adalah kutipan QS 43:13–14 yang dicatat dalam Muslim 1342. Terjemahan ayat tidak ditulis proyek; menunggu terjemahan QuranEnc indonesian_affairs sesuai ADR-004 D-3, jadi hanya glos kata yang ditampilkan. Menurut hadits, takbir tiga kali dibaca lebih dulu setelah duduk di atas kendaraan.',
+		ustadz:
+			'Bacaan ini memuat lafaz QS 43:13–14 sebagaimana dikutip dalam Muslim 1342 (ejaan hadith-api, bukan Tanzil), ditampilkan sebagai bagian hadits tanpa terjemahan ayat.',
 		dalil: [hadith('muslim', '1342'), quran(43, 13, 14, 'kutipan')],
 		words: [
 			w('سُبْحَانَ', 'Mahasuci', pending('سبح')),
@@ -268,6 +283,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika singgah di suatu tempat',
 		title: 'Doa singgah di suatu tempat',
 		arabic: 'أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ',
+		excerpt: { start: 'أَعُوذُ', end: 'خَلَقَ' },
 		translation:
 			'Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan apa yang Dia ciptakan.',
 		dalil: [hadith('muslim', '2708.01')],
@@ -285,6 +301,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika melihat hujan',
 		title: 'Doa ketika turun hujan',
 		arabic: 'صَيِّبًا نَافِعًا',
+		excerpt: { start: 'صَيِّبًا', end: 'نَافِعًا' },
 		translation: 'Hujan lebat yang bermanfaat.',
 		note: 'Hadits hanya memuat dua kata ini, tanpa kata kerja atau seruan.',
 		dalil: [hadith('bukhari', '1032')],
@@ -296,6 +313,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika bersin',
 		title: 'Ucapan ketika bersin',
 		arabic: 'الْحَمْدُ لِلَّهِ',
+		excerpt: { start: 'الْحَمْدُ', end: 'لِلَّهِ' },
 		translation: 'Segala puji bagi Allah.',
 		dalil: [hadith('bukhari', '6224')],
 		words: [w('الْحَمْدُ', 'segala puji', fam('حمد', 'hmd', 'حَمْد'))]
@@ -306,6 +324,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika mendengar orang bersin',
 		title: 'Menjawab orang yang bersin',
 		arabic: 'يَرْحَمُكَ اللَّهُ',
+		excerpt: { start: 'يَرْحَمُكَ', end: 'اللَّهُ' },
 		translation: 'Semoga Allah merahmatimu.',
 		dalil: [hadith('bukhari', '6224')],
 		words: [w('يَرْحَمُكَ', 'merahmatimu', fam('رحم', 'rhm', 'رَحِمَ'))]
@@ -313,9 +332,10 @@ export const supplications: readonly SupplicationEntry[] = [
 	entry({
 		id: 'doa-membalas-doa-bersin',
 		group: 'harian',
-		occasion: 'Ketika didoakan يَرْحَمُكَ اللَّهُ oleh orang yang mendengar bersin',
+		occasion: 'Ucapan orang yang bersin ketika didoakan يَرْحَمُكَ اللَّهُ oleh orang yang mendengarnya',
 		title: 'Membalas doa untuk orang bersin',
 		arabic: 'يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ',
+		excerpt: { start: 'يَهْدِيكُمُ', end: 'بَالَكُمْ' },
 		translation: 'Semoga Allah memberi kalian petunjuk dan memperbaiki keadaan kalian.',
 		dalil: [hadith('bukhari', '6224')],
 		words: [
@@ -330,6 +350,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika menjenguk orang sakit',
 		title: 'Doa menjenguk orang sakit',
 		arabic: 'لاَ بَأْسَ طَهُورٌ إِنْ شَاءَ اللَّهُ',
+		excerpt: { start: 'لاَ', end: 'اللَّهُ' },
 		translation: 'Tidak mengapa; (ini) pembersih, jika Allah menghendaki.',
 		dalil: [hadith('bukhari', '3616')],
 		words: [
@@ -345,6 +366,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Sesudah selesai dari shalat',
 		title: 'Istighfar sesudah shalat',
 		arabic: 'أَسْتَغْفِرُ اللَّهَ',
+		excerpt: { start: 'أَسْتَغْفِرُ', end: 'اللَّهَ' },
 		translation: 'Aku memohon ampun kepada Allah.',
 		note: 'Hadits menyebut bahwa Nabi memohon ampun tiga kali; rumusan أَسْتَغْفِرُ اللَّهَ ada pada penjelasan perawi (al-Auza‘i), bukan pada kalimat Nabi.',
 		dalil: [hadith('muslim', '591')],
@@ -367,6 +389,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Sesudah salam dari shalat, setelah istighfar',
 		title: 'Allāhumma antas-salām',
 		arabic: 'اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ ذَا الْجَلاَلِ وَالإِكْرَامِ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'وَالإِكْرَامِ' },
 		translation:
 			'Ya Allah, Engkau as-Salam (keselamatan) dan dari-Mu keselamatan. Engkau Mahaberkah, wahai Pemilik keagungan dan kemuliaan.',
 		note: 'Hadits tidak menjelaskan bahwa السَّلاَم di sini adalah salah satu nama Allah; pemahaman itu menunggu ustadz.',
@@ -385,6 +408,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		title: 'Lā ilāha illallāh sesudah shalat',
 		arabic:
 			'لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهْوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، اللَّهُمَّ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعْتَ، وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ',
+		excerpt: { start: 'لاَ', end: 'الْجَدُّ' },
 		translation:
 			'Tidak ada tuhan selain Allah semata; tidak ada sekutu bagi-Nya. Milik-Nya kerajaan dan milik-Nya pujian, dan Dia Mahakuasa atas segala sesuatu. Ya Allah, tidak ada yang dapat menahan apa yang Engkau berikan, tidak ada yang dapat memberi apa yang Engkau tahan, dan al-jadd tidak bermanfaat bagi pemilik al-jadd dari sisi-Mu.',
 		note: 'Bukhari 844 mencatat penjelasan al-Hasan: الْجَدُّ غِنًى (kekayaan). Arti الْجَدّ dan cara membaca مِنْكَ tidak diputuskan di sini dan menunggu ustadz.',
@@ -406,6 +430,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Sesudah shalat',
 		title: 'Tasbih, tahmid dan takbir',
 		arabic: 'سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ',
+		excerpt: { start: 'سُبْحَانَ', end: 'أَكْبَرُ' },
 		translation: 'Mahasuci Allah, segala puji bagi Allah, dan Allah Mahabesar.',
 		note: 'Hadits menyebut hitungan tiga puluh tiga (ثَلاَثًا وَثَلاَثِينَ) dan mencatat bahwa para sahabat sempat berbeda hitungan sebelum Nabi menjelaskannya; hitungan mengikuti teks hadits.',
 		dalil: [hadith('bukhari', '843')],
@@ -421,6 +446,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Pada akhir setiap shalat',
 		title: 'Memohon pertolongan untuk dzikir dan syukur',
 		arabic: 'اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'عِبَادَتِكَ' },
 		translation:
 			'Ya Allah, bantulah aku untuk mengingat-Mu, bersyukur kepada-Mu, dan beribadah kepada-Mu dengan baik.',
 		dalil: [hadith('abudawud', '1522')],
@@ -440,9 +466,12 @@ export const supplications: readonly SupplicationEntry[] = [
 		title: 'Sayyidul istighfar',
 		arabic:
 			'اللَّهُمَّ أَنْتَ رَبِّي، لاَ إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَىَّ وَأَبُوءُ لَكَ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'أَنْتَ' },
 		translation:
 			'Ya Allah, Engkau Tuhanku; tidak ada tuhan selain Engkau. Engkau menciptakan aku dan aku hamba-Mu, dan aku berada di atas perjanjian dan janji-Mu semampuku. Aku berlindung kepada-Mu dari kejahatan apa yang telah kuperbuat. Aku mengakui nikmat-Mu atasku dan aku mengakui dosaku; maka ampunilah aku, karena tidak ada yang mengampuni dosa-dosa selain Engkau.',
 		note: 'Hadits menyebut siang (مِنَ النَّهَارِ) dan malam (مِنَ اللَّيْلِ); pengelompokan ke pagi dan petang mengikuti rencana proyek. Hadits ini juga memuat keterangan tambahan tentang pembacanya; keterangan itu tidak dikutip di sini.',
+		ustadz:
+			'Hadits memuat keterangan tambahan tentang pembacanya yang tidak dikutip; pengelompokan ke pagi-petang mengikuti rencana proyek.',
 		dalil: [hadith('bukhari', '6306')],
 		words: [
 			w('عَبْدُكَ', 'hamba-Mu', letters('عبد')),
@@ -464,6 +493,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Sore dan pagi',
 		title: 'Dengan nama Allah yang tidak ada yang membahayakan bersama nama-Nya',
 		arabic: 'بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَىْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ',
+		excerpt: { start: 'بِسْمِ', end: 'الْعَلِيمُ' },
 		translation:
 			'Dengan nama Allah yang tidak ada sesuatu pun di bumi dan di langit yang membahayakan bersama nama-Nya, dan Dia Maha Mendengar, Maha Mengetahui.',
 		note: 'Hadits menyebut bacaan ini tiga kali.',
@@ -483,6 +513,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika memasuki waktu petang',
 		title: 'Dzikir petang: amsaynā wa amsal-mulku lillāh',
 		arabic: 'أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ',
+		excerpt: { start: 'أَمْسَيْنَا', end: 'لَهُ' },
 		translation:
 			'Kami memasuki waktu petang, dan kerajaan pun memasuki waktu petang milik Allah. Segala puji bagi Allah. Tidak ada tuhan selain Allah semata; tidak ada sekutu bagi-Nya.',
 		note: 'Teks hadits ini memuat tambahan lain setelah bagian ini, dengan jalur periwayatan yang berbeda; hanya bagian di atas yang dikutip. Status tambahan itu menunggu ustadz.',
@@ -501,6 +532,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika memasuki waktu pagi',
 		title: 'Dzikir pagi: Allāhumma bika aṣbaḥnā',
 		arabic: 'اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'النُّشُورُ' },
 		translation:
 			'Ya Allah, dengan-Mu kami memasuki waktu pagi, dengan-Mu kami memasuki waktu petang, dengan-Mu kami hidup, dengan-Mu kami mati, dan kepada-Mu kebangkitan.',
 		dalil: [hadith('abudawud', '5068')],
@@ -518,6 +550,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika memasuki waktu petang',
 		title: 'Dzikir petang: Allāhumma bika amsaynā',
 		arabic: 'اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ',
+		excerpt: { start: 'اللَّهُمَّ', end: 'النُّشُورُ' },
 		translation:
 			'Ya Allah, dengan-Mu kami memasuki waktu petang, dengan-Mu kami hidup, dengan-Mu kami mati, dan kepada-Mu kebangkitan.',
 		dalil: [hadith('abudawud', '5068')],
@@ -534,8 +567,10 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika pagi dan ketika petang',
 		title: 'Subḥānallāhi wa bi-ḥamdih',
 		arabic: 'سُبْحَانَ اللَّهِ وَبِحَمْدِهِ',
+		excerpt: { start: 'سُبْحَانَ', end: 'وَبِحَمْدِهِ' },
 		translation: 'Mahasuci Allah dan dengan memuji-Nya.',
 		note: 'Hadits menyebut seratus kali (مِائَةَ مَرَّةٍ). Redaksi hadits juga memuat keterangan tentang hasilnya; keterangan itu tidak dikutip di sini.',
+		ustadz: 'Hadits memuat keterangan tambahan tentang hasilnya yang tidak dikutip.',
 		dalil: [hadith('muslim', '2692')],
 		words: [
 			w('سُبْحَانَ', 'Mahasuci', pending('سبح')),
@@ -550,6 +585,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika sore dan pagi',
 		title: 'Surah al-Ikhlas',
 		note: 'Abu Dawud 5082 menyebut surah ini bersama al-Mu‘awwidzatain, tiga kali, ketika sore dan pagi. Teks surah belum ditampilkan; menunggu jawaban soal tashih (ADR-004 D-3).',
+		ustadz: 'Tashih bila teks surah kelak ditampilkan (ADR-004 D-3).',
 		dalil: [quran(112, 1, 4, 'rujukan'), hadith('abudawud', '5082', 'konteks')],
 		words: []
 	}),
@@ -559,7 +595,10 @@ export const supplications: readonly SupplicationEntry[] = [
 		display: 'rujukan',
 		occasion: 'Ketika sore dan pagi',
 		title: 'Surah al-Falaq',
-		note: 'Abu Dawud 5082 menyebut al-Mu‘awwidzatain, tiga kali, ketika sore dan pagi, tanpa menyebut nama surahnya; bahwa yang dimaksud adalah al-Falaq dan an-Nas menunggu ustadz. Abu Dawud 1523 menyebut بِالْمُعَوِّذَاتِ sesudah setiap shalat, juga tanpa nama surah, sehingga kedua surah ini tidak ditempatkan sesudah shalat. Teks surah belum ditampilkan (ADR-004 D-3).',
+		note: 'Abu Dawud 5082 menyebut al-Mu‘awwidzatain, tiga kali, ketika sore dan pagi, tanpa menyebut nama surahnya. Teks surah belum ditampilkan (ADR-004 D-3).',
+		ustadz:
+			'Apakah al-Mu‘awwidzatain pada Abu Dawud 5082 berarti al-Falaq dan an-Nas. Abu Dawud 1523 menyebut بِالْمُعَوِّذَاتِ sesudah setiap shalat tanpa nama surah, sehingga kedua surah tidak ditempatkan sesudah shalat.',
+		ustadzRefs: [{ book: 'abudawud', number: '1523' }],
 		dalil: [quran(113, 1, 5, 'rujukan'), hadith('abudawud', '5082', 'konteks')],
 		words: []
 	}),
@@ -570,6 +609,7 @@ export const supplications: readonly SupplicationEntry[] = [
 		occasion: 'Ketika sore dan pagi',
 		title: 'Surah an-Nas',
 		note: 'Abu Dawud 5082 menyebut al-Mu‘awwidzatain, tiga kali, ketika sore dan pagi, tanpa menyebut nama surahnya; bahwa yang dimaksud adalah al-Falaq dan an-Nas menunggu ustadz. Teks surah belum ditampilkan (ADR-004 D-3).',
+		ustadz: 'Apakah al-Mu‘awwidzatain pada Abu Dawud 5082 berarti al-Falaq dan an-Nas.',
 		dalil: [quran(114, 1, 6, 'rujukan'), hadith('abudawud', '5082', 'konteks')],
 		words: []
 	})

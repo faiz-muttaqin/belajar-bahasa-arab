@@ -78,3 +78,8 @@ Validator menolak bacaan tanpa dalil, locator yang tidak ditemukan di sumber, te
 | DZ-05 | Latihan makna kata dzikir dan hafalan ringan                                                                                   | Latihan tersimpan di progres yang ada                                                               |
 
 DZ-01, DZ-02, DZ-04 dan DZ-05 dikerjakan satu sesi; DZ-03 di sesi keluarga akar, paralel.
+
+## Pembaruan sesudah PR #127 (ADR-004 D-3)
+
+- Dalil Al-Qur’an hanya berupa rujukan (nama surah, rentang ayat, tautan ke mushaf Kemenag); teks Tanzil tidak disimpan dan terjemahan ayat tidak ditulis proyek. Terjemahan menunggu QuranEnc `indonesian_affairs`.
+- Surah utuh (al-Ikhlas, al-Falaq, an-Nas) hanya rujukan sampai soal tashih terjawab; al-Mu‘awwidzat tidak lagi di ruang lingkup dzikir sesudah shalat karena Abu Dawud 1523 tidak menyebut nama surah. Rincian: [catatan konten](../content/doa-dzikir.md).

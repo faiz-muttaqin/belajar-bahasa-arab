@@ -150,9 +150,17 @@ export function validateSupplications(
 			}
 		}
 
+		for (const ref of entry.ustadzRefs ?? []) {
+			if (!entry.ustadz) issues.push(`${at}: ustadzRefs needs an ustadz point`);
+			if (!findHadith(sources, ref.book, ref.number))
+				issues.push(
+					`${at} ustadz ref ${hadithKey(ref.book, ref.number)}: hadith not found in the source snapshot`
+				);
+		}
+
 		if (reference) {
 			// A whole surah: name, dalil and link only. No Qur'an text, translation or words (D-3).
-			if (entry.arabic || entry.translation || entry.words.length)
+			if (entry.arabic || entry.excerpt || entry.translation || entry.words.length)
 				issues.push(`${at}: a surah reference may not carry Arabic, translation or words (D-3)`);
 			if (quran.filter((d) => d.role === 'rujukan').length !== 1)
 				issues.push(`${at}: a surah reference needs exactly one Qur’an reference`);
@@ -170,6 +178,13 @@ export function validateSupplications(
 			if (quoted && !entry.note) issues.push(`${at}: a Qur’an quotation needs an explaining note`);
 
 			const arabic = collapse(entry.arabic ?? '');
+			const words = arabic.split(' ');
+			if (!entry.excerpt)
+				issues.push(`${at}: the first and last word of the excerpt must be recorded`);
+			else if (entry.excerpt.start !== words[0] || entry.excerpt.end !== words[words.length - 1])
+				issues.push(
+					`${at}: the text no longer starts with ${entry.excerpt.start} and ends with ${entry.excerpt.end}`
+				);
 			const matched = entry.dalil.some((dalil) => {
 				if (dalil.kind !== 'hadith' || dalil.role !== 'teks') return false;
 				const hadith = findHadith(sources, dalil.book, dalil.number);
@@ -182,9 +197,10 @@ export function validateSupplications(
 		}
 
 		const labels = `${entry.title} ${entry.occasion}`;
-		const project = `${labels} ${entry.translation ?? ''} ${entry.note ?? ''} ${entry.words
-			.map((w) => `${w.gloss} ${w.note ?? ''}`)
-			.join(' ')}`.toLowerCase();
+		const project =
+			`${labels} ${entry.translation ?? ''} ${entry.note ?? ''} ${entry.ustadz ?? ''} ${entry.words
+				.map((w) => `${w.gloss} ${w.note ?? ''}`)
+				.join(' ')}`.toLowerCase();
 		for (const term of MERIT_WORDS) {
 			if (project.includes(term)) issues.push(`${at}: project text states a merit (“${term}”)`);
 		}
