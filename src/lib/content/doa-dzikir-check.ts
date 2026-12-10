@@ -6,7 +6,7 @@
 import { readFileSync } from 'node:fs';
 import { rootFamilyBySlug } from '#lib/content/root-families/index.js';
 import { publishable, validateSupplications, type RootLookup } from '#lib/domain/dalil/validate.js';
-import type { DalilSources, SourceAyah, SourceHadith } from '#lib/domain/dalil/types.js';
+import type { DalilSources, SourceHadith } from '#lib/domain/dalil/types.js';
 import { supplications } from './doa-dzikir.js';
 
 export const rootLookup: RootLookup = (slug) => {
@@ -14,15 +14,11 @@ export const rootLookup: RootLookup = (slug) => {
 	return family ? { root: family.root, lemmas: family.branches.map((b) => b.lemma) } : undefined;
 };
 
-export function loadDalilSources(): DalilSources & { tanzilCopyright: string[] } {
+export function loadDalilSources(): DalilSources {
 	const hadith = JSON.parse(readFileSync('data/third-party/hadith-api/hadith.json', 'utf8')) as {
 		hadiths: SourceHadith[];
 	};
-	const quran = JSON.parse(readFileSync('data/third-party/tanzil/quran.json', 'utf8')) as {
-		ayat: SourceAyah[];
-		copyright: string[];
-	};
-	return { hadith: hadith.hadiths, quran: quran.ayat, tanzilCopyright: quran.copyright };
+	return { hadith: hadith.hadiths };
 }
 
 export function checkSupplications() {

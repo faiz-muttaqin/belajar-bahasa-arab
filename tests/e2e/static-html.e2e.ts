@@ -18,6 +18,7 @@ const routes = [
 		h1: 'Bacaan dokumen formal'
 	},
 	{ path: '/doa/', file: 'doa/index.html', h1: 'Doa harian dan dzikir berdalil' },
+	{ path: '/doa/latihan/', file: 'doa/latihan/index.html', h1: 'Latihan makna kata dzikir' },
 	{ path: '/iqra/', file: 'iqra/index.html', h1: 'Mulai dari huruf' },
 	{ path: '/latihan/', file: 'latihan/index.html', h1: 'Latihan' },
 	{ path: '/kosakata/', file: 'kosakata/index.html', h1: 'Kosakata' },

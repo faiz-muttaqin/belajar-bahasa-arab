@@ -2,10 +2,12 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
 	const total = $derived(data.groups.reduce((sum, g) => sum + g.readings.length, 0));
+	const link = 'inline-flex min-h-11 items-center text-primary underline';
 </script>
 
 <PageIntro
@@ -15,8 +17,9 @@
 >
 	{#snippet lead()}
 		<p>
-			{total} bacaan, masing-masing dengan dalilnya. Teks Arab diambil dari sumber dan diperiksa terhadapnya
-			saat situs dibangun; arti dan rincian kata ditulis proyek ini.
+			{total} bacaan, masing-masing dengan dalilnya. Teks Arab hadits diambil dari sumber dan diperiksa
+			terhadapnya saat situs dibangun; arti dan rincian kata ditulis proyek ini. Teks dan terjemahan Al-Qur’an
+			tidak ditampilkan.
 		</p>
 	{/snippet}
 </PageIntro>
@@ -29,19 +32,10 @@
 
 <nav aria-label="Isi halaman doa" class="mt-4 flex flex-wrap gap-x-6">
 	{#each data.groups as group (group.id)}
-		<a
-			href={`#${group.id}`}
-			class="inline-flex min-h-11 items-center font-medium text-primary underline">{group.label}</a
-		>
+		<a href={`#${group.id}`} class={`${link} font-medium`}>{group.label}</a>
 	{/each}
-	<a
-		href={resolve('doa/latihan/')}
-		class="inline-flex min-h-11 items-center font-medium text-primary underline"
-		>Latihan makna kata dzikir</a
-	>
-	<a href="#sumber" class="inline-flex min-h-11 items-center font-medium text-primary underline"
-		>Sumber dan catatan</a
-	>
+	<a href={resolve('doa/latihan/')} class={`${link} font-medium`}>Latihan makna kata dzikir</a>
+	<a href="#sumber" class={`${link} font-medium`}>Sumber dan catatan</a>
 </nav>
 
 {#each data.groups as group (group.id)}
@@ -55,16 +49,38 @@
 						aria-labelledby={`${reading.id}-judul`}
 					>
 						<div>
-							<h3 id={`${reading.id}-judul`} class="text-lg font-semibold">{reading.title}</h3>
+							<h3 id={`${reading.id}-judul`} class="text-lg font-semibold">
+								<MixedText text={reading.title} />
+							</h3>
 							<p class="text-sm text-muted-foreground">
-								{reading.occasion}{#if reading.alsoIn.length}
+								<MixedText text={reading.occasion} />{#if reading.alsoIn.length}
 									· juga masuk dzikir pagi dan petang{/if}
 							</p>
+							<p class="mt-1 text-xs font-medium text-muted-foreground">
+								Draf · menunggu tinjauan ustadz
+							</p>
 						</div>
-						<ArabicText text={reading.arabic} size="block" />
-						<p class="text-pretty">{reading.translation}</p>
+
+						{#if reading.display === 'rujukan'}
+							<p class="rounded-lg bg-accent px-3 py-2 text-sm text-pretty text-accent-foreground">
+								Teks surah tidak ditampilkan di sini (ADR-004 D-3, menunggu soal tashih). Baca dari
+								mushaf resmi lewat tautan dalil di bawah.
+							</p>
+						{:else}
+							{#if reading.arabic}<ArabicText text={reading.arabic} size="block" />{/if}
+							{#if reading.translation}
+								<p class="text-pretty"><MixedText text={reading.translation} /></p>
+							{:else}
+								<p class="text-sm text-pretty text-muted-foreground">
+									Terjemahan ayat belum ditampilkan (ADR-004 D-3). Yang ada di bawah hanya glos kata
+									tulisan proyek, bukan terjemahan Al-Qur’an.
+								</p>
+							{/if}
+						{/if}
 						{#if reading.note}
-							<p class="text-sm text-pretty text-muted-foreground">Catatan: {reading.note}</p>
+							<p class="text-sm text-pretty text-muted-foreground">
+								Catatan: <MixedText text={reading.note} />
+							</p>
 						{/if}
 
 						<div class="space-y-1">
@@ -72,18 +88,16 @@
 							<ul class="space-y-1 text-sm">
 								{#each reading.dalil as d (d.key)}
 									<li>
-										<a
-											href={d.href}
-											rel="external"
-											class="inline-flex min-h-11 items-center text-primary underline">{d.label}</a
-										>
+										<a href={d.href} rel="external" class={link}>{d.label}</a>
 										<span class="text-muted-foreground">
-											· {d.role === 'teks'
-												? 'sumber teks'
-												: 'konteks pembacaan'}{#if d.href.startsWith('https://sunnah.com') && d.role === 'teks'}
-												·
+											{#if d.kind === 'quran'}
+												· {d.role === 'rujukan'
+													? 'rujukan surah (mushaf Kemenag), teks tidak disalin'
+													: 'kutipan ayat dalam hadits di atas'}
+											{:else}
+												· {d.role === 'teks' ? 'sumber teks' : 'konteks pembacaan'} ·
 												{#if d.gradeKnown}
-													derajat menurut sumber: {d.grades
+													penilaian dalam data sumber, apa adanya: {d.grades
 														.map((g) => `${g.name}: ${g.grade}`)
 														.join('; ')}
 												{:else}
@@ -96,28 +110,35 @@
 							</ul>
 						</div>
 
-						<details class="rounded-lg bg-accent px-3 py-2 text-accent-foreground">
-							<summary class="min-h-11 cursor-pointer py-2 font-medium">Rincian kata</summary>
-							<ul class="space-y-2 pb-2">
-								{#each reading.words as word, i (i)}
-									<li class="text-pretty">
-										<ArabicText text={word.surface} />
-										: {word.gloss}
-										{#if word.root}
-											· akar <ArabicText text={word.root.split('').join(' ')} />
-											{#if word.rootHref}
-												· <a href={word.rootHref} class="text-primary underline">keluarga akar</a>
-											{:else if word.rootPending}
-												· keluarga akar belum tersedia (menunggu DZ-03)
+						{#if reading.words.length}
+							<details
+								class="rounded-lg bg-accent px-3 py-2 text-accent-foreground"
+								open={!reading.translation}
+							>
+								<summary class="min-h-11 cursor-pointer py-2 font-medium"
+									>Rincian kata (tulisan proyek)</summary
+								>
+								<ul class="space-y-2 pb-2">
+									{#each reading.words as word, i (i)}
+										<li class="text-pretty">
+											<ArabicText text={word.surface} />
+											: <MixedText text={word.gloss} />
+											{#if word.root}
+												· akar <ArabicText text={word.root.split('').join(' ')} />
+												{#if word.rootHref}
+													· <a href={word.rootHref} class="text-primary underline">keluarga akar</a>
+												{:else if word.rootPending}
+													· keluarga akar belum tersedia (menunggu DZ-03)
+												{/if}
 											{/if}
-										{/if}
-										{#if word.note}<span class="text-sm text-muted-foreground">
-												{word.note}</span
-											>{/if}
-									</li>
-								{/each}
-							</ul>
-						</details>
+											{#if word.note}<span class="text-sm text-muted-foreground">
+													<MixedText text={word.note} /></span
+												>{/if}
+										</li>
+									{/each}
+								</ul>
+							</details>
+						{/if}
 					</article>
 				</li>
 			{/each}
@@ -129,20 +150,23 @@
 	<h2 id="sumber-judul" class="text-2xl font-semibold">Sumber dan catatan</h2>
 	<ul class="max-w-[65ch] list-disc space-y-2 pl-5 text-pretty">
 		<li>
-			Teks hadits: matan dari data hadith-api (Unlicense), hanya hadits yang dikutip, dengan tautan
-			ke sunnah.com. Derajat ditampilkan hanya bila sumber data mencatatnya.
+			Teks hadits: matan dari data hadith-api (Unlicense), hanya hadits yang dikutip, kata utuh dan
+			sama persis dengan sumber, dengan tautan ke sunnah.com. Derajat ditampilkan hanya bila sumber
+			data mencatatnya, apa adanya.
 		</li>
 		<li>
-			Teks Al-Qur’an: <a href="https://tanzil.net/" rel="external" class="text-primary underline"
-				>Tanzil Project (tanzil.net)</a
-			>, Uthmani 1.1, lisensi CC BY 3.0, tidak diubah.
-			<span class="text-sm text-muted-foreground">{data.tanzilCopyright.join(' · ')}</span>
+			Al-Qur’an: teks dan terjemahan surah tidak ditampilkan karena soal tashih belum terjawab
+			(ADR-004 D-3). Surah hanya ditautkan ke
+			<a href="https://quran.kemenag.go.id/" rel="external" class="text-primary underline"
+				>mushaf Kemenag</a
+			>. Kutipan ayat di dalam hadits tidak diberi terjemahan proyek; menunggu terjemahan QuranEnc
+			<code>indonesian_affairs</code>.
 		</li>
 		<li>
 			Ḥiṣn al-Muslim hanya dipakai sebagai penunjuk untuk mencari hadits; tidak ada teks, penomoran,
 			atau terjemahannya yang disalin.
 		</li>
-		<li>Arti dan rincian kata ditulis proyek ini dan menunggu tinjauan ustadz.</li>
+		<li>Arti, rincian kata, dan catatan ditulis proyek ini dan menunggu tinjauan ustadz.</li>
 	</ul>
 	<h3 class="text-lg font-semibold">Untuk ustadz</h3>
 	<ul class="max-w-[65ch] list-disc space-y-1 pl-5 text-pretty">

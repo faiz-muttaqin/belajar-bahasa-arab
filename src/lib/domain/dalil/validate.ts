@@ -1,34 +1,67 @@
 import { HADITH_BOOK_LABELS } from './types.js';
-import type { Dalil, DalilSources, SourceHadith, Supplication, SupplicationWord } from './types.js';
+import type {
+	Dalil,
+	DalilSources,
+	QuranDalil,
+	SourceHadith,
+	Supplication,
+	SupplicationWord
+} from './types.js';
 
-/** The basmala that the Tanzil file prints in front of ayah 1 of every surah except 1 and 9. */
-const BASMALA = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ';
+/**
+ * Words that announce a merit. A reading may state a merit only through its dalil, never in
+ * project text. This list is a backstop for obvious wording; it cannot catch every paraphrase,
+ * so the ustadz review stays the real check.
+ */
+export const MERIT_WORDS = [
+	'keutamaan',
+	'fadilah',
+	'fadhilah',
+	'pahala',
+	'berpahala',
+	'ganjaran',
+	'balasan',
+	'dijamin',
+	'terjamin',
+	'surga',
+	'dihapus',
+	'dihapuskan',
+	'diampuni',
+	'dilindungi',
+	'dijaga',
+	'dicukupkan',
+	'khasiat'
+];
 
-/** Words that announce a merit; a reading may state one only through its dalil, never in project text. */
-const MERIT_WORDS = ['keutamaan', 'pahala', 'fadilah', 'dijamin', 'surga', 'diampuni dosa'];
+/** White space only: the Arabic is compared byte for byte, never normalised. */
+const collapse = (text: string) => text.replace(/\s+/g, ' ').trim();
+/** Canonical form, used only for the project's own word breakdown. */
+const canonical = (text: string) => collapse(text.normalize('NFC'));
 
-const collapse = (text: string) => text.normalize('NFC').replace(/\s+/g, ' ').trim();
+const ARABIC_LETTER = /[ء-يٱ-ۓ]/u;
+const ARABIC_MARK = /[ً-ٰٟـ]/u;
+const isWordChar = (char: string | undefined) =>
+	char !== undefined && (ARABIC_LETTER.test(char) || ARABIC_MARK.test(char));
+
+/** True when `part` occurs in `whole` starting and ending on a word boundary. */
+export function includesWholeWords(whole: string, part: string): boolean {
+	if (!part) return false;
+	let from = 0;
+	for (;;) {
+		const at = whole.indexOf(part, from);
+		if (at < 0) return false;
+		const before = whole[at - 1];
+		const after = whole[at + part.length];
+		if (!isWordChar(before) && !isWordChar(after)) return true;
+		from = at + 1;
+	}
+}
 
 export const hadithKey = (book: string, number: string) => `${book}:${number}`;
 export const dalilLocator = (dalil: Dalil) =>
 	dalil.kind === 'quran'
 		? `${dalil.surah}:${dalil.from}${dalil.to === dalil.from ? '' : `-${dalil.to}`}`
 		: hadithKey(dalil.book, dalil.number);
-
-/** The Tanzil text of a range with the printed basmala removed from ayah 1. */
-export function quranText(sources: DalilSources, surah: number, from: number, to: number) {
-	const parts: string[] = [];
-	for (let ayah = from; ayah <= to; ayah++) {
-		const found = sources.quran.find((a) => a.surah === surah && a.ayah === ayah);
-		if (!found) return undefined;
-		let text = collapse(found.text);
-		if (ayah === 1 && surah !== 1 && surah !== 9 && text.startsWith(BASMALA)) {
-			text = collapse(text.slice(BASMALA.length));
-		}
-		parts.push(text);
-	}
-	return parts.join(' ');
-}
 
 export const findHadith = (sources: DalilSources, book: string, number: string) =>
 	sources.hadith.find((h) => h.book === book && h.number === number);
@@ -51,8 +84,8 @@ function wordIssues(
 	rootLookup: RootLookup
 ): string[] {
 	const issues: string[] = [];
-	if (!word.surface || !collapse(arabic).includes(collapse(word.surface)))
-		issues.push(`${at}: word ${word.surface} is not part of the Arabic text`);
+	if (!word.surface || !includesWholeWords(canonical(arabic), canonical(word.surface)))
+		issues.push(`${at}: word ${word.surface} is not a whole word run of the Arabic text`);
 	if (word.gloss.trim().length < 2) issues.push(`${at}: word ${word.surface} has no gloss`);
 	if (word.rootFamilySlug && word.rootPending)
 		issues.push(`${at}: word ${word.surface} cannot be both linked and pending`);
@@ -77,6 +110,9 @@ function wordIssues(
 	return issues;
 }
 
+const quranDalils = (entry: Supplication) =>
+	entry.dalil.filter((d): d is QuranDalil => d.kind === 'quran');
+
 /** Issues in a reading set. An empty list means every rule holds; any issue keeps a reading unpublished. */
 export function validateSupplications(
 	entries: readonly Supplication[],
@@ -88,45 +124,69 @@ export function validateSupplications(
 	for (const entry of entries) {
 		const at = `reading ${entry.id}`;
 		const issues: string[] = [];
+		const reference = entry.display === 'rujukan';
 		if (!/^[a-z0-9-]+$/.test(entry.id)) issues.push(`${at}: id must be a lowercase slug`);
 		if (ids.has(entry.id)) issues.push(`${at}: duplicate id`);
 		ids.add(entry.id);
 		if (entry.reviewStatus !== 'draft' || entry.awaitsUstadz !== true)
 			issues.push(`${at}: must stay draft and await the ustadz`);
-		if (!entry.arabic.trim()) issues.push(`${at}: Arabic text is missing`);
-		if (entry.translation.trim().length < 8) issues.push(`${at}: translation is missing`);
 		if (entry.title.trim().length < 3 || entry.occasion.trim().length < 3)
 			issues.push(`${at}: title or occasion is missing`);
 
 		if (!entry.dalil.length) issues.push(`${at}: a dalil is required`);
-		let textMatched = false;
+		const quran = quranDalils(entry);
+		for (const dalil of quran) {
+			if (!(dalil.surah >= 1 && dalil.surah <= 114 && dalil.from >= 1 && dalil.to >= dalil.from))
+				issues.push(`${at}: Qur’an reference ${dalilLocator(dalil)} is not a valid range`);
+		}
 		for (const dalil of entry.dalil) {
-			const where = `${at} dalil ${dalilLocator(dalil)}`;
-			if (dalil.kind === 'quran') {
-				if (dalil.sourceId !== 'tanzil-uthmani')
-					issues.push(`${where}: Qur’an dalil must use Tanzil`);
-				const expected = quranText(sources, dalil.surah, dalil.from, dalil.to);
-				if (expected === undefined) issues.push(`${where}: ayah not found in the Tanzil source`);
-				else if (collapse(entry.arabic) === expected) textMatched = true;
-			} else {
+			if (dalil.kind === 'hadith') {
 				if (dalil.sourceId !== 'hadith-api-arabic')
-					issues.push(`${where}: hadith dalil must use hadith-api`);
-				const hadith = findHadith(sources, dalil.book, dalil.number);
-				if (!hadith) issues.push(`${where}: hadith not found in the source snapshot`);
-				else if (dalil.role === 'teks' && collapse(hadith.text).includes(collapse(entry.arabic)))
-					textMatched = true;
+					issues.push(`${at}: hadith dalil must use hadith-api`);
+				if (!findHadith(sources, dalil.book, dalil.number))
+					issues.push(
+						`${at} dalil ${dalilLocator(dalil)}: hadith not found in the source snapshot`
+					);
 			}
 		}
-		if (entry.dalil.length && !textMatched)
-			issues.push(`${at}: the Arabic text does not match the text of any dalil`);
 
-		if (!entry.words.length) issues.push(`${at}: needs a word breakdown`);
-		for (const word of entry.words) issues.push(...wordIssues(at, entry.arabic, word, rootLookup));
+		if (reference) {
+			// A whole surah: name, dalil and link only. No Qur'an text, translation or words (D-3).
+			if (entry.arabic || entry.translation || entry.words.length)
+				issues.push(`${at}: a surah reference may not carry Arabic, translation or words (D-3)`);
+			if (quran.filter((d) => d.role === 'rujukan').length !== 1)
+				issues.push(`${at}: a surah reference needs exactly one Qur’an reference`);
+			if (!entry.dalil.some((d) => d.kind === 'hadith'))
+				issues.push(`${at}: a surah reference needs the hadith that tells to read it`);
+		} else {
+			if (!entry.arabic?.trim()) issues.push(`${at}: Arabic text is missing`);
+			if (quran.some((d) => d.role === 'rujukan'))
+				issues.push(`${at}: a whole-surah reference needs display rujukan`);
+			const quoted = quran.some((d) => d.role === 'kutipan');
+			if (quoted && entry.translation)
+				issues.push(`${at}: Qur’an words need no project translation (D-3)`);
+			if (!quoted && (entry.translation?.trim().length ?? 0) < 8)
+				issues.push(`${at}: translation is missing`);
+			if (quoted && !entry.note) issues.push(`${at}: a Qur’an quotation needs an explaining note`);
 
-		const project = `${entry.translation} ${entry.note ?? ''} ${entry.words.map((w) => `${w.gloss} ${w.note ?? ''}`).join(' ')}`;
+			const arabic = collapse(entry.arabic ?? '');
+			const matched = entry.dalil.some((dalil) => {
+				if (dalil.kind !== 'hadith' || dalil.role !== 'teks') return false;
+				const hadith = findHadith(sources, dalil.book, dalil.number);
+				return hadith ? includesWholeWords(collapse(hadith.text), arabic) : false;
+			});
+			if (!matched)
+				issues.push(`${at}: the Arabic text is not a run of whole words of any teks hadith`);
+			if (!entry.words.length) issues.push(`${at}: needs a word breakdown`);
+			for (const word of entry.words) issues.push(...wordIssues(at, arabic, word, rootLookup));
+		}
+
+		const labels = `${entry.title} ${entry.occasion}`;
+		const project = `${labels} ${entry.translation ?? ''} ${entry.note ?? ''} ${entry.words
+			.map((w) => `${w.gloss} ${w.note ?? ''}`)
+			.join(' ')}`.toLowerCase();
 		for (const term of MERIT_WORDS) {
-			if (project.toLowerCase().includes(term))
-				issues.push(`${at}: project text states a merit (“${term}”)`);
+			if (project.includes(term)) issues.push(`${at}: project text states a merit (“${term}”)`);
 		}
 		result.set(entry.id, issues);
 	}
@@ -160,3 +220,9 @@ export const hadithLabel = (book: keyof typeof HADITH_BOOK_LABELS, number: strin
 	`${HADITH_BOOK_LABELS[book]} ${sunnahNumber(number)}`;
 export const hadithHref = (book: string, number: string) =>
 	`https://sunnah.com/${book}:${sunnahNumber(number)}`;
+
+/** Official mushaf of the Ministry of Religious Affairs; a link only, no text is copied (D-3). */
+export const quranReferenceHref = (surah: number) =>
+	`https://quran.kemenag.go.id/quran/per-ayat/surah/${surah}`;
+export const quranReferenceLabel = (dalil: QuranDalil) =>
+	`QS ${dalil.surah}${dalil.role === 'rujukan' ? '' : `:${dalil.from}${dalil.to > dalil.from ? `–${dalil.to}` : ''}`}`;

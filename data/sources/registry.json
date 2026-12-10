@@ -8,9 +8,7 @@
 			"url": "https://tanzil.net/docs/text_license",
 			"copyrightStatus": "open-license",
 			"license": "CC BY 3.0 with Tanzil verbatim text and attribution conditions",
-			"usage": "verbatim",
-			"path": "data/third-party/tanzil",
-			"caveat": "Only the ayat cited by the doa and dzikir readings, unchanged, with the Tanzil copyright notice and a link to tanzil.net (DZ-01). Never the whole text."
+			"usage": "quotation"
 		},
 		{
 			"id": "hadith-api-arabic",
@@ -20,7 +18,7 @@
 			"copyrightStatus": "public-domain",
 			"license": "Unlicense",
 			"usage": "verbatim",
-			"caveat": "Only the matn of the hadiths cited by the doa and dzikir readings (DZ-01), with the grades the source records. The project supplies its own glosses and Indonesian meanings.",
+			"caveat": "Only the matn of the hadiths cited by the doa and dzikir readings (DZ-01), whole words and byte for byte, with the grades the source records. The project supplies its own glosses and Indonesian meanings.",
 			"path": "data/third-party/hadith-api"
 		},
 		{

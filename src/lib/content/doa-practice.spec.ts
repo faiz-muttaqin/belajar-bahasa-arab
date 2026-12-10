@@ -7,7 +7,7 @@ describe('DZ-05 practice', () => {
 		for (const spec of doaPracticeSpecs) {
 			const entry = supplications.find((s) => s.id === spec.entryId);
 			expect(entry, spec.id).toBeDefined();
-			expect(entry!.arabic, spec.id).toContain(spec.word);
+			expect(entry!.arabic ?? '', spec.id).toContain(spec.word);
 			const word = entry!.words.find((w) => w.surface === spec.word);
 			expect(word, spec.id).toBeDefined();
 			const right = spec.choices[spec.correct].toLowerCase();

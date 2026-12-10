@@ -2,16 +2,14 @@ import { error } from '@sveltejs/kit';
 import { resolve } from '$app/paths';
 import { checkSupplications } from '#lib/content/doa-dzikir-check.js';
 import { rootFamilyBySlug } from '#lib/content/root-families/index.js';
-import {
-	HADITH_BOOK_LABELS,
-	SUPPLICATION_GROUP_LABELS,
-	type SupplicationGroup
-} from '#lib/domain/dalil/types.js';
+import { SUPPLICATION_GROUP_LABELS, type SupplicationGroup } from '#lib/domain/dalil/types.js';
 import {
 	dalilLocator,
 	findHadith,
 	hadithHref,
 	hadithLabel,
+	quranReferenceHref,
+	quranReferenceLabel,
 	pendingRoots,
 	sourceGrades
 } from '#lib/domain/dalil/validate.js';
@@ -34,15 +32,17 @@ export const load = () => {
 		const dalil = entry.dalil.map((d) => {
 			if (d.kind === 'quran')
 				return {
+					kind: 'quran' as const,
 					key: dalilLocator(d),
-					label: `QS ${d.surah}:${d.from}${d.to > d.from ? `–${d.to}` : ''}`,
-					href: `https://tanzil.net/#${d.surah}:${d.from}`,
-					role: 'teks' as const,
+					label: quranReferenceLabel(d),
+					href: quranReferenceHref(d.surah),
+					role: d.role,
 					grades: [] as { name: string; grade: string }[],
 					gradeKnown: true
 				};
 			const grades = [...sourceGrades(findHadith(sources, d.book, d.number))];
 			return {
+				kind: 'hadith' as const,
 				key: dalilLocator(d),
 				label: hadithLabel(d.book, d.number),
 				href: hadithHref(d.book, d.number),
@@ -55,6 +55,7 @@ export const load = () => {
 			id: entry.id,
 			group: entry.group,
 			alsoIn: entry.alsoIn ?? [],
+			display: entry.display ?? 'teks',
 			occasion: entry.occasion,
 			title: entry.title,
 			arabic: entry.arabic,
@@ -74,7 +75,7 @@ export const load = () => {
 	// Hadiths whose source records no grade: listed for the ustadz, never given a grade here.
 	const ungraded = readings.flatMap((r) =>
 		r.dalil
-			.filter((d) => d.role === 'teks' && !d.gradeKnown && d.href.startsWith('https://sunnah.com'))
+			.filter((d) => d.kind === 'hadith' && !d.gradeKnown)
 			.map((d) => ({ id: r.id, title: r.title, label: d.label }))
 	);
 	return {
@@ -84,8 +85,6 @@ export const load = () => {
 			readings: readings.filter((r) => r.group === id)
 		})),
 		ungraded,
-		pending: [...pendingRoots(supplications).entries()].map(([root, uses]) => ({ root, uses })),
-		tanzilCopyright: sources.tanzilCopyright.filter((line) => /Tanzil|Creative|License/.test(line)),
-		bookLabels: HADITH_BOOK_LABELS
+		pending: [...pendingRoots(supplications).entries()].map(([root, uses]) => ({ root, uses }))
 	};
 };

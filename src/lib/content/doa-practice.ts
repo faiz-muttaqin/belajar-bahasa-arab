@@ -81,7 +81,7 @@ export const doaPracticeSpecs: readonly Spec[] = [
 		choices: ['Aku memohon ampun', 'Aku mengampuni', 'Aku bersyukur'],
 		correct: 0,
 		reason:
-			'أَسْتَغْفِرُ berasal dari akar غ ف ر dengan awalan أَسْتَ yang bermakna meminta: “aku memohon ampun”. Bandingkan غُفْرَان, “ampunan”.'
+			'أَسْتَغْفِرُ berasal dari akar غ ف ر. Pola اِسْتَفْعَلَ (sisipan سْتَ) umumnya bermakna meminta, dan أَ- berarti aku: “aku memohon ampun”. Bandingkan غُفْرَان, “ampunan”.'
 	},
 	{
 		id: 'dz-05-dzikrik',

@@ -32,6 +32,30 @@ describe('doa dan dzikir (DZ-02)', () => {
 		expect(abuDawud?.grades.length).toBeGreaterThan(0);
 		expect(findHadith(sources, 'bukhari', '6324')?.grades).toEqual([]);
 	});
+	it('ships no Qur’an text and no Qur’an translation (ADR-004 D-3)', () => {
+		const surahs = supplications.filter((s) => s.display === 'rujukan');
+		expect(surahs.map((s) => s.id)).toEqual([
+			'dzikir-al-ikhlas',
+			'dzikir-al-falaq',
+			'dzikir-an-nas'
+		]);
+		for (const surah of surahs) {
+			expect(surah.arabic).toBeUndefined();
+			expect(surah.translation).toBeUndefined();
+			expect(surah.words).toHaveLength(0);
+		}
+		// Qur'an words quoted in a hadith carry no project translation.
+		const travel = supplications.find((s) => s.id === 'doa-naik-kendaraan');
+		expect(travel?.translation).toBeUndefined();
+		expect(travel?.dalil.some((d) => d.kind === 'quran' && d.role === 'kutipan')).toBe(true);
+		expect(JSON.stringify(supplications)).not.toContain('قُلْ هُوَ');
+	});
+	it('puts al-Falaq and an-Nas only where the hadith that names them places them', () => {
+		for (const id of ['dzikir-al-falaq', 'dzikir-an-nas'])
+			expect(supplications.find((s) => s.id === id)?.group).toBe('pagi-petang');
+		for (const s of supplications.filter((s) => s.display === 'rujukan'))
+			expect(s.dalil.some((d) => d.kind === 'hadith' && d.number === '1523')).toBe(false);
+	});
 	it('names the roots that DZ-03 still has to create', () => {
 		expect([...pendingRoots(supplications).keys()].sort()).toEqual(['برك', 'سبح', 'عوذ']);
 	});
