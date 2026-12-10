@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04 dan KA-05 gelombang 1 sampai 3 diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04, KA-05 gelombang 1 sampai 3, dan DZ-03 diimplementasikan**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
@@ -143,3 +143,9 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - Anggaran (tes): kartu sampai 6 kB, `roots.json` 8 kB, `search.json` 220 kB (unit, `card-data.spec.ts`); tidak ada ID cabang di chunk JavaScript mana pun, dan chunk yang membaca `data/akar/` paling besar 40 kB (e2e `root-family-bundle.e2e.ts`, memindai `build/`).
 - **Perubahan perilaku.** Bagian "Keluarga kata" pada kartu kosakata tidak lagi ada di HTML statis; ia muncul setelah halaman dimuat (perlu JavaScript). Halaman `/akar/<slug>/` tidak berubah.
 - Menambah akar tidak memerlukan langkah lain: endpoint dan indeks diturunkan dari `rootFamilies`.
+
+## 12. Catatan DZ-03: akar kata doa dan dzikir (10 Desember 2026)
+
+- 16 akar baru (254 cabang) untuk kata bacaan doa dan dzikir ([doa-dzikir.md](./doa-dzikir.md) §3), sehingga ada 120 akar dan 1.833 cabang. Daftar dan slug: `DZ03_ROOTS` di `src/lib/domain/roots/pilot-roots.ts` (sbh، awdh، hll، slw، brk، twb، hwl، qwy، kfy، wqy، afw، wkl، hsb، zlm، mlk، qdr). Akar dari contoh rencana yang sudah ada (ذكر، غفر، حمد، كبر) tidak diulang.
+- Aturan sumber sama dengan gelombang sebelumnya; lima akar tanpa halaman Appendix (hll، slw، twb، kfy، wqy) memakai artikel Lane dan entri lema Wiktionary, dan tiga akar dengan artikel Lane pendek (qwy، wkl، mlk) juga memakai entri lema.
+- Arah makna wazan di `link` ditulis hanya bila arti sumber mengikuti arah umum wazannya, dan dinyatakan terang-terangan bila tidak. Pemeriksaan bahasa oleh Sonnet dengan referensi, tanpa Fable. Rincian dan celah: [audit DZ-03](../research/2026-12-10-keluarga-akar-dz03-audit.md).

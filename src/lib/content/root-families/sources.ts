@@ -8,7 +8,7 @@ import { wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import type { RootQuote, RootSourceRef } from '#lib/domain/roots/types.js';
 
 /**
- * Revision of each stored Wiktionary appendix page, pilot, KA-05 waves 1 to 3 (see manifest.json;
+ * Revision of each stored Wiktionary appendix page, pilot, KA-05 waves 1 to 3, DZ-03 (see manifest.json;
  * the spec compares). Roots of waves 2 and 3 without an appendix page have no entry here.
  */
 export const WIKTIONARY_REVISIONS = {
@@ -99,7 +99,18 @@ export const WIKTIONARY_REVISIONS = {
 	khyr: 93157694,
 	ghyr: 93158349,
 	thlj: 93158963,
-	qdy: 93158498
+	qdy: 93158498,
+	sbh: 93157858,
+	awdh: 93158290,
+	brk: 93157180,
+	hwl: 91634051,
+	qwy: 93158518,
+	afw: 93158262,
+	wkl: 93158862,
+	hsb: 95868626,
+	zlm: 93158088,
+	mlk: 93158642,
+	qdr: 93760393
 } as const;
 
 /**
@@ -115,7 +126,15 @@ export const WIKTIONARY_LEMMA_REVISIONS = {
 	wqa: { موقع: 95809544, توقيع: 93324168, وقع: 95942515 },
 	tjr: { تجارة: 95942824, تاجر: 92961467, متجر: 93330460, تجر: 92915959 },
 	tfl: { طفل: 95942595, طفولة: 93327845 },
-	thlj: { ثلاجة: 93324261 }
+	thlj: { ثلاجة: 93324261 },
+	hll: { هلل: 95967809, تهليل: 93324096 },
+	slw: { صلاة: 95942305, مصلى: 93331462, صلى: 95942433 },
+	twb: { توبة: 93324134, تواب: 95943569, تاب: 95942451 },
+	kfy: { كفى: 93329803, كاف: 91161262, كفاية: 93329796 },
+	wqy: { وقاية: 95866248, تقوى: 95942951, وقى: 95942740 },
+	qwy: { قوة: 93774812, قوي: 93008623 },
+	wkl: { وكيل: 93333329, توكل: 93421384, متوكل: 93330621 },
+	mlk: { ملك: 95942353, مالك: 93330366, مملكة: 93332067 }
 } as const;
 
 export type LemmaSlug = keyof typeof WIKTIONARY_LEMMA_REVISIONS;

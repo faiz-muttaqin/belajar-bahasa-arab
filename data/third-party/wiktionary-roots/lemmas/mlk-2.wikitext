@@ -1,0 +1,56 @@
+{{also|مالک}}
+==Arabic==
+
+===Etymology===
+{{ar-rootbox|م ل ك}}
+{{ety|ar|id=owner|:root|م ل ك<id:root>|tree=1}}
+{{ar-active participle}} of {{m|ar|مَلَكَ||to [[own]]}}.
+
+===Pronunciation===
+{{ar-pr|مَالِك}}
+
+===Adjective===
+{{ar-adj+|مَالِك|pl=+,مُلَّاك,مُلَّك|el=أَمْلَك}}
+
+# [[owning]], [[possessing]], [[holding]]
+
+====Declension====
+{{ar-decl-adj|مَالِك|pl=مَالِكُون|pl2=مُلَّاك|pl3=مُلَّك}}
+
+===Noun===
+{{ar-noun+|مَالِك|m|pl=+,مُلَّاك,مُلَّك}}
+
+# [[owner]]
+
+====Declension====
+{{ar-decl-gendered-noun|مَالِك|pl=مَالِكُون|pl2=مُلَّاك|pl3=مُلَّك}}
+
+====Hypernyms====
+* {{l|ar|صَاحِب}}
+
+====Derived terms====
+* {{l|ar|مَالِكِيَّة}}
+
+====Descendants====
+* {{desctree|chg|مالک|tr=mālik|bor=1}}
+* {{desc|trk-oat|مالك|tr=mālik|bor=1}}
+** {{desc|az|malik}}
+** {{desc|gag|malik}}
+** {{desc|ota|مالك|tr=malik}}
+*** {{desc|tr|malik}}
+* {{desctree|fa|مالک|bor=1}}
+
+===Proper noun===
+{{ar-proper noun|مَالِك|m}}
+
+# {{given name|ar|male|xlit=Malik}}
+
+====Declension====
+{{ar-decl-noun|مَالِكٌ|state=ind-def}}
+
+====Descendants====
+* {{desc|az|Malik|bor=1}}
+* {{desc|tr|Malik|bor=1}}
+
+===References===
+* {{R:ar:Wehr-4|ملك}}

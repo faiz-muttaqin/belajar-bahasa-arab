@@ -1,0 +1,30 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[strength]], [[power]]
+
+====Derived terms====
+{{ar-verb forms|ق|و|ي|i|I=to be or become strong, powerful
+|I-vn-head=قُوَّة
+|I2-pv=i|I2=to be depopulated
+|I2-vn-head=قِيّ,قَوَايَة
+|I3-pv=i|I3=to starve, to be withheld
+|I3-vn-head=قَوًى
+|II=to strengthen, to bolster, to potentiate
+|IV=+
+|V=+
+|VI=+
+|VIII=+
+|X=+|}}
+
+* {{l|ar|قُوَّةً}}
+** {{l|ar|قُوَّات}}
+** {{l|ar|قُوًى}}
+* {{l|ar|قَوِيٌّ}}
+* {{l|ar|أَقْوَى}}
+* {{l|ar|مُقَوٍّ}}
+* {{l|ar|مُقَوًّى}}
+** {{l|ar|وَرَقٌ مُقَوًّى}}

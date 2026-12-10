@@ -1,0 +1,18 @@
+==Arabic==
+
+===Etymology===
+{{ar-rootbox|ه ل ل}}
+{{ety|ar|id=to cheer|:root|ه ل ل<id:root>|tree=1}}
+Compare {{cog|he|הילל|tr=hilél|t=to praise, glorify, exalt}}.
+
+===Pronunciation===
+{{ar-pr|هَلَّلَ}}
+
+===Verb===
+{{ar-verb|II}}
+
+# to cheer, to acclaim
+# to say [[لا إله إلا الله]]
+
+====Conjugation====
+{{ar-conj|II}}

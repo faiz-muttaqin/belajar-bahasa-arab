@@ -1,0 +1,18 @@
+{{also|وفى|وقي|وفي|و ف ي}}
+==Arabic==
+{{ar-rootbox|و ق ي}}
+{{ety|ar|id=to guard|:root|و ق ي<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|وَقَى}}
+
+===Verb===
+{{ar-verb|I.pass.vn:وَقْي,وِقَايَة}}
+
+# to [[guard]], to [[preserve]], to [[take care|take good care]] of
+# {{lb|ar|ditransitive}} to [[protect]] from, to [[keep from]], to [[guard]] against
+#* {{RQ|ar|Quran|2|201|passage=وَمِنْهُم مَن يَقُولُ رَبَّنَا آتِنَا فِي ٱلدُّنْيَا حَسَنَةً وَفِي ٱلْآخِرَةِ حَسَنَةً وَ'''قِ'''نَا عَذَابَ ٱلنَّارِ|t=Yet there are others who say, "Our Lord, grant us good in this world and the Hereafter, and '''protect''' us from the torment of the Fire."|subst=وَم//وَ-م,فِي//فِ,وَفِ//وَ-فِ,وَ'''قِ'''نَا//وَ-'''قِ'''نَا}}
+# to [[prevent]] (a danger)
+
+====Conjugation====
+{{ar-conj|I.pass.vn:وَقْي,وِقَايَة}}

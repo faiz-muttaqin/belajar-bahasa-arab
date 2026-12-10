@@ -1,0 +1,24 @@
+==Arabic==
+{{ar-rootbox|و ك ل}}
+
+===Etymology===
+{{ety|ar|id=trusting God|:root|و ك ل<id:root>|tree=1}}
+{{ar-active participle}} of {{m|ar|تَوَكَّلَ||}}.
+
+===Pronunciation===
+{{ar-pr|مُتَوَكِّل}}
+
+===Adjective===
+{{ar-adj+|مُتَوَكِّل}}
+
+# {{lb|ar|islam}} who puts his [[faith]] in [[God]]
+
+====Declension====
+{{ar-decl-adj|مُتَوَكِّل|pl=sp}}
+
+====Descendants====
+* {{desc|az|mütəvəkkil|bor=1}}
+* {{desc|ota|متوكل⁩|tr=mütevekkil|bor=1}}
+** {{desc|tr|mütevekkil}}
+* {{desc|fa|متوکل|bor=1}}
+** {{desc|ur|مُتَوَکِّل|bor=1}}

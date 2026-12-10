@@ -1,0 +1,14 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|-}}. Compare {{cog|he|ב־ר־ך|tr=b-r-k}} and {{cog|syc|ܒ-ܪ-ܟ}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[blessing]]}}
+
+====Derived terms====
+{{ar-verb forms|ب|ر|ك|a|I=+|II=+|III=to bless|IV=+|V=+|VI=+|VII=+|VIII=+|IX=+|X=+|XI=+|XII=+|XIII=+}}
+* {{l|ar|بَرَكَة|t=blessing, blessed (thing)}}

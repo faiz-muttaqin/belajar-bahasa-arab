@@ -1,0 +1,75 @@
+==Arabic==
+{{etymon|ar|:root|ق و ي}}
+{{ar-rootbox|ق و ي}}
+
+===Pronunciation===
+{{ar-pr|قُوَّة}}
+* {{audio|ar|Ar-قوة.ogg}}
+
+===Noun===
+{{ar-noun|قُوَّة|f|pl=قُوًى,+}}
+
+# {{ar-verbal noun of|قَوِيَ|form=I}}
+# [[power]], [[strength]], [[might]], [[force]]
+#: {{uxa|ar|أَسْتَمِدُّ قُوَّتِي مِنْ عَزْمِي.|I derive my strength from my determination.}}
+# [[intensity]], [[severity]]
+# [[authority]], [[power]], [[clout]]
+#* {{quote-journal|ar|url=https://www.libyaakhbar.com/libya-news/469181.html|title=ar:السلطات اللبنانية: تحرير ثلاثة مواطنين خطفوا في بغداد|date=Oct 29 2017|work=Libya Akhbar|accessdate=29 October 2017|archiveurl=https://web.archive.org/web/20171029161632/https://www.libyaakhbar.com/libya-news/469181.html|archivedate=29 October 2017
+|passage=وَشَهِدَتْ عَمَلِيَّاتُ الْخَطْفِ فِي الْعِرَاقِ تَرَاجُعًا بِنِسْبَةٍ كَبِيرَةٍ مُقَارَنَةً بِمَا كَانَتْ عَلَيْهِ قَبْلَ سَنَوَاتٍ حِينَ كَانَتِ الْبِلَادُ تَعِيشُ حَالَ فَوْضَى. وَلَكِنْ رَغْمَ الْإِجْرَاءَاتِ الْأَمْنِيَّةِ الْمُشَدَّدَةِ الَّتِي تُنَفِّذُهَا الْقُوَّاتُ الْحُكُومِيَّةُ، تَشْهَدُ بَغْدَادُ أَعْمَالَ عُنْفٍ يَوْمِيَّةً، بَيْنَهَا حَوَادِثُ خَطْفٍ بَيْنَ الْحِينِ وَالْآخَرِ، غَالِبًا مَا تَسْتَهْدِفُ مَدَنِيِّينَ بِهَدَفِ الْحُصُولِ عَلَى فِدْيَةٍ.
+|translation=Kidnapping operations in Iraq witnessed a significant decline compared with what they had been like years ago, when the country was experiencing a state of chaos. But despite the tightened security measures being implemented by government forces, Baghdad witnesses daily acts of violence, including occasional kidnapping incidents, often targeting civilians with the aim of obtaining a ransom.}}
+# {{lb|ar|physics}} [[force]]
+# {{lb|ar|math}} [[power]]
+
+====Declension====
+{{ar-decl-noun|قُوَّة|pl=قُوًى|pl2=قُوَّات}}
+
+====Derived terms====
+* {{l|ar|لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِٱللَّٰهِ}}
+
+====Descendants====
+* {{desc|az|qüvvə|qüvvət|bor=1}}
+* {{desc|ba|ҡеүәт|bor=1}}
+* {{desc|kk|қуат|bor=1}}
+* {{desc|ky|кубат|bor=1}}
+* {{desctree|ms|kuat|bor=1}}
+* {{desc|ota|قوت|tr=kuvvet, kut|bor=1}}
+**{{desc|tr|kuvvet|kut}}
+* {{desctree|fa-cls|قُوَّت|قُوَّه|qq2=archaic|bor=1}}
+* {{desc|tt|куәт|bor=1}}
+** {{desc|cv|хӑват|bor=1}}
+* {{desc|tk|kuwwat|bor=1}}
+
+====References====
+* {{R:ar:Steingass}}
+
+==Hijazi Arabic==
+{{acw-root|ق و و}}
+
+===Etymology===
+{{ety|acw|:inh|ar:قُوَّة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/ɡuw.wa/}}
+
+===Noun===
+{{acw-noun|g=f|tr=guwwa|pl=قُوَّات|pltr=guwwāt}}
+
+# [[power]]
+# [[strength]]
+# [[intensity]], [[severity]]
+
+==South Levantine Arabic==
+{{ajp-root|ق و و}}
+
+===Etymology===
+{{ety|ajp|:inh|ar:قُوَّة|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ʔuwwe<p:ˈʔuw.we>|ʔuwwa<p:ˈʔuw.wa>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Mohammad-LPA-قوّة.wav|a=Ramallah}}
+
+===Noun===
+{{ajp-noun|head=قوّة|g=f|tr=ʔuwwe|pl=قوّات|pltr=ʔuwwāt}}
+
+# [[power]], [[strength]], [[might]], [[force]]
+#: {{syn|ajp|طاقة|tr=ṭāqa}}

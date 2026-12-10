@@ -1,0 +1,27 @@
+==Arabic==
+{{ar-rootbox|ه ل ل}}
+
+===Etymology===
+{{ety|ar|id=cheer|:root|ه ل ل<id:root>|tree=1}}
+{{ar-verbal noun}} of {{l|ar|هَلَّلَ}}.
+
+===Pronunciation===
+{{ar-pr|تَهْلِيل}}
+* {{rhymes|ar|iːl|s=2}}
+
+===Noun===
+{{ar-noun|تَهْلِيل|m}}
+
+# {{ar-verbal noun of|هَلَّلَ|form=II}}
+## [[cheer]], [[acclamation]]
+## {{lb|ar|Islam}} [[saying]] [[لا إله إلا الله]]
+
+====Declension====
+{{ar-decl-noun|تَهْلِيل}}
+
+====Descendants====
+* {{desc|en|tahlil|bor=1}}
+* {{desc|ms|tahlil|bor=1}}
+* {{desc|ota|تهلیل|tr=tehlîl|bor=1}}
+** {{desc|tr|tehlil|inh=1}}
+* {{desc|es|tahalí|bor=1}}

@@ -1,0 +1,123 @@
+==Arabic==
+{{wp|Salah}}
+{{ar-rootbox|ص ل و}}
+
+===Alternative forms===
+* {{alt|ar|صَلَوٰة||classical}}
+
+===Etymology===
+{{ety|ar|:bor|syc:ܨܠܘܬܐ<alt:ܨܠܘܬ><tr:ṣəlōṯ>|:root|ص ل و|tree=+}}
+Normalized spelling of earlier {{m|ar|صَلَوٰة}}, from {{bor|ar|syc|ܨܠܘܬܐ|ܨܠܘܬ|tr=ṣəlōṯ}}.
+
+===Pronunciation===
+{{ar-pr|صَلَاة}}
+** {{IPA|afb|/sˤə.ɫaːt/|a=Gulf Arabic}}
+
+===Noun===
+{{ar-noun|صَلَاة|f|pl=+}}
+
+# {{ar-verbal noun of|صَلَّى|form=II}}
+# [[prayer]]
+#* {{RQ|ar|Quran|9|103|passage=وَصَلِّ عَلَيْهِمْ إِنَّ '''صَلَاتَكَ''' سَكَنٌ لَهُمْ|t=and pray for them—surely your prayer is a source of comfort for them.|subst=وَصَلِّ/وَ-صَلِّ}}
+#* {{RQ|ar|Quran|17|110|passage=قُلِ ٱدْعُوا ٱللَّهَ أَوِ ٱدْعُوا ٱلرَّحْمَٰنَ أَيًّا مَا تَدْعُوا فَلَهُ ٱلْأَسْمَاءُ ٱلْحُسْنَى وَلَا تَجْهَرْ '''بِصَلَاتِكَ''' وَلَا تُخَافِتْ بِهَا وَٱبْتَغِ بَيْنَ ذَٰلِكَ سَبِيلًا|t=Say (to them, O Mohammed): Call upon (Him by) "God" or call upon (Him by) "''ar-Raḥmân''" ("The Merciful One"); whichever you call upon (Him by), (remember that) the most beautiful of names belong to Him; and be not very loud in '''your prayers''' nor be very quiet but follow a way in between.|subst=فَلَهُ/فَ-لَهُ,وَلَا/وَ-لَا,بِصَلَاتِكَ/بِ-صَلَاتِكَ,وَٱبْتَغِ/وَ-ٱبْتَغِ}}
+## {{lb|ar|Islam}} [[salat]], [[namaz]]
+##: {{uxa|ar|يُؤَدِّي اَلْمُسْلِمُونَ الصَّلَاةَ خَمْسَ مَرَّاتٍ فِي الْيَوْمِ|Muslims perform [[salat]] five times a day.}}
+# [[supplication]]
+# {{lb|ar|Islam}} prayer for or supplication or invocation of [[favor]], [[health]], [[aid]], [[protection]], etc.; [[w:Salawat|salawat]], [[durood]]
+## {{lb|ar|by extension}} [[vouchsafement]] of [[favor]], [[health]], [[aid]], [[protection]], etc.;
+##* {{RQ|ar|Quran|2|157|passage=أُولَٰئِكَ عَلَيْهِمْ '''صَلَوَاتٌ''' مِنْ رَبِّهِمْ وَرَحْمَةٌ|t=Those are the ones upon whom are '''vouchsafements of favor''' and mercy from their Lord.}}
+# [[place of worship]], especially of the [[Jews]], hence a [[synagogue]]
+#* {{RQ|ar|Quran|22|40|passage=وَلَوْلَا دَفْعُ ٱللهِ ٱلنَّاسَ بَعْضَهُمْ بِبَعْضٍ لَّهُدِّمَتْ صَوَامِعُ وَبِيَعٌ وَّ'''صَلَوَاتٌ''' وَّمَسٰجِدُ يُذْكَرُ فِيهَا ٱسْمُ ٱللهِ كَثِيرًا|t=And were it not that God checks some people by others there in fact would have been demolished monastic cells and churches, and '''synagogues''' and mosques wherein the name of God is oft-mentioned.}}
+
+====Declension====
+{{ar-decl-noun|صَلَاة|pl=صَلَوَات}}
+
+====Derived terms====
+{{col|ar
+|صَلَاة السَّاعَات الْكَبِيرَة
+|عَلَيْهِ ٱلصَّلَاةُ وَٱلسَّلَامُ
+}}
+
+====Related terms====
+{{col|ar
+|دُعَاء<t:[[supplication]]; [[du'a']]>
+|زَكَاة<t:[[almsgiving]]; [[zakat]]>
+|صَوْم<t:[[fast]]; [[sawm]]>
+}}
+
+====Descendants====
+* {{desc|aa|salat|bor=1}}
+* {{desc|hy|սալավաթ|bor=1}}
+* {{desc|az|salavat|bor=1}}
+* {{desc|bor=1|ba|салауат|Салауат|qq2=proper name}}
+* {{desc|cv|саламат|bor=1}}
+* {{desc|en|salat|bor=1}}
+* {{desc|ka|სალავათი|bor=1}}
+* {{desc|id|salat|bor=1|alts=1}}
+* {{desc|ja|サラー|tr=sarā|bor=1}}
+* {{desc|jrb|צלא|tr=ṣla|t=[[synagogue]]|bor=1}}
+* {{desc|kk|салауат|bor=1}}
+* {{desc|ms|solat|bor=1}}
+* {{desctree|fa|صلات|tr=salât|bor=1}}
+* {{desc|ru|саля́т|bor=1}}
+* {{desc|es|azalá|bor=1}}
+* {{desc|sw|swala|bor=1}}
+* {{desc|tt|салават|bor=1}}
+* {{desc|ota|صلوات|tr=salavat|bor=1}}
+** {{desc|tr|salavat}}
+* {{desc|ur| صلوٰۃ|tr=salât|bor=1}}
+
+{{C|ar|Islam|Prayer|Religion}}
+
+==North Levantine Arabic==
+{{apc-root|ص ل و}}
+
+===Etymology===
+{{ety|apc|:lbor|ar:صَلَاة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|apc|/sˤa.laː/|[ˈsˤɑ.lˤɑ]}}
+* {{IPA|apc|/sˤɑˈlɑːt/|a=construct state}}
+
+===Noun===
+{{apc-noun|g=f|tr=ṣaḷa|pl=صلوات|pltr=ṣalawāt}}
+
+# [[prayer]]
+
+{{C|apc|Islam|Prayer|Religion}}
+
+==Omani Arabic==
+{{acx-root|ص ل و}}
+
+===Etymology===
+{{ety|acx|:inh|ar:صَلَاة|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acx|/sˤlaːh/}}
+
+===Noun===
+{{head|acx|noun|g=f|tr=ṣlāh}}
+
+# [[prayer]], [[salat]]<ref>https://eajournals.org/bjel/wp-content/uploads/sites/29/2023/05/Motherese-in-Omani-Arabic.pdf</ref>
+
+===References===
+<references/>
+
+{{C|acx|Islam|Prayer|Religion}}
+
+==South Levantine Arabic==
+{{ajp-root|ص ل و}}
+
+===Etymology===
+{{ety|ajp|:lbor|ar:صَلَاة|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ṣalā<p:sˤɑˈlɑː>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-صلاة.wav|a=al-Lidd}}
+
+===Noun===
+{{ajp-noun|g=f|tr=ṣalā|pl=صلوات|pltr=ṣalawāt}}
+
+# [[prayer]]
+
+{{C|ajp|Islam|Prayer|Religion}}

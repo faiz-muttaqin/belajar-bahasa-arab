@@ -1,0 +1,38 @@
+{{also|وکیل|وكیل}}
+
+==Arabic==
+{{ar-rootbox|و ك ل}}
+{{ety|ar|id=agent|:root|و ك ل<id:root>|tree=1}}
+
+===Pronunciation===
+{{ar-pr|وَكِيل}}
+* {{rhymes|ar|iːl|s=2}}
+
+===Noun===
+{{ar-noun|وَكِيل|m|pl=وُكَلَاء}}
+
+# [[agent]], [[representative]], [[envoy]]
+
+====Declension====
+{{ar-decl-noun|وَكِيل|m|pl=وُكَلَاء}}
+
+====Descendants====
+* {{desc|am|ወኪል|bor=1}}
+* {{desc|aii|ܘܲܟܝܼܠܵܐ|bor=1}}
+* {{desc|az|vəkil|bor=1}}
+* {{desc|ba|вәкил|bor=1}}
+* {{desc|ka|ვექილი}}
+* {{desc|kk|уәкіл|bor=1}}
+* {{desctree|ms|wakil|bor=1}}
+* {{desctree|bor=1|ota|وكیل|tr=vekil}}
+* {{desctree|fa|bor=1|وکیل|tr=vakil}}
+* {{desc|sw|wakili|bor=1}}
+* {{desc|tig|ወኪል|bor=1}}
+* {{desc|ti|ወኪል|bor=1}}
+* {{desc|tt|вәкил|bor=1}}
+* {{desc|tk|wekil|bor=1}}
+* {{desc|ug|ۋەكىل|bor=1}}
+* {{desc|uz|vakil|bor=1}}
+
+====References====
+* {{R:ar:Haywood}}

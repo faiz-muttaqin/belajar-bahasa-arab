@@ -1,0 +1,48 @@
+==Arabic==
+{{etymon|ar|id=root|pos=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words relating to [[change]]
+
+====Derived terms====
+{{ar-verb forms|ح|و|ل|a|u
+|I=+|I-vn-head=حَوْل,حُؤُول,حَيْلُولة
+|I2-pv=i|I2=+|I2-head=حَوِلَ|I2-vn-head=حَوَل|I2-ap-head=أَحْوَل,حَوِل|I2-pp=-
+|II=+
+|III=+
+|IV=+
+|V=+
+|VI=+
+|VII=+
+|VIII=+
+|IX=+
+|X=+
+|XI=+
+}}
+
+* {{l|ar|تَحْوِيلَة}}
+* {{l|ar|تَحْوِلَة}}
+* {{l|ar|حَيْلُولَة}}
+* {{l|ar|حَوَالَة}}
+* {{l|ar|حِوَال}}
+* {{l|ar|حِيَال}}
+** {{l|ar|حِيَالَ|pos=preposition}}
+* {{l|ar|حُؤُول}}
+* {{l|ar|حِيلَة}}
+* {{l|ar|أَحْيَل|pos=elative}}
+* {{l|ar|حِوَل}}
+* {{l|ar|حَوَل}}
+* {{l|ar|حَوْل}}
+* {{l|ar|حَائِل}}
+** {{l|ar|حَوْلَ|pos=preposition}}
+* {{l|ar|حَال}}
+* {{l|ar|حَالَة}}
+* {{l|ar|حَوَالَي|pos=preposition}}
+* {{l|ar|حَيُول}}
+* {{l|ar|أَحْوَل}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=338–342}}
+* {{R:ar:Wehr-5-de|pages=306–311}}

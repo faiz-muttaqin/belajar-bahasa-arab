@@ -1,0 +1,81 @@
+{{also|صلي|صلی|ضلي|◌ۖ}}
+{{character info|ﷹ}}
+==Arabic==
+
+===Etymology 1===
+{{ar-rootbox|ص ل و}}
+{{ety|ar|:denominal|ar:صَلَاة|tree=+|text=+}}
+
+====Pronunciation====
+{{ar-pr|صَلَّى}}
+
+====Verb====
+{{ar-verb|II.III:و.pass.vn:صَلَاة}}
+
+# to [[pray]]
+# to [[supplicate]]
+# {{lb|ar|Islam}} to pray for or supplicate or invoke [[favor]], [[health]], [[aid]], [[protection]], etc. on somebody {{construed with|ar|عَلَى|gloss=on}}
+#* {{RQ|ar|Quran|33|56|passage=يَٰأَيُّهَا ٱلَّذِينَ آمَنُوا '''صَلُّوا''' عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا|t=O you who believe, '''supplicate favor''' upon him and greet [him] the greeting of peace (thus, invoke peace or safety upon him).}}
+#* {{RQ:Sunna|muslim|5|341|passage=إِنَّ ٱلْمَلَٰئِكَةَ '''تُصَلِّي عَلَىٰ''' أَحَدِكُمْ مَا دَامَ فِي مَجْلِسِهِ|t=Verily the angels '''pray for''' every single one of you that remains seated in his place [in the mosque even when not praying].}}
+## {{lb|ar|by extension}} (of God) to [[vouchsafe]] or send [[favor]], [[health]], [[aid]], [[protection]], etc. on somebody {{construed with|ar|عَلَى|gloss=on}}
+##: {{uxa|ar|'''صَلَّىٰ''' ٱللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ|t=God '''vouchsafe favor''' upon him and his family and safeguard [them]|inline=t}}
+
+=====Conjugation=====
+{{ar-conj|II.III:و.pass.vn:صَلَاة}}
+
+=====Derived terms=====
+* {{l|ar|صَلَّىٰ ٱللَّٰهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ|tr=ṣallā llāhu ʕalayhi wa-ʔālihi wa-sallama}}
+* {{l|ar|ٱللَّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ|tr=allāhumma ṣalli ʕalā muḥammadin wa-ʔāli muḥammadin}}
+
+=====Related terms=====
+{{col|ar|صَلَاة|مُصَلٍّ|مُصَلًّى}}
+
+=====Descendants=====
+* {{desc|mt|salla|sella|inh=1}}
+* {{desc|shi|ẓẓall|bor=1}}
+* {{desc|zen|aṣṣalli|bor=1}}
+
+===Etymology 2===
+{{ar-rootbox|ص ل ي}}
+{{rfe|ar}}
+
+====Verb====
+{{ar-verb|I.pass.vn:صَلْي}}
+
+# to [[roast]], to [[broil]], to [[fry]]
+# to [[heat]], to make [[hot]]
+# to [[burn]]
+
+=====Conjugation=====
+{{ar-conj|I.pass.vn:صَلْي}}
+
+====Verb====
+{{ar-verb|II.III:ي.pass}} {{lb|ar|archaic}}
+
+# to [[heat]], to [[warm]], to make [[hot]]
+#* {{RQ|ar|Quran|56|93-94|passage=فَنُزُلࣱ مِّنۡ حَمِيمࣲ{{nbsp}}&#x06DD; وَتَصۡلِيَةُ جَحِيمٍ{{nbsp}}&#x06DD;|subst=ࣱ/ٌ,ۡ/ْ,ࣲ/ٍ}}
+#* {{RQ|ar|Quran|69|31|passage=ثُمَّ ٱلۡجَحِيمَ '''صَلُّوهُ'''{{nbsp}}&#x06DD;|subst=ۡ/ْ}}
+
+=====Conjugation=====
+{{ar-conj|II.III:ي.pass}}
+
+=====Related terms=====
+* {{l|ar|مصطلًى}}
+
+==South Levantine Arabic==
+{{ajp-root|ص ل و}}
+
+===Etymology===
+{{ety|ajp|:inh|ar:صَلَّى|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ṣalla<p:ˈsˤɑlˤ.lˤɑ>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Khalil.rantissi-صَلّى.wav|a=al-Lidd}}
+
+===Verb===
+{{ajp-verb|head=صلّى|II|tr=ṣalla|pres=بصلّي|prestr=biṣalli}}
+
+# to [[pray]]
+
+====Conjugation====
+{{ajp-conj/2B|ص|ل|ṣ|l}}

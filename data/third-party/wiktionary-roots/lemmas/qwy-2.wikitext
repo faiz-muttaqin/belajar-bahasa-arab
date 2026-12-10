@@ -1,0 +1,159 @@
+{{also|قوی|قوى|ق و ي}}
+==Arabic==
+{{ar-rootbox|ق و ي}}
+
+===Etymology 1===
+
+====Pronunciation====
+{{ar-pr|قَوِيَ}}
+
+====Verb====
+{{ar-verb|I.III:ي.ipass.vn:قُوَّة.ap:++}}
+
+# to be or become [[strong]], [[powerful]]
+# to be able to do something about; to have influence over; to be able to cope with; to be superior to {{+obj|ar|:عَلَى/:بِ<something>}}
+
+=====Conjugation=====
+{{ar-conj|I.III:ي.ipass.vn:قُوَّة.ap:++}}
+
+=====Antonyms=====
+* {{l|ar|ضَعُفَ}}
+
+====Verb====
+{{ar-verb|I.III:ي.nopass.vn:قِيّ,قَوَايَة.ap:+++}}
+
+# to be [[depopulated]], to be [[empty]]
+
+=====Conjugation=====
+{{ar-conj|I.III:ي.nopass.vn:قِيّ,قَوَايَة.ap:+++}}
+
+====Verb====
+{{ar-verb|I.III:ي.nopass.vn:قَوًى.ap:?}}
+
+# to [[starve]]
+# {{lb|ar|of rain}} to be [[withheld]]
+
+=====Conjugation=====
+{{ar-conj|I.III:ي.nopass.vn:قَوًى.ap:?}}
+
+===Etymology 2===
+
+====Pronunciation====
+{{ar-pr|قَوِيّ}}
+* {{audio|ar|Ar-قوي.ogg}}
+
+====Adjective====
+{{ar-adj+|قَوِيّ|pl=أَقْوِيَاء|el=أَقْوَى}}
+
+# [[strong]], [[powerful]], [[mighty]]
+# [[potent]]
+# [[intense]], [[violent]]
+# [[firm]], [[solid]]
+# [[sturdy]], [[robust]]
+
+=====Declension=====
+{{ar-decl-adj|قَوِيّ|f=قَوِيَّة|pl=أَقْوِيَاء}}
+
+=====Antonyms=====
+* {{l|ar|ضَعِيف}}
+
+=====Descendants=====
+* {{desc|trk-oat|قوی|tr=qevī|bor=1}}
+** {{desc|az|qəvi}}
+** {{desc|ota|قوی|tr=kavi}}
+*** {{desc|tr|kavi}}
+*** {{desc|crh|qaviy|bor=1}}
+* {{desc|fa|قوی|bor=1}}
+** {{desc|tg|қавӣ|bor=1}}
+** {{desc|ur|قَوی|bor=1}}
+* {{desc|tk|gowy|bor=1}}
+
+===Etymology 3===
+
+====Verb====
+{{ar-verb form|+قوى<II>}}
+
+==Egyptian Arabic==
+{{arz-root|ق و ي}}
+
+===Alternative forms===
+* {{alt|arz|اوي|أوي}}
+
+===Etymology 1===
+{{ety|arz|:lbor|ar:قَوِيّ<t:strong>|text=+|tree=1}}
+
+====Pronunciation====
+* {{IPA|arz|/qa.wi/|[ˈqɑwi]|a=Urban}}
+* {{IPA|arz|/qa.wi/|[ˈqɑwi]|a=Saidi}}
+
+====Adjective====
+{{arz-adj|قوي|tr=qawi, gawi|f=قوية|ftr=qawiyya, gawiyya|pl=قويين|pltr=qawiyyīn, gawiyyīn}}
+
+# [[strong]]
+#: {{syn|arz|أوي|tr=ʔawi}}
+
+===Etymology 2===
+{{ety|arz|:der|ar:قَوِيّ|text=+|tree=1}}
+
+====Pronunciation====
+* {{IPA|arz|/ʔa.wi/|[ˈʔæwi]|a=Urban}}
+* {{IPA|arz|/ɡa.wi/|[ˈɡawi]|a=Upper Egyptian}}
+* {{IPA|arz|/ʔa.wi/|~|/ɡa.wi/|a=Lower Egyptian}}
+
+====Adverb====
+{{arz-adverb|tr=ʔawi, gawi}}
+
+# [[very]]
+#: {{alternative form of|arz|أوي|tr=ʔawi}}
+#: {{uxa|arz|أنا تعبان '''قوي'''|tr=ana taʕbān '''ʔawi'''|I'm '''very''' tired}}
+
+=====Usage notes=====
+The phonetic spellling {{m|arz|أوي|tr=ʔawi}} is more common for the adverb to differentiate it from the adjective. Dialectis pronuncing it with /ɡ/ tend to spell the adverb the same as the adjective with a {{m|arz|ق|tr=qāf}}
+
+==Hijazi Arabic==
+
+===Etymology===
+{{ety|acw|:inh|ar:قَوِيّ|text=+|tree=1}}
+
+===Pronunciation===
+* {{IPA|acw|/ˈɡa.wi/}}
+
+===Adjective===
+{{acw-adjective|tr=gawi|f=قويّة|ftr=gawiyya|cpl=أقويا|cpltr=ʔagwiya|el=أقوى|eltr=ʔagwa}}
+
+# [[strong]]
+#: {{ant|acw|ضعيف|tr=ḍaʕīf}}
+
+==South Levantine Arabic==
+
+===Etymology===
+{{ety|ajp|:inh|ar:قَوِيّ|text=+|tree=1}}
+
+===Pronunciation===
+* {{ajp-IPA|ʔawi<p:ˈʔa.wi><q:Urban>|ɡawi<p:ˈɡa.wi><q:Bedouin>}}
+* {{audio|ajp|LL-Q55633582 (ajp)-Muhammad (AdrianAbdulBaha)-قوي.wav|a=Ramallah}}
+
+===Adjective===
+{{ajp-adj|tr=ʔawi|f=قويّة|ftr=ʔawiyye|pl=قوايا|pltr=ʔawāya|el=أقوى|eltr=ʔaʔwa}}
+
+# [[strong]]
+#: {{ant|ajp|ضعيف|tr=ḍʕīf}}
+
+==Uyghur==
+
+===Etymology===
+{{inh+|ug|chg|قوی|tr=qoy}}, from {{inh|ug|trk-pro|*kōń}}.
+
+===Pronunciation===
+{{ug-pron}}
+* {{hyph|ug|قوي}}
+
+===Noun===
+{{ug-noun}}
+
+# [[sheep]], {{taxfmt|Ovis aries|Species}}
+
+====Declension====
+{{ug-decl-noun-auto}}
+
+{{C|ug|Mammals}}
