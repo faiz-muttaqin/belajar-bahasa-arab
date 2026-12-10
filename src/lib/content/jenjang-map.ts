@@ -200,7 +200,19 @@ export const msaTopicLevels: Readonly<Record<string, LevelId>> = {
 	health: 'L4',
 	transport: 'L3',
 	'public-services': 'L5',
-	social: 'L1'
+	social: 'L1',
+	// KB-03. Riset kurikulum bagian 3.2 (tema per jenjang) dan 4.4. Angka 1-100, bilangan urutan, nama hari dan bulan
+	// adalah isi L3. Warna adalah tema L1 (MI kelas 1 dan 2). Anggota tubuh (MI kelas 5) dan binatang (MI kelas 3 dan 5)
+	// tidak disebut pada tema jenjang; dikelompokkan ke L2 sebagai asumsi penyusun, di samping tema alam dan benda.
+	// Hobi dan olahraga adalah tema L4 pada riset. Belanja tidak disebut pada riset; dikelompokkan ke L3 (kegiatan
+	// harian) sebagai asumsi penyusun.
+	numbers: 'L3',
+	colors: 'L1',
+	body: 'L2',
+	animals: 'L2',
+	hobbies: 'L4',
+	calendar: 'L3',
+	shopping: 'L3'
 };
 
 /** Catatan untuk butir yang isinya melewati batas jenjang. Tampil ke pelajar, jadi tanpa ID internal. */
