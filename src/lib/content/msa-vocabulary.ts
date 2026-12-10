@@ -11,6 +11,11 @@ import { msaModernVocabulary } from './msa-modern-vocabulary.js';
 import { msaHealthVocabulary } from './msa-health-vocabulary.js';
 import { msaNewsScienceVocabulary } from './msa-news-science-vocabulary.js';
 import { msaResearchAudits } from './msa-research.js';
+import {
+	msaThematicClaimAudit,
+	msaThematicClaimAuditSources
+} from './msa-thematic-claim-audits.js';
+import { msaThematicVocabulary } from './msa-thematic-vocabulary.js';
 import { msaClaimAudit, msaClaimAuditSources } from './msa-claim-audits.js';
 
 /**
@@ -319,9 +324,11 @@ const starterVocabulary: readonly VocabularyItem[] = Object.entries(seeds).flatM
  * the general Kaikki index that sentence frames cite) stay after them.
  */
 function withClaimAudit(item: VocabularyItem): VocabularyItem {
-	const specific = msaClaimAuditSources(item.id);
+	const specific = msaClaimAuditSources(item.id).length
+		? msaClaimAuditSources(item.id)
+		: msaThematicClaimAuditSources(item.id);
 	if (!specific.length) return item;
-	const research = msaClaimAudit(item.id);
+	const research = msaClaimAudit(item.id) ?? msaThematicClaimAudit(item.id);
 	const kept = item.sources.filter((source) => !specific.includes(source));
 	return { ...item, research, sources: [...specific, ...kept] };
 }
@@ -332,7 +339,8 @@ export const msaVocabulary: readonly VocabularyItem[] = [
 	...msaFormalVocabulary,
 	...msaBusinessVocabulary,
 	...msaHealthVocabulary,
-	...msaNewsScienceVocabulary
+	...msaNewsScienceVocabulary,
+	...msaThematicVocabulary
 ].map(withClaimAudit);
 
 const uniqueIds = new Set<string>();
