@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { rootFamilyByRoot } from '#lib/content/root-families/index.js';
+	import { rootCards } from '#lib/catalog/root-cards-client.js';
+	import type { RootCard } from '#lib/domain/roots/card-data.js';
 	import { previewBranches } from '#lib/domain/roots/present.js';
 	import ArabicText from './ArabicText.svelte';
 	import MixedText from './MixedText.svelte';
@@ -10,7 +11,8 @@
 	/**
 	 * Compact “Keluarga kata” section for a word card: the core meaning of the root, up to six
 	 * branches with their kind, and a link to the root page. Only for curated roots; for any
-	 * other root nothing is rendered.
+	 * other root nothing is rendered. The data is a small static file read when the card is shown,
+	 * so the full root data is not part of the page's JavaScript (see root-cards.ts).
 	 */
 	let {
 		root,
@@ -24,8 +26,24 @@
 		level?: 3 | 4;
 	} = $props();
 
-	let family = $derived(rootFamilyByRoot(root));
+	let family = $state.raw<RootCard | undefined>();
 	let branches = $derived(family ? previewBranches(family, lemma) : []);
+
+	$effect(() => {
+		const requested = root;
+		let current = true;
+		family = undefined;
+		// A card is an extra: if the file cannot be read, the word card simply has no family section.
+		void rootCards
+			.cardFor(requested)
+			.then((card) => {
+				if (current) family = card;
+			})
+			.catch(() => {});
+		return () => {
+			current = false;
+		};
+	});
 	const uid = $props.id();
 </script>
 
@@ -48,7 +66,7 @@
 		</svelte:element>
 		<p class="text-pretty">
 			<span class="font-medium">Makna inti:</span>
-			<MixedText text={family.core.short} />
+			<MixedText text={family.short} />
 		</p>
 		<ul class="space-y-2">
 			{#each branches as branch (branch.id)}

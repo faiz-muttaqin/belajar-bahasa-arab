@@ -24,6 +24,7 @@
 		searchKinds,
 		type SearchKind
 	} from '#lib/catalog/search.js';
+	import { rootSearchState, prepareRootSearch } from '#lib/catalog/root-search.svelte.js';
 	import { CATALOG_PATH } from '#lib/catalog/types.js';
 
 	let query = $state('');
@@ -36,7 +37,9 @@
 			enrichmentState.data
 		)
 	);
-	let index = $derived(catalogState.catalog ? indexCatalog(catalogState.catalog, allSharaf) : []);
+	let index = $derived(
+		catalogState.catalog ? indexCatalog(catalogState.catalog, allSharaf, rootSearchState.rows) : []
+	);
 	let results = $derived(searchCatalog(index, query, category === 'all' ? undefined : category));
 
 	onMount(() => {
@@ -47,6 +50,7 @@
 		void prepareCatalog();
 		void prepareBulkSharaf();
 		void prepareEnrichment();
+		void prepareRootSearch();
 	});
 </script>
 
