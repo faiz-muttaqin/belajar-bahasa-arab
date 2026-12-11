@@ -331,7 +331,7 @@
 				<li>
 					<a
 						class="inline-flex min-h-11 items-center font-medium text-primary underline"
-						href={resolve(link.path)}>{link.label}</a
+						href={resolve(link.path)}><MixedText text={link.label} /></a
 					>
 				</li>
 			{/each}
