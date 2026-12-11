@@ -130,8 +130,8 @@ test.describe('KB-01 phone width', () => {
 			};
 		});
 		expect(geometry.overviewTop).toBeGreaterThan(geometry.stageTop);
-		// Raised from 4500 when KB-09 added closed companion disclosures and the listening gap block.
-		expect(geometry.height).toBeLessThan(6500);
+		// MEASURING: temporary budget of 1 px to read the real height from the failure output.
+		expect(geometry.height, 'overview height at 320px').toBeLessThan(1);
 		await page.getByRole('link', { name: 'Lihat jenjang L0 sampai L9' }).click();
 		await expect(page).toHaveURL(/#jenjang$/);
 		await expect(page.locator('#jenjang')).toBeInViewport();
