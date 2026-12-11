@@ -10,6 +10,11 @@
 		stepLevels,
 		vocabularyCollectionLevels
 	} from '#lib/content/jenjang-map.js';
+	import {
+		companionLevelNotes,
+		companionsFor,
+		formatCheckedOn
+	} from '#lib/content/jenjang-companions.js';
 	import MixedText from './MixedText.svelte';
 
 	/**
@@ -36,6 +41,7 @@
 				.map(([key]) => MSA_TOPICS[key as keyof typeof MSA_TOPICS] ?? key)
 		];
 	}
+	const listening = companionsFor('menyimak');
 	const core = sumHours(['L1', 'L2', 'L3', 'L4', 'L5']);
 	const total = sumHours(['L0', 'L1', 'L2', 'L3', 'L4', 'L5', 'L6', 'L7', 'L8']);
 	// Riset membulatkan total ke puluhan (sekitar 450 sampai 720 jam).
@@ -156,13 +162,105 @@
 						{/if}
 					</div>
 				</details>
+				<details class="rounded-lg border px-3 py-1" data-companions={level.id}>
+					<summary class="min-h-11 cursor-pointer py-2 font-medium"
+						>Pendamping eksternal (tautan saja)</summary
+					>
+					<div class="space-y-3 pb-3 text-base">
+						{#if companionsFor(level.id).length}
+							<ul class="space-y-3">
+								{#each companionsFor(level.id) as companion (companion.id)}
+									<li>
+										<!-- eslint-disable svelte/no-navigation-without-resolve -- external YouTube links, not site routes -->
+										<a
+											href={companion.playlistUrl}
+											rel="noopener noreferrer"
+											class="block min-h-11 rounded-lg border p-3 text-primary hover:bg-secondary"
+											data-companion={companion.id}
+										>
+											<span class="block font-semibold underline underline-offset-4"
+												><MixedText text={companion.title} /></span
+											>
+											<span class="block text-sm text-muted-foreground">
+												<MixedText text={companion.language} /> · {companion.size} · diperiksa {formatCheckedOn(
+													companion.checkedOn
+												)} · membuka YouTube · belum ditinjau ustadz
+											</span>
+										</a>
+										<!-- eslint-enable svelte/no-navigation-without-resolve -->
+										<p class="mt-1 text-muted-foreground">
+											<MixedText text={companion.reason} />
+										</p>
+										{#if companion.caveat}
+											<p class="text-sm text-muted-foreground">
+												<MixedText text={companion.caveat} />
+											</p>
+										{/if}
+									</li>
+								{/each}
+							</ul>
+						{/if}
+						{#if companionLevelNotes[level.id]}
+							<p data-companion-note={level.id}>
+								<MixedText text={companionLevelNotes[level.id] ?? ''} />
+							</p>
+						{/if}
+					</div>
+				</details>
 			</li>
 		{/each}
 	</ol>
 
+	<section
+		id="celah-menyimak"
+		class="max-w-3xl scroll-mt-24 space-y-3 rounded-xl border bg-card p-4"
+		aria-labelledby="celah-menyimak-title"
+		data-listening-gap
+	>
+		<h3 id="celah-menyimak-title" class="text-lg font-semibold">Celah: menyimak (KB-10)</h3>
+		<p class="text-base text-muted-foreground">
+			<MixedText text={companionLevelNotes.menyimak ?? ''} />
+		</p>
+		{#if listening.length}
+			<ul class="space-y-3">
+				{#each listening as companion (companion.id)}
+					<li>
+						<!-- eslint-disable svelte/no-navigation-without-resolve -- external YouTube links, not site routes -->
+						<a
+							href={companion.playlistUrl}
+							rel="noopener noreferrer"
+							class="block min-h-11 rounded-lg border p-3 text-primary hover:bg-secondary"
+							data-companion={companion.id}
+						>
+							<span class="block font-semibold underline underline-offset-4"
+								><MixedText text={companion.title} /></span
+							>
+							<span class="block text-sm text-muted-foreground">
+								<MixedText text={companion.language} /> · {companion.size} · diperiksa {formatCheckedOn(
+									companion.checkedOn
+								)} · membuka YouTube · belum ditinjau ustadz
+							</span>
+						</a>
+						<!-- eslint-enable svelte/no-navigation-without-resolve -->
+						<p class="mt-1 text-muted-foreground"><MixedText text={companion.reason} /></p>
+						{#if companion.caveat}
+							<p class="text-sm text-muted-foreground"><MixedText text={companion.caveat} /></p>
+						{/if}
+					</li>
+				{/each}
+			</ul>
+		{/if}
+	</section>
+
 	<p class="max-w-3xl text-base text-muted-foreground">
 		Jenjang L1 sampai L5 memakai asumsi {formatHours(core)} belajar terbimbing; L0 sampai L8 sekitar
 		{formatHours(all)}. Angka ini diganti dengan jam nyata sesudah uji pakai (RM-07). Menyimak
-		adalah celah yang tercatat dan belum dicakup jenjang mana pun.
+		adalah celah yang tercatat, lihat
+		<a href="#celah-menyimak" class="text-primary underline">pendamping menyimak</a>.
+	</p>
+	<p class="max-w-3xl text-base text-muted-foreground">
+		Pendamping di tiap jenjang adalah usulan penyusun dari riset kursus YouTube (10 Desember 2026).
+		Penyusun tidak menonton video; bukti hanya judul, deskripsi dan halaman kanal. Tautan membuka
+		YouTube. Situs tidak menyimpan atau menyalin materinya, dan belum ditinjau ustadz.
 	</p>
 </section>
