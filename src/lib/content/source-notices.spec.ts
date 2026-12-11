@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { tasybihOpenPageUrls } from './balaghah-tasybih.js';
 import { ajurrumiyyahUrl, qatrUrl } from './annotation-builders.js';
 import { clauseRules } from './clause-rules.js';
 import { formalLemmas, formalLemmaUrl, formalReadingGrammarUrls } from './formal-readings.js';
@@ -32,6 +33,7 @@ const cited: [string, string][] = [
 		rule.sources.map((source) => [`kalimat-rule:${rule.id}`, source.url] as [string, string])
 	),
 	...Object.entries(nisbahSources).map(([id, s]) => [`nisbah:${id}`, s.href] as [string, string]),
+	...tasybihOpenPageUrls.map(({ id, url }) => [`balaghah-tasybih:${id}`, url] as [string, string]),
 	['annotation:ajurrumiyyah', ajurrumiyyahUrl],
 	['annotation:qatr', qatrUrl],
 	...formalReadingGrammarUrls.map((url) => ['bacaan-dokumen:tata-bahasa', url] as [string, string]),

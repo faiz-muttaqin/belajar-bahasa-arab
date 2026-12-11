@@ -30,20 +30,20 @@ Dasar yang dirujuk riset: UU No. 28 Tahun 2014 tentang Hak Cipta, terutama Pasal
 
 Sumber kebenaran: [`data/sources/registry.json`](../../data/sources/registry.json). Setiap sumber punya `copyrightStatus` (`public-domain`, `open-license`, `copyrighted`, `unknown`) dan `usage` (`verbatim`, `quotation`, `original-synthesis`, `reference-only`).
 
-| Sumber                                   | Status                       | Pemakaian di repo                                                                         |
-| ---------------------------------------- | ---------------------------- | ----------------------------------------------------------------------------------------- |
-| Lane's Lexicon (Perseus, Alpheios)       | CC BY-SA 3.0 US              | Teks Form I per akar di [`data/third-party/lane/`](../../data/third-party/lane/README.md) |
-| Wiktionary (kaikki.org)                  | CC BY-SA 4.0 dan GFDL        | Data verba di `data/wiktionary/`                                                          |
-| Qutrub, Arramooz, Arabic Stopwords       | GPL-2.0                      | Daftar kata di `data/sharaf-upstream/`                                                    |
-| Lisān al-ʿArab                           | Domain publik (teks asli)    | Kutipan; teks lengkap menunggu salinan digital yang jelas, misalnya OpenITI               |
-| Al-Muʿjam al-Wasīṭ                       | Belum jelas                  | Kutipan dan rujukan                                                                       |
-| "Al-Muʿjam al-Muḥīṭ" di basis data lokal | Identitas belum pasti        | Kutipan; tautan ejtaal hanya pembanding                                                   |
-| Al-Muʿāṣira, Al-Ghanī, Hans Wehr         | Dilindungi                   | Kutipan dan rujukan                                                                       |
-| ejtaal.net                               | Kode GPL-3.0, pindaian tidak | Tautan untuk memeriksa, bukan sumber salinan                                              |
-| OpenITI                                  | CC BY-NC-SA 4.0              | Calon sumber teks klasik; syarat NonCommercial perlu dicocokkan dulu                      |
-| Qabas (Birzeit)                          | CC BY-ND 4.0                 | Validasi saja; jangan kirim salinan yang diubah                                           |
-| Buku LibreTexts (tiga buku)              | CC BY 4.0 per halaman        | Rujukan konsep; tidak ada teks atau latihan yang disalin                                  |
-| Wikipedia Arab, Wikisource Arab          | CC BY-SA 4.0                 | Rujukan konsep dan bab; tidak ada teks yang disalin                                       |
+| Sumber                                   | Status                       | Pemakaian di repo                                                                                                                                                              |
+| ---------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Lane's Lexicon (Perseus, Alpheios)       | CC BY-SA 3.0 US              | Teks Form I per akar di [`data/third-party/lane/`](../../data/third-party/lane/README.md)                                                                                      |
+| Wiktionary (kaikki.org)                  | CC BY-SA 4.0 dan GFDL        | Data verba di `data/wiktionary/`                                                                                                                                               |
+| Qutrub, Arramooz, Arabic Stopwords       | GPL-2.0                      | Daftar kata di `data/sharaf-upstream/`                                                                                                                                         |
+| Lisān al-ʿArab                           | Domain publik (teks asli)    | Kutipan; teks lengkap menunggu salinan digital yang jelas, misalnya OpenITI                                                                                                    |
+| Al-Muʿjam al-Wasīṭ                       | Belum jelas                  | Kutipan dan rujukan                                                                                                                                                            |
+| "Al-Muʿjam al-Muḥīṭ" di basis data lokal | Identitas belum pasti        | Kutipan; tautan ejtaal hanya pembanding                                                                                                                                        |
+| Al-Muʿāṣira, Al-Ghanī, Hans Wehr         | Dilindungi                   | Kutipan dan rujukan                                                                                                                                                            |
+| ejtaal.net                               | Kode GPL-3.0, pindaian tidak | Tautan untuk memeriksa, bukan sumber salinan                                                                                                                                   |
+| OpenITI                                  | CC BY-NC-SA 4.0              | Calon sumber teks klasik; syarat NonCommercial perlu dicocokkan dulu                                                                                                           |
+| Qabas (Birzeit)                          | CC BY-ND 4.0                 | Validasi saja; jangan kirim salinan yang diubah                                                                                                                                |
+| Buku LibreTexts (tiga buku)              | CC BY 4.0 per halaman        | Rujukan konsep; tidak ada teks atau latihan yang disalin                                                                                                                       |
+| Wikipedia Arab, Wikisource Arab          | CC BY-SA 4.0                 | Rujukan konsep dan bab; kutipan pendek hanya bila dicatat `kutipan` di `pages`, dengan atribusi dan tautan lisensi; perubahan dari sumber (misalnya harakat tambahan) ditandai |
 
 ## Catatan lisensi per halaman (OER-04)
 
@@ -51,19 +51,19 @@ Lisensi buku atau situs tidak selalu berlaku sama untuk setiap halamannya. Karen
 
 Setiap catatan berisi:
 
-| Kolom       | Isi                                                                                                                                    |
-| ----------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| `id`        | ID unik catatan                                                                                                                        |
-| `sourceId`  | ID sumber di daftar `sources`; sumbernya harus domain publik atau berlisensi terbuka                                                   |
-| `url`       | URL halaman yang spesifik, bukan beranda situs                                                                                         |
-| `title`     | Judul halaman                                                                                                                          |
-| `author`    | Penulis yang tertera pada halaman; untuk wiki, kontributor menurut riwayat halaman                                                     |
-| `license`   | Lisensi seperti tertera pada halaman (bukan hanya lisensi bukunya)                                                                     |
-| `checkedOn` | Tanggal `YYYY-MM-DD` saat halaman dibuka dan lisensinya dibaca; tidak boleh di masa depan                                              |
-| `useType`   | `rujukan-konsep` (kaidah dicek, tidak ada teks disalin), `rujukan-bab` (dirujuk per bab, tidak ada teks disalin) atau `bukti-leksikal` |
-| `usedBy`    | Rute situs yang memakai halaman itu; setiap rute harus ada di `src/routes`                                                             |
+| Kolom       | Isi                                                                                                                                                                                                         |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `id`        | ID unik catatan                                                                                                                                                                                             |
+| `sourceId`  | ID sumber di daftar `sources`; sumbernya harus domain publik atau berlisensi terbuka                                                                                                                        |
+| `url`       | URL halaman yang spesifik, bukan beranda situs                                                                                                                                                              |
+| `title`     | Judul halaman                                                                                                                                                                                               |
+| `author`    | Penulis yang tertera pada halaman; untuk wiki, kontributor menurut riwayat halaman                                                                                                                          |
+| `license`   | Lisensi seperti tertera pada halaman (bukan hanya lisensi bukunya)                                                                                                                                          |
+| `checkedOn` | Tanggal `YYYY-MM-DD` saat halaman dibuka dan lisensinya dibaca; tidak boleh di masa depan                                                                                                                   |
+| `useType`   | `rujukan-konsep` (kaidah dicek, tidak ada teks disalin), `rujukan-bab` (dirujuk per bab, tidak ada teks disalin), `bukti-leksikal` atau `kutipan` (teks pendek disalin dengan atribusi; perubahan ditandai) |
+| `usedBy`    | Rute situs yang memakai halaman itu; setiap rute harus ada di `src/routes`                                                                                                                                  |
 
-Catatan ini mencatat pemeriksaan lisensi pada tanggal tertentu, bukan izin menyalin. Pemakaian tetap mengikuti aturan kerja di atas: tidak ada contoh, latihan, tabel atau gambar yang disalin. Spec `src/lib/content/source-notices.spec.ts` memastikan setiap halaman terbuka yang dikutip lesson punya catatan, dan sebaliknya tidak ada catatan untuk halaman yang tidak lagi dikutip. Saat lesson menambah rujukan ke halaman terbuka baru, tambahkan catatannya pada PR yang sama.
+Catatan ini mencatat pemeriksaan lisensi pada tanggal tertentu, bukan izin menyalin. Pemakaian tetap mengikuti aturan kerja di atas: tidak ada contoh, latihan, tabel atau gambar yang disalin, kecuali kutipan pendek berstatus `kutipan` (KB-08: satu definisi dan dua syatr syair dari Wikisource Arab). Halaman Wikisource Mafātīḥ al-‘Ulūm dan Mu‘allaqah digolongkan Wikisource sebagai sumber yang tidak diketahui, jadi edisi cetaknya tidak tercatat. Spec `src/lib/content/source-notices.spec.ts` memastikan setiap halaman terbuka yang dikutip lesson punya catatan, dan sebaliknya tidak ada catatan untuk halaman yang tidak lagi dikutip. Saat lesson menambah rujukan ke halaman terbuka baru, tambahkan catatannya pada PR yang sama.
 
 Pemeriksaan pertama dilakukan pada 1 Desember 2026 dan membaca pernyataan lisensi pada tiap halaman. `usedBy` untuk Wikisource (Al-Ājurrūmiyyah dan Qaṭr an-Nadā) dipetakan lewat impor modul anotasi ke `/kaidah/frasa/`, `/kaidah/kalimat/` dan `/kaidah/klausa/`, bukan lewat pemeriksaan setiap halaman. Sharḥ Ibn ‘Aqīl (bab al-mawṣūl) hanya dipakai `/kaidah/klausa/`.
 

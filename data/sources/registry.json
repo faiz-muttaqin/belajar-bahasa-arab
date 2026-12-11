@@ -270,7 +270,7 @@
 			"copyrightStatus": "open-license",
 			"license": "CC BY-SA 4.0",
 			"usage": "reference-only",
-			"caveat": "Encyclopaedia articles used to check rule statements. The site writes its own sentences and does not copy article text."
+			"caveat": "Encyclopaedia articles used to check rule statements. The site writes its own sentences and does not copy article text, except two example sentences adapted from the تشبيه article (KB-08) with attribution under CC BY-SA 4.0."
 		},
 		{
 			"id": "ibn-aqil-wikisource",
@@ -441,6 +441,45 @@
 			"copyrightStatus": "copyrighted",
 			"usage": "reference-only",
 			"caveat": "Tautan pendamping KB-09 untuk celah menyimak (KB-10). Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "quranenc-indonesian-affairs",
+			"title": "QuranEnc.com, terjemahan Indonesia (Kementerian Agama), kunci indonesian_affairs",
+			"url": "https://quranenc.com/id/browse/indonesian_affairs",
+			"copyrightStatus": "open-license",
+			"license": "Syarat QuranEnc (ADR-004 D-3): tanpa perubahan, atribusi ke QuranEnc.com, versi ditampilkan",
+			"usage": "quotation",
+			"caveat": "Versi 1.0.1 (diperiksa 11 Desember 2026 lewat API). Dipakai tanpa diubah dan tanpa terjemahan buatan proyek, hanya untuk ayat pendek yang dikutip (KB-08: QS 101:5 dan 55:58). Pencocokan ke quran.kemenag.go.id (D-3) dilakukan sesi utama pada 11 Desember 2026 dan hasilnya berbeda pada beberapa ayat, termasuk 101:5: lihat docs/content/quranenc-kemenag-cek-edisi.md. Versi QuranEnc disimpan per ayat di situs. Surah utuh tetap tidak ditampilkan."
+		},
+		{
+			"id": "mafatih-al-ulum-wikisource",
+			"title": "Mafātīḥ al-‘Ulūm (Arabic Wikisource)",
+			"author": "al-Khwārizmī (w. 387 H)",
+			"url": "https://ar.wikisource.org/wiki/%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "quotation",
+			"caveat": "Teks asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Hanya satu definisi pendek («التشبيه: تمثيل الشيء بالشيء», bab 5) dikutip dengan atribusi (KB-08, BL-01)."
+		},
+		{
+			"id": "dalail-al-ijaz-wikisource",
+			"title": "Dalā’il al-I‘jāz (Arabic Wikisource)",
+			"author": "‘Abd al-Qāhir al-Jurjānī (w. 471 H)",
+			"url": "https://ar.wikisource.org/wiki/%D8%AF%D9%84%D8%A7%D8%A6%D9%84_%D8%A7%D9%84%D8%A5%D8%B9%D8%AC%D8%A7%D8%B2",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "reference-only",
+			"caveat": "Teks asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dipakai untuk mencocokkan ejaan bait yang dikutip (selisih الحشف dan الخشف); hanya dua kata itu disebut di catatan situs, tanpa kutipan lain."
+		},
+		{
+			"id": "muallaqat-wikisource",
+			"title": "Mu‘allaqah Imru’ al-Qays (Arabic Wikisource)",
+			"author": "Imru’ al-Qays (abad ke-6 M)",
+			"url": "https://ar.wikisource.org/wiki/%D9%82%D9%81%D8%A7_%D9%86%D8%A8%D9%83_%D9%85%D9%86_%D8%B0%D9%83%D8%B1%D9%89_%D8%AD%D8%A8%D9%8A%D8%A8_%D9%88%D9%85%D9%86%D8%B2%D9%84_(%D9%85%D8%B9%D9%84%D9%82%D8%A9)",
+			"copyrightStatus": "open-license",
+			"license": "CC BY-SA 4.0",
+			"usage": "quotation",
+			"caveat": "Syair asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dua syatr (setengah bait) dikutip (KB-08, BL-01) dengan atribusi; harakat yang tidak ada di sumber ditambahkan proyek dan diberi label."
 		}
 	],
 	"pages": [
@@ -1570,6 +1609,54 @@
 			"useType": "rujukan-konsep",
 			"usedBy": ["/kaidah/kalimat/"],
 			"note": "Huruf maṣdar أَنْ, أَنْ + muḍāri‘ ditafsirkan sebagai maṣdar, dan أَنْ tersembunyi setelah lām at-ta‘līl (KB-05a); tidak ada kalimat yang disalin."
+		},
+		{
+			"id": "wp-ar-tasybih",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D8%A8%D9%8A%D9%87",
+			"title": "تشبيه",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "kutipan",
+			"usedBy": ["/belajar/balaghah-tasybih/"],
+			"note": "Revisi 76459664 (7 September 2026). Istilah empat unsur dan pembagian jenis (tām, mursal, mu’akkad, mujmal, mufaṣṣal, balīgh) dipakai sebagai konsep. Dua kalimat contoh diadaptasi dengan atribusi dan tautan lisensi: «الرجل كالأسد في شجاعته» menjadi «الولد كالأسد في الشجاعة» dan «الرجل أسد في الشجاعة» menjadi «الولد أسد في الشجاعة». Bagian tasybīh tamṡīlī, ḍimnī dan maqlūb pada artikel yang sama tidak dipakai."
+		},
+		{
+			"id": "ws-mafatih-bab5",
+			"sourceId": "mafatih-al-ulum-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD_%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85/%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%84%D8%A9_%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3",
+			"title": "مفاتيح العلوم/المقالة الأولى/الباب الخامس",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli al-Khwārizmī",
+			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
+			"checkedOn": "2026-12-11",
+			"useType": "kutipan",
+			"usedBy": ["/belajar/balaghah-tasybih/"],
+			"note": "Satu definisi pendek («التشبيه: تمثيل الشيء بالشيء») disalin persis dengan atribusi; ini kutipan, bukan rujukan saja. Salinan ini menulis bait Imru’ al-Qays dengan الخشف sedangkan Dalā’il al-I‘jāz menulis الحشف; selisih dicatat dan baitnya tidak dipakai. Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
+		},
+		{
+			"id": "ws-dalail-5",
+			"sourceId": "dalail-al-ijaz-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D8%AF%D9%84%D8%A7%D8%A6%D9%84_%D8%A7%D9%84%D8%A5%D8%B9%D8%AC%D8%A7%D8%B2_-_%D8%A7%D9%84%D8%AC%D8%B2%D8%A1_%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3",
+			"title": "دلائل الإعجاز - الجزء الخامس",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli ‘Abd al-Qāhir al-Jurjānī",
+			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
+			"checkedOn": "2026-12-11",
+			"useType": "kutipan",
+			"usedBy": ["/belajar/balaghah-tasybih/"],
+			"note": "Dipakai untuk mencocokkan ejaan bait; hanya dua kata (الحشف, ditulis di catatan selisih naskah) disebut di situs, tanpa kutipan lain."
+		},
+		{
+			"id": "ws-muallaqa-imru",
+			"sourceId": "muallaqat-wikisource",
+			"url": "https://ar.wikisource.org/wiki/%D9%82%D9%81%D8%A7_%D9%86%D8%A8%D9%83_%D9%85%D9%86_%D8%B0%D9%83%D8%B1%D9%89_%D8%AD%D8%A8%D9%8A%D8%A8_%D9%88%D9%85%D9%86%D8%B2%D9%84_(%D9%85%D8%B9%D9%84%D9%82%D8%A9)",
+			"title": "قفا نبك من ذكرى حبيب ومنزل (معلقة)",
+			"author": "Kontributor Wikisource Arab (riwayat halaman); syair asli Imru’ al-Qays",
+			"license": "CC BY-SA 4.0 (salinan digital); syair asli domain publik",
+			"checkedOn": "2026-12-11",
+			"useType": "kutipan",
+			"usedBy": ["/belajar/balaghah-tasybih/"],
+			"note": "Dua syatr (setengah bait) disalin dengan atribusi: «وليل كموج البحر أرخى سدوله» dan «كجلمود صخر حطه السيل من عل». Rangka huruf dari sumber; harakat tambahan dari proyek, dirinci di halaman sebagai perubahan dari sumber (baris pertama: semua kecuali ḍammah akhir; baris kedua: sukun, ḍammah dan syaddah tertentu). Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
 		}
 	]
 }
