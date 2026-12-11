@@ -15,36 +15,39 @@ Pemeriksaan ini bukan tinjauan ustadz dan tidak memakai agen. Tinjauan independe
 
 ## Hasil pencarian untuk ungkapan percakapan
 
-| Ungkapan di pelajaran                         | Dukungan yang ditemukan                                         | Catatan                                                                              |
-| --------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| مَا اسْمُكَ؟ dan مَا اسْمُكِ؟, اِسْمِي                   | LibreTexts Arabic Level One, 4.06 (dialog salam dan perkenalan) | Bentuk laki-laki dan perempuan keduanya ada.                                         |
-| مِنْ أَيْنَ أَنْتَ؟                                   | Madinah Arabic, pelajaran 42, dan sumber yang dicatat KB-02     | Sudah ada di pelajaran kata tanya.                                                   |
-| أَعِدْ مِنْ فَضْلِكَ                                   | Kalimah Center, tabel ungkapan pemula                           | Dilaporkan sebagai “tolong ulangi”.                                                  |
-| تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ                             | Sublearn, ungkapan A1                                           | Dilaporkan sopan untuk kebanyakan keadaan.                                           |
-| مَرَّةً أُخْرَى مِنْ فَضْلِكَ                              | ArabicPod101, ungkapan interaksi dasar                          | Sumbernya berorientasi dialek Mesir; bentuknya tetap dikenali dalam Arab baku.       |
-| ما هي هواياتك (bentuk dekat dengan مَا هِوَايَتُكَ) | Ling, panduan memperkenalkan diri                               | Bentuk yang ditemukan memakai هِيَ dan jamak; bentuk proyek lebih singkat dan tunggal. |
+| Ungkapan di pelajaran                         | Dukungan yang ditemukan                                                                                                                  | Catatan                                                                                                  |
+| --------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| مَا اسْمُكَ؟ dan مَا اسْمُكِ؟, اِسْمِي                   | LibreTexts Arabic Level One, 4.06 (dialog salam dan perkenalan)                                                                          | Bentuk laki-laki dan perempuan keduanya ada.                                                             |
+| مِنْ أَيْنَ أَنْتَ؟                                   | Madinah Arabic, pelajaran 42, dan sumber yang dicatat KB-02                                                                              | Sudah ada di pelajaran kata tanya.                                                                       |
+| أَعِدْ مِنْ فَضْلِكَ                                   | Kalimah Center, tabel ungkapan pemula                                                                                                    | Dilaporkan sebagai “tolong ulangi”.                                                                      |
+| تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ                             | Hasil pencarian menyebut Sublearn dan Preply; tidak dipakai sebagai sumber (tautan Sublearn mengembalikan HTTP 410, Preply tidak dibuka) | Bentuk yang sama tercatat di Kalimah Center pada tinjauan PR; dukungan lain hanya lewat hasil pencarian. |
+| مَرَّةً أُخْرَى مِنْ فَضْلِكَ                              | ArabicPod101, ungkapan interaksi dasar                                                                                                   | Sumbernya berorientasi dialek Mesir; bentuknya tetap dikenali dalam Arab baku.                           |
+| ما هي هواياتك (bentuk dekat dengan مَا هِوَايَتُكَ) | Ling, panduan memperkenalkan diri                                                                                                        | Bentuk yang ditemukan memakai هِيَ dan jamak; bentuk proyek lebih singkat dan tunggal.                     |
+| مِنْ أَيْنَ أَنْتِ؟ dan مَا مِهْنَتُكِ؟                     | Riset kurikulum, 2.2: contoh pola CP 9941 Fase B                                                                                         | Dicatat dari buku madrasah; menjadi sumber bentuk perempuan di K1 dan K2.                                |
+| Tema هوايتي dan الهواية                       | Riset kurikulum, 2.4 (KMA 183 kelas 1) dan 2.2 (tema Fase D)                                                                             | Mendukung temanya; bentuk pertanyaan مَا هِوَايَتُكَ؟ tidak tercatat persis di riset.                          |
+| كَيْفَ حَالُكِ؟                                     | Wiktionary, lema كيف حالك                                                                                                                | Madinah 42 memuat كَيْفَ hanya dalam kalimat lain, jadi tidak dipakai sebagai sumber bentuk ini.            |
 
 ## Butir tanpa rujukan langsung (untuk tinjauan ustadz akhir)
 
 Pencarian tidak menemukan halaman yang memuat persis bentuk ini. Bentuknya dibangun dari kosakata proyek dan pola yang sudah diajarkan, jadi dianggap benar secara tata bahasa tetapi tidak terbukti lazim.
 
-1. **مَا مِهْنَتُكَ؟ dan مَا مِهْنَتُكِ؟** (K2). Bentuk yang lebih sering terlihat adalah مَا هِيَ مِهْنَتُكَ؟ atau مَاذَا تَعْمَلُ؟. Pola مَا + isim + ـُكَ sama dengan مَا اسْمُكَ؟ yang bersumber.
-2. **مَا هِوَايَتُكَ؟** (K2). Alasan sama dengan butir 1.
+1. **مَا مِهْنَتُكَ؟** (K2, bentuk laki-laki). Bentuk perempuan مَا مِهْنَتُكِ؟ tercatat di riset kurikulum (2.2, pola CP 9941 Fase B), jadi bentuk laki-laki dianggap bersumber lewat pola yang sama. Bentuk lain yang lazim: مَا هِيَ مِهْنَتُكَ؟ atau مَاذَا تَعْمَلُ؟.
+2. **مَا هِوَايَتُكَ؟** (K2). Temanya tercatat di riset (2.2 dan 2.4), tetapi bentuk pertanyaannya tidak. Dibangun dari pola مَا + isim + ـُكَ yang sama dengan مَا اسْمُكَ؟ yang bersumber.
 3. **السِّبَاحَةُ رِيَاضَةٌ فِي الْمَاءِ.** (K2). Kalimat penjelas ditulis proyek dari tiga kata kosakata (سِبَاحَة, رِيَاضَة, مَاء); tidak dikutip dari sumber.
-4. **لَا أَفْهَمُ.** dan **مَاذَا تَقُولُ؟** (K2). Bentuk sangat umum; tidak dicari secara khusus.
+4. **لَا أَفْهَمُ.** dan **مَاذَا تَقُولُ؟** (K2). Bentuk sangat umum; tidak dicari secara khusus. مَاذَا تَقُولُ؟ untuk lawan bicara laki-laki; bentuk perempuan مَاذَا تَقُولِينَ؟ dicatat di pelajaran tetapi tidak dicari.
 5. **أَعِيدِي، مِنْ فَضْلِكِ.** (K2, bentuk perempuan dari أَعِدْ). Dibentuk dari pola perintah perempuan yang dibahas di pelajaran perintah dan larangan; tidak dicari.
 6. **Nama dan tempat**: إِنْدُونِيسِيَا, السُّعُودِيَّة, يُوسُف, مَرْيَم. Ejaan mengikuti lema Wiktionary yang dicatat; tidak dicocokkan ke kamus lain.
-7. **Dua tugas deskriptif dan naratif** (W5): kalimat contoh jawaban dan teks sumber ringkasan ditulis proyek dari konstruksi yang sudah diajarkan. Tidak ada rujukan langsung; rujukan yang dicatat hanya untuk arti kata kerja dan benda.
+7. **Tiga tugas menulis** (W5): kalimat contoh jawaban dan teks sumber ringkasan ditulis proyek hanya dari konstruksi yang sudah diajarkan sebelum Tahap 5 (kalimat nominal dengan sifat feminin, kata kerja lampau perempuan seperti ذَهَبَتْ, قَرَأَتْ dan كَتَبَتْ, ثُمَّ, objek manṣūb, dan الطُّلَّابُ di pelajaran bacaan). Sifat jamak sālim مُجْتَهِدُونَ yang belum diajarkan diganti dengan bentuk tunggal مُجْتَهِدٌ. Tidak ada rujukan langsung untuk kalimatnya; rujukan hanya untuk arti kata kerja dan benda.
 
 ## Kata di luar korpus proyek
 
 Daftar kata Arab di pelajaran yang tidak ditemukan pada korpus proyek (setelah menghapus harakat, awalan satu huruf dan الْ). Semuanya bentuk turunan dari kata yang ada atau nama:
 
-`يُوسُفُ`, `إِنْدُونِيسِيَا`, `السُّعُودِيَّةِ`, `مِهْنَتُكِ`, `هِوَايَتُكَ`, `هِوَايَتِي`, `أَعِيدِي`, `بِبُطْءٍ`, `مُهَنْدِسَةٌ`, `الْكَلِمَةِ`, `الْوَاجِبَ`, `مُجْتَهِدُونَ`, `وَرَجَعَتْ`.
+`يُوسُفُ`, `إِنْدُونِيسِيَا`, `السُّعُودِيَّةِ`, `مِهْنَتُكِ`, `هِوَايَتُكَ`, `هِوَايَتِي`, `أَعِيدِي`, `بِبُطْءٍ`, `مُهَنْدِسَةٌ`, `الْكَلِمَةِ`, `الْوَاجِبَ`, `وَرَجَعَتْ`.
 
 - `مِهْنَتُكِ`, `هِوَايَتُكَ`, `هِوَايَتِي`: kosakata مِهْنَة dan هِوَايَة dengan ta marbūṭah menjadi تـ di depan kata ganti melekat.
 - `مُهَنْدِسَةٌ`: bentuk perempuan dari مُهَنْدِسٌ, yang ada di kosakata.
-- `الْكَلِمَةِ`, `الْوَاجِبَ`, `مُجْتَهِدُونَ`, `بِبُطْءٍ`: lema yang dicatat sebagai sumber arti (Wiktionary) tetapi belum ada di indeks kosakata proyek.
+- `الْكَلِمَةِ`, `الْوَاجِبَ`, `بِبُطْءٍ`: lema yang dicatat sebagai sumber arti (Wiktionary) tetapi belum ada di indeks kosakata proyek.
 - `أَعِيدِي`: lihat butir 5 di atas.
 
 ## Hal yang sengaja dibatasi

@@ -361,7 +361,7 @@ describe('D-06 schema v4 migration and example choices', () => {
 			itemId: criterion.id,
 			lessonId: 'lesson-w5-01',
 			contentRevision: 1,
-			competencyIds: ['CB-30'],
+			competencyIds: ['CB-33'],
 			skill: 'structure',
 			outcome: 'correct',
 			assisted: false,

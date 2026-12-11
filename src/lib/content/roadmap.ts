@@ -231,7 +231,7 @@ export const roadmap: Roadmap = {
 					['CB-12', 'CB-22', 'CB-23', 'CB-24'],
 					[]
 				),
-				step('step-w5-menulis', 'Tulis ringkasan dan paragraf pendek', ['lesson-w5-01'], ['CB-30'])
+				step('step-w5-menulis', 'Tulis ringkasan dan paragraf pendek', ['lesson-w5-01'], ['CB-33'])
 			],
 			'Temukan inti bacaan',
 			['CB-22', 'CB-23', 'CB-24']
@@ -260,7 +260,7 @@ export const roadmap: Roadmap = {
 					'step-k2-kegiatan',
 					'Profesi, hobi dan meminta pengulangan',
 					['lesson-k2-01'],
-					['CB-29']
+					['CB-32']
 				)
 			],
 			'Perintah dan modus muḍāri‘',

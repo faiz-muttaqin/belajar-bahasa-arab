@@ -270,13 +270,13 @@ export const competencies: readonly Competency[] = [
 		prerequisites(['CB-15', 'CB-27'])
 	),
 	node(
-		'CB-29',
+		'CB-32',
 		'Profesi, hobi dan meminta pengulangan',
 		'Saya bisa memahami percakapan pendek tentang profesi dan hobi, dan meminta lawan bicara mengulang, berbicara pelan-pelan atau menjelaskan arti sebuah kata.',
 		prerequisites(['CB-20', 'CB-15'])
 	),
 	node(
-		'CB-30',
+		'CB-33',
 		'Menulis pendek dalam bahasa Arab',
 		'Saya bisa menulis ringkasan serta paragraf deskriptif dan naratif pendek dalam bahasa Arab, lalu menilai tulisan saya per butir rubrik.',
 		prerequisites(['CB-14', 'CB-23', 'CB-24'])

@@ -100,8 +100,8 @@ export const competencyLevels: Readonly<Record<string, LevelId>> = {
 	'CB-26': 'L3',
 	'CB-27': 'L4',
 	'CB-28': 'L4',
-	'CB-29': 'L4',
-	'CB-30': 'L5',
+	'CB-32': 'L4',
+	'CB-33': 'L5',
 	'CR-01': 'L6',
 	'CR-02': 'L2',
 	'CR-03': 'L5'

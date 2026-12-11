@@ -1,6 +1,6 @@
 import type { Lesson, MeaningPractice, MeaningQuestion, WritingTask } from './types.js';
 
-// KB-06 · latihan menulis pendek dalam bahasa Arab (CB-30), Tahap 5.
+// KB-06 · latihan menulis pendek dalam bahasa Arab (CB-33), Tahap 5.
 // The summary, descriptive and narrative tasks follow the writing targets recorded in
 // docs/research/2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md (4.5 no. 9). Every Arabic
 // sentence below (source texts, model answers, frames, questions) is written by the project
@@ -75,7 +75,8 @@ export const writingTasks: readonly [WritingTask, ...WritingTask[]] = [
 			{ arabic: 'قَرَأَ', meaning: 'membaca' },
 			{ arabic: 'ثُمَّ', meaning: 'kemudian' },
 			{ arabic: 'السُّوقُ', meaning: 'pasar' },
-			{ arabic: 'الْمَسَاءُ', meaning: 'sore' }
+			{ arabic: 'الْمَسَاءُ', meaning: 'sore' },
+			{ arabic: 'كِتَابٌ', meaning: 'buku' }
 		],
 		frames: [
 			{ arabic: 'ذَهَبَ ... إِلَى ...', meaning: '... pergi ke ...' },
@@ -97,26 +98,27 @@ export const writingTasks: readonly [WritingTask, ...WritingTask[]] = [
 		kind: 'deskriptif',
 		title: 'Gambarkan sebuah sekolah',
 		prompt:
-			'Tulis paragraf deskriptif tiga atau empat kalimat Arab tentang sekolah yang punya ciri berikut: besar, berada di kota, punya perpustakaan baru, dan muridnya rajin.',
+			'Tulis paragraf deskriptif tiga atau empat kalimat Arab tentang sekolah yang punya ciri berikut: besar, berada di kota, punya perpustakaan baru, dan murid laki-lakinya rajin.',
 		words: [
 			{ arabic: 'الْمَدْرَسَةُ', meaning: 'sekolah' },
 			{ arabic: 'كَبِيرَةٌ', meaning: 'besar (perempuan)' },
 			{ arabic: 'الْمَدِينَةُ', meaning: 'kota' },
 			{ arabic: 'مَكْتَبَةٌ', meaning: 'perpustakaan' },
 			{ arabic: 'جَدِيدَةٌ', meaning: 'baru (perempuan)' },
-			{ arabic: 'الطُّلَّابُ', meaning: 'para murid' },
-			{ arabic: 'مُجْتَهِدُونَ', meaning: 'rajin (jamak laki-laki)' }
+			{ arabic: 'الطَّالِبُ', meaning: 'murid itu (laki-laki)' },
+			{ arabic: 'مُجْتَهِدٌ', meaning: 'rajin (laki-laki)' },
+			{ arabic: 'وَهِيَ', meaning: 'dan ia (perempuan)' }
 		],
 		frames: [
 			{ arabic: 'الْمَدْرَسَةُ ...', meaning: 'Sekolah itu ...' },
 			{ arabic: 'فِي الْمَدْرَسَةِ ...', meaning: 'Di sekolah itu ada ...' },
-			{ arabic: 'الطُّلَّابُ ...', meaning: 'Para murid ...' }
+			{ arabic: 'الطَّالِبُ ...', meaning: 'Murid itu ...' }
 		],
 		sample: {
-			arabic: 'الْمَدْرَسَةُ كَبِيرَةٌ وَهِيَ فِي الْمَدِينَةِ. فِي الْمَدْرَسَةِ مَكْتَبَةٌ جَدِيدَةٌ. الطُّلَّابُ مُجْتَهِدُونَ.',
+			arabic: 'الْمَدْرَسَةُ كَبِيرَةٌ وَهِيَ فِي الْمَدِينَةِ. فِي الْمَدْرَسَةِ مَكْتَبَةٌ جَدِيدَةٌ. الطَّالِبُ مُجْتَهِدٌ.',
 			meaning:
-				'Sekolah itu besar dan berada di kota. Di sekolah itu ada perpustakaan baru. Para murid rajin.',
-			note: 'Tulisan deskriptif memakai kalimat nominal: kata yang diterangkan lebih dulu, lalu sifat atau keadaannya. Kata sifat كَبِيرَةٌ dan جَدِيدَةٌ feminin karena yang diterangkan feminin; مُجْتَهِدُونَ jamak karena الطُّلَّابُ jamak.'
+				'Sekolah itu besar dan berada di kota. Di sekolah itu ada perpustakaan baru. Murid itu rajin.',
+			note: 'Tulisan deskriptif memakai kalimat nominal: kata yang diterangkan lebih dulu, lalu sifat atau keadaannya. Kata sifat كَبِيرَةٌ dan جَدِيدَةٌ feminin karena yang diterangkan feminin; مُجْتَهِدٌ maskulin tunggal karena الطَّالِبُ maskulin tunggal.'
 		},
 		criteria: rubric('w5-deskriptif', {
 			id: 'w5-deskriptif-keadaan',
@@ -132,10 +134,15 @@ export const writingTasks: readonly [WritingTask, ...WritingTask[]] = [
 			'Tulis paragraf naratif pendek berisi tiga kejadian berurutan: Fatimah pergi ke sekolah pada pagi hari, membaca pelajaran lalu menulis tugas, dan pulang ke rumah pada sore hari.',
 		words: [
 			{ arabic: 'ذَهَبَتْ', meaning: 'ia (perempuan) pergi' },
-			{ arabic: 'قَرَأَتِ', meaning: 'ia (perempuan) membaca' },
-			{ arabic: 'كَتَبَتِ', meaning: 'ia (perempuan) menulis' },
+			{ arabic: 'قَرَأَتْ', meaning: 'ia (perempuan) membaca' },
+			{ arabic: 'كَتَبَتْ', meaning: 'ia (perempuan) menulis' },
 			{ arabic: 'رَجَعَتْ', meaning: 'ia (perempuan) kembali' },
 			{ arabic: 'الْوَاجِبُ', meaning: 'tugas, pekerjaan rumah' },
+			{ arabic: 'الدَّرْسُ', meaning: 'pelajaran' },
+			{ arabic: 'الْمَدْرَسَةُ', meaning: 'sekolah' },
+			{ arabic: 'الْبَيْتُ', meaning: 'rumah' },
+			{ arabic: 'صَبَاحًا', meaning: 'pada pagi hari' },
+			{ arabic: 'الْمَسَاءُ', meaning: 'sore' },
 			{ arabic: 'ثُمَّ', meaning: 'kemudian' }
 		],
 		frames: [
@@ -268,7 +275,7 @@ export const menulisLesson: Lesson = {
 	slug: 'menulis-ringkasan-dan-paragraf-pendek',
 	title: 'Tulis ringkasan dan paragraf pendek',
 	minutes: 20,
-	competencies: ['CB-30'],
+	competencies: ['CB-33'],
 	goal: 'Tulis ringkasan, paragraf deskriptif dan paragraf naratif pendek dalam bahasa Arab, lalu nilai tulisan Anda per butir rubrik.',
 	references: [
 		{ label: sources.research.label, href: sources.research.href },

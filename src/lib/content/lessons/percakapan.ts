@@ -1,6 +1,6 @@
 import type { Lesson, MeaningPractice, MeaningQuestion } from './types.js';
 
-// KB-06 · cabang Percakapan (CB-20, CB-29). Text first, no audio.
+// KB-06 · cabang Percakapan (CB-20, CB-32). Text first, no audio.
 // Topics and order follow the beginner textbooks recorded in
 // docs/research/2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md (2.4, 2.5, 4.5 no. 5):
 // greetings and introductions first, then profession, hobby and asking for repetition.
@@ -43,11 +43,6 @@ const sources = {
 		href: 'https://kalimah-center.com/learn-arabic-phrases-and-sentences/',
 		usageType: 'independent-original'
 	},
-	sublearn: {
-		label: 'Sublearn · ungkapan A1 “berbicaralah pelan-pelan, tolong”',
-		href: 'https://sublearn.com/zh/learn/ar/phrases/ar-tklm-bbtaa-mn-fdlk',
-		usageType: 'independent-original'
-	},
 	arabicPod: {
 		label: 'ArabicPod101 · ungkapan interaksi dasar (permintaan mengulang)',
 		href: 'https://www.arabicpod101.com/lesson/top-arabic-words-review-3-basic-interactions',
@@ -56,6 +51,18 @@ const sources = {
 	lingIntro: {
 		label: 'Ling · cara memperkenalkan diri dalam bahasa Arab (nama, asal, hobi)',
 		href: 'https://ling-app.com/ar/introduce-yourself-in-arabic/',
+		usageType: 'independent-original'
+	},
+	kayfaHalik: wiktionary('كَيْفَ حَالُك', 'كيف_حالك'),
+	pola9941: {
+		label: 'Riset kurikulum · contoh pola CP 9941 Fase B (مِنْ أَيْنَ أَنْتِ؟ dan مَا مِهْنَتُكِ؟), 2.2',
+		href: `${researchHref}#22-cp-bahasa-arab-per-fase`,
+		usageType: 'independent-original'
+	},
+	tema183: {
+		label:
+			'Riset kurikulum · tema التعارف dan هوايتي pada buku KMA 183 kelas 1 dan tema المهنة dan الهواية di Fase D, 2.2 dan 2.4',
+		href: `${researchHref}#24-mi-urutan-per-kelas`,
 		usageType: 'independent-original'
 	},
 	salam: wiktionary('السَّلَامُ عَلَيْكُمْ', 'السلام_عليكم'),
@@ -78,7 +85,7 @@ const sources = {
 	minFadlik: wiktionary('مِنْ فَضْلِكَ', 'من_فضلك'),
 	marra: wiktionary('مَرَّة', 'مرة'),
 	butaa: wiktionary('بُطْء', 'بطء'),
-	taharrak: wiktionary('تَكَلَّمَ', 'تكلم'),
+	takallama: wiktionary('تَكَلَّمَ', 'تكلم'),
 	qala: wiktionary('قَالَ', 'قال'),
 	shukran: wiktionary('شُكْرًا', 'شكرا'),
 	afwan: wiktionary('عَفْوًا', 'عفوا'),
@@ -219,7 +226,8 @@ export const berkenalanMeaningQuestions: MeaningPractice = [
 		['Kepada laki-laki', 'Kepada perempuan', 'Kepada banyak orang'],
 		1,
 		'Akhiran كِ (dengan kasrah) menunjuk perempuan. Untuk laki-laki akhirannya كَ (dengan fatḥah), seperti pada مَا اسْمُكَ؟. كَيْفَ حَالُكِ؟ berarti “Apa kabarmu?”.',
-		'madinah42'
+		'madinah42',
+		'kayfaHalik'
 	),
 	question(
 		'k1-t-welcome',
@@ -259,7 +267,9 @@ export const berkenalanLesson: Lesson = {
 		{ label: sources.saudi.label, href: sources.saudi.href },
 		{ label: sources.maSalamah.label, href: sources.maSalamah.href },
 		{ label: sources.ilaLiqa.label, href: sources.ilaLiqa.href },
-		{ label: sources.libretextsIntro.label, href: sources.libretextsIntro.href }
+		{ label: sources.libretextsIntro.label, href: sources.libretextsIntro.href },
+		{ label: sources.kayfaHalik.label, href: sources.kayfaHalik.href },
+		{ label: sources.pola9941.label, href: sources.pola9941.href }
 	],
 	selfChecks: [
 		{ id: 'k1-reply-greeting', exerciseIndex: 0, competencyIds: ['CB-20'], skill: 'meaning' },
@@ -364,7 +374,8 @@ export const kegiatanMeaningQuestions: MeaningPractice = [
 		0,
 		'مِهْنَةٌ berarti “profesi” dan ـُكَ berarti “-mu” untuk laki-laki. Jadi kalimat ini bertanya “Apa profesimu?”.',
 		'mihnah',
-		'madinah41'
+		'madinah41',
+		'pola9941'
 	),
 	question(
 		'k2-say-job',
@@ -388,7 +399,8 @@ export const kegiatanMeaningQuestions: MeaningPractice = [
 		'هِوَايَةٌ berarti “hobi” dan ـُكَ berarti “-mu”. Jadi kalimat ini bertanya “Apa hobimu?”.',
 		'hiwayah',
 		'madinah41',
-		'lingIntro'
+		'lingIntro',
+		'tema183'
 	),
 	question(
 		'k2-say-hobby',
@@ -459,10 +471,10 @@ export const kegiatanMeaningQuestions: MeaningPractice = [
 		['Berbicara lebih keras', 'Berhenti berbicara', 'Berbicara pelan-pelan'],
 		2,
 		'تَكَلَّمْ berarti “bicaralah”, بِبُطْءٍ berarti “dengan pelan”, dan مِنْ فَضْلِكَ berarti “tolong”.',
-		'taharrak',
+		'takallama',
 		'butaa',
 		'minFadlik',
-		'sublearn'
+		'kalimahCenter'
 	),
 	question(
 		'k2-t-reply-job',
@@ -474,13 +486,14 @@ export const kegiatanMeaningQuestions: MeaningPractice = [
 		1,
 		'Pertanyaan ini meminta profesi seorang perempuan (akhiran كِ), jadi jawabannya menyebut profesi. مُهَنْدِسَةٌ adalah “insinyur perempuan”.',
 		'mihnah',
-		'muhandis'
+		'muhandis',
+		'pola9941'
 	)
 ];
 
 export const kegiatanLesson: Lesson = {
 	track: 'belajar',
-	level: 'Dasar',
+	level: 'Menengah',
 	register: 'msa',
 	reviewStatus: 'draft',
 	revision: 1,
@@ -488,7 +501,7 @@ export const kegiatanLesson: Lesson = {
 	slug: 'profesi-hobi-dan-meminta-pengulangan',
 	title: 'Profesi, hobi dan meminta pengulangan',
 	minutes: 10,
-	competencies: ['CB-29'],
+	competencies: ['CB-32'],
 	goal: 'Tanyakan dan sebut profesi dan hobi, lalu minta lawan bicara mengulang, berbicara pelan-pelan atau menjelaskan arti sebuah kata.',
 	references: [
 		{ label: sources.research.label, href: sources.research.href },
@@ -510,13 +523,14 @@ export const kegiatanLesson: Lesson = {
 		{ label: sources.shukran.label, href: sources.shukran.href },
 		{ label: sources.afwan.label, href: sources.afwan.href },
 		{ label: sources.kalimahCenter.label, href: sources.kalimahCenter.href },
-		{ label: sources.sublearn.label, href: sources.sublearn.href },
 		{ label: sources.arabicPod.label, href: sources.arabicPod.href },
-		{ label: sources.lingIntro.label, href: sources.lingIntro.href }
+		{ label: sources.lingIntro.label, href: sources.lingIntro.href },
+		{ label: sources.pola9941.label, href: sources.pola9941.href },
+		{ label: sources.tema183.label, href: sources.tema183.href }
 	],
 	selfChecks: [
-		{ id: 'k2-state-hobby', exerciseIndex: 1, competencyIds: ['CB-29'], skill: 'meaning' },
-		{ id: 'k2-ask-repeat', exerciseIndex: 2, competencyIds: ['CB-29'], skill: 'meaning' }
+		{ id: 'k2-state-hobby', exerciseIndex: 1, competencyIds: ['CB-32'], skill: 'meaning' },
+		{ id: 'k2-ask-repeat', exerciseIndex: 2, competencyIds: ['CB-32'], skill: 'meaning' }
 	],
 	intro:
 		'Sesudah berkenalan, percakapan biasanya berlanjut ke pekerjaan dan hobi. Di sini juga ada ungkapan yang paling berguna bagi pemula: meminta lawan bicara mengulang, berbicara lebih pelan atau menjelaskan arti sebuah kata. Ungkapan perintah di dalamnya dikenali sebagai satu kesatuan; aturannya dibahas di pelajaran perintah dan larangan.',
@@ -574,7 +588,7 @@ export const kegiatanLesson: Lesson = {
 		{
 			arabic: 'مَاذَا تَقُولُ؟',
 			meaning: 'Kamu bilang apa?',
-			note: 'Dipakai bila kalimat lawan bicara kurang jelas; تَقُولُ berarti “kamu berkata”.'
+			note: 'Dipakai bila kalimat lawan bicara kurang jelas; تَقُولُ berarti “kamu berkata”. Bentuk ini untuk lawan bicara laki-laki; untuk perempuan: مَاذَا تَقُولِينَ؟.'
 		}
 	],
 	patterns: [

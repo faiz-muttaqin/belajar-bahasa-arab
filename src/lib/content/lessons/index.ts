@@ -44,8 +44,10 @@ const lessons = [
 	...intermediateLessons.flatMap((lesson) =>
 		lesson.id === 'lesson-u11-06' ? [lesson, menulisLesson] : [lesson]
 	),
-	...modusFiilLessons,
-	kegiatanLesson
+	// KB-06: read right after the second Tahap 7 lesson, wherever the array grows.
+	...modusFiilLessons.flatMap((lesson) =>
+		lesson.id === 'lesson-m7-02' ? [lesson, kegiatanLesson] : [lesson]
+	)
 ];
 validateLessons(lessons);
 validateRoadmap(roadmap, competencies, lessons, roadmapReferencePaths);

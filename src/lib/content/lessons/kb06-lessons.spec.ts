@@ -42,18 +42,18 @@ describe('KB-06 conversation and writing lessons', () => {
 			expect(lesson.competencies).toHaveLength(1);
 		}
 		expect(berkenalanLesson.competencies).toEqual(['CB-20']);
-		expect(kegiatanLesson.competencies).toEqual(['CB-29']);
-		expect(menulisLesson.competencies).toEqual(['CB-30']);
+		expect(kegiatanLesson.competencies).toEqual(['CB-32']);
+		expect(menulisLesson.competencies).toEqual(['CB-33']);
 	});
 
-	it('introduces CB-29 and CB-30 as draft main-track competencies, each homed once', () => {
-		for (const id of ['CB-29', 'CB-30']) {
+	it('introduces CB-32 and CB-33 as draft main-track competencies, each homed once', () => {
+		for (const id of ['CB-32', 'CB-33']) {
 			expect(competencies.find((item) => item.id === id)).toMatchObject({
 				reviewStatus: 'draft',
 				track: 'B'
 			});
 		}
-		for (const id of ['CB-20', 'CB-29', 'CB-30']) {
+		for (const id of ['CB-20', 'CB-32', 'CB-33']) {
 			const homes = roadmap.stages.flatMap((stage) =>
 				stage.steps.filter((step) => step.primaryCompetencyIds.includes(id))
 			);
@@ -69,7 +69,22 @@ describe('KB-06 conversation and writing lessons', () => {
 		const order = lessonsFor('belajar').map((lesson) => lesson.id);
 		expect(order.indexOf('lesson-k1-01')).toBe(order.indexOf('lesson-l3-01') + 1);
 		expect(order.indexOf('lesson-w5-01')).toBe(order.indexOf('lesson-u11-06') + 1);
-		expect(order.indexOf('lesson-k2-01')).toBeGreaterThan(order.indexOf('lesson-m7-02'));
+		expect(order.indexOf('lesson-k2-01')).toBe(order.indexOf('lesson-m7-02') + 1);
+	});
+
+	it('links the previous and next lesson of each new lesson correctly', async () => {
+		const { lessonPages } = await import('./pages.js');
+		const { load } = lessonPages('belajar');
+		const order = lessonsFor('belajar');
+		for (const { lesson } of all) {
+			const page = load({ params: { slug: lesson.slug } });
+			const index = order.findIndex((item) => item.id === lesson.id);
+			expect(page.previous?.slug, lesson.id).toBe(order[index - 1]?.slug);
+			expect(page.next?.slug, lesson.id).toBe(order[index + 1]?.slug);
+		}
+		expect(load({ params: { slug: kegiatanLesson.slug } }).previous?.slug).toBe(
+			lessonsFor('belajar').find((item) => item.id === 'lesson-m7-02')!.slug
+		);
 	});
 
 	it('makes the Percakapan branch available and linked to both conversation lessons', () => {
@@ -202,7 +217,7 @@ describe('KB-06 writing practice', () => {
 			expect(item).toEqual({
 				id: item.id,
 				lessonId: 'lesson-w5-01',
-				competencyIds: ['CB-30'],
+				competencyIds: ['CB-33'],
 				skill: 'structure',
 				kind: 'self-assessment'
 			});
@@ -218,7 +233,7 @@ describe('KB-06 writing practice', () => {
 			itemId: first.id,
 			lessonId: 'lesson-w5-01',
 			contentRevision: menulisLesson.revision,
-			competencyIds: ['CB-30'],
+			competencyIds: ['CB-33'],
 			skill: 'structure',
 			outcome: 'correct',
 			assisted: false,
@@ -229,9 +244,12 @@ describe('KB-06 writing practice', () => {
 		expect(isLearningAttempt(attempt)).toBe(true);
 		const item = evidenceItems.find((candidate) => candidate.id === first.id);
 		expect(isEligibleAttempt(attempt, item)).toBe(true);
-		expect(competencyUnderstanding('CB-30', [attempt], evidenceItems).level).toBe(2);
+		expect(competencyUnderstanding('CB-33', [attempt], evidenceItems).level).toBe(2);
 	});
 
+	// The main guarantee that no free text is stored is the e2e test (it types a unique string and
+	// searches every IndexedDB store and both web storages) and the storage spec (an attempt has
+	// only the evidence fields). This source check is a cheap early warning, not the proof.
 	it('stores no free text: the component never reads the text box or touches storage', () => {
 		const source = readFileSync('src/lib/components/learning/WritingPractice.svelte', 'utf8');
 		// The text box is not bound to any state, so its content is never read by the component.
