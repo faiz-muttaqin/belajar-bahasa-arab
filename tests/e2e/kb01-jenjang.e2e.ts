@@ -130,8 +130,10 @@ test.describe('KB-01 phone width', () => {
 			};
 		});
 		expect(geometry.overviewTop).toBeGreaterThan(geometry.stageTop);
-		// MEASURING: temporary budget of 1 px to read the real height from the failure output.
-		expect(geometry.height, 'overview height at 320px').toBeLessThan(1);
+		// Budget = measured height plus about 10 percent. Measured 11 December 2026 at 320 px, without
+		// JavaScript, after KB-09 added the companion disclosures and the listening gap: 6355 px.
+		// 6355 * 1.1 is about 6990, rounded up to 7000. Re-measure and adjust if the overview grows.
+		expect(geometry.height, 'overview height at 320px').toBeLessThan(7000);
 		await page.getByRole('link', { name: 'Lihat jenjang L0 sampai L9' }).click();
 		await expect(page).toHaveURL(/#jenjang$/);
 		await expect(page.locator('#jenjang')).toBeInViewport();
