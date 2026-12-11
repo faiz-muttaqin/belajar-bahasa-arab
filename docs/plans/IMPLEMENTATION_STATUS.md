@@ -92,8 +92,8 @@ Saat sebuah PR menyelesaikan bagian dari tabel ini, perbarui baris issue-nya di 
 
 ### Plan tambahan, 10 Desember 2026
 
-- [kurikulum-berjenjang.md](./kurikulum-berjenjang.md): **planned**. jenjang L0 sampai L9 dari riset buku madrasah, perguruan tinggi dan pesantren, perluasan contoh, dan kursus YouTube sebagai pendamping tautan (ADR-004 D-11).
-- [doa-dzikir.md](./doa-dzikir.md): **planned**. doa harian dan dzikir dengan dalil wajib dari sumber terdaftar, arah makna kata turunan lewat keluarga akar, draf menunggu tinjauan ustadz.
+- [kurikulum-berjenjang.md](./kurikulum-berjenjang.md): **partial**. jenjang L0 sampai L9 dari riset buku madrasah, perguruan tinggi dan pesantren, perluasan contoh, dan kursus YouTube sebagai pendamping tautan (ADR-004 D-11). KB-01 sampai KB-04 sudah di main ([#125](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/125), [#128](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/128), [#129](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/129), [#126](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/126)). KB-05 dan KB-09 sedang dikerjakan; KB-06, KB-07, KB-08 dan KB-10 belum ditandai mulai.
+- [doa-dzikir.md](./doa-dzikir.md): **partial**. doa harian dan dzikir dengan dalil wajib dari sumber terdaftar, arah makna kata turunan lewat keluarga akar, draf menunggu tinjauan ustadz. DZ-01, DZ-02, DZ-04 dan DZ-05 sudah di main ([#127](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/127), [#133](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/133)) dan DZ-03 ([#130](https://github.com/faiz-muttaqin/belajar-bahasa-arab/pull/130)). Belum: tinjauan ustadz, progres latihan DZ-05, dan surah utuh serta terjemahan ayat menunggu soal tashih (ADR-004 D-3).
 
 ### Plan tambahan — 1 Desember 2026
 

@@ -7,6 +7,7 @@ import { clauseReferences } from './clause-sources.js';
 import { masdarGrammarSource } from './masdar-lessons.js';
 import { nisbahSources } from './nisbah-lessons.js';
 import { amalSources } from './participle-amal.js';
+import { angkaWaktuLibretextsUrl } from './lessons/angka-waktu.js';
 import { participleSources } from './participle-lessons.js';
 
 /** OER-04: every open-licence page that a lesson cites needs a per-page licence note. */
@@ -21,6 +22,7 @@ const cited: [string, string][] = [
 	...participleSources.map((s) => ['participle', s.url] as [string, string]),
 	...amalSources.map((s) => ['amal', s.url] as [string, string]),
 	['masdar', masdarGrammarSource.href],
+	['lesson:angka-waktu', angkaWaktuLibretextsUrl],
 	...Object.entries(nisbahSources).map(([id, s]) => [`nisbah:${id}`, s.href] as [string, string]),
 	['annotation:ajurrumiyyah', ajurrumiyyahUrl],
 	['annotation:qatr', qatrUrl],
