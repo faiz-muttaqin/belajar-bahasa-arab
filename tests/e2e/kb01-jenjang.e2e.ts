@@ -180,7 +180,7 @@ test.describe('KB-09 pendamping eksternal', () => {
 		expect(external.length).toBeGreaterThanOrEqual(20);
 		for (const tag of external) expect(tag, tag).toContain('rel="noopener noreferrer"');
 		expect(html).toContain('Belum ada pendamping terverifikasi');
-		expect(html).toContain('Celah: menyimak (KB-10)');
+		expect(html).toContain('Celah: menyimak');
 		expect(html).toContain('belum ditinjau ustadz');
 	});
 });

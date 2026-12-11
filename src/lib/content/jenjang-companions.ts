@@ -81,7 +81,7 @@ export const companions: readonly Companion[] = [
 		language: 'Indonesia dengan percakapan Arab',
 		size: '83 video',
 		reason:
-			'Judul pelajarannya memuat hadzihi dan tilka (kata tunjuk jauh), dan tiap pelajaran memuat percakapan.',
+			'Judul pelajarannya memuat hadzihi dan tilka (kata tunjuk dekat dan jauh), dan tiap pelajaran memuat percakapan.',
 		caveat: 'Durusul Lughah Jilid 1 ditambah materi kanal.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l1-pasca-iqro'
@@ -103,12 +103,13 @@ export const companions: readonly Companion[] = [
 		id: 'l2-rifqan-durusul',
 		slot: 'L2',
 		title: 'Rifqan TV, Durusul Lughah Jilid 1',
-		publisher: 'Rifqan TV, Ust. Muhammad Hafidz Anshari',
+		publisher: 'Rifqan TV',
 		channelUrl: `${yt}/@RifqanTV`,
 		playlistUrl: `${yt}/playlist?list=PL1_S-0JRa7AWJ9kQYkUn34EitrSNPpGJm`,
 		language: 'Indonesia',
 		size: '25 video',
-		reason: 'Judulnya memuat huruf jar, mudhaf dan mudhaf ilaih, na‘at dan man‘ut, serta dhamir.',
+		reason:
+			'Judulnya memuat huruf jar, mudhaf dan mudhaf ilaih, na‘at dan man‘ut, serta dhamir. Disajikan oleh Ust. Muhammad Hafidz Anshari, menurut judul.',
 		caveat: 'Episode 24 dan 26 tidak ada di playlist.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l2-rifqan-durusul'
@@ -222,13 +223,13 @@ export const companions: readonly Companion[] = [
 		id: 'l6-rumaysho-amtsilah',
 		slot: 'L6',
 		title: 'Al-Amtsilah At-Tashrifiyyah',
-		publisher: 'Rumaysho TV, Ust. Muhammad Abduh Tuasikal',
+		publisher: 'Rumaysho TV',
 		channelUrl: `${yt}/@rumayshotv`,
 		playlistUrl: `${yt}/playlist?list=PLUYZIGi0rAXAM9U4_7WtkgDndcBWTm2A3`,
 		language: 'Indonesia',
 		size: '42 video',
 		reason:
-			'Wazan tsulatsi mujarrad, ruba‘i, mazid, maṣdar, isim fā‘il dan isim maf‘ūl, dengan arti tiap wazan.',
+			'Wazan tsulatsi mujarrad, ruba‘i, mazid, maṣdar, isim fā‘il dan isim maf‘ūl, dengan arti tiap wazan. Disajikan oleh Ust. Muhammad Abduh Tuasikal, menurut deskripsi.',
 		caveat: 'Urutan video di playlist terbalik.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l6-rumaysho-amtsilah'
@@ -251,12 +252,13 @@ export const companions: readonly Companion[] = [
 		id: 'l7-rumaysho-irab',
 		slot: 'L7',
 		title: 'Kitab Al-I‘rab fii Qawa‘id Al-Lughah Al-‘Arabiyyah',
-		publisher: 'Rumaysho TV, Ust. Muhammad Anshar bin Musa',
+		publisher: 'Rumaysho TV',
 		channelUrl: `${yt}/@rumayshotv`,
 		playlistUrl: `${yt}/playlist?list=PLUYZIGi0rAXA7p8PA_4UYpW2UmbA_CBTm`,
 		language: 'Indonesia',
 		size: '68 video',
-		reason: 'I‘rab menurut kategori kata dan amil; video terakhir berisi latihan i‘rab.',
+		reason:
+			'I‘rab menurut kategori kata dan amil; video terakhir berisi latihan i‘rab. Kitab karya Ust. Muhammad Anshar bin Musa, menurut deskripsi.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l7-rumaysho-irab'
 	},
@@ -281,7 +283,7 @@ export const companions: readonly Companion[] = [
 		channelUrl: `${yt}/@RumahBahasaArab`,
 		playlistUrl: `${yt}/playlist?list=PLQfj_77jQ-b0qM5m7FweL8AJ8k8iqcdA4`,
 		language: 'Indonesia',
-		size: '120 video (100 dibaca)',
+		size: '120 video; penyusun memeriksa 100 judul pertamanya',
 		reason: 'Syarah Alfiyah untuk pelajar yang ingin lanjut sendiri.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l9-rba-silsilah-alfiyah'
@@ -294,7 +296,7 @@ export const companions: readonly Companion[] = [
 		channelUrl: `${yt}/@alibaalawy_media`,
 		playlistUrl: `${yt}/playlist?list=PLYVpnbJ6M38Ufw9yhqnnw-HCO0n8y25NT`,
 		language: 'Indonesia',
-		size: '136 video (100 dibaca)',
+		size: '136 video; penyusun memeriksa 100 judul pertamanya',
 		reason: 'Syarah Ibnu ‘Aqil atas Alfiyah, untuk pelajar lanjutan.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l9-ali-baalawy-ibnu-aqil'
@@ -308,8 +310,8 @@ export const companions: readonly Companion[] = [
 		playlistUrl: `${yt}/channel/UC4S95anttDcxI5v8gedHb8A/playlists`,
 		language: 'Arab; caption Arab pada dua video sampel',
 		size: '153 video, 6 playlist',
-		reason: 'Bahan menyimak dewasa dalam bahasa Arab dari lembaga resmi, menurut pemberitaan.',
-		caveat: 'Mengikuti CEFR menurut pemberitaan; pemetaan per playlist belum dikonfirmasi.',
+		reason: 'Bahan menyimak dewasa dalam bahasa Arab dari lembaga resmi.',
+		caveat: 'Menurut pemberitaan, mengikuti CEFR; pemetaan per playlist belum dikonfirmasi.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-menyimak-arabic-for-the-world'
 	},
@@ -337,7 +339,7 @@ export const companionLevelNotes: Partial<Record<CompanionSlot, string>> = {
 	L8: 'Belum ada pendamping terverifikasi. Tidak ada kursus balaghah yang lolos verifikasi riset.',
 	L9: 'Riset tidak mengusulkan L9 untuk jalur utama; tautan ini untuk pelajar yang ingin lanjut sendiri.',
 	menyimak:
-		'Menyimak adalah celah yang dicatat (KB-10). Bahan terverifikasi di bawah berbahasa Arab; belum ada yang berbahasa Indonesia atau ditinjau.'
+		'Menyimak adalah celah yang dicatat. Bahan terverifikasi di bawah berbahasa Arab; belum ada yang berbahasa Indonesia atau ditinjau.'
 };
 
 export function companionsFor(slot: CompanionSlot): readonly Companion[] {

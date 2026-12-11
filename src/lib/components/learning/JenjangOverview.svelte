@@ -16,6 +16,7 @@
 		formatCheckedOn
 	} from '#lib/content/jenjang-companions.js';
 	import MixedText from './MixedText.svelte';
+	import CompanionLink from './CompanionLink.svelte';
 
 	/**
 	 * Ringkasan jenjang L0 sampai L9 untuk `/belajar/`. Tiap jenjang adalah kartu dengan judul dan
@@ -170,33 +171,7 @@
 						{#if companionsFor(level.id).length}
 							<ul class="space-y-3">
 								{#each companionsFor(level.id) as companion (companion.id)}
-									<li>
-										<!-- eslint-disable svelte/no-navigation-without-resolve -- external YouTube links, not site routes -->
-										<a
-											href={companion.playlistUrl}
-											rel="noopener noreferrer"
-											class="block min-h-11 rounded-lg border p-3 text-primary hover:bg-secondary"
-											data-companion={companion.id}
-										>
-											<span class="block font-semibold underline underline-offset-4"
-												><MixedText text={companion.title} /></span
-											>
-											<span class="block text-sm text-muted-foreground">
-												<MixedText text={companion.language} /> · {companion.size} · diperiksa {formatCheckedOn(
-													companion.checkedOn
-												)} · membuka YouTube · belum ditinjau ustadz
-											</span>
-										</a>
-										<!-- eslint-enable svelte/no-navigation-without-resolve -->
-										<p class="mt-1 text-muted-foreground">
-											<MixedText text={companion.reason} />
-										</p>
-										{#if companion.caveat}
-											<p class="text-sm text-muted-foreground">
-												<MixedText text={companion.caveat} />
-											</p>
-										{/if}
-									</li>
+									<CompanionLink {companion} />
 								{/each}
 							</ul>
 						{/if}
@@ -217,36 +192,14 @@
 		aria-labelledby="celah-menyimak-title"
 		data-listening-gap
 	>
-		<h3 id="celah-menyimak-title" class="text-lg font-semibold">Celah: menyimak (KB-10)</h3>
+		<h3 id="celah-menyimak-title" class="text-lg font-semibold">Celah: menyimak</h3>
 		<p class="text-base text-muted-foreground">
 			<MixedText text={companionLevelNotes.menyimak ?? ''} />
 		</p>
 		{#if listening.length}
 			<ul class="space-y-3">
 				{#each listening as companion (companion.id)}
-					<li>
-						<!-- eslint-disable svelte/no-navigation-without-resolve -- external YouTube links, not site routes -->
-						<a
-							href={companion.playlistUrl}
-							rel="noopener noreferrer"
-							class="block min-h-11 rounded-lg border p-3 text-primary hover:bg-secondary"
-							data-companion={companion.id}
-						>
-							<span class="block font-semibold underline underline-offset-4"
-								><MixedText text={companion.title} /></span
-							>
-							<span class="block text-sm text-muted-foreground">
-								<MixedText text={companion.language} /> · {companion.size} · diperiksa {formatCheckedOn(
-									companion.checkedOn
-								)} · membuka YouTube · belum ditinjau ustadz
-							</span>
-						</a>
-						<!-- eslint-enable svelte/no-navigation-without-resolve -->
-						<p class="mt-1 text-muted-foreground"><MixedText text={companion.reason} /></p>
-						{#if companion.caveat}
-							<p class="text-sm text-muted-foreground"><MixedText text={companion.caveat} /></p>
-						{/if}
-					</li>
+					<CompanionLink {companion} />
 				{/each}
 			</ul>
 		{/if}
