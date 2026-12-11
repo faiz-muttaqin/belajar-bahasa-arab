@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import FormChangeSteps from '#lib/components/learning/FormChangeSteps.svelte';
 	import SentenceDissection from '#lib/components/learning/SentenceDissection.svelte';
 	import SentenceGloss from '#lib/components/learning/SentenceGloss.svelte';
@@ -11,14 +12,14 @@
 	import { dissectionsForSentenceRule } from '#lib/content/sentence-dissection.js';
 	import { allSentenceRules as sentenceRules } from '#lib/content/sentence-rules-extended.js';
 
-	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17. */
+	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17; 17–22 are KB-05a. */
 	const basicCount = 6;
 </script>
 
 <PageIntro
 	title="Susunan kalimat bahasa Arab"
 	section="kaidah"
-	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, dan kesesuaian fi'il."
+	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, kesesuaian fi'il, perintah, muḍāri' manṣūb dan majzūm, af'al khamsah, dan maṣdar sarih."
 >
 	{#snippet lead()}
 		<p>
@@ -42,12 +43,10 @@
 		Kalimat Arab dibaca dari kanan ke kiri; urutan glos mengikuti kata masing-masing.
 	</p>
 	<p class="text-sm text-muted-foreground" data-scope-note>
-		<strong>Cakupan.</strong> Bagian 1–6 memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan
-		inna, serta هَلْ. Bagian 7–16 menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins
-		dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian
-		fi‘il dengan pelaku jamak. Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan
-		perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat; contoh, penjelasan dan jawaban
-		latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.
+		<strong>Cakupan.</strong>
+		<MixedText
+			text="Bagian 1–6 memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan inna, serta هَلْ. Bagian 7–16 menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian fi‘il dengan pelaku jamak. Bagian 17–22 menambahkan fi‘il amr, muḍāri‘ manṣūb setelah أَنْ dan lām kay, muḍāri‘ majzūm setelah لَمْ, muḍāri‘ manṣūb setelah لَنْ, al-af‘āl al-khamsah, serta maṣdar ṣarīḥ dan maṣdar mu’awwal. Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat; contoh, penjelasan dan jawaban latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar."
+		/>
 	</p>
 	<nav aria-label="Pilih kaidah kalimat" class="flex flex-wrap gap-2">
 		{#each sentenceRules as rule (rule.id)}

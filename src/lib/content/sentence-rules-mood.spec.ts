@@ -10,6 +10,9 @@ import {
 import { modusFiilLessons } from './lessons/modus-fiil.js';
 import { kaidahIndex } from './kaidah-registry.js';
 import { kaidahLevels } from './jenjang-map.js';
+import { kaidahCompetencies } from './kaidah-competencies.js';
+import { lessonsForCompetencies } from './kaidah-evidence.js';
+import { lessonsFor } from './lessons/index.js';
 
 /**
  * Every Arabic word of a KB-05a card or question is either a cell of the recorded Wiktionary
@@ -163,6 +166,17 @@ describe('KB-05a G-04 mood and command rules', () => {
 		}
 		expect(kaidahLevels['g04.af-al-khamsah']).toBe('L5');
 		expect(kaidahLevels['g04.amr']).toBe('L4');
+	});
+});
+
+describe('KB-05a evidence is filed under the lesson that teaches the kaidah', () => {
+	it('picks lesson-m7-01 for the command rules and lesson-m7-02 for the mood rules', () => {
+		const lessons = lessonsFor('belajar');
+		const owner = (id: string) => lessonsForCompetencies(lessons, kaidahCompetencies[id]!)[0]?.id;
+		expect(owner('g04.amr')).toBe('lesson-m7-01');
+		expect(owner('g04.la-nahiyah')).toBe('lesson-m7-01');
+		for (const id of ['an-li-nasb', 'lam-majzum', 'lan-mansub', 'af-al-khamsah', 'masdar-sarih'])
+			expect(owner(`g04.${id}`), id).toBe('lesson-m7-02');
 	});
 });
 

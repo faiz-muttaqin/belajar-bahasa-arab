@@ -1,4 +1,5 @@
 <script lang="ts">
+	import MixedText from './MixedText.svelte';
 	import { resolve } from '$app/paths';
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import type { LessonSummary, LessonTrack } from '#lib/content/lessons/types.js';
@@ -34,7 +35,7 @@
 								<span>
 									<span class="block font-semibold group-hover:underline">{lesson.title}</span>
 									<span class="mt-1 block text-base text-pretty text-muted-foreground"
-										>{lesson.goal}</span
+										><MixedText text={lesson.goal} /></span
 									>
 									<span class="mt-1 block text-base text-muted-foreground"
 										>± {lesson.minutes} menit</span

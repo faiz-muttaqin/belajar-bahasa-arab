@@ -49,6 +49,25 @@ const groups = [
 	{ id: 'masdar-sarih', count: 4, first: 'الْقِرَاءَةُ', translation: 'Membaca itu bermanfaat.' }
 ] as const;
 
+/** Every run of Arabic letters inside the scope sits in an element with lang="ar" and dir="rtl". */
+const arabicOutsideLangAr = (page: Page, selector: string) =>
+	page.evaluate((scope) => {
+		const roots = Array.from(document.querySelectorAll(scope));
+		if (!roots.length) return ['scope missing: ' + scope];
+		const bad: string[] = [];
+		for (const root of roots) {
+			const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+			for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+				const text = node.textContent ?? '';
+				if (!/\p{Script=Arabic}/u.test(text)) continue;
+				const holder = node.parentElement?.closest('[lang]');
+				if (holder?.getAttribute('lang') !== 'ar' || holder.getAttribute('dir') !== 'rtl')
+					bad.push(text.trim().slice(0, 40));
+			}
+		}
+		return bad;
+	}, selector);
+
 const noOverflow = async (page: Page) => {
 	const widths = await page.evaluate(() => ({
 		scroll: document.documentElement.scrollWidth,
@@ -95,6 +114,8 @@ test.describe('KB-05a without JavaScript at 375 px', () => {
 			await page.goto(`/belajar/${lesson.slug}/`);
 			await expect(page.getByRole('heading', { level: 1 })).toHaveText(lesson.title);
 			expect(await page.locator('[lang="ar"][dir="rtl"]').count()).toBeGreaterThan(10);
+			// The goal and the introduction hold Arabic words inside Indonesian text.
+			expect(await arabicOutsideLangAr(page, 'main')).toEqual([]);
 			await page.goto(`/belajar/${lesson.slug}/#latihan`);
 			const practice = page.getByRole('region', { name: 'Latihan makna' });
 			const reveal = practice.getByText('Lihat alasan', { exact: true });
@@ -118,6 +139,8 @@ test.describe('KB-05a without JavaScript at 375 px', () => {
 			const practice = page.locator(section).getByRole('region', { name: 'Latihan makna' });
 			await expect(practice.getByText('Lihat alasan', { exact: true })).toHaveCount(20);
 		}
+		// The introduction names the particles in Arabic: each run is tagged.
+		expect(await arabicOutsideLangAr(page, 'main header')).toEqual([]);
 		await noOverflow(page);
 	});
 
@@ -142,6 +165,8 @@ test.describe('KB-05a without JavaScript at 375 px', () => {
 		await expect(page.locator('#lan-mansub figure').first()).toContainText('Manṣūb');
 		await expect(page.locator('#lam-majzum figure').first()).toContainText('Majzūm');
 		await expect(page.locator('#af-al-khamsah figure').nth(1)).toContainText('pembuangan nūn');
+		await expect(page.locator('[data-scope-note]')).toContainText('Bagian 17–22');
+		expect(await arabicOutsideLangAr(page, '[data-scope-note]')).toEqual([]);
 		await noOverflow(page);
 	});
 
@@ -153,6 +178,7 @@ test.describe('KB-05a without JavaScript at 375 px', () => {
 				new RegExp(`/kaidah/kalimat/#${group.id}$`)
 			);
 		await expect(page.locator('[data-kaidah-note="g04.af-al-khamsah"]')).toContainText('L5');
+		expect(await arabicOutsideLangAr(page, '[data-kaidah-note="g04.af-al-khamsah"]')).toEqual([]);
 		await page.goto('/kaidah/daftar/');
 		for (const group of groups)
 			await expect(page.locator(`[data-kaidah="g04.${group.id}"]`)).toBeVisible();
@@ -176,6 +202,8 @@ test.describe('KB-05a without JavaScript at 375 px', () => {
 			'href',
 			/\/belajar\/mudhari-setelah-partikel\/$/
 		);
+		// The lesson goals shown on the map hold Arabic words inside Indonesian text.
+		expect(await arabicOutsideLangAr(page, '#stage-7')).toEqual([]);
 		await noOverflow(page);
 	});
 });

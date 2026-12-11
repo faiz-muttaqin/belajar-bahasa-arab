@@ -89,7 +89,7 @@ export const kaidahCompetencies: Readonly<Record<string, readonly string[]>> = {
 	'g04.inna-sisters': ['CB-06', 'CR-03'],
 	'g04.negation-nominal': ['CB-06', 'CR-03'],
 	'g04.la-jins': ['CB-06', 'CR-03'],
-	'g04.la-nahiyah': ['CB-15', 'CR-03'],
+	'g04.la-nahiyah': ['CB-27', 'CR-03'],
 	'g04.hamzah': ['CB-04', 'CB-20'],
 	'g04.ism-istifham': ['CB-04', 'CB-20'],
 	'g04.khabar-types': ['CB-06', 'CB-07'],
@@ -98,10 +98,10 @@ export const kaidahCompetencies: Readonly<Record<string, readonly string[]>> = {
 	// KB-05a
 	'g04.amr': ['CB-27'],
 	'g04.an-li-nasb': ['CB-28'],
-	'g04.lam-majzum': ['CB-28', 'CB-15'],
+	'g04.lam-majzum': ['CB-28'],
 	'g04.lan-mansub': ['CB-28'],
 	'g04.af-al-khamsah': ['CB-28', 'CR-03'],
-	'g04.masdar-sarih': ['CB-28', 'CB-16'],
+	'g04.masdar-sarih': ['CB-28'],
 	// G-05
 	'g05.coordination': ['CB-22'],
 	'g05.relative-clauses': ['CB-22'],

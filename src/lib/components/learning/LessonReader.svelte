@@ -93,7 +93,7 @@
 
 	<PageIntro title={lesson.title} description={lesson.goal} section={lesson.track}>
 		{#snippet lead()}
-			<p>{lesson.goal}</p>
+			<p><MixedText text={lesson.goal} /></p>
 		{/snippet}
 	</PageIntro>
 
@@ -114,7 +114,7 @@
 
 	<article class="space-y-12">
 		<div class="space-y-2">
-			<p class="max-w-[68ch] text-pretty">{lesson.intro}</p>
+			<p class="max-w-[68ch] text-pretty"><MixedText text={lesson.intro} /></p>
 			{#if lesson.meaningPractice}
 				<a
 					href="#latihan"

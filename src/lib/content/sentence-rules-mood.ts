@@ -412,7 +412,7 @@ export const sentenceMoodRules: readonly SentenceRule[] = [
 		summary:
 			'Lima bentuk muḍāri‘ yang bertanda rafa‘ nūn. Setelah pemaṣab atau pejazm, nūn itu gugur: يَكْتُبُونَ menjadi لَنْ يَكْتُبُوا dan لَمْ يَكْتُبُوا.',
 		keyRule:
-			'Al-Ājurrūmiyyah (Bāb ma‘rifat ‘alāmāt al-i‘rāb) menyebut lima bentuknya: يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ, dan berkata bahwa mereka marfū‘ dengan nūn serta manṣūb dan majzūm dengan membuang nūn. Madinah Arabic (pelajaran 37, yang merujuk ke pelajaran 35 “The Five Verbs”) menamainya “the five verbs” dan menambahkan bahwa tanda ḍamma, fatḥa dan sukūn tidak tampak pada mereka. Pada tabel yang dicatat, 3md يَكْتُبَانِ, 3mp يَكْتُبُونَ, 2mp تَكْتُبُونَ dan 2fs تَكْتُبِينَ kehilangan nūn pada naṣb dan jazm.',
+			'Al-Ājurrūmiyyah (Bāb ma‘rifat ‘alāmāt al-i‘rāb) menyebut lima bentuknya: يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ, dan berkata bahwa mereka marfū‘ dengan nūn serta manṣūb dan majzūm dengan membuang nūn. Madinah Arabic (pelajaran 37, yang merujuk ke pelajaran 35 “The Five Verbs”) menamainya “the five verbs” dan menambahkan bahwa tanda ḍamma, fatḥa dan sukūn tidak tampak pada mereka: nūn hanya menandai rafa‘, sedangkan naṣb dan jazm ditandai dengan hilangnya nūn. Pada tabel yang dicatat, 3md يَكْتُبَانِ, 3mp يَكْتُبُونَ, 2mp تَكْتُبُونَ dan 2fs تَكْتُبِينَ kehilangan nūn pada naṣb dan jazm.',
 		limitation:
 			'Hanya كَتَبَ. Bentuk jamak feminin (يَكْتُبْنَ, تَكْتُبْنَ) bukan af‘āl khamsah: nūn di situ adalah ḍamīr jamak feminin, tidak gugur, dan bentuknya sama pada rafa‘, naṣb dan jazm menurut tabel. Alif tambahan sesudah wāw jamā‘ah (يَكْتُبُوا) hanya tulisan dan tidak dibunyikan; hal itu adalah ketentuan umum yang tidak dirumuskan oleh sumber kutipan. Orang kedua dual (تَكْتُبَا) tidak dicontohkan.',
 		examples: [
@@ -498,7 +498,8 @@ export const sentenceMoodRules: readonly SentenceRule[] = [
 		exercise: {
 			question: 'Apa tanda rafa‘, naṣb dan jazm pada يَكْتُبُونَ, dan bagaimana bentuk naṣb-nya?',
 			answer: 'Rafa‘: nūn (يَكْتُبُونَ). Naṣb dan jazm: nūn gugur, hasilnya يَكْتُبُوا untuk keduanya.',
-			reason: 'Pada af‘āl khamsah tanda ḍamma, fatḥa dan sukūn tidak tampak; nūn menggantikannya.'
+			reason:
+				'Pada af‘āl khamsah tanda ḍamma, fatḥa dan sukūn tidak tampak. Nūn hanya menandai rafa‘; naṣb dan jazm ditandai dengan hilangnya nūn.'
 		},
 		sources: [
 			ajurrumiyyah('Bāb ma‘rifat ‘alāmāt al-i‘rāb (“wa-l-af‘āl al-khamsah ... bi-ḥadhf an-nūn”)'),

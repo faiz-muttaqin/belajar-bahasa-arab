@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import MeaningPractice from '#lib/components/learning/MeaningPractice.svelte';
 	import { stage7CheckpointGroups } from '#lib/content/checkpoints-stage7.js';
 	import { evidenceItems } from '#lib/content/lessons/index.js';
@@ -23,9 +24,9 @@
 		<p class="font-medium text-primary">Titik cek · Tahap 7</p>
 		<h1 class="text-3xl font-bold">Uji perintah dan modus muḍāri‘</h1>
 		<p class="max-w-[65ch] text-muted-foreground">
-			Baca perintah, larangan dan kalimat dengan لَمْ, لَنْ, أَنْ atau lām kay. Pilih bentuk yang tepat,
-			baca akhir kata dengan teliti, lalu bedakan larangan dari penafian biasa. Ada 40 butir
-			orisinal, masing-masing 20 pada dua kemampuan.
+			<MixedText
+				text="Baca perintah, larangan dan kalimat dengan لَمْ, لَنْ, أَنْ atau lām kay. Pilih bentuk yang tepat, baca akhir kata dengan teliti, lalu bedakan larangan dari penafian biasa. Ada 40 butir orisinal, masing-masing 20 pada dua kemampuan."
+			/>
 		</p>
 		<p class="text-base text-muted-foreground">
 			Draf · bersumber pada tabel konjugasi Wiktionary, Madinah Arabic dan Al-Ājurrūmiyyah, dan

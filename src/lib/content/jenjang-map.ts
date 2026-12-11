@@ -35,8 +35,6 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u7': 'L2',
 	'step-u8': 'L2',
 	'step-l3-angka': 'L3',
-	'step-m7-amr': 'L5',
-	'step-m7-modus': 'L5',
 	'step-u9-01': 'L4',
 	'step-u9-02': 'L4',
 	'step-u9-03': 'L5',
@@ -50,7 +48,9 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u11-04': 'L5',
 	'step-u11-05': 'L5',
 	'step-u11-06': 'L5',
-	'step-u12': 'L5'
+	'step-u12': 'L5',
+	'step-m7-amr': 'L5',
+	'step-m7-modus': 'L5'
 };
 
 /** Cabang peta belajar (`roadmap.branches`) ke jenjang. */

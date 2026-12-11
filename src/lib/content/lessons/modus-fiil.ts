@@ -11,7 +11,7 @@ import {
 // Every sentence, exercise and question is written by the project. Madinah Arabic, Al-Ājurrūmiyyah,
 // Wikipedia Arab and the Wiktionary conjugation tables are cited for sequence, terms and verb
 // forms only (ADR-004 D-9, D-10). Each verb form is a cell of the recorded table; the unit test
-// modus-fiil.spec.ts checks that. Status: draft, not reviewed by an ustadz.
+// sentence-rules-mood.spec.ts checks that. Status: draft, not reviewed by an ustadz.
 
 const wiktionaryRefs = [
 	sources.wiktKataba,
@@ -213,7 +213,7 @@ export const modusLesson: Lesson = {
 		},
 		{
 			arabic: 'مِنَ الْمُفِيدِ أَنْ تَقْرَأَ.',
-			meaning: 'Membaca itu bermanfaat. (Secara harfiah: bahwa kamu membaca itu bermanfaat.)',
+			meaning: 'Bermanfaat bahwa kamu membaca. (Artinya: membaca itu bermanfaat.)',
 			note: 'أَنْ juga menaṣabkan muḍāri‘: تَقْرَأُ menjadi تَقْرَأَ. أَنْ تَقْرَأَ dibaca seperti kata benda “membaca”.'
 		},
 		{

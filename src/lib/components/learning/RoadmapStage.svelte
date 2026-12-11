@@ -1,4 +1,5 @@
 <script lang="ts">
+	import MixedText from './MixedText.svelte';
 	import { resolve } from '$app/paths';
 	import type { RoadmapReferencePath } from '#lib/content/roadmap.js';
 	import ArrowRight from '@lucide/svelte/icons/arrow-right';
@@ -49,7 +50,7 @@
 			{stage.optional ? 'Iqra · opsional' : `Tahap ${stage.number}`} · ± {stage.minutes} menit
 		</p>
 		<h3 id={`${stage.id}-title`} class="text-2xl font-semibold">{stage.title}</h3>
-		<p class="max-w-[65ch] text-muted-foreground">{stage.canDo}</p>
+		<p class="max-w-[65ch] text-muted-foreground"><MixedText text={stage.canDo} /></p>
 		{#if stageLevels}
 			<p class="text-base text-muted-foreground" data-stage-jenjang={stage.id}>
 				{#if stageLevels.from === stageLevels.to}
@@ -92,7 +93,7 @@
 							class="mt-1 max-w-[65ch] text-base text-muted-foreground"
 							data-jenjang-note={step.id}
 						>
-							Catatan jenjang: {mappingNotes[step.id]}
+							Catatan jenjang: <MixedText text={mappingNotes[step.id] ?? ''} />
 						</p>
 					{/if}
 				{/if}
@@ -134,7 +135,7 @@
 								>
 								<ArrowRight class="mt-1 size-5 shrink-0" aria-hidden="true" />
 							</a>
-							<p class="max-w-[65ch] text-muted-foreground">{lesson.goal}</p>
+							<p class="max-w-[65ch] text-muted-foreground"><MixedText text={lesson.goal} /></p>
 						</li>
 					{/each}
 				</ul>

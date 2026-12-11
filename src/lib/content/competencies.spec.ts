@@ -41,7 +41,7 @@ describe('RM-02 competency catalog', () => {
 		expect(actual).toHaveLength(62);
 	});
 
-	it('keeps every goal sourced and draft without adding Arabic lesson text', () => {
+	it('keeps every goal sourced and draft, with no Arabic lesson text beyond quoted particles', () => {
 		expect(
 			competencies.every(
 				(node) =>

@@ -56,7 +56,10 @@ function node(
 	};
 }
 
-/** Existing graph and lesson goals, rewritten in Indonesian; no new Arabic material. */
+/**
+ * Graph and lesson goals, written in Indonesian. The goals of CB-27 and CB-28 quote the particles
+ * they are about (لَا, لَمْ, لَنْ, أَنْ); no Arabic sentence or lesson text is added here.
+ */
 export const competencies: readonly Competency[] = [
 	node(
 		'CA-01',
