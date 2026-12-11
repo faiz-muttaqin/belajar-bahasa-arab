@@ -1314,6 +1314,18 @@
 			"useType": "bukti-leksikal",
 			"usedBy": ["/belajar/bacaan-dokumen/"],
 			"note": "Pemeriksaan lema dan arti pada bacaan dokumen formal (OER-03). Entri memberi arti: incomplete, lacking. Tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "lt-intro2-5-06",
+			"sourceId": "libretexts-intro-arabic-ii",
+			"url": "https://human.libretexts.org/Bookshelves/Languages/Arabic/Introduction_to_Arabic_II_(Hanaa_Alkassas_Layla_Bahar_Al-Aloom_and_Samira_Murtada)/05:_My_Daily_Routine/5.06:_Grammar_(1)__Ordinal_Number_and_Telling_Time",
+			"title": "5.6: Grammar (1) القواعد Ordinal Number and Telling Time",
+			"author": "Hanaa Alkassas, Layla Bahar Al-Aloom, dan Samira Murtada",
+			"license": "CC BY 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/belajar/"],
+			"note": "Konsep bilangan tertib dan ungkapan jam. Pelajaran angka-waktu menulis contoh dan latihan sendiri; tidak ada teks halaman yang disalin. Pernyataan lisensi (license:ccby, versi 4.0) dibaca pada halaman. Metadata halaman juga memuat nama Joshua Halpern; perannya belum dipastikan, jadi tidak dicantumkan sebagai penulis. Pelajaran ini tampil di /belajar/angka-jam-hari-dan-bulan/ (rute dinamis /belajar/[slug]/); usedBy memakai /belajar/ karena pemeriksa hanya menerima rute statis."
 		}
 	]
 }
