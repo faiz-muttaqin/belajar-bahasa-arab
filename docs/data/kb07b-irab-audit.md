@@ -73,7 +73,7 @@ Kompetensi dan kedua langkah dipetakan ke L7 (riset bagian 3.2: i‘rab dan marf
 - **Al-asmā’ al-khamsa:** nama kaidah di situs memakai “lima”, sedangkan Al-Ājurrūmiyyah dan Madinah Arabic 57 menyebut enam isim (dengan هَنٌ). Teks baru menyebut keduanya.
 - **Munādā:** hanya mufrad ‘alam dan nakirah maqṣūdah yang mabnī pada ḍamma; nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb (Al-Ājurrūmiyyah, bab munādā). Contoh bank hanya memakai nakirah maqṣūdah (يَا طَالِبُ).
 - **Kāna:** disebut fi‘il nāqiṣ (nāsikh) yang ditasrif penuh; di antara saudaranya hanya لَيْسَ yang jāmid.
-- **Pengecoh tawkīd:** soal jenis tābi‘ memakai “Tawkīd (penegasan)” sebagai pengecoh, padahal situs belum punya kaidah tawkīd; istilahnya dijelaskan di pelajaran peta i‘rab.
+- **Pengecoh tawkīd:** soal jenis tābi‘ memakai “Tawkīd (penegasan)” sebagai pengecoh, padahal situs belum punya kaidah tawkīd. Pelajaran peta i‘rab memberi definisi satu kalimat dari Al-Ājurrūmiyyah (bāb at-tawkīd: tābi‘ yang mengikuti yang ditegaskan dalam kasus dan ketentuannya), tanpa contoh kalimat.
 
 ## Uji
 

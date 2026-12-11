@@ -16,7 +16,6 @@ import {
 
 const references = [
 	sources.ajurrumiyyah,
-	sources.madinah58,
 	sources.madinah59,
 	sources.madinah60,
 	sources.madinah61,
@@ -104,7 +103,7 @@ export const petaIrabLesson: Lesson = {
 		'Marfū‘āt menurut Al-Ājurrūmiyyah ada tujuh: fā‘il, nā’ib al-fā‘il, mubtada’, khabar, ism kāna dan saudaranya, khabar inna dan saudaranya, serta tābi‘ dari yang marfū‘. Tanda dasarnya ḍamma.',
 		'Manṣūbāt menurut daftar yang sama mencakup maf‘ūl bih, maṣdar, ẓarf zamān dan ẓarf makān, ḥāl, tamyīz, mustatsnā, ism lā, munādā, khabar kāna, ism inna, maf‘ūl min ajlih, maf‘ūl ma‘ah, dan tābi‘ dari yang manṣūb. Tanda dasarnya fatḥa.',
 		'Majrūrāt ada tiga: yang dijarrkan ḥarf jarr, yang dijarrkan iḍāfah (muḍāf ilaih), dan tābi‘ dari yang majrūr. Tanda dasarnya kasra.',
-		'Tābi‘ ada empat: na‘t, ‘aṭf, tawkīd dan badal. Tābi‘ tidak punya kasus sendiri; ia mengikuti kasus kata sebelumnya (marfū‘, manṣūb atau majrūr).',
+		'Tābi‘ ada empat: na‘t, ‘aṭf, tawkīd dan badal. Tābi‘ tidak punya kasus sendiri; ia mengikuti kasus kata sebelumnya (marfū‘, manṣūb atau majrūr). Menurut Al-Ājurrūmiyyah (bāb at-tawkīd), tawkīd adalah tābi‘ yang mengikuti kata yang ditegaskan dalam rafa‘, naṣb, jarr, ma‘rifah dan nakirah-nya. Situs ini belum punya kaidah atau contoh untuk tawkīd dan badal.',
 		'Tanda dasar tidak selalu tampak. Al-asmā’ al-khamsa (Al-Ājurrūmiyyah menyebut enam isim, dengan هَنٌ), mutsanna dan jamak mudzakkar sālim memakai wāw, alif atau yā’; isim yang tidak menerima tanwin dan isim maqṣūr atau manqūṣ punya aturan sendiri. Aturan itu ada di kaidah G-03.'
 	],
 	exercises: [

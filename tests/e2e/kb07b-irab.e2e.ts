@@ -132,6 +132,16 @@ test.describe('KB-07b without JavaScript at 375 px', () => {
 		await expect(page.locator('section#majrurat [data-irab-item]')).toHaveCount(3);
 		await expect(page.locator('section#tawabi [data-irab-item]')).toHaveCount(4);
 		await expect(page.locator('[data-irab-gap]')).toHaveCount(5);
+		// The gap sentence appears once per gap item, not repeated by the item's note.
+		expect(
+			await page
+				.locator('[data-irab-gap]')
+				.evaluateAll((nodes) =>
+					nodes.map(
+						(node) => (node.textContent?.match(/Belum ada kaidah di situs ini\./g) ?? []).length
+					)
+				)
+		).toEqual([1, 1, 1, 1, 1]);
 		await expect(
 			page.locator('[data-irab-item="ism-kana"] [data-irab-kaidah]').first()
 		).toHaveAttribute('href', /\/kaidah\/kalimat\/#nawasikh$/);
