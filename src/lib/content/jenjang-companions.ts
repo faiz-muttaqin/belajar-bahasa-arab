@@ -229,7 +229,7 @@ export const companions: readonly Companion[] = [
 		language: 'Indonesia',
 		size: '42 video',
 		reason:
-			'Wazan tsulatsi mujarrad, ruba‘i, mazid, maṣdar, isim fā‘il dan isim maf‘ūl, dengan arti tiap wazan. Disajikan oleh Ust. Muhammad Abduh Tuasikal, menurut deskripsi.',
+			'Wazan tsulatsi mujarrad, ruba‘i, mazid, maṣdar, isim fā‘il dan isim maf‘ūl, dengan arti tiap wazan. Penyaji tertulis pada judul video playlist: Ustadz Muhammad Abduh Tuasikal, M.Sc. Deskripsi playlist tidak memuatnya.',
 		caveat: 'Urutan video di playlist terbalik.',
 		checkedOn: COMPANION_CHECKED_ON,
 		sourceId: 'kursus-yt-l6-rumaysho-amtsilah'
