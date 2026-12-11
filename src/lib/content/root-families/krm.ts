@@ -5,7 +5,8 @@ const L = (entry: number) => lane('uk1', entry);
 const M1 = maqayisRef(5, 171, 'كرم');
 const M2 = maqayisRef(5, 172, 'كرم');
 const W = wikt('krm', 'كرم');
-const NOTE_USTADZ = 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ك ر م: menurut Ibnu Fāris satu asal yang sahih dengan dua bab: kemuliaan (pada sesuatu atau pada
@@ -15,7 +16,8 @@ export const krm: RootFamily = {
 	root: 'كرم',
 	slug: 'krm',
 	core: {
-		short: 'Kemuliaan: mulia dan bernilai pada dirinya atau pada akhlak, dan dari situ murah hati dan menghormati.',
+		short:
+			'Kemuliaan: mulia dan bernilai pada dirinya atau pada akhlak, dan dari situ murah hati dan menghormati.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai asal yang sahih yang punya dua bab (أصل صحيح له بابان). Bab pertama ialah شرف في الشيء في نفسه أو شرف في خلق من الأخلاق, kemuliaan pada sesuatu itu sendiri atau pada salah satu akhlak: رجل كريم, فرس كريم, dan نبات كريم, tumbuhan yang baik; ia juga menulis bahwa الكرم dalam akhlak ialah memaafkan kesalahan orang yang bersalah. Bab lain ialah الكرم sebagai kalung, dan الكرم sebagai anggur, karena butirnya tersusun rapat. Lane mencatat كَرُمَ sebagai bernilai tinggi, mulia, dan berharga, serta كَرِيم sebagai murah hati, terhormat, dan mulia lawan لَئِيم. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan kemuliaan. Karena Ibnu Fāris memisahkan dua bab, cabang di bawah diberi nomor asal menurut urutannya: Asal ke-1 untuk kemuliaan, Asal ke-2 untuk kalung dan anggur. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'شَرَفٌ فِي الشَّيْءِ أَوْ فِي خُلُقٍ',
 		senses: ['kemuliaan, kedermawanan, penghormatan', 'kalung; pohon anggur'],
@@ -187,7 +189,7 @@ export const krm: RootFamily = {
 			note: 'Pola مَفْعُلَة tidak dikenal pengklasifikasi; jenis tidak ditetapkan.',
 			senseIndex: 0,
 			sources: [L(68), L(66)],
-			confidence: 'high'
+			confidence: 'medium'
 		},
 		{
 			id: 'krm-karm',

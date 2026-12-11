@@ -2,7 +2,6 @@ import type { RootFamily } from '#lib/domain/roots/types.js';
 import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './sources.js';
 
 const L = (entry: number) => lane('un1', entry);
-const M1 = maqayisRef(5, 431, 'نصف');
 const M2 = maqayisRef(5, 432, 'نصف');
 const W = wikt('nsf', 'نصف');
 

@@ -41,7 +41,7 @@ describe('curated root families', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
 	});
 
-	it('cover each listed root once (pilot, KA-05 waves 1 to 3, DZ-03), with the slug of the list', () => {
+	it('cover each listed root once (pilot, KA-05 waves 1 to 4, DZ-03), with the slug of the list', () => {
 		for (const { root, slug } of ALL_ROOTS) {
 			const family = rootFamilies.find((item) => item.root === root);
 			expect(family?.slug, root).toBe(slug);
@@ -90,7 +90,7 @@ describe('curated root families', () => {
 	it('finds a family by letters with or without spaces', () => {
 		expect(rootFamilyByRoot('غ ف ر')?.slug).toBe('ghfr');
 		expect(rootFamilyByRoot('غفر')?.slug).toBe('ghfr');
-		expect(rootFamilyByRoot('ضرب')).toBeUndefined();
+		expect(rootFamilyByRoot('نظر')).toBeUndefined();
 	});
 
 	describe('every cited locator exists in the stored data', () => {

@@ -4,7 +4,8 @@ import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './s
 const L = (entry: number) => lane('u_0', entry);
 const M = maqayisRef(2, 362, 'ذهب');
 const W = wikt('dhhb', 'ذهب');
-const NOTE_USTADZ = 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ذ ه ب: menurut Ibnu Fāris satu asal yang menunjuk pada keindahan dan kemilau (emas) dan satu asal

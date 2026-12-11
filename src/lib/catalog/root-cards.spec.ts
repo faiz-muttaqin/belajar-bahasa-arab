@@ -41,7 +41,7 @@ describe('root card loader', () => {
 	it('requests nothing for a root that is not curated, so there is no 404', async () => {
 		const { read, requests } = host();
 		const loader = createRootCardLoader(read);
-		expect(await loader.cardFor('ضرب')).toBeUndefined();
+		expect(await loader.cardFor('نظر')).toBeUndefined();
 		expect(await loader.cardFor('')).toBeUndefined();
 		expect(await loader.cardFor(undefined)).toBeUndefined();
 		expect(requests).toEqual([ROOT_MAP_PATH]);
@@ -51,7 +51,7 @@ describe('root card loader', () => {
 		const { read, requests } = host();
 		const loader = createRootCardLoader(read);
 		expect(await loader.isCurated('غ ف ر')).toBe(true);
-		expect(await loader.isCurated('ضرب')).toBe(false);
+		expect(await loader.isCurated('نظر')).toBe(false);
 		expect(await loader.isCurated(undefined)).toBe(false);
 		expect(requests).toEqual([ROOT_MAP_PATH]);
 	});

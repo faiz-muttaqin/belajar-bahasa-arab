@@ -14,13 +14,18 @@ export const rkb: RootFamily = {
 	root: 'ركب',
 	slug: 'rkb',
 	core: {
-		short: 'Naik di atas sesuatu: menaiki tunggangan atau kendaraan, dan dari situ menumpuk dan menyusun.',
+		short:
+			'Naik di atas sesuatu: menaiki tunggangan atau kendaraan, dan dari situ menumpuk dan menyusun.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal yang teratur (أصل واحد مطرد منقاس) dengan makna علو شيء شيئا, yaitu sesuatu berada di atas sesuatu yang lain. Ia mencontohkan ركب ركوبا, “ia menaiki”, ركاب (hewan tunggangan), ركب (rombongan penunggang), ركبة الإنسان (lutut manusia, yang ia sebut tinggi di atas bagian di bawahnya), dan رواكب الشحم (lapisan lemak yang bertumpuk di punuk). Lane mencatat رَكِبَهُ sebagai “sama dengan عَلَاهُ”, yaitu berada di atas atau menaikinya, dan بَعْضُهُ بَعْضًا untuk sesuatu yang bertumpuk. Halaman Appendix Wiktionary merangkum akar ini sebagai kata yang berkaitan dengan menaiki, melakukan (perbuatan), dan memukul dengan lutut. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'عُلُوُّ شَيْءٍ شَيْئًا',
 		quotes: [
 			maqayis(2, 432, 'ركب', 'الراء والكاف والباء أصل واحد مطرد منقاس، وهو علو شيء شيئا'),
 			laneQuote('ur0', 2353, 'I. q. عَلَاهُ'),
-			wiktQuote('rkb', 'ركب', 'forms words related to riding, perpetrate, commiting, striking with/on the knee')
+			wiktQuote(
+				'rkb',
+				'ركب',
+				'forms words related to riding, perpetrate, commiting, striking with/on the knee'
+			)
 		]
 	},
 	sources: ['wiktionary-roots', 'lane', 'maqayis', 'wiktionary'],
@@ -77,8 +82,8 @@ export const rkb: RootFamily = {
 			pattern: 'مَفْعُول',
 			verbForm: 1,
 			glossId: 'yang dinaiki; tunggangan',
-			link: 'Pasif رَكِبَ. Data kata kerja Wiktionary mencatat مَرْكُوب sebagai isim maf‘ūl رَكِبَ, dan halaman Appendix menuliskannya sebagai isim maf‘ūl bentuk I. Lane memakai kata ini untuk hewan yang ditunggangi, “ridden”, dalam penjelasan رَكُوبٌ.',
-			sources: [verb('ركب-1'), W, L(2370)],
+			link: 'Pasif رَكِبَ. Data kata kerja Wiktionary mencatat مَرْكُوب sebagai isim maf‘ūl رَكِبَ, dan halaman Appendix menuliskannya sebagai isim maf‘ūl bentuk I. Lane menjelaskan رَكُوبٌ, kata sekeluarga, sebagai hewan yang ditunggangi.',
+			sources: [verb('ركب-1'), W],
 			confidence: 'medium'
 		},
 		{

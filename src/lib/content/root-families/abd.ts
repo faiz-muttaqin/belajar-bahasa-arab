@@ -210,7 +210,7 @@ export const abd: RootFamily = {
 			pattern: 'فَعِلَ',
 			verbForm: 1,
 			glossId: 'marah; merasa jijik atau enggan karena gengsi',
-			link: 'Kata kerja dari asal ke-2. Lane mencatat عَبِدَ (مضارع يَعْبَدُ, maṣdar عَبَدٌ) sebagai marah, juga menolak atau merasa hina untuk melakukan sesuatu, dengan contoh syair الفرزدق أَعْبَدُ أَنْ أَهْجُوَ كُلَيْبًا. Ibnu Fāris menyebut العبد di sini sebagai seperti الأنف dan الحمية, “rasa jijik dan gengsi”, dan menulis هو يعبد لهذا الأمر, “ia jijik atau marah terhadap urusan ini”.',
+			link: 'Kata kerja dari asal ke-2. Lane mencatat عَبِدَ (مضارع يَعْبَدُ, maṣdar عَبَدٌ) sebagai marah, juga menolak atau merasa hina untuk melakukan sesuatu, dengan contoh syair al-Farazdaq yang memuat أَعْبَدُ أَنْ أَهْجُوَ كُلَيْبًا. Ibnu Fāris menyebut العبد di sini sebagai seperti الأنف dan الحمية, “rasa jijik dan gengsi”, dan menulis هو يعبد لهذا الأمر, “ia jijik atau marah terhadap urusan ini”.',
 			senseIndex: 1,
 			sources: [L(42), L(52), M3],
 			confidence: 'high'

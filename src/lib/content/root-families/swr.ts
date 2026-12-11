@@ -13,14 +13,19 @@ export const swr: RootFamily = {
 	root: 'صور',
 	slug: 'swr',
 	core: {
-		short: 'Dua kelompok arti: miring atau condong, dan rupa atau bentuk; menurut Ibnu Fāris kata-katanya terpisah.',
+		short:
+			'Dua kelompok arti: miring atau condong, dan rupa atau bentuk; menurut Ibnu Fāris kata-katanya terpisah.',
 		id: 'Ibnu Fāris menulis bahwa akar ص و ر memuat banyak kata yang asalnya berbeda-beda (كلمات كثيرة متباينة الأصول) dan bukan bab qiyās. Satu-satunya yang ia sebut teratur ialah صور يصور إذا مال, “condong”, dan صرت الشيء أصوره وأصرته إذا أملته إليك, “aku mencondongkannya kepadaku”, dari situ تصور bagi yang tertusuk lalu condong dan jatuh. Selebihnya ia menyebutnya kata-kata yang berdiri sendiri: الصورة, صورة كل مخلوق yaitu هيئة خلقته, bentuk ciptaannya; الصور, kumpulan pohon kurma; الصوار, kawanan sapi liar, dan lain-lain. Lane memuat dua kelompok besar yang sama: صَارَهُ, memiringkan, dan صُورَة dengan kata kerja صوّر, membentuk. Halaman Appendix Wiktionary memberi dua baris makna: berkaitan dengan membungkuk dan kecenderungan, dan berkaitan dengan bentuk, rupa, dan gambar. Karena sumber tidak menarik satu makna inti, cabang di bawah dikelompokkan menurut dua kelompok arti itu (Asal ke-1 dan ke-2 di tampilan hanyalah pengelompokan itu, bukan pembagian asal oleh Ibnu Fāris). Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'مَيْلٌ، وَهَيْئَةُ الْخِلْقَةِ',
 		senses: ['memiringkan; condong', 'rupa; bentuk; menggambarkan'],
 		quotes: [
 			maqayis(3, 319, 'صور', 'الصاد والواو والراء كلمات كثيرة متباينة الأصول'),
 			maqayis(3, 320, 'صور', 'ومما ينقاس منه قولهم صور يصور، إذا مال'),
-			laneQuote('u_S0', 1658, 'He formed, fashioned, figured, shaped, sculptured, or pictured, him, or it'),
+			laneQuote(
+				'u_S0',
+				1658,
+				'He formed, fashioned, figured, shaped, sculptured, or pictured, him, or it'
+			),
 			wiktQuote('swr', 'صور', 'related to bending, inclination'),
 			wiktQuote('swr', 'صور', 'related to form, appearance, images')
 		]

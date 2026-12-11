@@ -57,7 +57,7 @@ describe('compact root assets (bundle split)', () => {
 			expect(roots[normalizeRoot([...family.root].join(' '))]).toBe(family.slug);
 			expect(rootFamilyByRoot(family.root)?.slug).toBe(family.slug);
 		}
-		expect(Object.hasOwn(roots, 'ضرب')).toBe(false);
+		expect(Object.hasOwn(roots, 'نظر')).toBe(false);
 	});
 
 	it('has unique slugs that cannot collide with the two index files', () => {

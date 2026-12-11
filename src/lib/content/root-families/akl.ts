@@ -15,11 +15,18 @@ export const akl: RootFamily = {
 	root: 'ءكل',
 	slug: 'akl',
 	core: {
-		short: 'Makan: memakan, apa yang dimakan, memberi makan, dan (kiasan) menggerogoti atau mengikis.',
+		short:
+			'Makan: memakan, apa yang dimakan, memberi makan, dan (kiasan) menggerogoti atau mengikis.',
 		id: 'Ibnu Fāris menyebut akar أ ك ل sebagai bab yang banyak cabangnya, dengan satu kata pokok yang artinya التنقص, berkurang atau terkikis; kemudian ia menguraikan الأكل (makan), الأكلة (sekali makan), الأكول (yang banyak makan), المأكل (yang dimakan, seperti المطعم), الأكيل (teman makan), dan arti kiasan seperti الأكال (gatal), ائتكلت النار (api berkobar), dan بأسنانه أكل, giginya aus. Lane mencatat أَكَلَهُ sebagai “ia memakannya” (makanan), dengan maṣdar أَكْل dan مَأْكَل, dan menguraikan juga arti kiasan menggerogoti dan mengikis. Halaman Appendix Wiktionary memberi dua baris makna: berkaitan dengan makanan dan makan, dan, dari situ, berkaitan dengan menggerogoti, karat, dan gatal. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'التَّنَقُّصُ',
 		quotes: [
-			maqayis(1, 122, 'ءكل', 'الهمزة والكاف واللام باب تكثر فروعه، والأصل كلمة واحدة، ومعناها التنقص', 'أكل'),
+			maqayis(
+				1,
+				122,
+				'ءكل',
+				'الهمزة والكاف واللام باب تكثر فروعه، والأصل كلمة واحدة، ومعناها التنقص',
+				'أكل'
+			),
 			maqayis(1, 122, 'ءكل', 'ويقال: رجل أكول كثير الأكل', 'أكل'),
 			laneQuote('u_A0', 1053, 'He asked, or begged, of him to assign to him the thing'),
 			wiktQuote('akl', 'ءكل', 'related to food and eating')

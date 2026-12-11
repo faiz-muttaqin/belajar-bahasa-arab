@@ -6,7 +6,8 @@ const M1 = maqayisRef(4, 86, 'عقد');
 const M2 = maqayisRef(4, 87, 'عقد');
 const M3 = maqayisRef(4, 88, 'عقد');
 const W = wikt('aqd', 'عقد');
-const NOTE_USTADZ = 'Penjelasan keagamaan atau hukum menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan atau hukum menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ع ق د: mengikat dengan kuat. Ibnu Fāris: satu asal yang menunjuk pada شد وشدة وثوق (ikatan, kekuatan,

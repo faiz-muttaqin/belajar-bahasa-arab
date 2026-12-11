@@ -14,7 +14,8 @@ export const khrj: RootFamily = {
 	root: 'خرج',
 	slug: 'khrj',
 	core: {
-		short: 'Keluar: keluar dari sesuatu, dan dari situ mengeluarkan, pengeluaran, dan pajak; asal lain: dua warna.',
+		short:
+			'Keluar: keluar dari sesuatu, dan dari situ mengeluarkan, pengeluaran, dan pajak; asal lain: dua warna.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai dua asal (أصلان) dan mengakui keduanya mungkin dapat digabung, tetapi ia menempuh jalan yang lebih jelas. Asal ke-1 ialah النفاذ عن الشيء, menembus keluar dari sesuatu: خرج يخرج خروجا, الخراج والخرج sebagai upeti (karena harta yang dikeluarkan pemberinya), dan فلان خريج فلان, murid hasil didikan seseorang yang seolah-olah dikeluarkan dari kebodohan. Asal ke-2 ialah اختلاف لونين, perbedaan dua warna, hitam dan putih: الخرج, نعامة خرجاء, dan ظليم أخرج. Lane mencatat خَرَجَ sebagai pergi, datang, atau lewat ke luar, خُرُوج sebagai maṣdar, dan خَرْج sebagai pengeluaran harta. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan keluar. Karena Ibnu Fāris memisahkan dua asal, cabang di bawah diberi nomor asal menurut urutannya. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'النَّفَاذُ عَنِ الشَّيْءِ، وَاخْتِلَافُ لَوْنَيْنِ',
 		senses: ['keluar; mengeluarkan; pengeluaran', 'dua warna, hitam dan putih'],

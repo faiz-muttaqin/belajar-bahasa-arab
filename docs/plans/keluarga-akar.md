@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04, KA-05 gelombang 1 sampai 3, dan DZ-03 diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04, KA-05 gelombang 1 sampai 4, dan DZ-03 diimplementasikan**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
@@ -149,3 +149,9 @@ KA-01 sampai KA-04 dikerjakan sebagai satu PR pilot. Penyimpangan dari usulan di
 - 16 akar baru (254 cabang) untuk kata bacaan doa dan dzikir ([doa-dzikir.md](./doa-dzikir.md) §3), sehingga ada 120 akar dan 1.833 cabang. Daftar dan slug: `DZ03_ROOTS` di `src/lib/domain/roots/pilot-roots.ts` (sbh، awdh، hll، slw، brk، twb، hwl، qwy، kfy، wqy، afw، wkl، hsb، zlm، mlk، qdr). Akar dari contoh rencana yang sudah ada (ذكر، غفر، حمد، كبر) tidak diulang.
 - Aturan sumber sama dengan gelombang sebelumnya; lima akar tanpa halaman Appendix (hll، slw، twb، kfy، wqy) memakai artikel Lane dan entri lema Wiktionary, dan tiga akar dengan artikel Lane pendek (qwy، wkl، mlk) juga memakai entri lema.
 - Arah makna wazan di `link` ditulis hanya bila arti sumber mengikuti arah umum wazannya, dan dinyatakan terang-terangan bila tidak. Pemeriksaan bahasa oleh Sonnet dengan referensi, tanpa Fable. Rincian dan celah: [audit DZ-03](../research/2026-12-10-keluarga-akar-dz03-audit.md).
+
+## 13. Catatan KA-05 gelombang 4 (11 Desember 2026)
+
+- 30 akar baru (416 cabang) dari verba pelajaran, kosakata tematik KB-03 dan kosakata bisnis, sehingga ada 150 akar dan 2.249 cabang. Daftar dan slug: `KA05_WAVE4_ROOTS` di `src/lib/domain/roots/pilot-roots.ts`. Akar dipilih manual dari `data/roots/ka05-candidates.json` (dijalankan ulang) karena pemeringkat masih salah membaca sebagian akar (رَأْس di bawah `روس`، dan seterusnya).
+- Aturan sumber sama dengan gelombang 3: halaman Appendix ditambah artikel Lane; `confidence` diturunkan untuk cabang satu sumber. Semua 30 akar punya halaman Appendix, sehingga tidak ada entri lema baru; akar yang belum punya halaman (منع، لون، شمس، نهر، سعر، صعب، وقد) ditunda untuk gelombang berikutnya.
+- Sesi ini menulis dan memeriksa semua data sendiri, tanpa agen penulis atau pemeriksa dan tanpa Fable (aturan pemilik 10 Desember 2026); butir yang tidak bisa diselesaikan dengan rujukan dicatat untuk tinjauan ustadz. Rincian, akar yang ditunda atau gugur, dan celah: [audit gelombang 4](../research/2026-12-11-keluarga-akar-ka05-gelombang-4-audit.md).

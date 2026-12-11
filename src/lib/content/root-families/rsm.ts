@@ -14,7 +14,8 @@ export const rsm: RootFamily = {
 	root: 'رسم',
 	slug: 'rsm',
 	core: {
-		short: 'Jejak dan bekas: dari situ menggambar, menandai, dan mencap; menurut Ibnu Fāris ada asal lain, gaya jalan unta.',
+		short:
+			'Jejak dan bekas: dari situ menggambar, menandai, dan mencap; menurut Ibnu Fāris ada asal lain, gaya jalan unta.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai dua asal (أصلان): الأثر, bekas atau jejak, dan ضرب من السير, sejenis cara berjalan. Asal ke-1: الرسم أثر الشيء, bekas sesuatu; ترسمت الدار, “aku mengamati bekas-bekas rumah”; ناقة رسوم yang jejak telapaknya membekas di tanah; الثوب المرسم, kain yang bergaris; dan الروسم, alat cap. Asal ke-2: الرسيم, cara berjalan unta (رسم يرسم). Lane memuat arti pokok yang sama: رَسَمَ الدَّارَ, hujan yang meninggalkan bekas rumah menempel di tanah, dan dalam kurung siku رَسَمَ yang sering berarti menandai, mencap, menggambar, dan menguraikan. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan menggambar atau menulis. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْأَثَرُ',
 		senses: ['bekas, jejak, tanda, gambar', 'gaya jalan unta (الرسيم)'],

@@ -3,7 +3,6 @@ import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './s
 
 const L = (entry: number) => lane('ud0', entry);
 const M1 = maqayisRef(2, 288, 'دفع');
-const M2 = maqayisRef(2, 289, 'دفع');
 const W = wikt('dfa', 'دفع');
 
 /**

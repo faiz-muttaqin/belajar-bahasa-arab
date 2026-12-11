@@ -4,7 +4,8 @@ import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './s
 const L = (entry: number) => lane('us0', entry);
 const M = maqayisRef(3, 102, 'سمع');
 const W = wikt('smaa', 'سمع');
-const NOTE_USTADZ = 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * س م ع: mendengar. Menurut Ibnu Fāris satu asal: إيناس الشيء بالأذن, menyadari sesuatu lewat telinga.
@@ -14,7 +15,8 @@ export const smaa: RootFamily = {
 	root: 'سمع',
 	slug: 'smaa',
 	core: {
-		short: 'Mendengar: menyadari sesuatu lewat telinga; dari situ pendengaran, yang didengar, dan nama baik.',
+		short:
+			'Mendengar: menyadari sesuatu lewat telinga; dari situ pendengaran, yang didengar, dan nama baik.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal (أصل واحد), yaitu إيناس الشيء بالأذن, menyadari sesuatu lewat telinga, bagi manusia dan setiap yang bertelinga: سمعت الشيء سمعا. Ia menambahkan السمع yang berarti الذكر الجميل (nama baik, ketenaran: ذهب سمعه في الناس), المسمعة sebagai penyanyi perempuan, dan المسمع, “seperti telinga bagi timba”, yaitu gelang tempat tali; ia mencatat السمع yang berarti anak serigala dari hyena sebagai kata yang menyimpang. Lane mencatat سَمِعَهُ sebagai “ia mendengarnya”, dengan maṣdar سَمْع, سِمْع, dan سَمَاع. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan mendengar. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'إِينَاسُ الشَّيْءِ بِالْأُذُنِ',
 		quotes: [
@@ -115,7 +117,7 @@ export const smaa: RootFamily = {
 			link: 'Lane mencatat مَسْمَعٌ sebagai tempat orang mendengar, dengan contoh هُوَ مِنِّى بِمَرْأًى وَمَسْمَعٍ, “ia ada di tempat aku melihat dan mendengarnya”, dan juga salah satu maṣdar سَمِعَ.',
 			kindEvidence: L(2311),
 			sources: [L(2311), L(2283)],
-			confidence: 'high'
+			confidence: 'medium'
 		},
 		{
 			id: 'smaa-mismau',

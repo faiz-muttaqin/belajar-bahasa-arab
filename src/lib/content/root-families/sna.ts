@@ -13,13 +13,18 @@ export const sna: RootFamily = {
 	root: 'صنع',
 	slug: 'sna',
 	core: {
-		short: 'Membuat dan mengerjakan sesuatu dengan keahlian: buatan, kerajinan, industri, dan juga berpura-pura.',
+		short:
+			'Membuat dan mengerjakan sesuatu dengan keahlian: buatan, kerajinan, industri, dan juga berpura-pura.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal yang sahih (أصل صحيح واحد), yaitu عمل الشيء صنعا, mengerjakan sesuatu dengan keahlian: امرأة صناع dan رجل صنع, yang cekatan dalam yang mereka kerjakan; الصنيعة, kebaikan yang diperbuat; التصنع, sikap yang dibuat-buat dan baik; المصانع, bangunan sumur dan semacamnya untuk menyiram; dan المصانعة, yang seperti suap. Ia mencatat الصنع yang berarti tusuk besi sebagai kata yang menyimpang dari asal. Lane mencatat صَنَعَ sebagai membuat atau mengerjakan sesuatu, sinonim عَمِلَ, dan menjelaskan الصُّنْع sebagai إِجَادَةُ الفِعْلِ, mengerjakan dengan baik. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan membangun dan merancang. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'عَمَلُ الشَّيْءِ صَنْعًا',
 		quotes: [
 			maqayis(3, 313, 'صنع', 'الصاد والنون والعين أصل صحيح واحد، وهو عمل الشيء صنعا'),
 			maqayis(3, 313, 'صنع', 'والصنيعة: ما اصطنعته من خير'),
-			laneQuote('u_S0', 1480, 'He made, wrought, manufactured, fabricated, or constructed, the thing'),
+			laneQuote(
+				'u_S0',
+				1480,
+				'He made, wrought, manufactured, fabricated, or constructed, the thing'
+			),
 			wiktQuote('sna', 'صنع', 'related to building and designing')
 		]
 	},

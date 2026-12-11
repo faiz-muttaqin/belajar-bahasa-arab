@@ -58,7 +58,7 @@ test('the chunks that read the root assets stay small', () => {
 
 test('the static root files stay within budget', () => {
 	const files = walk(join(BUILD, 'data/akar'), '.json');
-	expect(files.length).toBeGreaterThanOrEqual(120 + 2);
+	expect(files.length).toBeGreaterThanOrEqual(150 + 2);
 	const size = (name: string) => statSync(join(BUILD, 'data/akar', name)).size;
 	expect(size('roots.json')).toBeLessThanOrEqual(8 * 1024);
 	expect(size('search.json')).toBeLessThanOrEqual(220 * 1024);
@@ -82,7 +82,7 @@ test('a root page is complete static HTML and does not need the card files', asy
 		await expect(page.locator('#ghfr-ghaffar')).toBeAttached();
 		await expect(page.locator('[data-root-core] blockquote').first()).toBeVisible();
 		await page.goto('/akar/');
-		await expect(page.locator('[data-root-index] > li')).toHaveCount(120);
+		await expect(page.locator('[data-root-index] > li')).toHaveCount(150);
 		expect(requested).toEqual([]);
 	} finally {
 		await context.close();
@@ -151,7 +151,7 @@ test.describe('root assets are read only when needed', () => {
 		expect(names).toContain('roots.json');
 		expect(names).toContain('ktb.json');
 		expect(names).not.toContain('search.json');
-		// One request per file, and far fewer than the 120 roots.
+		// One request per file, and far fewer than the 150 roots.
 		expect(new Set(names).size).toBe(names.length);
 		expect(names.length).toBeLessThan(40);
 		expect(failed).toEqual([]);

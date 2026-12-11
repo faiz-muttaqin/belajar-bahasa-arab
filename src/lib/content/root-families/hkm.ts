@@ -4,7 +4,8 @@ import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './s
 const L = (entry: number) => lane('u_H0', entry);
 const M = maqayisRef(2, 91, 'حكم');
 const W = wikt('hkm', 'حكم');
-const NOTE_USTADZ = 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ح ك م: mencegah dan menahan. Ibnu Fāris: satu asal, المنع. Dari situ memutuskan perkara (mencegah
@@ -15,7 +16,8 @@ export const hkm: RootFamily = {
 	root: 'حكم',
 	slug: 'hkm',
 	core: {
-		short: 'Mencegah dan menahan: dari situ memutuskan perkara, memerintah, kekang, dan kebijaksanaan.',
+		short:
+			'Mencegah dan menahan: dari situ memutuskan perkara, memerintah, kekang, dan kebijaksanaan.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal (أصل واحد), yaitu المنع, mencegah, dan yang pertama ialah الحكم, المنع من الظلم, mencegah dari kezaliman; حكمة الدابة, kekang hewan tunggangan, disebut demikian karena menahannya; dan والحكمة هذا قياسها لأنها تمنع من الجهل, “hikmah mengikuti qiyās ini karena ia mencegah dari kebodohan”. Lane mencatat حَكَمَهُ sebagai “ia mencegah dan menahannya dari berbuat jahat”, dan حُكْم sebagai arti asalnya pencegahan atau penahanan, lalu putusan hukum. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan memutuskan perkara, kebijaksanaan, dan memerintah. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْمَنْعُ',
 		quotes: [

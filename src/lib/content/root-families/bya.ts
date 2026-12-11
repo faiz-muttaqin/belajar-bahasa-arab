@@ -14,7 +14,8 @@ export const bya: RootFamily = {
 	root: 'بيع',
 	slug: 'bya',
 	core: {
-		short: 'Menjual dan membeli: tukar-menukar harta, dan dari situ pembeli, penjual, dan janji setia.',
+		short:
+			'Menjual dan membeli: tukar-menukar harta, dan dari situ pembeli, penjual, dan janji setia.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal (أصل واحد) dengan makna بيع الشيء, yaitu menjual sesuatu, dan menambahkan bahwa pembelian kadang juga disebut بيع, “maknanya satu”; ia mencontohkan بعت الشيء بيعا dan أبعته untuk menawarkan sesuatu untuk dijual. Lane mencatat بَاعَهُ dengan dua arti yang berlawanan, “ia menjualnya” dan “ia membelinya”, dan menyebut arti pokok بَيْع sebagai tukar-menukar harta. Halaman Appendix Wiktionary merangkum akar ini sebagai kata yang berkaitan dengan menjual. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'بَيْعُ الشَّيْءِ',
 		quotes: [

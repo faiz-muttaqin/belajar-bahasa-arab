@@ -2,11 +2,11 @@ import type { RootFamily } from '#lib/domain/roots/types.js';
 import { lane, laneQuote, maqayis, maqayisRef, verb, wikt, wiktQuote } from './sources.js';
 
 const L = (entry: number) => lane('u_D0', entry);
-const M1 = maqayisRef(3, 397, 'ضرب');
 const M2 = maqayisRef(3, 398, 'ضرب');
 const M3 = maqayisRef(3, 399, 'ضرب');
 const W = wikt('dhrb', 'ضرب');
-const NOTE_USTADZ = 'Penjelasan keagamaan atau hukum menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan atau hukum menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ض ر ب: memukul. Ibnu Fāris: satu asal, lalu dipakai secara kiasan dan perumpamaan (bepergian, jenis,
@@ -160,7 +160,9 @@ export const dhrb: RootFamily = {
 			glossId: 'saling memukul; bertempur; berdagang dengan modal orang lain',
 			link: 'Bentuk III (فَاعَلَ) pada umumnya menyatakan perbuatan yang diarahkan kepada orang lain dan saling berbalas (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber sejalan. Lane mencatat ضاربهُ sebagai “ia bertanding memukul dengannya, saling memukul, dan berperang”. Data kata kerja Wiktionary memberi arti berkelahi dan berspekulasi.',
 			awaitsUstadz: true,
-			note: NOTE_USTADZ + ' Lane juga mencatat مُضَارِب sebagai orang yang berdagang dengan harta orang lain dengan bagi hasil.',
+			note:
+				NOTE_USTADZ +
+				' Lane juga mencatat مُضَارِب sebagai orang yang berdagang dengan harta orang lain dengan bagi hasil.',
 			sources: [L(318), L(347), verb('ضارب-III-1', true), W],
 			confidence: 'high'
 		},

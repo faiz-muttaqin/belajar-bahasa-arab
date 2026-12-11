@@ -14,7 +14,8 @@ export const shrb: RootFamily = {
 	root: 'شرب',
 	slug: 'shrb',
 	core: {
-		short: 'Minum: minum, minuman, tempat dan bagian minum, dan (kiasan) meresap atau bercampur warna.',
+		short:
+			'Minum: minum, minuman, tempat dan bagian minum, dan (kiasan) meresap atau bercampur warna.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai satu asal yang teratur dan berlaku umum (أصل واحد منقاس مطرد), yaitu الشرب المعروف, minum yang dikenal, lalu yang mendekatinya dibawa kepadanya secara kiasan dan perumpamaan: شربت الماء أشربه شربا; الشرب, kaum yang minum atau bagian air; المشرب, tempat dan arah minum; الشريب, teman minum; الإشراب, warna yang bercampur warna lain; dan أشرب فلان حب فلان, “cinta si fulan meresap ke hatinya”. Ia juga menyebut الشارب, kumis, dan menduga اشرأب (mengangkat leher) dari qiyās ini. Lane mencatat شَرِبَ sebagai minum, dengan maṣdar شُرْب dan شَرْب dan شِرْب. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan minum dan menyesap. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الشُّرْبُ الْمَعْرُوفُ',
 		quotes: [
@@ -126,7 +127,7 @@ export const shrb: RootFamily = {
 			link: 'Lane mencatat شُرَبَةٌ, bersama شَرُوب dan شَرَّاب, sebagai orang yang banyak minum, dengan contoh رَجُلٌ أُكَلَةٌ شُرَبَةٌ, “laki-laki yang banyak makan dan minum”.',
 			note: 'Jenis tidak ditetapkan oleh sumber.',
 			sources: [L(596), L(605)],
-			confidence: 'high'
+			confidence: 'medium'
 		},
 		{
 			id: 'shrb-sharib-teman',

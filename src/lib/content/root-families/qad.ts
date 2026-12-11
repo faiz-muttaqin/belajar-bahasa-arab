@@ -146,7 +146,7 @@ export const qad: RootFamily = {
 			link: 'Lane mencatat مُقْعَدٌ secara kiasan sebagai orang yang terkena penyakit yang membuatnya hanya bisa duduk, lumpuh atau pincang, “seolah-olah penyakit itu menahannya tetap duduk”. Ia berkaitan dengan أُقْعِدَ, pasif أَقْعَدَ.',
 			note: 'Jenis tidak ditetapkan oleh sumber.',
 			sources: [L(1038), L(1011)],
-			confidence: 'high'
+			confidence: 'medium'
 		},
 		{
 			id: 'qad-taqaada',

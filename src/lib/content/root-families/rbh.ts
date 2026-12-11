@@ -5,7 +5,8 @@ const L = (entry: number) => lane('ur0', entry);
 const M1 = maqayisRef(2, 474, 'ربح');
 const M2 = maqayisRef(2, 475, 'ربح');
 const W = wikt('rbh', 'ربح');
-const NOTE_USTADZ = 'Penjelasan hukum akad menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan hukum akad menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ر ب ح: beroleh laba dalam jual beli. Ibnu Fāris: satu asal, “kelebihan” (شف) dalam jual beli. Akar

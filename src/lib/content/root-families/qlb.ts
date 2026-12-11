@@ -14,10 +14,14 @@ export const qlb: RootFamily = {
 	root: 'قلب',
 	slug: 'qlb',
 	core: {
-		short: 'Dua asal: yang murni dan termulia dari sesuatu (hati, jantung), dan membalikkan dari satu sisi ke sisi lain.',
+		short:
+			'Dua asal: yang murni dan termulia dari sesuatu (hati, jantung), dan membalikkan dari satu sisi ke sisi lain.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai dua asal yang sahih (أصلان صحيحان). Asal ke-1 menunjuk pada خالص شيء وشريفه, yang paling murni dan termulia dari sesuatu: القلب, jantung atau hati manusia, “disebut demikian karena yang paling murni dan tertinggi padanya”, dan عربي قلب, orang Arab murni. Asal ke-2 menunjuk pada رد شيء من جهة إلى جهة, memindahkan sesuatu dari satu sisi ke sisi lain: قلبت الثوب, قلبت الشيء كببته, dan القليب, sumur yang tanahnya dibalikkan saat digali. Lane mencatat قَلَبَهُ sebagai mengubah keadaannya atau membalikkannya, dan قَلْب sebagai jantung (sinonim فُؤَاد). Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan membalik dan menjungkirkan. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'خَالِصُ الشَّيْءِ، وَرَدُّ الشَّيْءِ مِنْ جِهَةٍ إِلَى جِهَةٍ',
-		senses: ['yang murni dan termulia: hati, inti', 'membalikkan; memindahkan dari satu sisi ke sisi lain'],
+		senses: [
+			'yang murni dan termulia: hati, inti',
+			'membalikkan; memindahkan dari satu sisi ke sisi lain'
+		],
 		quotes: [
 			maqayis(5, 17, 'قلب', 'القاف واللام والباء أصلان صحيحان'),
 			maqayis(5, 17, 'قلب', 'والآخر على رد شيء من جهة إلى جهة'),

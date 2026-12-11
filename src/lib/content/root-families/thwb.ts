@@ -6,7 +6,8 @@ const M1 = maqayisRef(1, 393, 'ثوب');
 const M2 = maqayisRef(1, 394, 'ثوب');
 const M3 = maqayisRef(1, 395, 'ثوب');
 const W = wikt('thwb', 'ثوب');
-const NOTE_USTADZ = 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
+const NOTE_USTADZ =
+	'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.';
 
 /**
  * ث و ب: kembali. Dari situ tempat kembali, air yang kembali mengisi sumur, ganjaran sebagai sesuatu
@@ -17,7 +18,8 @@ export const thwb: RootFamily = {
 	root: 'ثوب',
 	slug: 'thwb',
 	core: {
-		short: 'Kembali: kembali ke tempat atau keadaan semula, dan dari situ tempat kembali, ganjaran, dan pakaian.',
+		short:
+			'Kembali: kembali ke tempat atau keadaan semula, dan dari situ tempat kembali, ganjaran, dan pakaian.',
 		id: 'Ibnu Fāris menyebut akar ini sebagai qiyās yang sahih dari satu asal (قياس صحيح من أصل واحد), yaitu العود والرجوع, kembali dan pulang: ثاب يثوب إذا رجع, المثابة sebagai tempat tempat orang kembali, sumur yang airnya kembali mengisi, dan الثواب sebagai ganjaran, “perkara yang dikembalikan kepada pelakunya”. Tentang الثوب, pakaian yang dikenakan, ia menulis bahwa kata itu mungkin termasuk dalam qiyās ini karena dikenakan lalu dikenakan lagi dan dikembalikan kepadanya. Lane mencatat ثَابَ sebagai kembali, dan menduga ثَوْب disebut demikian karena pemakainya kembali kepadanya (atau ia kepada pemakainya) berulang kali. Halaman Appendix Wiktionary merangkum akar ini sebagai berkaitan dengan kembali. Pembacaan ini adalah asosiasi makna menurut sumber-sumber itu, bukan klaim sejarah bahasa.',
 		keyAr: 'الْعَوْدُ وَالرُّجُوعُ',
 		quotes: [
