@@ -14,7 +14,7 @@ test.describe('daftar kaidah without JavaScript', () => {
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText(
 			'Daftar kaidah dan materi terkait'
 		);
-		await expect(page.locator('article[data-kaidah]')).toHaveCount(63);
+		await expect(page.locator('article[data-kaidah]')).toHaveCount(67);
 		const card = page.locator('[data-kaidah="g03.idafah-jar"]');
 		await expect(card.locator('[data-kaidah-statement]')).toBeVisible();
 		await expect(card.getByText('Kompetensi di peta belajar')).toBeHidden();

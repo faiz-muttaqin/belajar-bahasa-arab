@@ -14,7 +14,7 @@ test('G-04 sentence rules connect to previous grammar stages', async ({ page }) 
 
 test('G-04 shows source-backed nominal, verbal and passive roles', async ({ page }) => {
 	await page.goto('/kaidah/kalimat/');
-	await expect(page.locator('section[id] figure')).toHaveCount(60);
+	await expect(page.locator('section[id] figure')).toHaveCount(73);
 	await expect(page.locator('#nominal figure')).toHaveCount(3);
 	await expect(page.locator('#verbal figure')).toHaveCount(4);
 	await expect(page.locator('#passive figure')).toHaveCount(4);
@@ -51,11 +51,11 @@ test('G-04 distinguishes noun case, verb mood and nasikh operators', async ({ pa
 test.describe('G-04 static grammar reading on small screens without JavaScript', () => {
 	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
 
-	test('shows 60 glossed examples and native exercises with no horizontal scrolling', async ({
+	test('shows 73 glossed examples and native exercises with no horizontal scrolling', async ({
 		page
 	}) => {
 		await page.goto('/kaidah/kalimat/');
-		await expect(page.locator('section[id] figure')).toHaveCount(60);
+		await expect(page.locator('section[id] figure')).toHaveCount(73);
 		await expect(page.locator('#questions figure')).toHaveCount(4);
 		await expect(page.locator('#passive [data-role="deputy"]')).toHaveCount(2);
 		await page.locator('#passive summary').first().click();

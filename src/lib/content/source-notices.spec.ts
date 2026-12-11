@@ -9,6 +9,8 @@ import { nisbahSources } from './nisbah-lessons.js';
 import { amalSources } from './participle-amal.js';
 import { angkaWaktuLibretextsUrl } from './lessons/angka-waktu.js';
 import { participleSources } from './participle-lessons.js';
+import { phraseRules } from './phrase-rules.js';
+import { allSentenceRules } from './sentence-rules-extended.js';
 
 /** OER-04: every open-licence page that a lesson cites needs a per-page licence note. */
 const registry = JSON.parse(readFileSync('data/sources/registry.json', 'utf8')) as {
@@ -23,6 +25,12 @@ const cited: [string, string][] = [
 	...amalSources.map((s) => ['amal', s.url] as [string, string]),
 	['masdar', masdarGrammarSource.href],
 	['lesson:angka-waktu', angkaWaktuLibretextsUrl],
+	...phraseRules.flatMap((rule) =>
+		rule.sources.map((source) => [`frasa-rule:${rule.id}`, source.url] as [string, string])
+	),
+	...allSentenceRules.flatMap((rule) =>
+		rule.sources.map((source) => [`kalimat-rule:${rule.id}`, source.url] as [string, string])
+	),
 	...Object.entries(nisbahSources).map(([id, s]) => [`nisbah:${id}`, s.href] as [string, string]),
 	['annotation:ajurrumiyyah', ajurrumiyyahUrl],
 	['annotation:qatr', qatrUrl],

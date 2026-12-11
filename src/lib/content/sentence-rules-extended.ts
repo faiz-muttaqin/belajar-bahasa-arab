@@ -11,6 +11,7 @@
  * substitution). Nothing here is an automatic i‘rab analyser. Audit: docs/data/g04-sentence-audit.md.
  */
 import { ajurrumiyyahUrl, qatr } from './annotation-builders.js';
+import { sentenceKb05bRules } from './sentence-rules-kb05b.js';
 import { sentenceRules } from './sentence-rules.js';
 import type {
 	SentenceExample,
@@ -720,8 +721,12 @@ export const sentenceExtraRules: readonly SentenceRule[] = [
 	}
 ];
 
-/** Every G-04 example on /kaidah/kalimat/: the original six groups first, then the ten new ones. */
-export const allSentenceRules: readonly SentenceRule[] = [...sentenceRules, ...sentenceExtraRules];
+/** Every G-04 example on /kaidah/kalimat/: the original six groups, the ten of issue #17, then KB-05b. */
+export const allSentenceRules: readonly SentenceRule[] = [
+	...sentenceRules,
+	...sentenceExtraRules,
+	...sentenceKb05bRules
+];
 
 export function validateExtraSentenceRules(rules: readonly SentenceRule[]): string[] {
 	const errors: string[] = [];
