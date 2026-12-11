@@ -8,6 +8,7 @@ import {
 import { dissectionExercises, dissectionsForSentenceRule } from './sentence-dissection.js';
 import { annotationsForSentenceRule, grammarAnnotations } from './grammar-annotations.js';
 import { sentenceRules, validateSentenceRules } from './sentence-rules.js';
+import { sentenceMoodRules } from './sentence-rules-mood.js';
 import { sentenceKb05bRules } from './sentence-rules-kb05b.js';
 import {
 	allSentenceRules,
@@ -44,7 +45,10 @@ describe('G-04 issue #17: ten new rule groups', () => {
 		expect(validateSentenceRules(sentenceExtraRules)).toEqual([]);
 		expect(validateExtraSentenceRules(sentenceExtraRules)).toEqual([]);
 		expect(allSentenceRules).toHaveLength(
-			sentenceRules.length + sentenceExtraRules.length + sentenceKb05bRules.length
+			sentenceRules.length +
+				sentenceExtraRules.length +
+				sentenceMoodRules.length +
+				sentenceKb05bRules.length
 		);
 	});
 
@@ -159,16 +163,17 @@ describe('G-04 issue #17: ten new rule groups', () => {
 	});
 });
 
-// The 60 cards of the first two releases carry VP-01 annotations. The KB-05b cards (munādā,
-// ta‘ajjub, isim tafḍīl) have none yet: that is a tracked gap, see docs/data/kb05b-kaidah-audit.md.
-const annotatedRules = [...sentenceRules, ...sentenceExtraRules];
+// The 85 cards of the first three releases (original, issue #17 and KB-05a) carry VP-01
+// annotations. The KB-05b cards (munādā, ta‘ajjub, isim tafḍīl) have none yet: that is a tracked
+// gap, see docs/data/kb05b-kaidah-audit.md.
+const annotatedRules = [...sentenceRules, ...sentenceExtraRules, ...sentenceMoodRules];
 
-describe('G-04 annotations (VP-01) for every card of the first two releases', () => {
-	it('annotate all 60 cards, with the duplicated sentences sharing one annotation', () => {
+describe('G-04 annotations (VP-01) for every card of the first three releases', () => {
+	it('annotate all 85 cards, with the duplicated sentences sharing one annotation', () => {
 		const annotated = annotatedRules.flatMap((item) => annotationsForSentenceRule(item.id));
-		expect(annotated).toHaveLength(60);
+		expect(annotated).toHaveLength(85);
 		const unique = new Set(annotated.map((item) => item.id));
-		expect(unique.size).toBe(58);
+		expect(unique.size).toBe(83);
 		for (const item of annotatedRules)
 			expect(annotationsForSentenceRule(item.id), item.id).toHaveLength(item.examples.length);
 	});

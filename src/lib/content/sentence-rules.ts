@@ -81,6 +81,13 @@ export type SentenceRuleId =
 	| 'khabar-types'
 	| 'two-objects'
 	| 'agreement-plural'
+	// KB-05a groups, see sentence-rules-mood.ts.
+	| 'amr'
+	| 'an-li-nasb'
+	| 'lam-majzum'
+	| 'lan-mansub'
+	| 'af-al-khamsah'
+	| 'masdar-sarih'
 	// KB-05b groups, see sentence-rules-kb05b.ts.
 	| 'munada'
 	| 'taajjub'

@@ -70,7 +70,9 @@ function stage(
 									? { path: 'belajar/checkpoint-5/' as const, questionCount: 60 }
 									: number === 6
 										? { path: 'belajar/checkpoint-6/' as const, questionCount: 40 }
-										: {}),
+										: number === 7
+											? { path: 'belajar/checkpoint-7/' as const, questionCount: 40 }
+											: {}),
 			sources,
 			reviewStatus: 'draft'
 		},
@@ -227,6 +229,22 @@ export const roadmap: Roadmap = {
 			[step('step-u12', 'Uji membaca dokumen', ['lesson-u12-01'], ['CB-21', 'CB-24'], ['CB-21'])],
 			'Coba situasi baru',
 			['CB-21', 'CB-24']
+		),
+		stage(
+			7,
+			'Perintah dan modus muḍāri‘',
+			'Saya bisa memahami perintah dan larangan, dan membaca akhir muḍāri‘ setelah lam, lan, an dan lām kay.',
+			[
+				step('step-m7-amr', 'Perintah dan larangan', ['lesson-m7-01'], ['CB-27']),
+				step(
+					'step-m7-modus',
+					'Muḍāri‘ setelah lam, lan, an dan lām kay',
+					['lesson-m7-02'],
+					['CB-28']
+				)
+			],
+			'Perintah dan modus muḍāri‘',
+			['CB-27', 'CB-28']
 		)
 	],
 	branches: [

@@ -1486,6 +1486,90 @@
 			"useType": "rujukan-konsep",
 			"usedBy": ["/belajar/", "/kaidah/frasa/"],
 			"note": "Konsep bilangan tertib dan ungkapan jam. Pelajaran angka-waktu menulis contoh dan latihan sendiri; tidak ada teks halaman yang disalin. Pernyataan lisensi (license:ccby, versi 4.0) dibaca pada halaman. Metadata halaman juga memuat nama Joshua Halpern; perannya belum dipastikan, jadi tidak dicantumkan sebagai penulis. Pelajaran ini tampil di /belajar/angka-jam-hari-dan-bulan/ (rute dinamis /belajar/[slug]/); usedBy memakai /belajar/ karena pemeriksa hanya menerima rute statis."
+		},
+		{
+			"id": "wk-kataba",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/كتب",
+			"title": "Wiktionary: كتب",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-fataha",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/فتح",
+			"title": "Wiktionary: فتح",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-bana",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/بنى",
+			"title": "Wiktionary: بنى",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-baa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/باع",
+			"title": "Wiktionary: باع",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-jalasa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/جلس",
+			"title": "Wiktionary: جلس",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-qaraa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/قرأ",
+			"title": "Wiktionary: قرأ",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wp-ar-masdar-muawwal",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AF%D8%B1_%D9%85%D8%A4%D9%88%D9%84",
+			"title": "مصدر مؤول",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Huruf maṣdar أَنْ, أَنْ + muḍāri‘ ditafsirkan sebagai maṣdar, dan أَنْ tersembunyi setelah lām at-ta‘līl (KB-05a); tidak ada kalimat yang disalin."
 		}
 	]
 }

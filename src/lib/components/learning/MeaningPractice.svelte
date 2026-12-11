@@ -94,7 +94,7 @@
 	{#if interactive}
 		<div class="space-y-2">
 			<p class="text-base text-muted-foreground">
-				Soal {step + 1} dari {questions.length} · {current.context}
+				Soal {step + 1} dari {questions.length} · <MixedText text={current.context} />
 			</p>
 			<h4
 				id="{id}-prompt"
@@ -103,7 +103,7 @@
 				aria-describedby="{id}-word"
 				class="scroll-mt-24 font-semibold"
 			>
-				{current.prompt}
+				<MixedText text={current.prompt} />
 			</h4>
 			<div id="{id}-word"><ArabicText text={current.arabic} size="block" /></div>
 		</div>
@@ -131,7 +131,7 @@
 						bind:group={selected}
 						class="size-4 shrink-0 accent-primary"
 					/>
-					<span>{choice}</span>
+					<span><MixedText text={choice} /></span>
 				</label>
 			{/each}
 		</fieldset>
@@ -145,7 +145,7 @@
 					class="scroll-mt-24 font-semibold"
 				>
 					{selected === undefined ? 'Mari lihat polanya.' : correct ? 'Tepat.' : 'Belum tepat.'}
-					{current.choices[current.correct]}.
+					<MixedText text={current.choices[current.correct]} />.
 				</p>
 				<p id="{id}-reason"><MixedText text={current.reason} /></p>
 				<p class="text-sm text-muted-foreground">Draf · bersumber, belum ditinjau ustadz.</p>
@@ -197,17 +197,17 @@
 		<ol class="space-y-4">
 			{#each questions as question (question.arabic)}
 				<li class="space-y-2 border-t pt-4">
-					<p class="text-base text-muted-foreground">{question.context}</p>
-					<h4 class="font-semibold">{question.prompt}</h4>
+					<p class="text-base text-muted-foreground"><MixedText text={question.context} /></p>
+					<h4 class="font-semibold"><MixedText text={question.prompt} /></h4>
 					<ArabicText text={question.arabic} size="block" />
 					<ul class="list-disc ps-5">
-						{#each question.choices as choice (choice)}<li>{choice}</li>{/each}
+						{#each question.choices as choice (choice)}<li><MixedText text={choice} /></li>{/each}
 					</ul>
 					<details>
 						<summary class="min-h-11 cursor-pointer py-2 font-medium text-primary"
 							>Lihat alasan</summary
 						>
-						<p class="font-semibold">{question.choices[question.correct]}.</p>
+						<p class="font-semibold"><MixedText text={question.choices[question.correct]} />.</p>
 						<p><MixedText text={question.reason} /></p>
 						{#each question.sources as source (source.href)}
 							<a

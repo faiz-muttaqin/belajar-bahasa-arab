@@ -15,6 +15,7 @@
 		sentenceExtraRules
 	} from '#lib/content/sentence-rules-extended.js';
 	import { sentenceKb05bRules } from '#lib/content/sentence-rules-kb05b.js';
+	import { sentenceMoodRules } from '#lib/content/sentence-rules-mood.js';
 	import { sentenceRules as firstRules } from '#lib/content/sentence-rules.js';
 
 	/** The first G-04 release (basic) and the later groups; section numbers come from the data. */
@@ -24,14 +25,15 @@
 		`${numberOf(list[0]!.id)}–${numberOf(list[list.length - 1]!.id)}`;
 	const firstRange = rangeOf(firstRules);
 	const extraRange = rangeOf(sentenceExtraRules);
+	const moodRange = rangeOf(sentenceMoodRules);
 	const kbRange = rangeOf(sentenceKb05bRules);
-	const scopeText = `Bagian ${firstRange} memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan inna, serta هَلْ. Bagian ${extraRange} menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian fi‘il dengan pelaku jamak. Bagian ${kbRange} menambahkan seruan dengan يَا (munādā), ungkapan takjub (مَا أَفْعَلَ dan أَفْعِلْ بِ), dan isim tafḍīl (أَفْعَلُ مِنْ, الْأَكْبَرُ dan الْكُبْرَى, serta iḍāfah). Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat (belum untuk bagian ${kbRange}); contoh, penjelasan dan jawaban latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.`;
+	const scopeText = `Bagian ${firstRange} memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan inna, serta هَلْ. Bagian ${extraRange} menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian fi‘il dengan pelaku jamak. Bagian ${moodRange} menambahkan fi‘il amr, muḍāri‘ manṣūb setelah أَنْ dan lām kay, muḍāri‘ majzūm setelah لَمْ, muḍāri‘ manṣūb setelah لَنْ, al-af‘āl al-khamsah, serta maṣdar ṣarīḥ dan maṣdar mu’awwal. Bagian ${kbRange} menambahkan seruan dengan يَا (munādā), ungkapan takjub (مَا أَفْعَلَ dan أَفْعِلْ بِ), dan isim tafḍīl (أَفْعَلُ مِنْ, الْأَكْبَرُ dan الْكُبْرَى, serta iḍāfah). Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat (belum untuk bagian ${kbRange}); contoh, penjelasan dan jawaban latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.`;
 </script>
 
 <PageIntro
 	title="Susunan kalimat bahasa Arab"
 	section="kaidah"
-	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, kesesuaian fi'il, seruan dengan ya, ta'ajjub dan isim tafdil."
+	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, kesesuaian fi'il, perintah, muḍāri' manṣūb dan majzūm, af'al khamsah, maṣdar sarih, seruan dengan ya, ta'ajjub dan isim tafdil."
 >
 	{#snippet lead()}
 		<p>

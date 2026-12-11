@@ -18,7 +18,13 @@ const groups = [
 	['ism-istifham', 8],
 	['khabar-types', 5],
 	['two-objects', 2],
-	['agreement-plural', 4]
+	['agreement-plural', 4],
+	['amr', 4],
+	['an-li-nasb', 4],
+	['lam-majzum', 4],
+	['lan-mansub', 4],
+	['af-al-khamsah', 5],
+	['masdar-sarih', 4]
 ] as const;
 
 const word = (scope: Locator, text: string) =>
@@ -29,11 +35,11 @@ const overflow = (page: Page) =>
 		viewport: document.documentElement.clientWidth
 	}));
 
-test('G-04 shows nineteen sourced groups (sixteen with the word-role explorer), each with its limit, sources and word-role explorer', async ({
+test('G-04 shows twenty-five sourced groups (twenty-two with the word-role explorer), each with its limit, sources and word-role explorer', async ({
 	page
 }) => {
 	await page.goto(url);
-	await expect(page.locator('section[id] figure')).toHaveCount(73);
+	await expect(page.locator('section[id] figure')).toHaveCount(98);
 	for (const [id, count] of groups) {
 		const section = page.locator(`section#${id}`);
 		await expect(section.locator('figure'), id).toHaveCount(count);
@@ -44,7 +50,7 @@ test('G-04 shows nineteen sourced groups (sixteen with the word-role explorer), 
 		await expect(section.locator('[data-word-role-explorer]'), id).toHaveCount(1);
 	}
 	await expect(page.locator('[data-scope-note]')).toContainText('لَا larangan');
-	await expect(page.locator('nav[aria-label="Pilih kaidah kalimat"] a')).toHaveCount(19);
+	await expect(page.locator('nav[aria-label="Pilih kaidah kalimat"] a')).toHaveCount(25);
 });
 
 test('G-04 negation, lā and questions show the case or mood each rule teaches', async ({
@@ -258,11 +264,11 @@ test.describe('G-04 at 375 px with JavaScript', () => {
 test.describe('G-04 without JavaScript at 375 px', () => {
 	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
 
-	test('keeps all 73 cards, the steps and the exercises readable, with answers behind native details', async ({
+	test('keeps all 98 cards, the steps and the exercises readable, with answers behind native details', async ({
 		page
 	}) => {
 		await page.goto(url);
-		await expect(page.locator('section[id] figure')).toHaveCount(73);
+		await expect(page.locator('section[id] figure')).toHaveCount(98);
 		await expect(page.locator('[data-dissection]')).toHaveCount(13);
 		// No tap targets without JavaScript; the exercise says what to find and the answer is a details.
 		await expect(page.locator('[data-dissection] button')).toHaveCount(0);

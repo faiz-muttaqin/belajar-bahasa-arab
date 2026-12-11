@@ -95,6 +95,7 @@ export type RoleId =
 	| 'khabar-la'
 	| 'harf-nafi'
 	| 'harf-nahi'
+	| 'harf-nashb'
 	| 'harf-istifham'
 	| 'ism-istifham'
 	| 'maful-bih-kedua';
@@ -123,6 +124,7 @@ export const ROLE_LABELS: Record<RoleId, string> = {
 	'khabar-la': 'Khabar lā',
 	'harf-nafi': 'Harf nafi',
 	'harf-nahi': 'Harf nahi',
+	'harf-nashb': 'Harf naṣb',
 	'harf-istifham': 'Harf istifhām',
 	'ism-istifham': 'Ism istifhām',
 	'maful-bih-kedua': 'Maf‘ūl bih kedua',
@@ -173,6 +175,7 @@ export const ROLE_MEANINGS: Record<RoleId, string> = {
 	'khabar-la': 'khabar yang menyertai ism lā; tetap marfū‘',
 	'harf-nafi': 'huruf penolak (negasi)',
 	'harf-nahi': 'huruf larangan; ia menjazmkan muḍāri‘',
+	'harf-nashb': 'huruf yang menaṣabkan muḍāri‘ sesudahnya (di sini أَنْ dan lām kay)',
 	'harf-istifham': 'huruf yang membuat kalimat tanya ya atau tidak',
 	'ism-istifham': 'kata tanya berupa isim; tugasnya di kalimat dicatat sebagai peran lain',
 	'maful-bih-kedua': 'objek kedua dari fi‘il yang berobjek dua',

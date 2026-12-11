@@ -110,6 +110,64 @@ export const orderTasks: readonly OrderTask[] = [
 			'Dalam pola syarat dan jawāb yang sederhana, fi‘l asy-syarṭ dan jawābnya sama-sama majzūm karena إِنْ.'
 	},
 	{
+		id: 'kaidah-compose-kalimat-amr',
+		level: 'kalimat',
+		kaidahId: 'g04.amr',
+		source: { ruleId: 'amr', exampleId: 'am-iftahi-bab' },
+		instruction:
+			'Susun kalimat perintah kepada satu perempuan: fi‘il amr lebih dulu, lalu objeknya.',
+		reason:
+			'Amr membuka kalimat. Nūn pada تَفْتَحِينَ gugur sehingga menjadi اِفْتَحِي, dan objeknya manṣūb.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-an-li',
+		level: 'kalimat',
+		kaidahId: 'g04.an-li-nasb',
+		source: { ruleId: 'an-li-nasb', exampleId: 'an-jalasa-liyaqraa' },
+		instruction:
+			'Susun kalimat tujuan: fi‘il lampau, pelaku, lalu lām kay bersama muḍāri‘ manṣūb, lalu objeknya.',
+		reason:
+			'Lām kay melekat pada muḍāri‘ dan menaṣabkannya: لِيَقْرَأَ. Pelaku disebut sesudah fi‘il lampau, dan objek muḍāri‘ ada di akhir.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-lam',
+		level: 'kalimat',
+		kaidahId: 'g04.lam-majzum',
+		source: { ruleId: 'lam-majzum', exampleId: 'lm-lam-yabni-baytan' },
+		instruction: 'Susun kalimat penafian lampau: لَمْ, lalu muḍāri‘ majzūm, lalu objeknya.',
+		reason:
+			'لَمْ harus langsung mendahului muḍāri‘ yang dijazmkannya. Pada fi‘il nāqiṣ jazm tampak sebagai gugurnya yā’ akhir: يَبْنِ.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-lan',
+		level: 'kalimat',
+		kaidahId: 'g04.lan-mansub',
+		source: { ruleId: 'lan-mansub', exampleId: 'ln-lan-yabniya-baytan' },
+		instruction: 'Susun kalimat penafian masa depan: لَنْ, lalu muḍāri‘ manṣūb, lalu objeknya.',
+		reason:
+			'لَنْ harus langsung mendahului muḍāri‘ yang dinaṣabkannya. Pada fi‘il nāqiṣ yā’ akhir tetap dan berfatḥa: يَبْنِيَ.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-khamsah',
+		level: 'kalimat',
+		kaidahId: 'g04.af-al-khamsah',
+		source: { ruleId: 'af-al-khamsah', exampleId: 'kh-tullab-lan-yaktubu' },
+		instruction:
+			'Susun kalimat nominal dengan khabar berupa kalimat verbal: pelaku jamak, لَنْ, fi‘il khamsah, lalu keterangan tempat.',
+		reason:
+			'Setelah لَنْ nūn pada يَكْتُبُونَ gugur dan hasilnya يَكْتُبُوا. Pelaku jamak disebut lebih dulu sebagai mubtada’.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-masdar',
+		level: 'kalimat',
+		kaidahId: 'g04.masdar-sarih',
+		source: { ruleId: 'masdar-sarih', exampleId: 'ms-min-almuhimm-an-taktuba' },
+		instruction:
+			'Susun kalimat dengan maṣdar mu’awwal: khabar yang mendahului, lalu أَنْ, muḍāri‘ manṣūb dan objeknya.',
+		reason:
+			'مِنَ الْمُهِمِّ adalah khabar yang mendahului. أَنْ تَكْتُبَ الدَّرْسَ berfungsi sebagai mubtada’ yang diakhirkan dan dibaca seperti maṣdar.'
+	},
+	{
 		id: 'kaidah-compose-frasa-bilangan-urutan',
 		level: 'frasa',
 		kaidahId: 'g03.ordinal-numbers',

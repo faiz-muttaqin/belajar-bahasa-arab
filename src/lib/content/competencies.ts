@@ -56,7 +56,10 @@ function node(
 	};
 }
 
-/** Existing graph and lesson goals, rewritten in Indonesian; no new Arabic material. */
+/**
+ * Graph and lesson goals, written in Indonesian. The goals of CB-27 and CB-28 quote the particles
+ * they are about (لَا, لَمْ, لَنْ, أَنْ); no Arabic sentence or lesson text is added here.
+ */
 export const competencies: readonly Competency[] = [
 	node(
 		'CA-01',
@@ -253,6 +256,18 @@ export const competencies: readonly Competency[] = [
 		'Angka, jam, hari dan bulan',
 		'Saya bisa membaca angka 1 sampai 100, urutan, jam, nama hari dan nama bulan pada pesan pendek.',
 		prerequisites(['CB-25', 'CB-11'])
+	),
+	node(
+		'CB-27',
+		'Perintah dan larangan',
+		'Saya bisa mengenali dan memahami perintah (amr) serta larangan dengan لَا untuk laki-laki, perempuan dan jamak.',
+		prerequisites(['CB-14', 'CB-15'])
+	),
+	node(
+		'CB-28',
+		'Muḍāri‘ setelah partikel dan maṣdar ṣarīḥ',
+		'Saya bisa membaca akhir muḍāri‘ setelah لَمْ, لَنْ, أَنْ dan lām kay, termasuk saat nūn atau huruf ‘illah gugur, dan mengenali maṣdar ṣarīḥ dan أَنْ + fi‘il.',
+		prerequisites(['CB-15', 'CB-27'])
 	),
 	node(
 		'CR-01',
