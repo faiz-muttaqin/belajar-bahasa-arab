@@ -1,14 +1,14 @@
 import { readFile } from 'node:fs/promises';
 import { expect, test } from '@playwright/test';
 
-test('RM-03 prerenders all nine stages, 34 steps and 36 uniquely identified lesson links', async () => {
+test('RM-03 prerenders all ten stages, 36 steps and 38 uniquely identified lesson links', async () => {
 	const html = await readFile('build/belajar/index.html', 'utf8');
 	expect(html).toContain('<title>Peta belajar · Belajar Bahasa Arab</title>');
-	expect([...html.matchAll(/data-roadmap-stage="([^"]+)"/g)]).toHaveLength(9);
-	expect([...html.matchAll(/data-roadmap-step="([^"]+)"/g)]).toHaveLength(34);
+	expect([...html.matchAll(/data-roadmap-stage="([^"]+)"/g)]).toHaveLength(10);
+	expect([...html.matchAll(/data-roadmap-step="([^"]+)"/g)]).toHaveLength(36);
 	const ids = [...html.matchAll(/data-map-lesson="([^"]+)"/g)].map((match) => match[1]);
-	expect(ids).toHaveLength(36);
-	expect(new Set(ids).size).toBe(36);
+	expect(ids).toHaveLength(38);
+	expect(new Set(ids).size).toBe(38);
 	expect(html).toContain('Draf · bersumber, belum ditinjau ustadz');
 	expect(html).not.toContain('Belum dimulai');
 	expect(html).not.toContain('Anda di sini');
@@ -20,7 +20,7 @@ for (const width of [320, 390, 1440]) {
 		test('reads goals, prerequisites and sources through native disclosures', async ({ page }) => {
 			await page.goto('/belajar/');
 			await expect(page.getByRole('heading', { level: 1, name: 'Peta belajar' })).toBeVisible();
-			await expect(page.locator('[data-map-lesson]')).toHaveCount(36);
+			await expect(page.locator('[data-map-lesson]')).toHaveCount(38);
 			const step = page.locator('#step-u5');
 			await step.getByText('Tujuan dan rujukan', { exact: true }).click();
 			await expect(step.getByRole('list', { name: 'Tujuan langkah' })).toBeVisible();
@@ -48,7 +48,7 @@ test('RM-03 keeps planned branches and checkpoints informational and Iqra option
 	await page.goto('/belajar/');
 	await expect(page.locator('#branch-conversation')).toContainText('Direncanakan');
 	await expect(page.locator('#branch-conversation').getByRole('link')).toHaveCount(0);
-	await expect(page.getByRole('complementary', { name: /^Titik cek / })).toHaveCount(9);
+	await expect(page.getByRole('complementary', { name: /^Titik cek / })).toHaveCount(10);
 	await expect(
 		page.getByRole('complementary', { name: /^Titik cek / }).getByRole('button')
 	).toHaveCount(0);
