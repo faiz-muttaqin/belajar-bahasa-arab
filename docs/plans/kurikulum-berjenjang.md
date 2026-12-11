@@ -1,13 +1,13 @@
 # Kurikulum berjenjang L0 sampai L9
 
-**10 Desember 2026 · Rencana atas arahan pemilik · Sebagian diimplementasikan: KB-01 sampai KB-05 dan KB-09 sudah di main, KB-06, KB-07 dan KB-08 sedang dikerjakan**
+**Diperbarui 11 Desember 2026 · KB-01 sampai KB-05, KB-07 dan KB-09 sudah di `main`. KB-06 sedang dikerjakan dan pilot KB-08 sudah masuk `main`. KB-10 dan KB-11 masih direncanakan.**
 
 Pemilik meminta agar urutan dari buku pelajaran madrasah, perguruan tinggi dan pesantren dipakai sebagai kurikulum berjenjang yang bisa diikuti, contoh-contohnya diperluas, dan kursus di YouTube dipakai sebagai contoh cara mengajar. Rencana ini mengubah riset menjadi tugas.
 
 Dasar:
 
 - [Riset kurikulum madrasah, perguruan tinggi dan pesantren](../research/2026-12-09-kurikulum-bahasa-arab-madrasah-pt.md), terutama bagian 3 (progresi L0 sampai L9, titik cek, perkiraan jam) dan 4.5 (14 kekurangan berprioritas).
-- Riset kursus YouTube (dokumen menyusul di `docs/research/`), untuk teknik mengajar dan tautan pendamping per jenjang.
+- [Riset kursus YouTube](../research/2026-12-10-kursus-youtube-bahasa-arab.md), untuk teknik mengajar dan tautan pendamping per jenjang.
 - [Peta belajar](./peta-belajar.md) yang sudah ada (tahap, langkah, kompetensi, titik cek).
 - ADR-004 D-11 (keputusan pemilik 10 Desember 2026): jalur utama mengikuti jenjang L0 sampai L9.
 
@@ -26,12 +26,12 @@ Dasar:
 | L0      | Huruf, harakat, tasydid, tanwin, al-, hamzah washl         | Iqra (opsional)                 |
 | L1      | Kenal dan tunjuk: kata tunjuk, kata tanya, ḍamīr munfaṣil  | Tahap 1–2                       |
 | L2      | Frasa dan milik: na‘at, iḍāfah, ḍamīr muttaṣil, ḥarf jarr  | Tahap 2–3                       |
-| L3      | Angka, waktu dan rutinitas                                 | belum ada                       |
+| L3      | Angka, waktu dan rutinitas                                 | Tahap 3                         |
 | L4      | Kalimat verbal, negasi, perintah                           | Tahap 3–4                       |
 | L5      | Kalimat lanjut dan awal i‘rab: kāna, inna, maushūl, majhūl | Tahap 4–5                       |
-| L6      | Sharaf sistematis                                          | /kaidah/sharaf/, keluarga akar  |
-| L7      | Nahwu i‘rab                                                | /kaidah/ (sebagian)             |
-| L8      | Balāghah                                                   | belum ada                       |
+| L6      | Sharaf sistematis                                          | Tahap 8, keluarga akar          |
+| L7      | Nahwu i‘rab                                                | Tahap 9, peta i‘rab             |
+| L8      | Balāghah                                                   | Cabang Pendalaman (tasybīh)     |
 | L9      | Lanjutan opsional (‘arūḍ, fiqh al-lughah, tarjamah)        | belum ada                       |
 
 Titik cek dan perkiraan jam per jenjang memakai tabel 3.3 dan 3.4 riset, ditandai sebagai usulan dan asumsi.
@@ -50,6 +50,7 @@ Titik cek dan perkiraan jam per jenjang memakai tabel 3.3 dan 3.4 riset, ditanda
 | KB-08 | Balāghah (L8) dan pilihan lanjutan (L9) (kekurangan 13 dan 14)                                                                                                                                               | Rencana rinci dan pelajaran pertama balāghah                                                                                                                                 |
 | KB-09 | Pendamping eksternal: satu atau dua kursus YouTube atau sumber terbuka per jenjang, sebagai tautan saja                                                                                                      | Tautan per jenjang di halaman jenjang; tidak ada video, transkrip atau materi yang disalin                                                                                   |
 | KB-10 | Menyimak (kekurangan 3)                                                                                                                                                                                      | Rencana terpisah karena butuh audio yang ditinjau (AGENTS.md: audio statis yang sudah ditinjau). Sampai itu ada, jenjang mencatat menyimak sebagai celah dan menaut ke KB-09 |
+| KB-11 | [Sumber Belajar](#6-kb-11-sumber-belajar-per-jenjang) dari YouTube, buku madrasah dan perguruan tinggi                                                                                                       | Pengguna bisa menemukan sumber berdasarkan jenjang atau topik, membuka pelajaran terkait, dan menemukan kembali sumber dari pelajaran tersebut                               |
 
 KB-01 sampai KB-04 bisa dikerjakan paralel dengan batas file yang jelas. KB-05 sampai KB-09 menyusul.
 
@@ -68,3 +69,31 @@ Bila dua tugas menyentuh berkas yang sama, sesi yang belakangan menggabungkan `m
 - [Keluarga akar](./keluarga-akar.md): perluasan kosakata L6 lewat akar.
 - [Doa dan dzikir](./doa-dzikir.md): bacaan harian menjadi cabang opsional yang menaut ke keluarga akar.
 - [Kosakata MSA](./kosakata-msa-modern-dan-serapan.md): KB-03 memakai pola audit LM-02.
+
+## 6. KB-11 Sumber Belajar per jenjang
+
+Pendamping KB-09 sudah tersedia di panel pada kartu jenjang, sementara padanan buku dan mata kuliah masih tersebar di dokumen riset. KB-11 membuat padanan itu bisa ditelusuri dari situs. Pengguna yang memulai dari sebuah pelajaran bisa melihat rujukannya. Pengguna yang memulai dari sebuah bab buku, video atau topik kuliah bisa menemukan pelajaran dan latihan yang berkaitan.
+
+### Alur pengguna
+
+- **Peta Belajar** (`/belajar/`) tetap menjadi pintu masuk untuk belajar berurutan. Tambahkan tautan **Sumber Belajar** dekat pengantar peta. Dari kartu jenjang, tautkan ke sumber untuk jenjang tersebut. Di pelajaran yang sudah dipetakan, tampilkan bagian **Sumber terkait** dekat daftar rujukan pelajaran, dengan keterangan singkat topik yang dicakup.
+- **Sumber Belajar** (`/belajar/sumber/`) menyediakan pilihan **YouTube**, **Buku Madrasah** dan **Perguruan Tinggi**, lalu filter jenjang dan topik. Kartu menampilkan judul, asal, topik yang dipetakan, serta tautan **Buka pelajaran** dan **Buka sumber** bila URL publik tersedia. Jika belum ada pelajaran yang cocok, tampilkan keterangan itu di kartu. Daftar dasar dan tautan tetap bisa dibaca saat JavaScript mati.
+
+### Data dan bukti pemetaan
+
+- Gunakan satu data pemetaan untuk katalog, tautan dari jenjang, dan bagian sumber pada pelajaran. Gunakan ID sumber dari registry, ID jenjang, ID kompetensi atau pelajaran yang sudah ada, serta penunjuk sumber seperti bab, halaman, topik silabus atau video. Satu sumber boleh menaut ke beberapa pelajaran. Catat alasan setiap padanan dan tandai cakupan parsial jika hanya sebagian topik yang cocok.
+- Kartu **YouTube** mencantumkan kanal, playlist atau video, bahasa pengantar, dan tanggal pemeriksaan. Gunakan data KB-09 sebagai daftar awal. Tautan dibuka di situs penerbit. Bedakan pemeriksaan judul/deskripsi dari peninjauan isi video sebelum memberi label kecocokan untuk pelajaran tertentu.
+- Kartu **Buku Madrasah** mencantumkan penerbit, kelas, edisi, judul bab dan halaman bila sudah diperiksa. Kartu **Perguruan Tinggi** mencantumkan kampus, prodi, mata kuliah, semester, topik dan tautan RPS (Rencana Pembelajaran Semester) atau dokumen resmi bila tersedia. Pemetaan berlaku untuk topik yang ditunjuk, tanpa menyatakan kesetaraan satu jenjang dengan satu kelas atau semester.
+- Ikuti [kebijakan hak cipta](../data/copyright-policy.md) dan ADR-004 D-9/D-10. Buku, silabus dan video dipakai sebagai rujukan. Katalog menampilkan metadata dan tautan, sedangkan pelajaran dan latihan tetap berupa materi yang ditulis proyek. Catat bukti pemeriksaan dan batas penggunaan per sumber di registry.
+
+### Urutan pengerjaan
+
+1. **Pilot L3 dan L6.** Di L3, petakan topik jam pada bab **الساعة** dari buku Bahasa Arab MTs VIII edisi 2020 dan topik angka pada playlist **ABY Jilid 1** Santri Nabawi ke bagian yang sesuai di [Baca angka, jam, hari dan bulan](https://belajar-bahasa-arab.faizmuttaqin.com/belajar/angka-jam-hari-dan-bulan/). Di L6, uji padanan topik dari mata kuliah Sharaf prodi Tarjamah UIN Jakarta dengan pelajaran tashrif yang sudah ada. Periksa sumber primer dan padanan topik sebelum menerbitkan kartu.
+2. **Terbitkan halaman dan tautan dua arah.** Bangun halaman statis dari data pilot, tautkan dari peta dan pelajaran, serta gunakan entri KB-09 yang sudah ada untuk daftar YouTube. Pengguna bisa membagikan tautan ke kategori atau jenjang yang dituju.
+3. **Perluas bertahap.** Tambahkan buku jenjang lain dan silabus kampus setelah tiap padanan diperiksa. Dahulukan sumber yang mengarah ke pelajaran yang sudah bisa dikerjakan. Catat topik yang masih kosong sebagai bahan pekerjaan kurikulum berikutnya.
+
+### Kriteria selesai
+
+- Ketiga jenis sumber tampil di halaman pilot. Pengguna bisa menemukan contoh L3 lewat buku dan video, menemukan contoh L6 lewat mata kuliah, lalu membuka pelajaran dan kembali ke sumber dari pelajaran tersebut.
+- Filter jenjang dan topik menampilkan kartu yang sesuai dan memberi pesan bila hasil kosong. Tautan dari peta mengarah ke jenjang yang tepat. Periksa akses langsung ke halaman, daftar tanpa JavaScript, navigasi dengan keyboard, dan tampilan di ponsel serta desktop.
+- Uji data memeriksa ulang ID sumber, kompetensi dan pelajaran serta keterkaitan dua arah. Setiap entri pilot memiliki penunjuk bab, topik atau bagian yang bisa diperiksa, alasan pemetaan dan status pemeriksaan. Pemetaan yang belum ditinjau tetap ditandai sebagai usulan.
