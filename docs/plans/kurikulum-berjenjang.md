@@ -1,6 +1,6 @@
 # Kurikulum berjenjang L0 sampai L9
 
-**Diperbarui 11 Desember 2026 · KB-01 sampai KB-07 dan KB-09 sudah di `main`. Pilot KB-08 juga sudah masuk `main`. KB-10 dan KB-11 masih direncanakan.**
+**Diperbarui 11 Desember 2026 · KB-01 sampai KB-07 dan KB-09 sudah di `main`. Pilot KB-08 juga sudah masuk `main`. KB-10 masih direncanakan. Pilot KB-11 L3 dan L6 tersedia, perluasan padanan masih terbuka.**
 
 Pemilik meminta agar urutan dari buku pelajaran madrasah, perguruan tinggi dan pesantren dipakai sebagai kurikulum berjenjang yang bisa diikuti, contoh-contohnya diperluas, dan kursus di YouTube dipakai sebagai contoh cara mengajar. Rencana ini mengubah riset menjadi tugas.
 
@@ -73,6 +73,8 @@ Bila dua tugas menyentuh berkas yang sama, sesi yang belakangan menggabungkan `m
 ## 6. KB-11 Sumber Belajar per jenjang
 
 Pendamping KB-09 sudah tersedia di panel pada kartu jenjang, sementara padanan buku dan mata kuliah masih tersebar di dokumen riset. KB-11 membuat padanan itu bisa ditelusuri dari situs. Pengguna yang memulai dari sebuah pelajaran bisa melihat rujukannya. Pengguna yang memulai dari sebuah bab buku, video atau topik kuliah bisa menemukan pelajaran dan latihan yang berkaitan.
+
+Pilot tersedia di halaman `belajar/sumber/`. L3 memetakan jam dari buku MTs dan angka dari judul episode Santri Nabawi. L6 memetakan bentuk bertambah dan jenis kata turunan dari panduan kuliah Sharaf. Daftar awal memakai tautan KB-09. Padanan ditampilkan sebagai usulan.
 
 ### Alur pengguna
 
