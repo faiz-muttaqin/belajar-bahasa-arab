@@ -72,7 +72,9 @@ function stage(
 										? { path: 'belajar/checkpoint-6/' as const, questionCount: 40 }
 										: number === 7
 											? { path: 'belajar/checkpoint-7/' as const, questionCount: 40 }
-											: {}),
+											: number === 9
+												? { path: 'belajar/checkpoint-9/' as const, questionCount: 40 }
+												: {}),
 			sources,
 			reviewStatus: 'draft'
 		},
@@ -89,6 +91,7 @@ const referenceLinks = [
 	{ path: 'kaidah/kalimat/', label: 'Kalimat' },
 	{ path: 'kaidah/klausa/', label: 'Klausa' },
 	{ path: 'kaidah/praktik/', label: 'Praktik kaidah' },
+	{ path: 'kaidah/peta-irab/', label: 'Peta i‘rab' },
 	{ path: 'kaidah/nisbah/', label: 'Nisbah · istilah formal' },
 	{ path: 'rujukan/', label: 'Jenis kata' },
 	{ path: 'kosakata/', label: 'Kosakata' }
@@ -245,6 +248,22 @@ export const roadmap: Roadmap = {
 			],
 			'Perintah dan modus muḍāri‘',
 			['CB-27', 'CB-28']
+		),
+		stage(
+			9,
+			'Nahwu i‘rab',
+			'Saya bisa menempatkan kata pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru.',
+			[
+				step(
+					'step-i9-peta',
+					'Peta i‘rab: marfū‘āt, manṣūbāt, majrūrāt dan tawābi‘',
+					['lesson-i9-01'],
+					['CB-40']
+				),
+				step('step-i9-irab', 'I‘rab kalimat baru dengan alasan', ['lesson-i9-02'], ['CB-41'])
+			],
+			'I‘rab kalimat baru',
+			['CB-40', 'CB-41']
 		)
 	],
 	branches: [

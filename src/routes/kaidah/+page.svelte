@@ -151,6 +151,17 @@
 		<strong class="group-hover:text-primary">Latihan menyusun</strong>
 		<span class="text-sm text-muted-foreground">Frasa, kalimat, klausa, lalu paragraf pendek.</span>
 	</a>
+	<a
+		href={resolve('kaidah/peta-irab/')}
+		aria-label="Peta i‘rab: marfū‘āt, manṣūbāt, majrūrāt dan tawābi‘"
+		class="group flex min-h-32 flex-col gap-2 rounded-xl border bg-card p-4 hover:border-primary"
+	>
+		<span class="text-xs font-semibold text-muted-foreground">Rujukan · I‘rab</span>
+		<strong class="group-hover:text-primary">Peta i‘rab</strong>
+		<span class="text-sm text-muted-foreground"
+			>Yang marfū‘, manṣūb, majrūr dan tābi‘, dengan tautan ke kaidahnya.</span
+		>
+	</a>
 </nav>
 
 <JenjangKaidahList groups={data.kaidahLevels} />

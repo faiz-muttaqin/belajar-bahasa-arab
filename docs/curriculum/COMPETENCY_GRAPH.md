@@ -81,6 +81,8 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-26 | Angka, jam, hari dan bulan                     | ʿadad, ʿadad tartībī, sāʿah, ayyām al-usbūʿ, shuhūr                                    | B         | KB-02 (L3)          | none               | CB-25, CB-11        | none     | KB-02                          |
 | CB-27 | Perintah dan larangan                          | fiʿl al-amr, lā an-nāhiyah, bināʾ al-amr                                               | B         | KB-05a (L4)         | none               | CB-14, CB-15        | none     | KB-05a                         |
 | CB-28 | Muḍāriʿ setelah partikel, maṣdar ṣarīḥ         | lam, lan, an, lām kay, al-afʿāl al-khamsah, maṣdar ṣarīḥ, maṣdar muʾawwal              | B         | KB-05a (L4)         | none               | CB-15, CB-27        | none     | KB-05a                         |
+| CB-40 | Peta i‘rab                                     | marfūʿāt, manṣūbāt, majrūrāt, tawābiʿ                                                  | B         | KB-07b (L7)         | none               | CB-06, CB-09, CB-14 | none     | KB-07b                         |
+| CB-41 | Iʿrāb kalimat baru dengan alasan               | iʿrāb, ʿalāmah, sabab                                                                  | B         | KB-07b (L7)         | none               | CB-40, CB-28        | none     | KB-07b                         |
 | CR-01 | Tabel tashrif istilahi                         | tashrif istilahi                                                                       | reference | reference           | none               | CB-15               | CB-18    | R-02 (enam bab dasar tersedia) |
 | CR-02 | Tabel jenis ḥarf                               | ḥarf jarr, ʿaṭf, nafy, ...                                                             | reference | reference           | none               | CB-07               | CB-16    | R-01                           |
 | CR-03 | Iʿrāb: empat keadaan akhir kata                | rafʿ, naṣb, jarr, jazm                                                                 | reference | reference           | none               | CB-06, CB-14, CB-16 | none     | none                           |
@@ -106,6 +108,7 @@ Unit order follows ADR-004 D-4. Can-do goals are drafts; outcomes and evidence p
 | KB-02 (L1)  | CB-25                          | Not in D-4 (KB-02)                             | "Saya bisa memahami pertanyaan tentang tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh." |
 | KB-02 (L3)  | CB-26                          | Not in D-4 (KB-02)                             | "Saya bisa membaca angka, jam, hari dan bulan pada pesan pendek."                                                                   |
 | KB-05a (L4) | CB-27, CB-28                   | Not in D-4 (KB-05a)                            | "Saya bisa memahami perintah dan larangan, dan membaca akhir muḍāri‘ setelah lam, lan, an dan lām kay."                             |
+| KB-07b (L7) | CB-40, CB-41                   | Not in D-4 (KB-07b)                            | "Saya bisa menempatkan kata benda pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru."                       |
 | Reference   | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                   |
 | Jalur A     | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                            |
 
@@ -328,6 +331,11 @@ Every edge with its reason. Hard edges also state why the next activity is impos
 | CB-15 | CB-27 | soft     | The command and the prohibition are read against the past and the non-past forms.                                    |
 | CB-15 | CB-28 | soft     | The mood after lam, lan, an and lām kay is read on a non-past verb.                                                  |
 | CB-27 | CB-28 | soft     | The jazm sign of a verb is first met in the command and the prohibition (lā nāhiyah).                                |
+| CB-06 | CB-40 | soft     | The nominal sentence gives mubtada’ and khabar, the first marfū‘ pair in the map.                                    |
+| CB-09 | CB-40 | soft     | Iḍāfah gives the muḍāf ilaih, a majrūr of the map.                                                                   |
+| CB-14 | CB-40 | soft     | The verbal sentence gives fā‘il and maf‘ūl bih, the first marfū‘ and manṣūb of the map.                              |
+| CB-40 | CB-41 | soft     | The map of groups is known before each word is given a case and a reason.                                            |
+| CB-28 | CB-41 | soft     | The mood of the muḍāri‘ after lam, lan and an is one of the cases to be explained.                                   |
 | CB-15 | CR-01 | soft     | A tashrif table is reference for forms already understood (research doc §6.1a).                                      |
 | CB-18 | CR-01 | optional | Root awareness helps but is not needed to use the table.                                                             |
 | CB-07 | CR-02 | soft     | At least one ḥarf type is understood in context.                                                                     |

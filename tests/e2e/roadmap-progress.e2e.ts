@@ -208,7 +208,7 @@ test('RM-04 disabled IndexedDB leaves static roadmap and lessons accessible', as
 		'Penyimpanan di perangkat ini tidak tersedia'
 	);
 	await expect(page.getByRole('button', { name: 'Saya sudah bisa, lewati' })).toHaveCount(0);
-	await expect(page.locator('[data-map-lesson]')).toHaveCount(33);
+	await expect(page.locator('[data-map-lesson]')).toHaveCount(35);
 	await page.locator('#step-u1 [data-map-lesson]').click();
 	await expect(page).toHaveURL(/\/belajar\/kata-inti-shalat\/$/);
 });
