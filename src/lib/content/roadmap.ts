@@ -13,6 +13,11 @@ const mapSource: RoadmapSource = {
 	usageType: 'independent-original'
 };
 const sources = [mapSource, competencySources.lessons];
+const balaghahSource: RoadmapSource = {
+	label: 'Rencana balāghah (KB-08) · cabang Pendalaman, L8',
+	href: 'https://github.com/faiz-muttaqin/belajar-bahasa-arab/blob/main/docs/plans/balaghah.md',
+	usageType: 'independent-original'
+};
 const byId = new Map(competencies.map((competency) => [competency.id, competency]));
 
 function step(
@@ -97,7 +102,12 @@ const tasyahudLinks = [
 	{ path: 'belajar/varian-tasyahud/', label: 'Latihan varian tasyahud' },
 	{ path: 'rujukan/bacaan-shalat/', label: 'Rujukan bacaan shalat' }
 ] as const satisfies readonly { path: Path; label: string }[];
-export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks].map((link) => link.path);
+const balaghahLinks = [
+	{ path: 'belajar/balaghah-tasybih/', label: 'Balāghah: tasybīh (BL-01)' }
+] as const satisfies readonly { path: Path; label: string }[];
+export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks, ...balaghahLinks].map(
+	(link) => link.path
+);
 export type RoadmapReferencePath = (typeof roadmapReferencePaths)[number];
 
 export const roadmap: Roadmap = {
@@ -290,6 +300,18 @@ export const roadmap: Roadmap = {
 			status: 'available',
 			links: referenceLinks,
 			sources,
+			reviewStatus: 'draft'
+		},
+		{
+			id: 'branch-balaghah',
+			stageId: 'stage-7',
+			title: 'Pendalaman: balāghah',
+			canDo:
+				'Saya bisa menunjuk unsur tasybīh pada kalimat pendek dan menjelaskan maknanya dengan kata sendiri. Pelajaran pertama dari rencana balāghah (jenjang L8); bukan bagian jalur utama.',
+			competencyIds: [],
+			status: 'available',
+			links: balaghahLinks,
+			sources: [balaghahSource, ...sources],
 			reviewStatus: 'draft'
 		}
 	]

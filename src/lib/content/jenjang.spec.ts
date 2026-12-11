@@ -82,6 +82,13 @@ describe('KB-01 definisi jenjang', () => {
 		// KB-02 mengisi L3 dengan langkah angka, jam, hari dan bulan.
 		expect(used.has('L3')).toBe(true);
 	});
+
+	it('menaruh balāghah di cabang Pendalaman L8 sementara jalur utama belum punya langkah L8', () => {
+		expect(new Set(Object.values(stepLevels)).has('L8')).toBe(false);
+		expect(branchLevels['branch-balaghah']).toBe('L8');
+		expect(mappingNotes['branch-balaghah']).toContain('cabang Pendalaman');
+		expect(levelById.get('L8')!.plannedBy).toBe('KB-08');
+	});
 });
 
 /** Setiap kunci terpetakan, tidak ada kunci yatim, dan semua nilai adalah jenjang yang sah. */

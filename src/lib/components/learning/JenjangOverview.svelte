@@ -8,6 +8,7 @@
 		mappingAssumption,
 		msaTopicLevels,
 		stepLevels,
+		branchLevels,
 		vocabularyCollectionLevels
 	} from '#lib/content/jenjang-map.js';
 	import { companionLevelNotes, companionsFor } from '#lib/content/jenjang-companions.js';
@@ -24,6 +25,9 @@
 	const steps = $derived(roadmap.stages.flatMap((stage) => stage.steps));
 	function stepsAt(level: LevelId) {
 		return steps.filter((step) => stepLevels[step.id] === level);
+	}
+	function branchesAt(level: LevelId) {
+		return roadmap.branches.filter((branch) => branchLevels[branch.id] === level);
 	}
 	function kaidahCount(level: LevelId) {
 		return Object.values(kaidahLevels).filter((value) => value === level).length;
@@ -93,10 +97,23 @@
 				</div>
 				{#if !levelSteps.length}
 					<p class="text-base text-muted-foreground" data-jenjang-empty={level.id}>
-						Belum ada langkah di peta{level.plannedBy
+						Belum ada langkah di jalur utama{level.plannedBy
 							? `; direncanakan lewat ${level.plannedBy}`
 							: '; tidak diusulkan untuk jalur utama'}.
 					</p>
+				{/if}
+				{#if branchesAt(level.id).length}
+					<ul class="space-y-1 text-base" data-jenjang-branches={level.id}>
+						{#each branchesAt(level.id) as branch (branch.id)}
+							<li>
+								Cabang Pendalaman:
+								<a
+									href="#{branch.id}"
+									class="inline-flex min-h-11 items-center text-primary underline">{branch.title}</a
+								>
+							</li>
+						{/each}
+					</ul>
 				{/if}
 				<details class="rounded-lg border px-3 py-1">
 					<summary class="min-h-11 cursor-pointer py-2 font-medium"
