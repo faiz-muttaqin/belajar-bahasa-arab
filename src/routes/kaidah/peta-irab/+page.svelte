@@ -23,8 +23,10 @@
 
 <div class="mt-8 max-w-4xl space-y-10" id="peta-irab">
 	<p class="text-base text-muted-foreground" data-irab-map-note>
-		Draf dan belum ditinjau ustadz. Contoh kalimat ditulis untuk situs ini; Al-Ājurrūmiyyah dikutip
-		hanya untuk daftar dan istilahnya. Latihan memakai peta ini ada di
+		Draf dan belum ditinjau ustadz. Contoh kalimat ditulis untuk situs ini; Al-Ājurrūmiyyah (<a
+			href="https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A2%D8%AC%D8%B1%D9%88%D9%85%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%86%D8%AD%D9%88"
+			class="underline">Wikisource Arab</a
+		>) dikutip hanya untuk daftar dan istilahnya. Latihan memakai peta ini ada di
 		<a href={resolve('belajar/')} class="underline">peta belajar, Tahap 9</a>.
 	</p>
 	<nav aria-label="Kelompok peta i‘rab" class="flex flex-wrap gap-2">
@@ -42,7 +44,7 @@
 			<h2 id="{group.id}-title" class="text-2xl font-semibold">
 				<MixedText text={group.title} />
 			</h2>
-			<p><ArabicText text={group.term} size="block" /></p>
+			<ArabicText text={group.term} size="block" />
 			<p class="max-w-[68ch] text-muted-foreground"><MixedText text={group.summary} /></p>
 			<ul class="space-y-4">
 				{#each group.items as item (item.id)}

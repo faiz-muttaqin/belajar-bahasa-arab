@@ -182,6 +182,10 @@ test.describe('KB-07b on a phone', () => {
 				practice.getByRole('heading', { name: lesson.firstPrompt, exact: true })
 			).toBeVisible();
 			await expect(practice.locator('p[lang="ar"]').first()).toHaveAttribute('dir', 'rtl');
+
+			await practice.getByRole('radio', { name: lesson.firstChoice, exact: true }).check();
+			await check.tap();
+			await expect(practice.getByText(/^Tepat\./)).toBeVisible();
 			await noOverflow(page);
 		});
 	}

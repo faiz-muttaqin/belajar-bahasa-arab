@@ -21,6 +21,7 @@ export const irabSources = {
 	madinah5: madinah(5, 'Iḍāfah'),
 	madinah9: madinah(9, 'Na‘t'),
 	madinah36: madinah(36, 'Declension of the Present Verb'),
+	madinah55: madinah(55, 'The dual'),
 	madinah56: madinah(56, 'The sound masculine plural'),
 	madinah57: madinah(57, 'The six nouns'),
 	madinah58: madinah(58, 'The nominal sentence'),
@@ -79,8 +80,7 @@ export const petaIrabMeaningQuestions: MeaningPractice = [
 		['Manṣūbāt (yang dinaṣabkan)', 'Majrūrāt (yang dijarrkan)', 'Marfū‘āt (yang dirafa‘kan)'],
 		2,
 		'الْبَابُ adalah mubtada’ dan berstatus marfū‘ (tanda ḍamma), jadi masuk marfū‘āt. Ia bukan manṣūbāt dan majrūrāt: ia pokok pembicaraan di awal kalimat nominal.',
-		'ajurrumiyyah',
-		'madinah58'
+		'ajurrumiyyah'
 	),
 	question(
 		'i9-peta-kelompok-3',
@@ -126,7 +126,7 @@ export const petaIrabMeaningQuestions: MeaningPractice = [
 		'Kaidah mana yang menjelaskan kata yang diberi tanda « » (kedudukan atau tanda i‘rab-nya)?',
 		['Munādā', 'Inna dan saudaranya', 'Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih'],
 		0,
-		'طَالِبُ berfungsi sebagai munādā. Yang menjelaskannya adalah kaidah “Munādā”: munādā mufrad berstatus mabnī pada ḍamma di tempat naṣb. “Inna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya manṣūb dan khabar-nya marfū‘. “Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih” juga tidak: kaidah itu mengatur bahwa fā‘il marfū‘ dan maf‘ūl bih manṣūb.',
+		'طَالِبُ berfungsi sebagai munādā. Yang menjelaskannya adalah kaidah “Munādā”: munādā mufrad ‘alam dan nakirah maqṣūdah mabnī pada ḍamma, sedangkan nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb. “Inna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya manṣūb dan khabar-nya marfū‘. “Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih” juga tidak: kaidah itu mengatur bahwa fā‘il marfū‘ dan maf‘ūl bih manṣūb.',
 		'ajurrumiyyah'
 	),
 	question(
@@ -135,9 +135,9 @@ export const petaIrabMeaningQuestions: MeaningPractice = [
 		'Peta i‘rab: tawābi‘',
 		'كَتَبَ الْمُعَلِّمُ دَرْسًا «جَدِيدًا».',
 		'Jenis tābi‘ apa kata yang diberi tanda « » ini?',
-		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Muḍāf ilaih'],
+		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Tawkīd (penegasan)'],
 		0,
-		'جَدِيدًا adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status manṣūb. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Muḍāf ilaih” salah karena kata ini adalah na‘t.',
+		'جَدِيدًا adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status manṣūb. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Tawkīd (penegasan)” salah karena kata ini adalah na‘t.',
 		'ajurrumiyyah',
 		'madinah9'
 	),
@@ -147,9 +147,9 @@ export const petaIrabMeaningQuestions: MeaningPractice = [
 		'Peta i‘rab: tawābi‘',
 		'قَرَأَ الطَّالِبُ الْكِتَابَ وَ«الدَّرْسَ».',
 		'Jenis tābi‘ apa kata yang diberi tanda « » ini?',
-		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Muḍāf ilaih'],
+		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Tawkīd (penegasan)'],
 		1,
-		'الدَّرْسَ adalah tābi‘ (ma‘ṭūf): ia dihubungkan oleh huruf وَ ke kata sebelumnya, dan mengikuti status manṣūb. Pilihan “Na‘t (sifat)” dan “Muḍāf ilaih” salah karena kata ini adalah ma‘ṭūf.',
+		'الدَّرْسَ adalah tābi‘ (ma‘ṭūf): ia dihubungkan oleh huruf وَ ke kata sebelumnya, dan mengikuti status manṣūb. Pilihan “Na‘t (sifat)” dan “Tawkīd (penegasan)” salah karena kata ini adalah ma‘ṭūf.',
 		'ajurrumiyyah'
 	)
 ];
@@ -203,8 +203,7 @@ export const irabMeaningQuestions: MeaningPractice = [
 		],
 		1,
 		'الْبَيْتِ adalah majrūr oleh ḥarf jarr: ia didahului ḥarf jarr فِي. Statusnya majrūr dengan tanda kasra. Pilihan “Marfū‘ (ḍamma) · fā‘il” dan “Manṣūb (fatḥa) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
-		'ajurrumiyyah',
-		'madinah5'
+		'ajurrumiyyah'
 	),
 	question(
 		'i9-irab-4',
@@ -287,8 +286,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		['Marfū‘āt (yang dirafa‘kan)', 'Majrūrāt (yang dijarrkan)', 'Manṣūbāt (yang dinaṣabkan)'],
 		1,
 		'الْحَقِيبَةِ adalah majrūr oleh ḥarf jarr dan berstatus majrūr (tanda kasra), jadi masuk majrūrāt. Ia bukan marfū‘āt dan manṣūbāt: ia didahului ḥarf jarr فِي.',
-		'ajurrumiyyah',
-		'madinah5'
+		'ajurrumiyyah'
 	),
 	question(
 		'peta-kelompok-4',
@@ -334,8 +332,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		['Marfū‘āt (yang dirafa‘kan)', 'Manṣūbāt (yang dinaṣabkan)', 'Majrūrāt (yang dijarrkan)'],
 		2,
 		'بَيْتِ adalah majrūr sekaligus muḍāf dan berstatus majrūr (tanda kasra), jadi masuk majrūrāt. Ia bukan marfū‘āt dan manṣūbāt: ia didahului ḥarf jarr فِي dan diberi iḍāfah ke أَبِيهِ.',
-		'ajurrumiyyah',
-		'madinah5'
+		'ajurrumiyyah'
 	),
 	question(
 		'peta-kelompok-8',
@@ -346,8 +343,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		['Majrūrāt (yang dijarrkan)', 'Marfū‘āt (yang dirafa‘kan)', 'Manṣūbāt (yang dinaṣabkan)'],
 		0,
 		'الْمَدْرَسَةِ adalah majrūr oleh ḥarf jarr dan berstatus majrūr (tanda kasra), jadi masuk majrūrāt. Ia bukan marfū‘āt dan manṣūbāt: ia didahului ḥarf jarr فِي.',
-		'ajurrumiyyah',
-		'madinah5'
+		'ajurrumiyyah'
 	),
 	question(
 		'peta-kaidah-1',
@@ -395,9 +391,8 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Kaidah mana yang menjelaskan kata yang diberi tanda « » (kedudukan atau tanda i‘rab-nya)?',
 		['Mutsanna dan jamak mudzakkar sālim', 'Kāna dan saudaranya', 'Munādā'],
 		0,
-		'عِشْرِينَ berfungsi sebagai maf‘ūl bih. Yang menjelaskannya adalah kaidah “Mutsanna dan jamak mudzakkar sālim”: mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab. “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad berstatus mabnī pada ḍamma di tempat naṣb.',
-		'ajurrumiyyah',
-		'madinah56'
+		'عِشْرِينَ berfungsi sebagai maf‘ūl bih. Yang menjelaskannya adalah kaidah “Mutsanna dan jamak mudzakkar sālim”: mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab, dan عِشْرُونَ serta saudaranya diperlakukan seperti jamak mudzakkar sālim (mulḥaq). “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad ‘alam dan nakirah maqṣūdah mabnī pada ḍamma, sedangkan nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb.',
+		'ajurrumiyyah'
 	),
 	question(
 		'peta-kaidah-5',
@@ -408,8 +403,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		['Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih', 'Mubtada’ dan khabar', 'Ḥāl'],
 		1,
 		'الْبَابُ berfungsi sebagai mubtada’. Yang menjelaskannya adalah kaidah “Mubtada’ dan khabar”: mubtada’ dan khabar sama-sama marfū‘. “Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih” tidak berlaku di sini: kaidah itu mengatur bahwa fā‘il marfū‘ dan maf‘ūl bih manṣūb. “Ḥāl” juga tidak: kaidah itu mengatur bahwa ḥāl adalah isim nakirah manṣūb yang menjelaskan keadaan.',
-		'ajurrumiyyah',
-		'madinah58'
+		'ajurrumiyyah'
 	),
 	question(
 		'peta-kaidah-6',
@@ -431,7 +425,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Kaidah mana yang menjelaskan kata yang diberi tanda « » (kedudukan atau tanda i‘rab-nya)?',
 		['Mutsanna dan jamak mudzakkar sālim', 'Kāna dan saudaranya', 'Munādā'],
 		0,
-		'الْمُعَلِّمُونَ berfungsi sebagai mubtada’. Yang menjelaskannya adalah kaidah “Mutsanna dan jamak mudzakkar sālim”: mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab. “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad berstatus mabnī pada ḍamma di tempat naṣb.',
+		'الْمُعَلِّمُونَ berfungsi sebagai mubtada’. Yang menjelaskannya adalah kaidah “Mutsanna dan jamak mudzakkar sālim”: mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab, dan عِشْرُونَ serta saudaranya diperlakukan seperti jamak mudzakkar sālim (mulḥaq). “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad ‘alam dan nakirah maqṣūdah mabnī pada ḍamma, sedangkan nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb.',
 		'ajurrumiyyah',
 		'madinah56'
 	),
@@ -456,7 +450,7 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Kaidah mana yang menjelaskan kata yang diberi tanda « » (kedudukan atau tanda i‘rab-nya)?',
 		['Kāna dan saudaranya', 'Munādā', 'Lā nāfiyah li-l-jins'],
 		2,
-		'لَا berfungsi sebagai ḥarf nafi li-l-jins. Yang menjelaskannya adalah kaidah “Lā nāfiyah li-l-jins”: isim nakirah sesudah لَا manṣūb tanpa tanwin. “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad berstatus mabnī pada ḍamma di tempat naṣb.',
+		'لَا berfungsi sebagai ḥarf nafi li-l-jins. Yang menjelaskannya adalah kaidah “Lā nāfiyah li-l-jins”: isim nakirah sesudah لَا manṣūb tanpa tanwin. “Kāna dan saudaranya” tidak berlaku di sini: kaidah itu mengatur bahwa ism-nya marfū‘ dan khabar-nya manṣūb. “Munādā” juga tidak: kaidah itu mengatur bahwa munādā mufrad ‘alam dan nakirah maqṣūdah mabnī pada ḍamma, sedangkan nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb.',
 		'ajurrumiyyah',
 		'madinah61'
 	),
@@ -466,9 +460,9 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Peta i‘rab: tawābi‘',
 		'جَلَسَ الطَّالِبُ وَ«الْمُعَلِّمُ» فِي الصَّفِّ.',
 		'Jenis tābi‘ apa kata yang diberi tanda « » ini?',
-		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Muḍāf ilaih'],
+		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Tawkīd (penegasan)'],
 		1,
-		'الْمُعَلِّمُ adalah tābi‘ (ma‘ṭūf): ia dihubungkan oleh huruf وَ ke kata sebelumnya, dan mengikuti status marfū‘. Pilihan “Na‘t (sifat)” dan “Muḍāf ilaih” salah karena kata ini adalah ma‘ṭūf.',
+		'الْمُعَلِّمُ adalah tābi‘ (ma‘ṭūf): ia dihubungkan oleh huruf وَ ke kata sebelumnya, dan mengikuti status marfū‘. Pilihan “Na‘t (sifat)” dan “Tawkīd (penegasan)” salah karena kata ini adalah ma‘ṭūf.',
 		'ajurrumiyyah'
 	),
 	question(
@@ -477,9 +471,9 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Peta i‘rab: tawābi‘',
 		'الطَّالِبُ «الْكَبِيرُ» فِي الْبَيْتِ.',
 		'Jenis tābi‘ apa kata yang diberi tanda « » ini?',
-		['‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Muḍāf ilaih', 'Na‘t (sifat)'],
+		['‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Tawkīd (penegasan)', 'Na‘t (sifat)'],
 		2,
-		'الْكَبِيرُ adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status marfū‘. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Muḍāf ilaih” salah karena kata ini adalah na‘t.',
+		'الْكَبِيرُ adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status marfū‘. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Tawkīd (penegasan)” salah karena kata ini adalah na‘t.',
 		'ajurrumiyyah',
 		'madinah9'
 	),
@@ -489,9 +483,9 @@ export const petaCheckpointQuestions: MeaningPractice = [
 		'Peta i‘rab: tawābi‘',
 		'كَتَبْتُ فِي الدَّفْتَرِ «الْجَدِيدِ».',
 		'Jenis tābi‘ apa kata yang diberi tanda « » ini?',
-		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Muḍāf ilaih'],
+		['Na‘t (sifat)', '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'Tawkīd (penegasan)'],
 		0,
-		'الْجَدِيدِ adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status majrūr. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Muḍāf ilaih” salah karena kata ini adalah na‘t.',
+		'الْجَدِيدِ adalah tābi‘ (na‘t): ia kata sifat yang mengikuti kata yang diterangkannya tanpa huruf penghubung, dan mengikuti status majrūr. Pilihan “‘Aṭf (ma‘ṭūf dengan huruf penghubung)” dan “Tawkīd (penegasan)” salah karena kata ini adalah na‘t.',
 		'ajurrumiyyah',
 		'madinah9'
 	)
@@ -558,7 +552,7 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		'Apa i‘rab kata yang diberi tanda « » pada kalimat ini?',
 		['Majrūr (kasra) · muḍāf ilaih', 'Marfū‘ (ḍamma) · fā‘il', 'Manṣūb (fatḥa) · maf‘ūl bih'],
 		0,
-		'الْمَدْرَسَةِ adalah muḍāf ilaih: ia isim yang dimiliki dan mengikuti muḍāf. Statusnya majrūr dengan tanda kasra. Pilihan “Marfū‘ (ḍamma) · fā‘il” dan “Manṣūb (fatḥa) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
+		'الْمَدْرَسَةِ adalah muḍāf ilaih: ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah). Statusnya majrūr dengan tanda kasra. Pilihan “Marfū‘ (ḍamma) · fā‘il” dan “Manṣūb (fatḥa) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
 		'ajurrumiyyah',
 		'madinah5'
 	),
@@ -575,8 +569,7 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		],
 		1,
 		'كَبِيرٌ adalah khabar: ia kabar tentang الْبَابُ dan nakirah. Statusnya marfū‘ dengan tanda tanwin ḍamm. Pilihan “Manṣūb (tanwin fatḥ) · maf‘ūl bih” dan “Majrūr (tanwin kasr) · majrūr oleh ḥarf jarr” salah karena kata ini marfū‘, bukan manṣūb dan majrūr.',
-		'ajurrumiyyah',
-		'madinah58'
+		'ajurrumiyyah'
 	),
 	question(
 		'irab-6',
@@ -591,8 +584,7 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		],
 		2,
 		'كِتَابُ adalah mubtada’ sekaligus muḍāf: ia pokok kalimat dan diberi iḍāfah ke الطَّالِبِ, sehingga tidak bertanwin. Statusnya marfū‘ dengan tanda ḍamma. Pilihan “Manṣūb (fatḥa) · maf‘ūl bih” dan “Majrūr (kasra) · majrūr oleh ḥarf jarr” salah karena kata ini marfū‘, bukan manṣūb dan majrūr.',
-		'ajurrumiyyah',
-		'madinah58'
+		'ajurrumiyyah'
 	),
 	question(
 		'irab-7',
@@ -602,7 +594,7 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		'Apa i‘rab kata yang diberi tanda « » pada kalimat ini?',
 		['Majrūr (kasra) · muḍāf ilaih', 'Marfū‘ (ḍamma) · fā‘il', 'Manṣūb (fatḥa) · maf‘ūl bih'],
 		0,
-		'الطَّالِبِ adalah muḍāf ilaih: ia isim yang dimiliki dan mengikuti muḍāf. Statusnya majrūr dengan tanda kasra. Pilihan “Marfū‘ (ḍamma) · fā‘il” dan “Manṣūb (fatḥa) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
+		'الطَّالِبِ adalah muḍāf ilaih: ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah). Statusnya majrūr dengan tanda kasra. Pilihan “Marfū‘ (ḍamma) · fā‘il” dan “Manṣūb (fatḥa) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
 		'ajurrumiyyah',
 		'madinah5'
 	),
@@ -738,13 +730,14 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		'اشْتَرَيْتُ ثَلَاثَةَ «أَقْلَامٍ».',
 		'Apa i‘rab kata yang diberi tanda « » pada kalimat ini?',
 		[
-			'Majrūr (tanwin kasr) · tamyīz (muḍāf ilaih)',
+			'Majrūr (tanwin kasr) · muḍāf ilaih (yang dihitung)',
 			'Marfū‘ (tanwin ḍamm) · khabar',
 			'Manṣūb (tanwin fatḥ) · maf‘ūl bih'
 		],
 		0,
-		'أَقْلَامٍ adalah tamyīz (muḍāf ilaih): untuk bilangan tiga sampai sepuluh, yang dihitung berbentuk jamak majrūr. Statusnya majrūr dengan tanda tanwin kasr. Pilihan “Marfū‘ (tanwin ḍamm) · khabar” dan “Manṣūb (tanwin fatḥ) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
-		'ajurrumiyyah'
+		'أَقْلَامٍ adalah muḍāf ilaih (yang dihitung): bilangan tiga sampai sepuluh diberi iḍāfah ke yang dihitung, yang berbentuk jamak majrūr. Statusnya majrūr dengan tanda tanwin kasr. Pilihan “Marfū‘ (tanwin ḍamm) · khabar” dan “Manṣūb (tanwin fatḥ) · maf‘ūl bih” salah karena kata ini majrūr, bukan marfū‘ dan manṣūb.',
+		'ajurrumiyyah',
+		'madinah5'
 	),
 	question(
 		'irab-17',
@@ -776,7 +769,7 @@ export const irabCheckpointQuestions: MeaningPractice = [
 		2,
 		'الطَّالِبَانِ adalah fā‘il: ia pelaku perbuatan membaca; mutsanna memakai alif pada rafa‘. Statusnya marfū‘ dengan tanda alif (mutsanna). Pilihan “Manṣūb (fatḥa) · maf‘ūl bih” dan “Majrūr (kasra) · majrūr oleh ḥarf jarr” salah karena kata ini marfū‘, bukan manṣūb dan majrūr.',
 		'ajurrumiyyah',
-		'madinah56'
+		'madinah55'
 	),
 	question(
 		'irab-19',
@@ -854,7 +847,7 @@ export const irabAnalysisSentences: AnalysisGroup['sentences'] = [
 				'كَانَ',
 				'adalah (dahulu)',
 				'Fi‘il',
-				'Fi‘il māḍī jāmid (kāna dan saudaranya); bentuk dasarnya tidak banyak berubah di sini.',
+				'Fi‘il māḍī nāqiṣ (nāsikh) yang ditasrif penuh (كَانَ، يَكُونُ، كُنْ).',
 				'Fi‘il māḍī: mabnī, bentuknya tidak berubah menurut kedudukan.'
 			],
 			[
@@ -915,7 +908,7 @@ export const irabAnalysisSentences: AnalysisGroup['sentences'] = [
 				'كِتَابَ',
 				'buku',
 				'Isim',
-				'Isim tanpa الْـ (muḍāf atau bilangan).',
+				'Isim nakirah tanpa tanwin karena menjadi ism lā.',
 				'Ism lā, manṣūb (tanda fatḥa tanpa tanwin). Ism lā nakirah manṣūb tanpa tanwin.'
 			],
 			[
@@ -991,8 +984,8 @@ export const irabAnalysisSentences: AnalysisGroup['sentences'] = [
 				'عِشْرِينَ',
 				'dua puluh',
 				'Isim',
-				'Isim tanpa الْـ (muḍāf atau bilangan).',
-				'Maf‘ūl bih, manṣūb (tanda yā’ (jamak mudzakkar sālim)). Ia yang dibeli; jamak mudzakkar sālim memakai yā’ pada naṣb.'
+				'Bilangan puluhan; bentuknya diperlakukan seperti jamak mudzakkar sālim (mulḥaq).',
+				'Maf‘ūl bih, manṣūb (tanda yā’ (diperlakukan seperti jamak mudzakkar sālim)). Ia yang dibeli; عِشْرِينَ diperlakukan seperti jamak mudzakkar sālim (mulḥaq) dan memakai yā’ pada naṣb.'
 			],
 			[
 				'قَلَمًا',

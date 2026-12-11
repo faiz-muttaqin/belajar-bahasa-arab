@@ -91,16 +91,22 @@ const referenceLinks = [
 	{ path: 'kaidah/kalimat/', label: 'Kalimat' },
 	{ path: 'kaidah/klausa/', label: 'Klausa' },
 	{ path: 'kaidah/praktik/', label: 'Praktik kaidah' },
-	{ path: 'kaidah/peta-irab/', label: 'Peta i‘rab' },
 	{ path: 'kaidah/nisbah/', label: 'Nisbah · istilah formal' },
 	{ path: 'rujukan/', label: 'Jenis kata' },
 	{ path: 'kosakata/', label: 'Kosakata' }
+] as const satisfies readonly { path: Path; label: string }[];
+const irabLinks = [
+	{ path: 'kaidah/peta-irab/', label: 'Peta i‘rab' },
+	{ path: 'kaidah/kalimat/', label: 'Kalimat' },
+	{ path: 'kaidah/klausa/', label: 'Klausa' }
 ] as const satisfies readonly { path: Path; label: string }[];
 const tasyahudLinks = [
 	{ path: 'belajar/varian-tasyahud/', label: 'Latihan varian tasyahud' },
 	{ path: 'rujukan/bacaan-shalat/', label: 'Rujukan bacaan shalat' }
 ] as const satisfies readonly { path: Path; label: string }[];
-export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks].map((link) => link.path);
+export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks, ...irabLinks].map(
+	(link) => link.path
+);
 export type RoadmapReferencePath = (typeof roadmapReferencePaths)[number];
 
 export const roadmap: Roadmap = {
@@ -308,6 +314,18 @@ export const roadmap: Roadmap = {
 			competencyIds: ['CR-01', 'CR-02', 'CR-03'],
 			status: 'available',
 			links: referenceLinks,
+			sources,
+			reviewStatus: 'draft'
+		},
+		{
+			id: 'branch-irab-reference',
+			stageId: 'stage-9',
+			title: 'Rujukan i‘rab',
+			canDo:
+				'Saya bisa membuka peta i‘rab dan kaidah kalimat dan klausa saat menyebut i‘rab sebuah kata.',
+			competencyIds: [],
+			status: 'available',
+			links: irabLinks,
 			sources,
 			reviewStatus: 'draft'
 		}

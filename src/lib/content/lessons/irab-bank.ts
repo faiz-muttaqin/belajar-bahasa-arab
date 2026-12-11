@@ -14,7 +14,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -26,7 +28,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْكِتَابَ',
@@ -38,7 +42,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -50,7 +56,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمَكْتَبَةِ',
@@ -59,10 +67,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu membaca buku itu di perpustakaan.'
@@ -80,7 +90,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمُعَلِّمُ',
@@ -92,7 +104,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'دَرْسًا',
@@ -104,7 +118,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'جَدِيدًا',
@@ -116,7 +132,9 @@ export const irabBank = {
 				fam: 'naat',
 				tw: true,
 				verb: false,
-				tabi: 'naat'
+				tabi: 'naat',
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Guru itu menulis pelajaran yang baru.'
@@ -134,7 +152,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمُعَلِّمُ',
@@ -146,7 +166,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'بَابَ',
@@ -158,7 +180,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمَدْرَسَةِ',
@@ -166,11 +190,13 @@ export const irabBank = {
 				status: 'J',
 				fn: 'muḍāf ilaih',
 				sign: 'kasra',
-				why: 'ia isim yang dimiliki dan mengikuti muḍāf',
+				why: 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)',
 				fam: 'idafah',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Guru itu membuka pintu sekolah.'
@@ -188,7 +214,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -200,7 +228,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -212,7 +242,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَيْتِ',
@@ -221,10 +253,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu duduk di rumah.'
@@ -242,7 +276,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'كَبِيرٌ',
@@ -254,7 +290,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Pintu itu besar.'
@@ -272,7 +310,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبِ',
@@ -280,11 +320,13 @@ export const irabBank = {
 				status: 'J',
 				fn: 'muḍāf ilaih',
 				sign: 'kasra',
-				why: 'ia isim yang dimiliki dan mengikuti muḍāf',
+				why: 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)',
 				fam: 'idafah',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'جَدِيدٌ',
@@ -296,7 +338,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Buku murid itu baru.'
@@ -314,7 +358,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَابُ',
@@ -326,7 +372,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'مَفْتُوحًا',
@@ -338,7 +386,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Pintu itu dahulu terbuka.'
@@ -356,7 +406,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّرْسُ',
@@ -368,7 +420,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'سَهْلًا',
@@ -380,7 +434,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Pelajaran itu dahulu mudah.'
@@ -398,7 +454,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْكِتَابُ',
@@ -410,7 +468,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'كَبِيرًا',
@@ -422,7 +482,9 @@ export const irabBank = {
 				fam: 'kana',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Buku itu tidak besar.'
@@ -440,7 +502,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَيْتَ',
@@ -452,7 +516,9 @@ export const irabBank = {
 				fam: 'inna',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'كَبِيرٌ',
@@ -464,7 +530,9 @@ export const irabBank = {
 				fam: 'inna',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Sesungguhnya rumah itu besar.'
@@ -482,7 +550,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمُعَلِّمَ',
@@ -494,7 +564,9 @@ export const irabBank = {
 				fam: 'inna',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'حَاضِرٌ',
@@ -506,7 +578,9 @@ export const irabBank = {
 				fam: 'inna',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Mudah-mudahan guru itu hadir.'
@@ -524,7 +598,9 @@ export const irabBank = {
 				fam: 'lajins',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'كِتَابَ',
@@ -536,7 +612,9 @@ export const irabBank = {
 				fam: 'lajins',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: 'Isim nakirah tanpa tanwin karena menjadi ism lā.',
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -548,7 +626,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْحَقِيبَةِ',
@@ -557,10 +637,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Tidak ada buku sama sekali di dalam tas.'
@@ -578,7 +660,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'قَلَمَ',
@@ -590,7 +674,9 @@ export const irabBank = {
 				fam: 'lajins',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -602,7 +688,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَيْتِ',
@@ -611,10 +699,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Tidak ada pena sama sekali di dalam rumah.'
@@ -632,7 +722,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطُّلَّابُ',
@@ -644,7 +736,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّرْسَ',
@@ -656,7 +750,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'إِلَّا',
@@ -668,7 +764,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'طَالِبًا',
@@ -680,7 +778,9 @@ export const irabBank = {
 				fam: 'istitsna',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Para murid menulis pelajaran itu kecuali seorang murid.'
@@ -698,7 +798,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطُّلَّابُ',
@@ -710,7 +812,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'إِلَّا',
@@ -722,7 +826,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'طَالِبًا',
@@ -734,7 +840,9 @@ export const irabBank = {
 				fam: 'istitsna',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Para murid duduk kecuali seorang murid.'
@@ -752,7 +860,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمُعَلِّمُ',
@@ -764,7 +874,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فَرِحًا',
@@ -776,7 +888,9 @@ export const irabBank = {
 				fam: 'hal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Guru itu datang dengan senang.'
@@ -794,7 +908,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -806,7 +922,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'مُبْتَسِمًا',
@@ -818,7 +936,9 @@ export const irabBank = {
 				fam: 'hal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu duduk sambil tersenyum.'
@@ -836,19 +956,23 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'عِشْرِينَ',
 				gloss: 'dua puluh',
 				status: 'N',
 				fn: 'maf‘ūl bih',
-				sign: 'yā’ (jamak mudzakkar sālim)',
-				why: 'ia yang dibeli; jamak mudzakkar sālim memakai yā’ pada naṣb',
+				sign: 'yā’ (diperlakukan seperti jamak mudzakkar sālim)',
+				why: 'ia yang dibeli; عِشْرِينَ diperlakukan seperti jamak mudzakkar sālim (mulḥaq) dan memakai yā’ pada naṣb',
 				fam: 'jamak',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: 'Bilangan puluhan; bentuknya diperlakukan seperti jamak mudzakkar sālim (mulḥaq).',
+				src: []
 			},
 			{
 				ar: 'قَلَمًا',
@@ -860,7 +984,9 @@ export const irabBank = {
 				fam: 'tamyiz',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Saya membeli dua puluh pena.'
@@ -878,7 +1004,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'ثَلَاثَةَ',
@@ -890,19 +1018,23 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'أَقْلَامٍ',
 				gloss: 'pena-pena',
 				status: 'J',
-				fn: 'tamyīz (muḍāf ilaih)',
+				fn: 'muḍāf ilaih (yang dihitung)',
 				sign: 'tanwin kasr',
-				why: 'untuk bilangan tiga sampai sepuluh, yang dihitung berbentuk jamak majrūr',
-				fam: 'tamyiz',
+				why: 'bilangan tiga sampai sepuluh diberi iḍāfah ke yang dihitung, yang berbentuk jamak majrūr',
+				fam: 'idafah',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Saya membeli tiga pena.'
@@ -920,7 +1052,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'طَالِبُ',
@@ -928,11 +1062,13 @@ export const irabBank = {
 				status: null,
 				fn: 'munādā',
 				sign: 'ḍamma',
-				why: 'munādā mufrad nakirah maqṣūdah mabnī pada ḍamma di tempat naṣb',
+				why: 'munādā mufrad nakirah maqṣūdah mabnī pada ḍamma tanpa tanwin, di tempat naṣb',
 				fam: 'munada',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَابُ',
@@ -944,7 +1080,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'مَفْتُوحٌ',
@@ -956,7 +1094,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Hai murid, pintu itu terbuka.'
@@ -974,7 +1114,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -986,7 +1128,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْكِتَابَ',
@@ -998,7 +1142,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'وَ',
@@ -1010,7 +1156,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّرْسَ',
@@ -1022,7 +1170,9 @@ export const irabBank = {
 				fam: 'athaf',
 				tw: false,
 				verb: false,
-				tabi: 'athaf'
+				tabi: 'athaf',
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu membaca buku dan pelajaran itu.'
@@ -1040,7 +1190,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -1052,7 +1204,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'وَ',
@@ -1064,7 +1218,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمُعَلِّمُ',
@@ -1076,7 +1232,9 @@ export const irabBank = {
 				fam: 'athaf',
 				tw: false,
 				verb: false,
-				tabi: 'athaf'
+				tabi: 'athaf',
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -1088,7 +1246,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الصَّفِّ',
@@ -1097,10 +1257,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid dan guru itu duduk di kelas.'
@@ -1118,7 +1280,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْكَبِيرُ',
@@ -1130,7 +1294,9 @@ export const irabBank = {
 				fam: 'naat',
 				tw: false,
 				verb: false,
-				tabi: 'naat'
+				tabi: 'naat',
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -1142,7 +1308,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْبَيْتِ',
@@ -1151,10 +1319,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid yang besar itu ada di rumah.'
@@ -1172,7 +1342,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -1184,7 +1356,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّفْتَرِ',
@@ -1193,10 +1367,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْجَدِيدِ',
@@ -1208,7 +1384,9 @@ export const irabBank = {
 				fam: 'naat',
 				tw: false,
 				verb: false,
-				tabi: 'naat'
+				tabi: 'naat',
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Saya menulis di buku catatan yang baru.'
@@ -1226,7 +1404,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'أَبُو',
@@ -1238,7 +1418,9 @@ export const irabBank = {
 				fam: 'asma',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبِ',
@@ -1246,11 +1428,13 @@ export const irabBank = {
 				status: 'J',
 				fn: 'muḍāf ilaih',
 				sign: 'kasra',
-				why: 'ia isim yang dimiliki dan mengikuti muḍāf',
+				why: 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)',
 				fam: 'idafah',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'دَرْسًا',
@@ -1262,7 +1446,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: true,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Ayah murid itu menulis sebuah pelajaran.'
@@ -1280,7 +1466,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -1292,7 +1480,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'فِي',
@@ -1304,7 +1494,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'بَيْتِ',
@@ -1313,10 +1505,12 @@ export const irabBank = {
 				fn: 'majrūr sekaligus muḍāf',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي dan diberi iḍāfah ke أَبِيهِ',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'أَبِيهِ',
@@ -1328,7 +1522,9 @@ export const irabBank = {
 				fam: 'asma',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu duduk di rumah ayahnya.'
@@ -1346,7 +1542,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبَانِ',
@@ -1358,7 +1556,9 @@ export const irabBank = {
 				fam: 'jamak',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: ['madinah55']
 			},
 			{
 				ar: 'الْكِتَابَ',
@@ -1370,7 +1570,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Dua murid itu membaca buku itu.'
@@ -1388,7 +1590,9 @@ export const irabBank = {
 				fam: 'jamak',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: ['madinah56']
 			},
 			{
 				ar: 'فِي',
@@ -1400,7 +1604,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الْمَدْرَسَةِ',
@@ -1409,10 +1615,12 @@ export const irabBank = {
 				fn: 'majrūr oleh ḥarf jarr',
 				sign: 'kasra',
 				why: 'ia didahului ḥarf jarr فِي',
-				fam: 'idafah',
+				fam: 'jar',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Para guru ada di sekolah.'
@@ -1430,7 +1638,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'يَكْتُبَ',
@@ -1442,7 +1652,9 @@ export const irabBank = {
 				fam: 'lan',
 				tw: false,
 				verb: true,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -1454,7 +1666,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّرْسَ',
@@ -1466,7 +1680,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu tidak akan menulis pelajaran itu.'
@@ -1484,7 +1700,9 @@ export const irabBank = {
 				fam: 'nominal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'لَمْ',
@@ -1496,7 +1714,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'يَجْلِسْ',
@@ -1508,7 +1728,9 @@ export const irabBank = {
 				fam: 'lam',
 				tw: false,
 				verb: true,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'هُنَا',
@@ -1520,7 +1742,9 @@ export const irabBank = {
 				fam: null,
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu tidak duduk di sini (tadi).'
@@ -1538,7 +1762,9 @@ export const irabBank = {
 				fam: 'plain',
 				tw: false,
 				verb: true,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الطَّالِبُ',
@@ -1550,7 +1776,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			},
 			{
 				ar: 'الدَّرْسَ',
@@ -1562,7 +1790,9 @@ export const irabBank = {
 				fam: 'verbal',
 				tw: false,
 				verb: false,
-				tabi: null
+				tabi: null,
+				sh: null,
+				src: []
 			}
 		],
 		tr: 'Murid itu menulis pelajaran.'

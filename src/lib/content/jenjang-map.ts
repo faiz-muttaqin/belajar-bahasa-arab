@@ -60,7 +60,8 @@ export const branchLevels: Readonly<Record<string, LevelId>> = {
 	'branch-sounds': 'L0',
 	'branch-shalat-variants': 'L1',
 	'branch-conversation': 'L1',
-	'branch-reference': 'L6'
+	'branch-reference': 'L6',
+	'branch-irab-reference': 'L7'
 };
 
 /** Kompetensi RM-02 (`competencies.ts`) ke jenjang. */

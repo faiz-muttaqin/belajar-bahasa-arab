@@ -6,11 +6,12 @@
  * gaps are listed in docs/data/kb07b-irab-audit.md.
  *
  * The groups and their members follow the lists of Al-Ājurrūmiyyah (Wikisource Arab), read on
- * 11 December 2026: seven marfū‘āt, a list of manṣūbāt, three majrūrāt and four tawābi‘. The text
+ * 12 December 2026: seven marfū‘āt, a list of manṣūbāt, three majrūrāt and four tawābi‘. The text
  * says "fifteen" manṣūbāt and names fourteen; the list below keeps those names, with ẓarf zamān and ẓarf makān as one item.
  * Status: draft, not reviewed by an ustadz (ADR-004 D-9).
  *
- * Light file: only IDs and text, so a unit test can check it without the heavy registry.
+ * Light file: only IDs and text, with no registry import. `irab-map.spec.ts` checks every kaidah ID
+ * against the registry and every example against the i‘rab bank.
  */
 export type IrabExample = { sentence: string; word: string; translation: string };
 
@@ -124,7 +125,7 @@ export const irabMapGroups: readonly IrabMapGroup[] = [
 				name: 'Maṣdar sebagai maf‘ūl muṭlaq',
 				sign: 'fatḥa',
 				kaidah: [],
-				note: 'Belum ada kaidah di situs ini. Kaidah maṣdar yang ada (G-02 dan KB-05a) membahas maṣdar sebagai kata benda, bukan sebagai maf‘ūl muṭlaq.'
+				note: 'Kaidah maṣdar yang ada (G-02 dan KB-05a) membahas maṣdar sebagai kata benda, bukan sebagai maf‘ūl muṭlaq.'
 			},
 			{
 				id: 'zharf',
@@ -167,7 +168,7 @@ export const irabMapGroups: readonly IrabMapGroup[] = [
 			{
 				id: 'munada',
 				name: 'Munādā: yang diseru',
-				sign: 'manṣūb bila muḍāf; mabnī pada ḍamma bila mufrad',
+				sign: 'mabnī pada ḍamma bila mufrad ‘alam atau nakirah maqṣūdah; manṣūb bila nakirah ghayr maqṣūdah, muḍāf atau syibh muḍāf',
 				kaidah: ['g04.munada'],
 				example: ex('يَا طَالِبُ الْبَابُ مَفْتُوحٌ.', 'طَالِبُ', 'Hai murid, pintu itu terbuka.')
 			},
@@ -189,15 +190,13 @@ export const irabMapGroups: readonly IrabMapGroup[] = [
 				id: 'maful-ajlih',
 				name: 'Maf‘ūl min ajlih: alasan perbuatan',
 				sign: 'fatḥa',
-				kaidah: [],
-				note: 'Belum ada kaidah di situs ini.'
+				kaidah: []
 			},
 			{
 				id: 'maful-maah',
 				name: 'Maf‘ūl ma‘ah: yang menyertai',
 				sign: 'fatḥa',
-				kaidah: [],
-				note: 'Belum ada kaidah di situs ini.'
+				kaidah: []
 			},
 			{
 				id: 'tabi-manshub',
@@ -269,15 +268,13 @@ export const irabMapGroups: readonly IrabMapGroup[] = [
 				id: 'tawkid',
 				name: 'Tawkīd: penegasan',
 				sign: 'mengikuti yang ditegaskan',
-				kaidah: [],
-				note: 'Belum ada kaidah di situs ini.'
+				kaidah: []
 			},
 			{
 				id: 'badal',
 				name: 'Badal: pengganti',
 				sign: 'mengikuti yang digantikan',
-				kaidah: [],
-				note: 'Belum ada kaidah di situs ini.'
+				kaidah: []
 			}
 		]
 	},
@@ -329,7 +326,7 @@ export const irabMapGroups: readonly IrabMapGroup[] = [
 			},
 			{
 				id: 'asma',
-				name: 'Al-asmā’ al-khamsa',
+				name: 'Al-asmā’ al-khamsa (Al-Ājurrūmiyyah dan Madinah Arabic menyebut enam isim, dengan هَنٌ)',
 				sign: 'wāw, alif, yā’',
 				kaidah: ['g03.asma-khamsa']
 			},

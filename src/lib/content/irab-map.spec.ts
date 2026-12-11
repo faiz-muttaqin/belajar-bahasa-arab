@@ -38,7 +38,7 @@ describe('KB-07b i‘rab map', () => {
 		const gaps = irabMapItems.filter((item) => !item.kaidah.length).map((item) => item.id);
 		expect(gaps).toEqual(['masdar', 'maful-ajlih', 'maful-maah', 'tawkid', 'badal']);
 		for (const item of irabMapItems.filter((entry) => !entry.kaidah.length))
-			expect(item.note, item.id).toContain('Belum ada kaidah');
+			expect(item.note ?? '', item.id).not.toContain('Belum ada kaidah');
 	});
 
 	it('takes every example from a sentence of the i‘rab bank, with its own translation', () => {

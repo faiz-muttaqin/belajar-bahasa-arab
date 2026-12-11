@@ -11,7 +11,7 @@ import {
 // first the map of what is marfū‘, manṣūb and majrūr, then i‘rab of new sentences with a reason for
 // every sign. Every sentence, question and explanation is written by the project; Al-Ājurrūmiyyah
 // and Madinah Arabic are cited for the lists, terms and rules only (ADR-004 D-9, D-10). The cited
-// lists were read on 11 December 2026 on the Wikisource page. Status: draft, not reviewed by an
+// lists were read on 12 December 2026 on the Wikisource page. Status: draft, not reviewed by an
 // ustadz. The sentence bank and its labels are checked by irab-lessons.spec.ts.
 
 const references = [
@@ -82,7 +82,7 @@ export const petaIrabLesson: Lesson = {
 		{
 			arabic: 'اشْتَرَيْتُ عِشْرِينَ قَلَمًا.',
 			meaning: 'Saya membeli dua puluh pena.',
-			note: 'Tamyīz manṣūb: قَلَمًا menjelaskan bilangan yang samar. عِشْرِينَ manṣūb dengan yā’ karena jamak mudzakkar sālim.'
+			note: 'Tamyīz manṣūb: قَلَمًا menjelaskan bilangan yang samar. عِشْرِينَ manṣūb dengan yā’ karena diperlakukan seperti jamak mudzakkar sālim (mulḥaq).'
 		},
 		{
 			arabic: 'كَتَبَ الْمُعَلِّمُ دَرْسًا جَدِيدًا.',
@@ -105,7 +105,7 @@ export const petaIrabLesson: Lesson = {
 		'Manṣūbāt menurut daftar yang sama mencakup maf‘ūl bih, maṣdar, ẓarf zamān dan ẓarf makān, ḥāl, tamyīz, mustatsnā, ism lā, munādā, khabar kāna, ism inna, maf‘ūl min ajlih, maf‘ūl ma‘ah, dan tābi‘ dari yang manṣūb. Tanda dasarnya fatḥa.',
 		'Majrūrāt ada tiga: yang dijarrkan ḥarf jarr, yang dijarrkan iḍāfah (muḍāf ilaih), dan tābi‘ dari yang majrūr. Tanda dasarnya kasra.',
 		'Tābi‘ ada empat: na‘t, ‘aṭf, tawkīd dan badal. Tābi‘ tidak punya kasus sendiri; ia mengikuti kasus kata sebelumnya (marfū‘, manṣūb atau majrūr).',
-		'Tanda dasar tidak selalu tampak. Al-asmā’ al-khamsa, mutsanna dan jamak mudzakkar sālim memakai wāw, alif atau yā’; isim yang tidak menerima tanwin dan isim maqṣūr atau manqūṣ punya aturan sendiri. Aturan itu ada di kaidah G-03.'
+		'Tanda dasar tidak selalu tampak. Al-asmā’ al-khamsa (Al-Ājurrūmiyyah menyebut enam isim, dengan هَنٌ), mutsanna dan jamak mudzakkar sālim memakai wāw, alif atau yā’; isim yang tidak menerima tanwin dan isim maqṣūr atau manqūṣ punya aturan sendiri. Aturan itu ada di kaidah G-03.'
 	],
 	exercises: [
 		{

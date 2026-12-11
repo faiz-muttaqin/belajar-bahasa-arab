@@ -24,24 +24,25 @@ FAMILY = {
     'verbal': ('Jumlah fi‘liyyah: fā‘il dan maf‘ūl bih', 'fā‘il marfū‘ dan maf‘ūl bih manṣūb', 'g04.verbal'),
     'nominal': ('Mubtada’ dan khabar', 'mubtada’ dan khabar sama-sama marfū‘', 'g04.nominal'),
     'idafah': ('Iḍāfah: muḍāf dan muḍāf ilaih', 'muḍāf ilaih majrūr dan muḍāf tidak bertanwin', 'g01.idafah'),
+    'jar': ('Ḥarf jarr dan majrūr', 'isim sesudah ḥarf jarr menjadi majrūr', 'g03.idafah-jar'),
     'kana': ('Kāna dan saudaranya', 'ism-nya marfū‘ dan khabar-nya manṣūb', 'g04.kana-sisters'),
     'inna': ('Inna dan saudaranya', 'ism-nya manṣūb dan khabar-nya marfū‘', 'g04.inna-sisters'),
     'lajins': ('Lā nāfiyah li-l-jins', 'isim nakirah sesudah لَا manṣūb tanpa tanwin', 'g04.la-jins'),
     'hal': ('Ḥāl', 'ḥāl adalah isim nakirah manṣūb yang menjelaskan keadaan', 'g05.hal-types'),
     'tamyiz': ('Tamyīz', 'tamyīz menjelaskan bilangan atau ukuran yang samar', 'g05.tamyiz-numbers'),
     'istitsna': ('Istitsnā’ dengan إِلَّا', 'mustatsnā sesudah إِلَّا pada kalimat positif manṣūb', 'g05.istitsna-edge'),
-    'munada': ('Munādā', 'munādā mufrad berstatus mabnī pada ḍamma di tempat naṣb', 'g04.munada'),
+    'munada': ('Munādā', 'munādā mufrad ‘alam dan nakirah maqṣūdah mabnī pada ḍamma, sedangkan nakirah ghayr maqṣūdah, muḍāf dan syibh muḍāf manṣūb', 'g04.munada'),
     'athaf': ('‘Aṭf', 'ma‘ṭūf mengikuti kasus kata yang dihubungkannya', 'g05.coordination'),
     'naat': ('Na‘t mengikuti man‘ūt', 'na‘t mengikuti kasus, jenis dan jumlah man‘ūt', 'g03.naat-agreement'),
-    'asma': ('Al-asmā’ al-khamsa', 'enam isim yang memakai wāw, alif dan yā’ sebagai tanda i‘rab', 'g03.asma-khamsa'),
-    'jamak': ('Mutsanna dan jamak mudzakkar sālim', 'mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab', 'g03.jumlah-dan-gender'),
+    'asma': ('Al-asmā’ al-khamsa', 'beberapa isim (lima menurut nama kaidah ini, enam menurut Al-Ājurrūmiyyah dan Madinah Arabic yang menyertakan هَنٌ) memakai wāw, alif dan yā’ sebagai tanda i‘rab', 'g03.asma-khamsa'),
+    'jamak': ('Mutsanna dan jamak mudzakkar sālim', 'mutsanna dan jamak sālim memakai huruf sebagai tanda i‘rab, dan عِشْرُونَ serta saudaranya diperlakukan seperti jamak mudzakkar sālim (mulḥaq)', 'g03.jumlah-dan-gender'),
     'lan': ('Lan + muḍāri‘ manṣūb', 'muḍāri‘ sesudah لَنْ manṣūb', 'g04.lan-mansub'),
     'lam': ('Lam + muḍāri‘ majzūm', 'muḍāri‘ sesudah لَمْ majzūm', 'g04.lam-majzum'),
     'plain': ('Muḍāri‘ marfū‘ tanpa partikel', 'muḍāri‘ marfū‘ bila tidak didahului pemaṣab atau pejazm', 'g04.negation'),
 }
 # Families that can never explain a given one (used as wrong choices).
 WRONG = {
-    'verbal': ['kana', 'lajins'], 'nominal': ['verbal', 'hal'], 'idafah': ['kana', 'hal'],
+    'jar': ['kana', 'hal'], 'verbal': ['kana', 'lajins'], 'nominal': ['verbal', 'hal'], 'idafah': ['kana', 'hal'],
     'kana': ['verbal', 'tamyiz'], 'inna': ['kana', 'hal'], 'lajins': ['kana', 'munada'],
     'hal': ['kana', 'idafah'], 'tamyiz': ['kana', 'munada'], 'istitsna': ['nominal', 'kana'],
     'munada': ['inna', 'verbal'], 'athaf': ['hal', 'kana'], 'naat': ['verbal', 'kana'],
@@ -50,8 +51,8 @@ WRONG = {
 }
 
 # ---- sentence bank. Token: ar, gloss, and (when askable) a dict with status, fn, sign, why, fam, tanwin
-def t(ar, gloss, status=None, fn=None, sign=None, why=None, fam=None, tw=False, verb=False, tabi=None, cat_note=None):
-    return dict(ar=ar, gloss=gloss, status=status, fn=fn, sign=sign, why=why, fam=fam, tw=tw, verb=verb, tabi=tabi)
+def t(ar, gloss, status=None, fn=None, sign=None, why=None, fam=None, tw=False, verb=False, tabi=None, sh=None, src=()):
+    return dict(ar=ar, gloss=gloss, status=status, fn=fn, sign=sign, why=why, fam=fam, tw=tw, verb=verb, tabi=tabi, sh=sh, src=list(src))
 
 S = {}
 def sent(sid, tokens, tr):
@@ -59,7 +60,7 @@ def sent(sid, tokens, tr):
 
 sent('S01', [t('قَرَأَ', 'membaca'), t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan membaca dan disebut sesudah fi‘il', 'verbal'),
              t('الْكِتَابَ', 'buku itu', 'N', 'maf‘ūl bih', 'fatḥa', 'ia yang dibaca, objek langsung dari fi‘il', 'verbal'),
-             t('فِي', 'di'), t('الْمَكْتَبَةِ', 'perpustakaan itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('فِي', 'di'), t('الْمَكْتَبَةِ', 'perpustakaan itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Murid itu membaca buku itu di perpustakaan.')
 sent('S02', [t('كَتَبَ', 'menulis'), t('الْمُعَلِّمُ', 'guru itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan menulis', 'verbal'),
              t('دَرْسًا', 'sebuah pelajaran', 'N', 'maf‘ūl bih', 'tanwin fatḥ', 'ia yang ditulis, objek langsung, dan nakirah sehingga bertanwin', 'verbal', True),
@@ -67,16 +68,16 @@ sent('S02', [t('كَتَبَ', 'menulis'), t('الْمُعَلِّمُ', 'guru i
      'Guru itu menulis pelajaran yang baru.')
 sent('S03', [t('فَتَحَ', 'membuka'), t('الْمُعَلِّمُ', 'guru itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan membuka', 'verbal'),
              t('بَابَ', 'pintu', 'N', 'maf‘ūl bih sekaligus muḍāf', 'fatḥa', 'ia yang dibuka dan diberi iḍāfah ke الْمَدْرَسَةِ, sehingga tidak bertanwin', 'verbal'),
-             t('الْمَدْرَسَةِ', 'sekolah itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan mengikuti muḍāf', 'idafah')],
+             t('الْمَدْرَسَةِ', 'sekolah itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)', 'idafah')],
      'Guru itu membuka pintu sekolah.')
 sent('S04', [t('جَلَسَ', 'duduk'), t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan duduk', 'verbal'),
-             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Murid itu duduk di rumah.')
 sent('S05', [t('الْبَابُ', 'pintu itu', 'R', 'mubtada’', 'ḍamma', 'ia pokok pembicaraan di awal kalimat nominal', 'nominal'),
              t('كَبِيرٌ', 'besar', 'R', 'khabar', 'tanwin ḍamm', 'ia kabar tentang الْبَابُ dan nakirah', 'nominal', True)],
      'Pintu itu besar.')
 sent('S06', [t('كِتَابُ', 'buku', 'R', 'mubtada’ sekaligus muḍāf', 'ḍamma', 'ia pokok kalimat dan diberi iḍāfah ke الطَّالِبِ, sehingga tidak bertanwin', 'nominal'),
-             t('الطَّالِبِ', 'murid itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan mengikuti muḍāf', 'idafah'),
+             t('الطَّالِبِ', 'murid itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)', 'idafah'),
              t('جَدِيدٌ', 'baru', 'R', 'khabar', 'tanwin ḍamm', 'ia kabar tentang كِتَابُ الطَّالِبِ', 'nominal', True)],
      'Buku murid itu baru.')
 sent('S07', [t('كَانَ', 'adalah (dahulu)'), t('الْبَابُ', 'pintu itu', 'R', 'ism kāna', 'ḍamma', 'ism kāna tetap marfū‘', 'kana'),
@@ -95,11 +96,11 @@ sent('S11', [t('لَعَلَّ', 'mudah-mudahan'), t('الْمُعَلِّمَ',
              t('حَاضِرٌ', 'hadir', 'R', 'khabar la‘alla', 'tanwin ḍamm', 'khabar tetap marfū‘', 'inna', True)],
      'Mudah-mudahan guru itu hadir.')
 sent('S12', [t('لَا', 'tidak ada', None, 'ḥarf nafi li-l-jins', None, 'لَا menafikan seluruh jenis isim sesudahnya', 'lajins'),
-             t('كِتَابَ', 'buku', 'N', 'ism lā', 'fatḥa tanpa tanwin', 'ism lā nakirah manṣūb tanpa tanwin', 'lajins'),
-             t('فِي', 'di'), t('الْحَقِيبَةِ', 'tas itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('كِتَابَ', 'buku', 'N', 'ism lā', 'fatḥa tanpa tanwin', 'ism lā nakirah manṣūb tanpa tanwin', 'lajins', sh='Isim nakirah tanpa tanwin karena menjadi ism lā.'),
+             t('فِي', 'di'), t('الْحَقِيبَةِ', 'tas itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Tidak ada buku sama sekali di dalam tas.')
 sent('S13', [t('لَا', 'tidak ada'), t('قَلَمَ', 'pena', 'N', 'ism lā', 'fatḥa tanpa tanwin', 'ism lā nakirah manṣūb tanpa tanwin', 'lajins'),
-             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Tidak ada pena sama sekali di dalam rumah.')
 sent('S14', [t('كَتَبَ', 'menulis'), t('الطُّلَّابُ', 'para murid', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan menulis', 'verbal'),
              t('الدَّرْسَ', 'pelajaran itu', 'N', 'maf‘ūl bih', 'fatḥa', 'ia yang ditulis', 'verbal'),
@@ -114,13 +115,13 @@ sent('S16', [t('جَاءَ', 'datang'), t('الْمُعَلِّمُ', 'guru itu'
 sent('S17', [t('جَلَسَ', 'duduk'), t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan duduk', 'verbal'),
              t('مُبْتَسِمًا', 'sambil tersenyum', 'N', 'ḥāl', 'tanwin fatḥ', 'ia nakirah yang menjelaskan keadaan murid saat duduk', 'hal', True)],
      'Murid itu duduk sambil tersenyum.')
-sent('S18', [t('اشْتَرَيْتُ', 'saya membeli'), t('عِشْرِينَ', 'dua puluh', 'N', 'maf‘ūl bih', 'yā’ (jamak mudzakkar sālim)', 'ia yang dibeli; jamak mudzakkar sālim memakai yā’ pada naṣb', 'jamak'),
+sent('S18', [t('اشْتَرَيْتُ', 'saya membeli'), t('عِشْرِينَ', 'dua puluh', 'N', 'maf‘ūl bih', 'yā’ (diperlakukan seperti jamak mudzakkar sālim)', 'ia yang dibeli; عِشْرِينَ diperlakukan seperti jamak mudzakkar sālim (mulḥaq) dan memakai yā’ pada naṣb', 'jamak', sh='Bilangan puluhan; bentuknya diperlakukan seperti jamak mudzakkar sālim (mulḥaq).'),
              t('قَلَمًا', 'pena', 'N', 'tamyīz', 'tanwin fatḥ', 'ia menjelaskan bilangan yang samar dan berbentuk tunggal manṣūb', 'tamyiz', True)],
      'Saya membeli dua puluh pena.')
 sent('S19', [t('اشْتَرَيْتُ', 'saya membeli'), t('ثَلَاثَةَ', 'tiga', 'N', 'maf‘ūl bih sekaligus muḍāf', 'fatḥa', 'ia yang dibeli dan diberi iḍāfah ke أَقْلَامٍ', 'verbal'),
-             t('أَقْلَامٍ', 'pena-pena', 'J', 'tamyīz (muḍāf ilaih)', 'tanwin kasr', 'untuk bilangan tiga sampai sepuluh, yang dihitung berbentuk jamak majrūr', 'tamyiz', True)],
+             t('أَقْلَامٍ', 'pena-pena', 'J', 'muḍāf ilaih (yang dihitung)', 'tanwin kasr', 'bilangan tiga sampai sepuluh diberi iḍāfah ke yang dihitung, yang berbentuk jamak majrūr', 'idafah', True)],
      'Saya membeli tiga pena.')
-sent('S20', [t('يَا', 'wahai'), t('طَالِبُ', 'murid', None, 'munādā', 'ḍamma', 'munādā mufrad nakirah maqṣūdah mabnī pada ḍamma di tempat naṣb', 'munada'),
+sent('S20', [t('يَا', 'wahai'), t('طَالِبُ', 'murid', None, 'munādā', 'ḍamma', 'munādā mufrad nakirah maqṣūdah mabnī pada ḍamma tanpa tanwin, di tempat naṣb', 'munada'),
              t('الْبَابُ', 'pintu itu', 'R', 'mubtada’', 'ḍamma', 'ia pokok kalimat nominal sesudah seruan', 'nominal'),
              t('مَفْتُوحٌ', 'terbuka', 'R', 'khabar', 'tanwin ḍamm', 'ia kabar tentang الْبَابُ', 'nominal', True)],
      'Hai murid, pintu itu terbuka.')
@@ -130,28 +131,28 @@ sent('S21', [t('قَرَأَ', 'membaca'), t('الطَّالِبُ', 'murid itu'
      'Murid itu membaca buku dan pelajaran itu.')
 sent('S22', [t('جَلَسَ', 'duduk'), t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan duduk', 'verbal'),
              t('وَ', 'dan'), t('الْمُعَلِّمُ', 'guru itu', 'R', 'ma‘ṭūf', 'ḍamma', 'ia dihubungkan dengan وَ ke الطَّالِبُ dan mengikuti kasus marfū‘-nya', 'athaf', tabi='athaf'),
-             t('فِي', 'di'), t('الصَّفِّ', 'kelas itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('فِي', 'di'), t('الصَّفِّ', 'kelas itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Murid dan guru itu duduk di kelas.')
 sent('S23', [t('الطَّالِبُ', 'murid itu', 'R', 'mubtada’', 'ḍamma', 'ia pokok kalimat nominal', 'nominal'),
              t('الْكَبِيرُ', 'yang besar', 'R', 'na‘t', 'ḍamma', 'ia sifat dari الطَّالِبُ dan mengikuti kasus marfū‘-nya', 'naat', tabi='naat'),
-             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+             t('فِي', 'di'), t('الْبَيْتِ', 'rumah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Murid yang besar itu ada di rumah.')
-sent('S24', [t('كَتَبْتُ', 'saya menulis'), t('فِي', 'di'), t('الدَّفْتَرِ', 'buku catatan itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah'),
+sent('S24', [t('كَتَبْتُ', 'saya menulis'), t('فِي', 'di'), t('الدَّفْتَرِ', 'buku catatan itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar'),
              t('الْجَدِيدِ', 'yang baru', 'J', 'na‘t', 'kasra', 'ia sifat dari الدَّفْتَرِ dan mengikuti kasus majrūr-nya', 'naat', tabi='naat')],
      'Saya menulis di buku catatan yang baru.')
 sent('S25', [t('كَتَبَ', 'menulis'), t('أَبُو', 'ayah', 'R', 'fā‘il sekaligus muḍāf', 'wāw (al-asmā’ al-khamsa)', 'ia pelaku perbuatan menulis; al-asmā’ al-khamsa memakai wāw pada rafa‘', 'asma'),
-             t('الطَّالِبِ', 'murid itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan mengikuti muḍāf', 'idafah'),
+             t('الطَّالِبِ', 'murid itu', 'J', 'muḍāf ilaih', 'kasra', 'ia isim yang dimiliki dan dijarrkan oleh muḍāf (iḍāfah)', 'idafah'),
              t('دَرْسًا', 'sebuah pelajaran', 'N', 'maf‘ūl bih', 'tanwin fatḥ', 'ia yang ditulis, nakirah', 'verbal', True)],
      'Ayah murid itu menulis sebuah pelajaran.')
 sent('S26', [t('جَلَسَ', 'duduk'), t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan duduk', 'verbal'),
-             t('فِي', 'di'), t('بَيْتِ', 'rumah', 'J', 'majrūr sekaligus muḍāf', 'kasra', 'ia didahului ḥarf jarr فِي dan diberi iḍāfah ke أَبِيهِ', 'idafah'),
+             t('فِي', 'di'), t('بَيْتِ', 'rumah', 'J', 'majrūr sekaligus muḍāf', 'kasra', 'ia didahului ḥarf jarr فِي dan diberi iḍāfah ke أَبِيهِ', 'jar'),
              t('أَبِيهِ', 'ayahnya', 'J', 'muḍāf ilaih', 'yā’ (al-asmā’ al-khamsa)', 'ia isim yang dimiliki; al-asmā’ al-khamsa memakai yā’ pada jarr', 'asma')],
      'Murid itu duduk di rumah ayahnya.')
-sent('S27', [t('قَرَأَ', 'membaca'), t('الطَّالِبَانِ', 'dua murid', 'R', 'fā‘il', 'alif (mutsanna)', 'ia pelaku perbuatan membaca; mutsanna memakai alif pada rafa‘', 'jamak'),
+sent('S27', [t('قَرَأَ', 'membaca'), t('الطَّالِبَانِ', 'dua murid', 'R', 'fā‘il', 'alif (mutsanna)', 'ia pelaku perbuatan membaca; mutsanna memakai alif pada rafa‘', 'jamak', src=['madinah55']),
              t('الْكِتَابَ', 'buku itu', 'N', 'maf‘ūl bih', 'fatḥa', 'ia yang dibaca', 'verbal')],
      'Dua murid itu membaca buku itu.')
-sent('S28', [t('الْمُعَلِّمُونَ', 'para guru', 'R', 'mubtada’', 'wāw (jamak mudzakkar sālim)', 'ia pokok kalimat nominal; jamak mudzakkar sālim memakai wāw pada rafa‘', 'jamak'),
-             t('فِي', 'di'), t('الْمَدْرَسَةِ', 'sekolah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'idafah')],
+sent('S28', [t('الْمُعَلِّمُونَ', 'para guru', 'R', 'mubtada’', 'wāw (jamak mudzakkar sālim)', 'ia pokok kalimat nominal; jamak mudzakkar sālim memakai wāw pada rafa‘', 'jamak', src=['madinah56']),
+             t('فِي', 'di'), t('الْمَدْرَسَةِ', 'sekolah itu', 'J', 'majrūr oleh ḥarf jarr', 'kasra', 'ia didahului ḥarf jarr فِي', 'jar')],
      'Para guru ada di sekolah.')
 sent('S29', [t('لَنْ', 'tidak akan'), t('يَكْتُبَ', 'menulis', 'N', 'muḍāri‘ manṣūb', 'fatḥa', 'ia didahului لَنْ yang menaṣabkan muḍāri‘', 'lan', verb=True),
              t('الطَّالِبُ', 'murid itu', 'R', 'fā‘il', 'ḍamma', 'ia pelaku perbuatan menulis', 'verbal'),
@@ -188,11 +189,11 @@ SRC = {
 }
 # source keys per family (always the Ājurrūmiyyah chapter list plus one Madinah lesson)
 FAM_SRC = {
-    'verbal': ['ajurrumiyyah', 'madinah64', 'madinah66'], 'nominal': ['ajurrumiyyah', 'madinah58'], 'idafah': ['ajurrumiyyah', 'madinah5'],
+    'verbal': ['ajurrumiyyah', 'madinah64', 'madinah66'], 'nominal': ['ajurrumiyyah'], 'idafah': ['ajurrumiyyah', 'madinah5'], 'jar': ['ajurrumiyyah'],
     'kana': ['ajurrumiyyah', 'madinah59'], 'inna': ['ajurrumiyyah', 'madinah60'], 'lajins': ['ajurrumiyyah', 'madinah61'],
     'hal': ['ajurrumiyyah'], 'tamyiz': ['ajurrumiyyah'], 'istitsna': ['ajurrumiyyah'],
     'munada': ['ajurrumiyyah'], 'athaf': ['ajurrumiyyah'], 'naat': ['ajurrumiyyah', 'madinah9'],
-    'asma': ['ajurrumiyyah', 'madinah57'], 'jamak': ['ajurrumiyyah', 'madinah56'], 'lan': ['ajurrumiyyah', 'madinah36'],
+    'asma': ['ajurrumiyyah', 'madinah57'], 'jamak': ['ajurrumiyyah'], 'lan': ['ajurrumiyyah', 'madinah36'],
     'lam': ['ajurrumiyyah', 'madinah36'], 'plain': ['ajurrumiyyah', 'madinah36'],
 }
 
@@ -234,6 +235,10 @@ def srcs(tok_family, extra=()):
     return keys
 
 
+def tok_srcs(tok):
+    return srcs(tok['fam'], tok.get('src') or ())
+
+
 def irab_item(bucket, n, kind, sid, word, slot):
     key = (sid, word)
     assert key not in used, key
@@ -267,7 +272,7 @@ def irab_item(bucket, n, kind, sid, word, slot):
     )
     prompt = 'Apa i‘rab kata yang diberi tanda « » pada kalimat ini?'
     add(bucket, f"{n}", kind, 'I‘rab dengan alasan', mark(s, tok), prompt, choices, c, reason,
-        srcs(tok['fam']))
+        tok_srcs(tok))
 
 
 def cat_item(bucket, n, kind, sid, word, slot):
@@ -287,7 +292,7 @@ def cat_item(bucket, n, kind, sid, word, slot):
     )
     add(bucket, f"{n}", kind, 'Peta i‘rab: kelompok', mark(s, tok),
         'Kata yang diberi tanda « » masuk kelompok mana dalam peta i‘rab?', choices, c, reason,
-        srcs(tok['fam'])[:1] + srcs(tok['fam'])[1:])
+        tok_srcs(tok))
 
 
 def kaidah_item(bucket, n, kind, sid, word, slot):
@@ -309,7 +314,7 @@ def kaidah_item(bucket, n, kind, sid, word, slot):
     )
     add(bucket, f"{n}", kind, 'Peta i‘rab: kaidah', mark(s, tok),
         'Kaidah mana yang menjelaskan kata yang diberi tanda « » (kedudukan atau tanda i‘rab-nya)?', choices, c, reason,
-        srcs(fam))
+        tok_srcs(tok) if fam == tok['fam'] else srcs(fam))
 
 
 def tabi_item(bucket, n, kind, sid, word, slot):
@@ -317,7 +322,7 @@ def tabi_item(bucket, n, kind, sid, word, slot):
     assert key not in used, key
     used.add(key)
     s, tok = find(sid, word)
-    names = {'naat': 'Na‘t (sifat)', 'athaf': '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'idafah': 'Muḍāf ilaih'}
+    names = {'naat': 'Na‘t (sifat)', 'athaf': '‘Aṭf (ma‘ṭūf dengan huruf penghubung)', 'tawkid': 'Tawkīd (penegasan)'}
     correct = names[tok['tabi']]
     wrongs = [v for k, v in names.items() if k != tok['tabi']]
     choices, c = rotate(correct, wrongs, slot)
@@ -379,14 +384,18 @@ def sharaf_of(tok):
     if ar == 'كَتَبَ':
         return 'Fi‘il māḍī orang ketiga maskulin tunggal.'
     if ar == 'كَانَ':
-        return 'Fi‘il māḍī jāmid (kāna dan saudaranya); bentuk dasarnya tidak banyak berubah di sini.'
+        return 'Fi‘il māḍī nāqiṣ (nāsikh) yang ditasrif penuh (كَانَ، يَكُونُ، كُنْ).'
     if ar == 'اشْتَرَيْتُ':
         return 'Fi‘il māḍī orang pertama tunggal; tā’ adalah pelaku “saya”.'
+    if tok.get('sh'):
+        return tok['sh']
     if KIND(tok) == 'Harf':
         return 'Harf: bentuknya tidak berubah.'
     if tok['ar'].startswith('ال'):
         return 'Isim tertentu dengan الْـ.'
-    return 'Isim nakirah bertanwin.' if tok.get('tw') else 'Isim tanpa الْـ (muḍāf atau bilangan).'
+    if tok.get('tw'):
+        return 'Isim nakirah bertanwin.'
+    raise SystemExit('no sharaf note for ' + tok['ar'] + ': add sh= to the token')
 
 
 def nahwu_of(tok):
@@ -457,6 +466,7 @@ export const irabSources = {
 	madinah5: madinah(5, 'Iḍāfah'),
 	madinah9: madinah(9, 'Na‘t'),
 	madinah36: madinah(36, 'Declension of the Present Verb'),
+	madinah55: madinah(55, 'The dual'),
 	madinah56: madinah(56, 'The sound masculine plural'),
 	madinah57: madinah(57, 'The six nouns'),
 	madinah58: madinah(58, 'The nominal sentence'),
