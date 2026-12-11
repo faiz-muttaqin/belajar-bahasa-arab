@@ -496,7 +496,7 @@
 			"license": "CC BY-SA 4.0",
 			"checkedOn": "2026-12-08",
 			"useType": "bukti-leksikal",
-			"usedBy": ["/belajar/bacaan-dokumen/"],
+			"usedBy": ["/belajar/bacaan-dokumen/", "/kaidah/frasa/"],
 			"note": "Pemeriksaan lema dan arti pada bacaan dokumen formal (OER-03). Entri memberi arti: fifth. Tidak ada definisi atau contoh yang disalin."
 		},
 		{
@@ -1324,7 +1324,7 @@
 			"license": "CC BY 4.0",
 			"checkedOn": "2026-12-11",
 			"useType": "rujukan-konsep",
-			"usedBy": ["/belajar/"],
+			"usedBy": ["/belajar/", "/kaidah/frasa/"],
 			"note": "Konsep bilangan tertib dan ungkapan jam. Pelajaran angka-waktu menulis contoh dan latihan sendiri; tidak ada teks halaman yang disalin. Pernyataan lisensi (license:ccby, versi 4.0) dibaca pada halaman. Metadata halaman juga memuat nama Joshua Halpern; perannya belum dipastikan, jadi tidak dicantumkan sebagai penulis. Pelajaran ini tampil di /belajar/angka-jam-hari-dan-bulan/ (rute dinamis /belajar/[slug]/); usedBy memakai /belajar/ karena pemeriksa hanya menerima rute statis."
 		}
 	]

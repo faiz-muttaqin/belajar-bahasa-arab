@@ -32,15 +32,15 @@ const qatrAdad: PhraseSource = {
 
 /**
  * Pertama sampai kesepuluh, mudzakkar dan mu’annath. Pasangan dan urutannya dari tabel
- * LibreTexts (bab 5.6); harakat dicek pada entri Wiktionary tiap kata (ditulis tanpa tanda akhir,
- * seperti di kamus). Draft sampai tinjauan ustadz akhir.
+ * LibreTexts (bab 5.6); harakat dicek pada entri Wiktionary tiap kata (contoh yang terdaftar: خامس;
+ * ditulis tanpa tanda akhir, seperti di kamus). Draft sampai tinjauan ustadz akhir.
  */
 export const ordinalNumbersTable: ReferenceTableData = {
 	id: 'bilangan-urutan',
 	title: 'Bilangan urutan 1 sampai 10',
 	caption: 'Pertama sampai kesepuluh, bentuk mudzakkar dan mu’annath.',
 	reviewStatus: 'draft',
-	sources: [libreTexts.url, 'https://en.wiktionary.org/wiki/Category:Arabic_ordinal_numbers'],
+	sources: [libreTexts.url, 'https://en.wiktionary.org/wiki/خامس'],
 	columns: [
 		{ key: 'number', label: 'Bilangan', lang: 'id' },
 		{ key: 'masculine', label: 'Mudzakkar', lang: 'ar', hideable: true },

@@ -163,6 +163,14 @@ test.describe('KB-05b mixed Arabic and Indonesian text', () => {
 		await expect(table).toContainText('الْأُولَى');
 		await expect(table).toContainText('الثَّانِي');
 		await expect(table).toContainText('الْعَاشِرَة');
+		// The row explanations quote Arabic: it must be marked, not plain text.
+		for (const row of ['urutan-1', 'urutan-2', 'urutan-6'])
+			await expect(
+				table.locator(`[id$="${row}-explanation"] [lang="ar"][dir="rtl"]`).first()
+			).toBeAttached();
+		await expect(page.locator('[data-scope-note]')).toContainText('Bagian 1–5');
+		await expect(page.locator('[data-scope-note]')).toContainText('Bagian 6–12');
+		await expect(page.locator('[data-scope-note]')).toContainText('Bagian 13');
 		await noOverflow(page);
 	});
 });

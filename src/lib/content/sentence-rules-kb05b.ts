@@ -162,7 +162,7 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 		arabicTerm: 'التَّعَجُّبُ',
 		summary: 'Ungkapan takjub punya dua pola yang bermakna sama: مَا أَفْعَلَهُ dan أَفْعِلْ بِهِ.',
 		keyRule:
-			'Qaṭr an-Nadā menyebut dua bentuk ta‘ajjub: مَا أَفْعَلَ زَيْدًا dan أَفْعِلْ بِهِ. Pada bentuk pertama, مَا adalah mubtada’ yang bermakna “sesuatu yang besar”, أَفْعَلَ adalah fi‘il māḍī dengan fā‘il ḍamīr yang kembali ke مَا, isim sesudahnya maf‘ūl bih manṣūb, dan seluruh jumlah fi‘liyyah menjadi khabar مَا. Bentuk kedua bermakna sama: أَفْعِلْ berbentuk amr tetapi bermakna takjub, dan isim sesudah بِ majrūr secara lafaẓ (secara makna ia pelakunya). Keduanya hanya dibentuk dari fi‘il tsulātsī yang positif, bisa bertingkat, lengkap (tāmm), aktif, dan bukan fi‘il warna atau cacat.',
+			'Qaṭr an-Nadā menyebut dua bentuk ta‘ajjub: مَا أَفْعَلَ زَيْدًا dan أَفْعِلْ بِهِ. Pada bentuk pertama, مَا adalah mubtada’ yang bermakna “sesuatu yang besar”, أَفْعَلَ adalah fi‘il māḍī dengan fā‘il ḍamīr yang kembali ke مَا, isim sesudahnya maf‘ūl bih manṣūb, dan seluruh jumlah fi‘liyyah menjadi khabar مَا. Bentuk kedua bermakna sama: أَفْعِلْ berbentuk amr tetapi bermakna takjub (status fi‘il ini diperdebatkan: Madinah menyebutnya berbentuk amr, Qaṭr an-Nadā menyebutnya fi‘il māḍī yang berubah bentuk), dan isim sesudah بِ majrūr secara lafaẓ (secara makna ia pelakunya). Keduanya hanya dibentuk dari fi‘il tsulātsī yang positif, bisa bertingkat, lengkap (tāmm), aktif, dan bukan fi‘il warna atau cacat.',
 		limitation:
 			'Hanya bentuk dasar dari fi‘il tsulātsī yang memenuhi syarat. Untuk fi‘il yang tidak memenuhi syarat (misalnya yang bukan tsulātsī, atau yang menyatakan warna) dipakai pengganti seperti مَا أَشَدَّ ditambah maṣdar; itu tidak dibahas. Isim yang dikagumi pada bentuk pertama selalu ma‘rifah di sini. Tidak dibahas: أَفْعِلْ بِ dengan ḍamīr atau kata tunjuk, bentuk negatif, dan ta‘ajjub dengan kāna. مَا ta‘ajjub berbeda dari مَا tanya dan مَا nafi; ketiganya sama-sama mabnī.',
 		examples: [
@@ -324,7 +324,7 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 			question:
 				'Mengapa أَصْغَرُ pada الْبِنْتُ أَصْغَرُ مِنَ الْوَلَدِ tidak berubah menjadi bentuk feminin, padahal الْبِنْتُ feminin?',
 			answer:
-				'Karena أَصْغَرُ tidak memakai الْ dan tidak menjadi muḍāf: dalam pola أَفْعَلُ مِنْ ia selalu tunggal mudzakkar. Bentuk feminin الصُّغْرَى dipakai bila isim tafḍīl berالْ dan menerangkan isim feminin, atau bila ia menjadi muḍāf ke isim ma‘rifah (misalnya كُبْرَى الْبَنَاتِ).',
+				'Karena أَصْغَرُ tidak memakai الْ dan tidak menjadi muḍāf: dalam pola أَفْعَلُ مِنْ ia selalu tunggal mudzakkar. Bentuk feminin الصُّغْرَى (dengan الْ) atau صُغْرَى (tanpa الْ, sebagai muḍāf) dipakai bila isim tafḍīl berالْ dan menerangkan isim feminin, atau bila ia menjadi muḍāf ke isim ma‘rifah (misalnya كُبْرَى الْبَنَاتِ).',
 			reason:
 				'Madinah Arabic: isim tafḍīl tanpa الْ dan tanpa muḍāf ilaih tidak berubah; dengan الْ, atau sebagai muḍāf ke isim ma‘rifah, ia boleh menyesuaikan jenis dan jumlah.'
 		},

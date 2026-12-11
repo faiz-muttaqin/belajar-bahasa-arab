@@ -176,7 +176,9 @@
 						>
 							<td colspan={table.columns.length + 1} class="px-4 py-3 text-base text-pretty">
 								<!-- Sticky + viewport-capped so the text stays readable while the table scrolls. -->
-								<p class="sticky start-4 max-w-[min(65ch,calc(100vw-4rem))]">{row.explanation}</p>
+								<p class="sticky start-4 max-w-[min(65ch,calc(100vw-4rem))]">
+									<MixedText text={row.explanation} />
+								</p>
 							</td>
 						</tr>
 					{/if}

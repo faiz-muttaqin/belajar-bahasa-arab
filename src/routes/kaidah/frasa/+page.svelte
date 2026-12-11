@@ -13,6 +13,7 @@
 	} from '#lib/content/grammar-annotations.js';
 	import { changeSequencesForPhraseRule } from '#lib/content/change-sequences.js';
 	import { IRAB_CASE_LABELS, phraseRules, type IrabCase } from '#lib/content/phrase-rules.js';
+	import { edgePhraseRules } from '#lib/content/phrase-rules-edge.js';
 	import { ordinalNumbersTable, ordinalPhraseRules } from '#lib/content/phrase-rules-kb05b.js';
 
 	const explorerRules: readonly AnnotatedPhraseRuleId[] = [
@@ -27,8 +28,12 @@
 		'kata-mabni',
 		'idafah-nasb-marifah'
 	];
-	/** Section number of the KB-05b rule, read from the data. */
-	const ordinalSection = phraseRules.findIndex((rule) => rule.id === ordinalPhraseRules[0]!.id) + 1;
+	/** Section numbers are read from the data: basic rules, edge cases (issue #16) and KB-05b. */
+	const numberOf = (id: string) => phraseRules.findIndex((rule) => rule.id === id) + 1;
+	const edgeStart = numberOf(edgePhraseRules[0]!.id);
+	const basicRange = `1–${edgeStart - 1}`;
+	const edgeRange = `${edgeStart}–${numberOf(edgePhraseRules[edgePhraseRules.length - 1]!.id)}`;
+	const ordinalSection = numberOf(ordinalPhraseRules[0]!.id);
 	const caseLegend: readonly IrabCase[] = ['raf', 'nasb', 'jarr'];
 	const caseColor: Record<IrabCase, string> = {
 		raf: 'bg-chart-2',
@@ -65,13 +70,14 @@
 		{/each}
 	</div>
 	<p class="text-sm text-muted-foreground" data-scope-note>
-		<strong>Cakupan.</strong> Bagian 1–5 memperkenalkan tiga kasus dan tanda dasarnya. Bagian 6–12
-		memuat kasus khusus: ẓarf, jamak muannath sālim (kasrah pada naṣb), al-asmā’ al-khamsa, jamak
-		taksir dan mamnū‘ min aṣ-ṣarf, maqṣūr dan manqūṣ, kata mabnī (ḍamīr dan isim isyārah), serta
-		iḍāfah pada naṣb dan iḍāfah ma‘rifah. Bagian {ordinalSection} menambahkan bilangan urutan (pertama
-		sampai kesepuluh) sebagai na‘t, dengan tabel pasangan mudzakkar dan mu’annath. Setiap bagian menyebut
-		batasnya sendiri: tidak semua sebab mamnū‘ min aṣ-ṣarf, tidak semua ḍamīr dan isim isyārah, dan tidak
-		semua syarat al-asmā’ al-khamsa dicakup. Semua masih draf dan belum ditinjau pengajar.
+		<strong>Cakupan.</strong> Bagian {basicRange} memperkenalkan tiga kasus dan tanda dasarnya. Bagian
+		{edgeRange}
+		memuat kasus khusus: ẓarf, jamak muannath sālim (kasrah pada naṣb), al-asmā’ al-khamsa, jamak taksir
+		dan mamnū‘ min aṣ-ṣarf, maqṣūr dan manqūṣ, kata mabnī (ḍamīr dan isim isyārah), serta iḍāfah pada
+		naṣb dan iḍāfah ma‘rifah. Bagian {ordinalSection} menambahkan bilangan urutan (pertama sampai kesepuluh)
+		sebagai na‘t, dengan tabel pasangan mudzakkar dan mu’annath. Setiap bagian menyebut batasnya sendiri:
+		tidak semua sebab mamnū‘ min aṣ-ṣarf, tidak semua ḍamīr dan isim isyārah, dan tidak semua syarat al-asmā’
+		al-khamsa dicakup. Semua masih draf dan belum ditinjau pengajar.
 	</p>
 	<nav aria-label="Pilih kaidah frasa" class="flex flex-wrap gap-2">
 		{#each phraseRules as rule (rule.id)}
