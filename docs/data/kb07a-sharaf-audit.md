@@ -22,11 +22,19 @@ Soal dibuat dari cabang keluarga akar dengan `confidence: high`, tanpa `awaitsUs
 - Wiktionary (كتب, جلس) dan Lane's Lexicon lewat keluarga akar proyek.
 - Kalimat penjelas, soal dan alasan ditulis oleh proyek; halaman rujukan menjadi bukti istilah dan bentuk, tidak disalin.
 
+## Aturan pemilihan soal
+
+- Soal jenis kata hanya memakai pola yang tercantum di pelajaran 3 (daftar `TAUGHT` di skrip; spec memeriksa tiap pola muncul di teks pelajaran).
+- Cabang yang wazannya berubah di permukaan karena i‘lāl (mis. مَعَاذ, بَائِع, اِدَّعَى) dikeluarkan: wazan tercatat harus sama dengan hasil `patternsOf` pada kata sebagaimana tertulis.
+- Soal arah makna menampilkan hanya bagian glos yang dinyatakan sejalan oleh catatan cabang (`directionGloss`); cabang tanpa bagian glos seperti itu dilewati. اِنْتَصَفَ dikeluarkan karena “mencapai pertengahan” tidak refleksif.
+- Isim maf‘ūl ditampilkan dengan arti partisip (“yang …”), bukan arti kata benda.
+- Arah bentuk IV dirumuskan “membuat atau menjadikan, atau memasuki suatu keadaan” dan tidak dipasangkan dengan bentuk V sebagai pengecoh, karena rumusannya tumpang tindih.
+
 ## Celah dan butir untuk ustadz
 
 1. **I‘lāl dan ibdāl belum dibahas.** Pelajaran 1 menyebut batasnya. Disarankan KB-07b (akar lemah dan berhamzah, bentuk IX, XI dan seterusnya, serta pasif).
 2. **Arah makna bentuk II sampai X** ditulis sebagai kecenderungan umum, bukan hukum, mengikuti sumber umum. Rumusan tiap arah perlu ditinjau ustadz sebelum dianggap final.
-3. **Jenis kata pada pola ambigu** (فَعِيل, مَفْعَل, فِعَال) diambil dari catatan bukti jenis kata tiap cabang (`kindEvidence`, bersumber Lane), bukan dari pola. Cabang berstatus `medium` atau `low` tidak dipakai.
-4. **ṣifah musyabbahah** hanya diwakili pola فَعِيل. Pola lain (أَفْعَل, فَعْلَان, فَعِل) belum tercakup.
+3. **Jenis kata pada pola ambigu.** Menurut `classifyPattern`, pola berikut ambigu: فَعِيل, فَعُول, مِفْعَال, مَفْعَل, مَفْعِل, مَفْعَلَة, مُفْعَل, مُفَعَّل, فِعَال, فِعَالَة, فَعَال dan فَعَلَان. Jenis kata untuk pola-pola ini diambil dari catatan bukti jenis kata tiap cabang (`kindEvidence`; sumbernya Lane, Wiktionary atau Appendix akar Wiktionary), bukan dari pola, dan pelajaran 3 menyebutnya sebagai pola yang bisa lebih dari satu jenis. Pola yang condong ke satu jenis menurut klasifikasi proyek: فَاعِل, مَفْعُول, فَعَّال, مِفْعَل, مُفْعِل, مُفَعِّل dan اِفْتِعَال. Cabang berstatus `medium` atau `low`, bertanda `awaitsUstadz` atau berregister `msa` tidak dipakai, baik di soal maupun di contoh dan latihan pelajaran (diperiksa `sharaf-tahap8.spec.ts`).
+4. **ṣifah musyabbahah** hanya diwakili pola فَعِيل. Pola lain (أَفْعَل, فَعْلَان, فَعِل) belum diajarkan, jadi soal tidak memakainya.
 5. **Bentuk IX (اِفْعَلَّ)** disebut dan tidak diajarkan.
 6. Kaidah `/kaidah/sharaf/`, `/kaidah/participle/` dan `/kaidah/masdar/` tidak diubah; pelajaran hanya menautkannya.

@@ -96,7 +96,7 @@ const FORM_CONFUSION: Record<number, number[]> = {
 const DIRECTION: Record<number, string> = {
 	2: 'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
 	3: 'perbuatan yang diarahkan kepada atau bersama orang lain',
-	4: 'membuat atau menjadikan',
+	4: 'membuat atau menjadikan, atau memasuki suatu keadaan',
 	5: 'menerima, menjadi atau berusaha menjadi',
 	6: 'perbuatan timbal balik, atau berpura-pura',
 	7: 'akibat atau pasif dari bentuk I',
@@ -128,7 +128,25 @@ const place = (
 	choices.splice(at, 0, correct);
 	return { choices: choices as [string, string, string], correct: at };
 };
-const gloss1 = (g: string) => g.split(';')[0]!.trim();
+const glossParts = (g: string) => g.split(';').map((part) => part.trim());
+/** Participles are shown with their participle sense (“yang …”) when the gloss list has one. */
+const glossForKind = (row: Row) => {
+	const parts = glossParts(row.glossId!);
+	if (['isim-fail', 'isim-maful'].includes(row.kind))
+		return parts.find((part) => part.startsWith('yang ')) ?? parts[0]!;
+	return parts[0]!;
+};
+/** The gloss part that the branch note itself calls in line with the direction of the form, if any. */
+const directionGloss = (row: Row) => {
+	const parts = glossParts(row.glossId!);
+	const at = row.link.indexOf('kaidah sharaf umum');
+	const seg = at < 0 ? '' : row.link.slice(at);
+	return parts.find((part) => seg.includes(part)) ?? parts.find((part) => row.link.includes(part));
+};
+/** Weak and hamzated roots change on the surface (iʿlāl), so the stated pattern is not the visible one. */
+const flat = (text: string) => text.normalize('NFC').replace(/[أإآٱ]/gu, 'ا');
+const surfaceOk = (row: Row) =>
+	!!row.pattern && patternsOf(row.lemma, row.root).map(flat).includes(flat(row.pattern));
 
 const questions: Record<string, Q[]> = {};
 const push = (group: string, q: Omit<Q, 'kind'> & { kind?: Q['kind'] }) => {
@@ -229,7 +247,7 @@ const LAZIM = [
 	['جلس-1', 'duduk', 'jalasa'],
 	['ذهب-1', 'pergi', 'dhahaba'],
 	['خرج-1', 'keluar', 'kharaja'],
-	['قعد-1', 'duduk', 'qaada'],
+	['سقط-1', 'jatuh', 'saqata'],
 	['نام-1', 'tidur', 'nama'],
 	['سكت-1', 'diam', 'sakata']
 ] as const;
@@ -280,6 +298,7 @@ const formRows = pool.filter(
 		r.verbForm >= 2 &&
 		FORM_PATTERN[r.verbForm] &&
 		r.pattern &&
+		surfaceOk(r) &&
 		classifyPattern(r.pattern).status === 'unik'
 );
 const forms = [2, 3, 4, 5, 6, 7, 8, 10];
@@ -297,6 +316,60 @@ function fillByForm(target: Row[], rows: readonly Row[], count: number) {
 	}
 	if (target.length < count) throw new Error(`Only ${target.length} of ${count} branches`);
 }
+const NEG = /tidak jelas|tidak mengikuti|tidak dihubungkan|tidak persis/u;
+const sejalan = (row: Row) => {
+	const text = row.link;
+	const at = text.indexOf('kaidah sharaf umum');
+	if (at < 0) return false;
+	const seg = text.slice(at, at + 420);
+	return (
+		/sejalan|mengikuti arah|dekat dengan/u.test(seg) &&
+		!NEG.test(text.slice(Math.max(0, at - 160), at + 420))
+	);
+};
+// intasafa: “mencapai pertengahan” is not reflexive, so the note's “sejalan” is too generous for a quiz.
+const ARAH_SKIP = new Set(['nsf-intasafa']);
+const arahRows = pool.filter(
+	(r) =>
+		r.kind === 'fiil' &&
+		r.verbForm &&
+		DIRECTION[r.verbForm] &&
+		!ARAH_SKIP.has(r.id) &&
+		surfaceOk(r) &&
+		sejalan(r) &&
+		!!directionGloss(r)
+);
+const arahPick: Row[] = [];
+fillByForm(arahPick, arahRows, 13);
+for (const row of arahPick) {
+	const form = row.verbForm!;
+	const others = shuffle(
+		forms.filter(
+			(f) =>
+				f !== form &&
+				!(form === 2 && f === 4) &&
+				!(form === 4 && f === 2) &&
+				!(form === 4 && f === 5) &&
+				!(form === 5 && f === 4)
+		)
+	).slice(0, 2);
+	const { choices, correct } = place(DIRECTION[form]!, [
+		DIRECTION[others[0]!]!,
+		DIRECTION[others[1]!]!
+	]);
+	push('cb30', {
+		id: `arah-${row.id}`,
+		context: 'arah makna bentuk bertambah',
+		arabic: row.lemma,
+		prompt: `Kata kerja bentuk ${ROMAN[form]} (${FORM_PATTERN[form]}) ini berarti “${directionGloss(row)}”. Apa arah makna yang umum bagi bentuk ${ROMAN[form]}?`,
+		choices,
+		correct,
+		reason: `Bentuk ${ROMAN[form]} pada umumnya menyatakan ${DIRECTION[form]}. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.`,
+		sources: [`fam:${row.slug}:${row.id}`, `wkt:${row.root}`, 'enwiki-verbs']
+	});
+}
+
+// Forms are chosen after the direction items, which have fewer candidates.
 const bentukRows: Row[] = [];
 fillByForm(bentukRows, formRows, 13);
 for (const row of bentukRows) {
@@ -313,47 +386,10 @@ for (const row of bentukRows) {
 		prompt: `Akar kata kerja ini ${spaced(row.root)}. Pada bentuk (wazan) ke berapa ia berada?`,
 		choices,
 		correct,
-		reason: `Kata ini berwazan ${row.pattern}, itulah bentuk ${ROMAN[form]}: ${formChoice(form)}.`,
+		reason: `Kata ini berwazan ${row.pattern}, yaitu bentuk ${ROMAN[form]}.`,
 		sources: [`fam:${row.slug}:${row.id}`, `wkt:${row.root}`, 'enwiki-verbs']
 	});
 }
-const NEG = /tidak jelas|tidak mengikuti|tidak dihubungkan|tidak persis/u;
-const sejalan = (row: Row) => {
-	const text = row.link;
-	const at = text.indexOf('kaidah sharaf umum');
-	if (at < 0) return false;
-	const seg = text.slice(at, at + 420);
-	return (
-		/sejalan|mengikuti arah|dekat dengan/u.test(seg) &&
-		!NEG.test(text.slice(Math.max(0, at - 160), at + 420))
-	);
-};
-const arahRows = pool.filter(
-	(r) => r.kind === 'fiil' && r.verbForm && DIRECTION[r.verbForm] && sejalan(r)
-);
-const arahPick: Row[] = [];
-fillByForm(arahPick, arahRows, 13);
-for (const row of arahPick) {
-	const form = row.verbForm!;
-	const others = shuffle(
-		forms.filter((f) => f !== form && !(form === 2 && f === 4) && !(form === 4 && f === 2))
-	).slice(0, 2);
-	const { choices, correct } = place(DIRECTION[form]!, [
-		DIRECTION[others[0]!]!,
-		DIRECTION[others[1]!]!
-	]);
-	push('cb30', {
-		id: `arah-${row.id}`,
-		context: 'arah makna bentuk bertambah',
-		arabic: row.lemma,
-		prompt: `Kata kerja bentuk ${ROMAN[form]} (${FORM_PATTERN[form]}) ini berarti “${gloss1(row.glossId!)}”. Apa arah makna yang umum bagi bentuk ${ROMAN[form]}?`,
-		choices,
-		correct,
-		reason: `Bentuk ${ROMAN[form]} pada umumnya menyatakan ${DIRECTION[form]}. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.`,
-		sources: [`fam:${row.slug}:${row.id}`, `wkt:${row.root}`, 'enwiki-verbs']
-	});
-}
-
 // ---------- CB-31: from pattern to kind of word ----------
 const CONFUSION: Partial<Record<WordKind, [WordKind, WordKind]>> = {
 	'isim-fail': ['isim-maful', 'masdar'],
@@ -364,7 +400,18 @@ const CONFUSION: Partial<Record<WordKind, [WordKind, WordKind]>> = {
 	'isim-ala': ['isim-makan-zaman', 'masdar'],
 	'isim-makan-zaman': ['isim-ala', 'masdar']
 };
-const labelOf = (kind: WordKind) => WORD_KIND_LABELS[kind];
+const KIND_LABEL: Partial<Record<WordKind, string>> = {
+	'isim-fail': 'Isim fā‘il',
+	'isim-maful': 'Isim maf‘ūl',
+	masdar: 'Maṣdar',
+	mubalaghah: 'Ṣīghah mubālaghah',
+	'sifah-musyabbahah': 'Ṣifah musyabbahah',
+	'isim-ala': 'Isim ālah',
+	'isim-makan-zaman': 'Isim makān atau zamān'
+};
+const labelOf = (kind: WordKind) => KIND_LABEL[kind] ?? WORD_KIND_LABELS[kind];
+/** The same label inside a sentence: “isim” and “ṣīghah” are not capitalised mid-sentence. */
+const inline = (kind: WordKind) => labelOf(kind).replace(/^(.)/u, (c) => c.toLowerCase());
 const quota: [WordKind, number][] = [
 	['isim-fail', 4],
 	['isim-maful', 4],
@@ -374,10 +421,41 @@ const quota: [WordKind, number][] = [
 	['isim-makan-zaman', 4],
 	['sifah-musyabbahah', 3]
 ];
+/** The patterns lesson 3 (sharaf-tahap8.ts) teaches; sharaf-questions.spec.ts checks every quiz pattern is listed there. */
+const TAUGHT = new Set(
+	[
+		'فَاعِل',
+		'مَفْعُول',
+		'مُفْعِل',
+		'مُفْعَل',
+		'مُفَعِّل',
+		'مُفَعَّل',
+		'فَعِيل',
+		'فَعُول',
+		'فَعَّال',
+		'مِفْعَال',
+		'مِفْعَل',
+		'مَفْعَل',
+		'مَفْعِل',
+		'مَفْعَلَة',
+		'فَعَلَان',
+		'فِعَال',
+		'فِعَالَة',
+		'فَعَال',
+		'اِفْتِعَال'
+	].map(flat)
+);
 const jenisCandidates = (kind: WordKind) =>
 	pool.filter(
 		(r) =>
-			r.kind === kind && r.pattern && ['unik', 'ambigu'].includes(classifyPattern(r.pattern).status)
+			r.kind === kind &&
+			r.pattern &&
+			surfaceOk(r) &&
+			TAUGHT.has(flat(r.pattern)) &&
+			// an isim maf‘ūl is shown only with a participle sense (“yang …”), not with a plain noun sense
+			(r.kind !== 'isim-maful' ||
+				glossParts(r.glossId!).some((part) => part.startsWith('yang '))) &&
+			['unik', 'ambigu'].includes(classifyPattern(r.pattern).status)
 	);
 const jenisRows: Row[] = [];
 for (const [kind, count] of quota) jenisRows.push(...take(jenisCandidates(kind), count, 2));
@@ -386,11 +464,11 @@ for (const row of shuffle(jenisRows)) {
 	const wrong = CONFUSION[kind]!;
 	const { choices, correct } = place(labelOf(row.kind), [labelOf(wrong[0]), labelOf(wrong[1])]);
 	const cls = classifyPattern(row.pattern!);
-	const meaning = gloss1(row.glossId!);
+	const meaning = glossForKind(row);
 	const reason =
 		cls.status === 'unik'
-			? `Pola ${row.pattern} dikenal untuk ${labelOf(row.kind)}; artinya “${meaning}” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.`
-			: `Pola ${row.pattern} bisa lebih dari satu jenis (${cls.kinds.map(labelOf).join(', ')}); artinya, “${meaning}”, menurut ${row.kindEvidence?.sourceId === 'lane' ? 'Lane' : 'Wiktionary'} menetapkan ${labelOf(row.kind)}.`;
+			? `Pola ${row.pattern} dikenal untuk ${inline(row.kind)}; artinya “${meaning}” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.`
+			: `Pola ${row.pattern} bisa lebih dari satu jenis (${cls.kinds.map(inline).join(', ')}); artinya, “${meaning}”, menurut ${row.kindEvidence?.sourceId === 'lane' ? 'Lane' : 'Wiktionary'} menetapkan ${inline(row.kind)}.`;
 	push('cb31', {
 		id: `jenis-${row.id}`,
 		context: 'jenis kata dari pola',

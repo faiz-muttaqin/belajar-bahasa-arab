@@ -39,6 +39,25 @@ describe('KB-07a lessons', () => {
 		}
 	});
 
+	it('shows only sourced, confident, non-modern words as examples and exercises', () => {
+		const rows = rootFamilies.flatMap((family) => family.branches);
+		for (const lesson of sharafLessons) {
+			const words = [...lesson.examples, ...lesson.exercises]
+				.map((item) => item.arabic?.normalize('NFC') ?? '')
+				.filter((text) => text && !/[\s.]/u.test(text));
+			for (const word of words) {
+				const usable = rows.filter(
+					(branch) =>
+						branch.lemma.normalize('NFC') === word &&
+						branch.confidence === 'high' &&
+						!branch.awaitsUstadz &&
+						branch.register !== 'msa'
+				);
+				expect(usable.length, `${lesson.id}: ${word}`).toBeGreaterThan(0);
+			}
+		}
+	});
+
 	it('says that iʿlāl and ibdāl are not covered yet', () => {
 		expect(mizanLesson.patterns.join(' ')).toContain('belum dibahas');
 	});

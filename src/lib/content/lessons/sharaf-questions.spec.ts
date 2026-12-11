@@ -2,7 +2,8 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { rootFamilies } from '#lib/content/root-families/index.js';
 import { classifyPattern, matchesRoot, patternsOf } from '#lib/domain/roots/classify.js';
-import { WORD_KIND_LABELS } from '#lib/domain/roots/types.js';
+import type { WordKind } from '#lib/domain/roots/types.js';
+import { sharafLessons } from './sharaf-tahap8.js';
 import { sharafRaw } from './sharaf-questions-data.js';
 import {
 	jenisCheckpointQuestions,
@@ -43,6 +44,18 @@ const all = (['cb29', 'cb30', 'cb31'] as const).flatMap((key) => [
 ]);
 const flat = (text: string) => text.normalize('NFC').replace(/[أإآٱ]/gu, 'ا');
 const nfc = (list: string[]) => list.map(flat);
+const KIND_LABEL: Partial<Record<WordKind, string>> = {
+	'isim-fail': 'Isim fā‘il',
+	'isim-maful': 'Isim maf‘ūl',
+	masdar: 'Maṣdar',
+	mubalaghah: 'Ṣīghah mubālaghah',
+	'sifah-musyabbahah': 'Ṣifah musyabbahah',
+	'isim-ala': 'Isim ālah',
+	'isim-makan-zaman': 'Isim makān atau zamān'
+};
+const parts = (gloss: string) => gloss.split(';').map((part) => part.trim());
+const shownGloss = (prompt: string) => /“([^”]+)”/u.exec(prompt)?.[1];
+const lessonThreePatterns = sharafLessons[2]!.patterns.join(' ');
 const spaced = (root: string) => [...root].join(' ');
 
 describe('KB-07a questions agree with the root families and verb data', () => {
@@ -112,10 +125,30 @@ describe('KB-07a questions agree with the root families and verb data', () => {
 				expect(branch.link, item.id).toContain('kaidah sharaf umum');
 				expect(branch.link, item.id).toMatch(/sejalan|mengikuti arah|dekat dengan/u);
 				expect(item.prompt, item.id).toContain(`bentuk ${ROMAN[branch.verbForm!]}`);
+				// The gloss shown is the one the branch note itself calls in line with the direction.
+				const gloss = shownGloss(item.prompt)!;
+				expect(parts(branch.glossId!), item.id).toContain(gloss);
+				expect(branch.link, item.id).toContain(gloss);
+				expect(nfc(patternsOf(branch.lemma, entry!.family.root)), item.id).toContain(
+					flat(branch.pattern!)
+				);
 			} else if (item.id.startsWith('jenis-')) {
 				const { branch } = entry!;
-				expect(right, item.id).toBe(WORD_KIND_LABELS[branch.kind]);
+				expect(right, item.id).toBe(KIND_LABEL[branch.kind]);
 				expect(item.prompt, item.id).toContain(branch.pattern!);
+				// Only patterns that lesson 3 lists, shown as they stand on the surface of the word.
+				expect(lessonThreePatterns, item.id).toContain(branch.pattern!);
+				expect(nfc(patternsOf(branch.lemma, entry!.family.root)), item.id).toContain(
+					flat(branch.pattern!)
+				);
+				// A participle is shown with its participle sense when the gloss list has one.
+				const gloss = shownGloss(item.prompt)!;
+				expect(parts(branch.glossId!), item.id).toContain(gloss);
+				if (['isim-fail', 'isim-maful'].includes(branch.kind)) {
+					const participle = parts(branch.glossId!).find((part) => part.startsWith('yang '));
+					if (participle) expect(gloss, item.id).toBe(participle);
+					if (branch.kind === 'isim-maful') expect(gloss.startsWith('yang '), item.id).toBe(true);
+				}
 				const pattern = classifyPattern(branch.pattern!);
 				expect(pattern.kinds, item.id).toContain(branch.kind);
 				if (pattern.status === 'ambigu') expect(branch.kindEvidence, item.id).toBeDefined();
@@ -127,6 +160,21 @@ describe('KB-07a questions agree with the root families and verb data', () => {
 				expect(right.startsWith(verb!.transitive ? 'muta‘addī' : 'lāzim'), item.id).toBe(true);
 			}
 		}
+	});
+
+	it('uses the lesson spelling of the kind labels and no repeated reasons', () => {
+		for (const item of all) {
+			for (const text of [item.reason, item.prompt]) {
+				expect(text, item.id).not.toMatch(/Isim alat|Ṣīghat/u);
+				expect(text, item.id).not.toMatch(/(?<=[a-z,;] )(Isim|Ṣīghah|Ṣifah|Maṣdar)\b/u);
+			}
+			expect(item.reason, item.id).not.toMatch(/itulah bentuk/u);
+		}
+		const sat = all.filter((item) => item.id.startsWith('lazim-')).map((item) => item.prompt);
+		expect(
+			sat.filter((prompt) => prompt.includes('“duduk”')),
+			'only one verb of sitting'
+		).toHaveLength(1);
 	});
 
 	it('gives each shown question a resolved, https source list', () => {

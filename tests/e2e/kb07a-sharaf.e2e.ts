@@ -19,7 +19,7 @@ const lessons = [
 		title: 'Bentuk bertambah (fawā’id al-mazīd)',
 		firstExample: 'سَمِعَ',
 		questions: 6,
-		firstPrompt: 'Akar kata kerja ini ح م ر. Pada bentuk (wazan) ke berapa ia berada?',
+		firstPrompt: 'Akar kata kerja ini ق ر ب. Pada bentuk (wazan) ke berapa ia berada?',
 		firstChoice: 'Bentuk II (فَعَّلَ)'
 	},
 	{
@@ -27,8 +27,8 @@ const lessons = [
 		title: 'Dari pola ke jenis kata',
 		firstExample: 'رَاكِب',
 		questions: 6,
-		firstPrompt: 'Kata ini berpola مَفْعُول dan berarti “yang dilayani”. Termasuk jenis kata apa?',
-		firstChoice: 'Isim maf‘ūl'
+		firstPrompt: 'Kata ini berpola فَاعِل dan berarti “saksi”. Termasuk jenis kata apa?',
+		firstChoice: 'Isim fā‘il'
 	}
 ] as const;
 

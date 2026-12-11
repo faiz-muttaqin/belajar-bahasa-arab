@@ -381,10 +381,10 @@ export const sharafRaw: Record<
 			},
 			{
 				kind: 'transfer',
-				id: 'lazim-qaada',
+				id: 'lazim-saqata',
 				context: 'lāzim atau muta‘addī',
-				arabic: 'قَعَدَ',
-				prompt: 'Kata kerja ini berarti “duduk”. Termasuk lāzim atau muta‘addī?',
+				arabic: 'سَقَطَ',
+				prompt: 'Kata kerja ini berarti “jatuh”. Termasuk lāzim atau muta‘addī?',
 				choices: [
 					'lāzim: tidak butuh objek langsung',
 					'muta‘addī: butuh objek langsung',
@@ -392,8 +392,8 @@ export const sharafRaw: Record<
 				],
 				correct: 0,
 				reason:
-					'“duduk” sudah lengkap tanpa objek langsung, jadi فِعْل لَازِم. Harakat tengah muḍāri‘ tidak menentukan hal itu.',
-				sources: ['verb:https://en.wiktionary.org/wiki/%D9%82%D8%B9%D8%AF:قَعَدَ', 'enwiki-verbs']
+					'“jatuh” sudah lengkap tanpa objek langsung, jadi فِعْل لَازِم. Harakat tengah muḍāri‘ tidak menentukan hal itu.',
+				sources: ['verb:https://en.wiktionary.org/wiki/%D8%B3%D9%82%D8%B7:سَقَطَ', 'enwiki-verbs']
 			}
 		]
 	},
@@ -401,233 +401,233 @@ export const sharafRaw: Record<
 		lesson: [
 			{
 				kind: 'guided',
-				id: 'bentuk-hmr-hammara',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'حَمَّرَ',
-				prompt: 'Akar kata kerja ini ح م ر. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk V (تَفَعَّلَ)', 'Bentuk IV (أَفْعَلَ)', 'Bentuk II (فَعَّلَ)'],
-				correct: 2,
-				reason: 'Kata ini berwazan فَعَّلَ, itulah bentuk II: Bentuk II (فَعَّلَ).',
-				sources: ['fam:hmr:hmr-hammara', 'wkt:حمر', 'enwiki-verbs']
-			},
-			{
-				kind: 'guided',
-				id: 'bentuk-shd-shahada-iii',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'شَاهَدَ',
-				prompt: 'Akar kata kerja ini ش ه د. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk VI (تَفَاعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)', 'Bentuk III (فَاعَلَ)'],
-				correct: 2,
-				reason: 'Kata ini berwazan فَاعَلَ, itulah bentuk III: Bentuk III (فَاعَلَ).',
-				sources: ['fam:shd:shd-shahada-iii', 'wkt:شهد', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-shrb-ashraba',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'أَشْرَبَ',
-				prompt: 'Akar kata kerja ini ش ر ب. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk X (اِسْتَفْعَلَ)', 'Bentuk II (فَعَّلَ)', 'Bentuk IV (أَفْعَلَ)'],
-				correct: 2,
-				reason: 'Kata ini berwazan أَفْعَلَ, itulah bentuk IV: Bentuk IV (أَفْعَلَ).',
-				sources: ['fam:shrb:shrb-ashraba', 'wkt:شرب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-thwb-thawwaba',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'ثَوَّبَ',
-				prompt:
-					'Kata kerja bentuk II (فَعَّلَ) ini berarti “kembali”. Apa arah makna yang umum bagi bentuk II?',
-				choices: [
-					'menerima, menjadi atau berusaha menjadi',
-					'perbuatan timbal balik, atau berpura-pura',
-					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan'
-				],
-				correct: 2,
-				reason:
-					'Bentuk II pada umumnya menyatakan membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:thwb:thwb-thawwaba', 'wkt:ثوب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-dfa-dafaa-iii',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'دَافَعَ',
-				prompt:
-					'Kata kerja bentuk III (فَاعَلَ) ini berarti “membela”. Apa arah makna yang umum bagi bentuk III?',
-				choices: [
-					'perbuatan yang diarahkan kepada atau bersama orang lain',
-					'meminta atau menganggap',
-					'perbuatan yang mengenai diri pelaku'
-				],
-				correct: 0,
-				reason:
-					'Bentuk III pada umumnya menyatakan perbuatan yang diarahkan kepada atau bersama orang lain. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:dfa:dfa-dafaa-iii', 'wkt:دفع', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-dhhb-adhhaba',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'أَذْهَبَ',
-				prompt:
-					'Kata kerja bentuk IV (أَفْعَلَ) ini berarti “menghilangkan”. Apa arah makna yang umum bagi bentuk IV?',
-				choices: [
-					'perbuatan timbal balik, atau berpura-pura',
-					'menerima, menjadi atau berusaha menjadi',
-					'membuat atau menjadikan'
-				],
-				correct: 2,
-				reason:
-					'Bentuk IV pada umumnya menyatakan membuat atau menjadikan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:dhhb:dhhb-adhhaba', 'wkt:ذهب', 'enwiki-verbs']
-			}
-		],
-		checkpoint: [
-			{
-				kind: 'transfer',
-				id: 'bentuk-rjl-tarajjala',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'تَرَجَّلَ',
-				prompt: 'Akar kata kerja ini ر ج ل. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk II (فَعَّلَ)', 'Bentuk V (تَفَعَّلَ)', 'Bentuk VII (اِنْفَعَلَ)'],
-				correct: 1,
-				reason: 'Kata ini berwazan تَفَعَّلَ, itulah bentuk V: Bentuk V (تَفَعَّلَ).',
-				sources: ['fam:rjl:rjl-tarajjala', 'wkt:رجل', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-wad-tawaada-mutual',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'تَوَاعَدَ',
-				prompt: 'Akar kata kerja ini و ع د. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk III (فَاعَلَ)', 'Bentuk VI (تَفَاعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
-				correct: 1,
-				reason: 'Kata ini berwazan تَفَاعَلَ, itulah bentuk VI: Bentuk VI (تَفَاعَلَ).',
-				sources: ['fam:wad:wad-tawaada-mutual', 'wkt:وعد', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-fsl-infasala',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'اِنْفَصَلَ',
-				prompt: 'Akar kata kerja ini ف ص ل. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk VII (اِنْفَعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
-				correct: 0,
-				reason: 'Kata ini berwazan اِنْفَعَلَ, itulah bentuk VII: Bentuk VII (اِنْفَعَلَ).',
-				sources: ['fam:fsl:fsl-infasala', 'wkt:فصل', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-daw-iddaa',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'اِدَّعَى',
-				prompt: 'Akar kata kerja ini د ع و. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk VII (اِنْفَعَلَ)', 'Bentuk V (تَفَعَّلَ)', 'Bentuk VIII (اِفْتَعَلَ)'],
-				correct: 2,
-				reason: 'Kata ini berwazan اِفْتَعَلَ, itulah bentuk VIII: Bentuk VIII (اِفْتَعَلَ).',
-				sources: ['fam:daw:daw-iddaa', 'wkt:دعو', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-alm-istaalama',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'اِسْتَعْلَمَ',
-				prompt: 'Akar kata kerja ini ع ل م. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk X (اِسْتَفْعَلَ)', 'Bentuk IV (أَفْعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)'],
-				correct: 0,
-				reason: 'Kata ini berwazan اِسْتَفْعَلَ, itulah bentuk X: Bentuk X (اِسْتَفْعَلَ).',
-				sources: ['fam:alm:alm-istaalama', 'wkt:علم', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
 				id: 'bentuk-qrb-qarraba',
 				context: 'bentuk fi‘il bertambah',
 				arabic: 'قَرَّبَ',
 				prompt: 'Akar kata kerja ini ق ر ب. Pada bentuk (wazan) ke berapa ia berada?',
 				choices: ['Bentuk V (تَفَعَّلَ)', 'Bentuk II (فَعَّلَ)', 'Bentuk IV (أَفْعَلَ)'],
 				correct: 1,
-				reason: 'Kata ini berwazan فَعَّلَ, itulah bentuk II: Bentuk II (فَعَّلَ).',
+				reason: 'Kata ini berwazan فَعَّلَ, yaitu bentuk II.',
 				sources: ['fam:qrb:qrb-qarraba', 'wkt:قرب', 'enwiki-verbs']
 			},
 			{
-				kind: 'transfer',
-				id: 'bentuk-aln-alana-iii',
+				kind: 'guided',
+				id: 'bentuk-zhr-zahara-iii',
 				context: 'bentuk fi‘il bertambah',
-				arabic: 'عَالَنَ',
-				prompt: 'Akar kata kerja ini ع ل ن. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk VI (تَفَاعَلَ)', 'Bentuk III (فَاعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)'],
-				correct: 1,
-				reason: 'Kata ini berwazan فَاعَلَ, itulah bentuk III: Bentuk III (فَاعَلَ).',
-				sources: ['fam:aln:aln-alana-iii', 'wkt:علن', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-frh-afraha',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'أَفْرَحَ',
-				prompt: 'Akar kata kerja ini ف ر ح. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk X (اِسْتَفْعَلَ)', 'Bentuk IV (أَفْعَلَ)', 'Bentuk II (فَعَّلَ)'],
-				correct: 1,
-				reason: 'Kata ini berwazan أَفْعَلَ, itulah bentuk IV: Bentuk IV (أَفْعَلَ).',
-				sources: ['fam:frh:frh-afraha', 'wkt:فرح', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-qlb-taqallaba',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'تَقَلَّبَ',
-				prompt: 'Akar kata kerja ini ق ل ب. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk II (فَعَّلَ)', 'Bentuk V (تَفَعَّلَ)', 'Bentuk VII (اِنْفَعَلَ)'],
-				correct: 1,
-				reason: 'Kata ini berwazan تَفَعَّلَ, itulah bentuk V: Bentuk V (تَفَعَّلَ).',
-				sources: ['fam:qlb:qlb-taqallaba', 'wkt:قلب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'bentuk-qdy-taqada',
-				context: 'bentuk fi‘il bertambah',
-				arabic: 'تَقَاضَى',
-				prompt: 'Akar kata kerja ini ق ض ي. Pada bentuk (wazan) ke berapa ia berada?',
-				choices: ['Bentuk III (فَاعَلَ)', 'Bentuk V (تَفَعَّلَ)', 'Bentuk VI (تَفَاعَلَ)'],
+				arabic: 'ظَاهَرَ',
+				prompt: 'Akar kata kerja ini ظ ه ر. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk VI (تَفَاعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)', 'Bentuk III (فَاعَلَ)'],
 				correct: 2,
-				reason: 'Kata ini berwazan تَفَاعَلَ, itulah bentuk VI: Bentuk VI (تَفَاعَلَ).',
-				sources: ['fam:qdy:qdy-taqada', 'wkt:قضي', 'enwiki-verbs']
+				reason: 'Kata ini berwazan فَاعَلَ, yaitu bentuk III.',
+				sources: ['fam:zhr:zhr-zahara-iii', 'wkt:ظهر', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-akl-taakkala',
+				id: 'bentuk-nsf-ansafa',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'أَنْصَفَ',
+				prompt: 'Akar kata kerja ini ن ص ف. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk X (اِسْتَفْعَلَ)', 'Bentuk II (فَعَّلَ)', 'Bentuk IV (أَفْعَلَ)'],
+				correct: 2,
+				reason: 'Kata ini berwazan أَفْعَلَ, yaitu bentuk IV.',
+				sources: ['fam:nsf:nsf-ansafa', 'wkt:نصف', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-rkb-rakkaba',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'تَأَكَّلَ',
+				arabic: 'رَكَّبَ',
 				prompt:
-					'Kata kerja bentuk V (تَفَعَّلَ) ini berarti “terkikis”. Apa arah makna yang umum bagi bentuk V?',
+					'Kata kerja bentuk II (فَعَّلَ) ini berarti “menyusun”. Apa arah makna yang umum bagi bentuk II?',
 				choices: [
-					'perbuatan timbal balik, atau berpura-pura',
+					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
 					'menerima, menjadi atau berusaha menjadi',
-					'membuat atau menjadikan'
+					'perbuatan yang mengenai diri pelaku'
+				],
+				correct: 0,
+				reason:
+					'Bentuk II pada umumnya menyatakan membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:rkb:rkb-rakkaba', 'wkt:ركب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-hsb-hasaba-iii',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'حَاسَبَ',
+				prompt:
+					'Kata kerja bentuk III (فَاعَلَ) ini berarti “menyelesaikan perhitungan”. Apa arah makna yang umum bagi bentuk III?',
+				choices: [
+					'perbuatan yang diarahkan kepada atau bersama orang lain',
+					'akibat atau pasif dari bentuk I',
+					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan'
+				],
+				correct: 0,
+				reason:
+					'Bentuk III pada umumnya menyatakan perbuatan yang diarahkan kepada atau bersama orang lain. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:hsb:hsb-hasaba-iii', 'wkt:حسب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-qad-aqada',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'أَقْعَدَ',
+				prompt:
+					'Kata kerja bentuk IV (أَفْعَلَ) ini berarti “mendudukkan”. Apa arah makna yang umum bagi bentuk IV?',
+				choices: [
+					'meminta atau menganggap',
+					'membuat atau menjadikan, atau memasuki suatu keadaan',
+					'perbuatan yang diarahkan kepada atau bersama orang lain'
+				],
+				correct: 1,
+				reason:
+					'Bentuk IV pada umumnya menyatakan membuat atau menjadikan, atau memasuki suatu keadaan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:qad:qad-aqada', 'wkt:قعد', 'enwiki-verbs']
+			}
+		],
+		checkpoint: [
+			{
+				kind: 'transfer',
+				id: 'bentuk-kbr-takabbara',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'تَكَبَّرَ',
+				prompt: 'Akar kata kerja ini ك ب ر. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk V (تَفَعَّلَ)', 'Bentuk II (فَعَّلَ)', 'Bentuk VII (اِنْفَعَلَ)'],
+				correct: 0,
+				reason: 'Kata ini berwazan تَفَعَّلَ, yaitu bentuk V.',
+				sources: ['fam:kbr:kbr-takabbara', 'wkt:كبر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-dhkr-tadhakara',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'تَذَاكَرَ',
+				prompt: 'Akar kata kerja ini ذ ك ر. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk III (فَاعَلَ)', 'Bentuk VI (تَفَاعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
+				correct: 1,
+				reason: 'Kata ini berwazan تَفَاعَلَ, yaitu bentuk VI.',
+				sources: ['fam:dhkr:dhkr-tadhakara', 'wkt:ذكر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-qlb-inqalaba',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'اِنْقَلَبَ',
+				prompt: 'Akar kata kerja ini ق ل ب. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk VIII (اِفْتَعَلَ)', 'Bentuk VII (اِنْفَعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
+				correct: 1,
+				reason: 'Kata ini berwazan اِنْفَعَلَ, yaitu bentuk VII.',
+				sources: ['fam:qlb:qlb-inqalaba', 'wkt:قلب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-nsr-intasara',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'اِنْتَصَرَ',
+				prompt: 'Akar kata kerja ini ن ص ر. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk VIII (اِفْتَعَلَ)', 'Bentuk VII (اِنْفَعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
+				correct: 0,
+				reason: 'Kata ini berwazan اِفْتَعَلَ, yaitu bentuk VIII.',
+				sources: ['fam:nsr:nsr-intasara', 'wkt:نصر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-khbr-istakhbara',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'اِسْتَخْبَرَ',
+				prompt: 'Akar kata kerja ini خ ب ر. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk IV (أَفْعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)', 'Bentuk X (اِسْتَفْعَلَ)'],
+				correct: 2,
+				reason: 'Kata ini berwazan اِسْتَفْعَلَ, yaitu bentuk X.',
+				sources: ['fam:khbr:khbr-istakhbara', 'wkt:خبر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-shl-sahhala',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'سَهَّلَ',
+				prompt: 'Akar kata kerja ini س ه ل. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk V (تَفَعَّلَ)', 'Bentuk IV (أَفْعَلَ)', 'Bentuk II (فَعَّلَ)'],
+				correct: 2,
+				reason: 'Kata ini berwazan فَعَّلَ, yaitu bentuk II.',
+				sources: ['fam:shl:shl-sahhala', 'wkt:سهل', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-tlb-talaba-iii',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'طَالَبَ',
+				prompt: 'Akar kata kerja ini ط ل ب. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk III (فَاعَلَ)', 'Bentuk VI (تَفَاعَلَ)', 'Bentuk VIII (اِفْتَعَلَ)'],
+				correct: 0,
+				reason: 'Kata ini berwazan فَاعَلَ, yaitu bentuk III.',
+				sources: ['fam:tlb:tlb-talaba-iii', 'wkt:طلب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-aln-alana-iv',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'أَعْلَنَ',
+				prompt: 'Akar kata kerja ini ع ل ن. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk IV (أَفْعَلَ)', 'Bentuk X (اِسْتَفْعَلَ)', 'Bentuk II (فَعَّلَ)'],
+				correct: 0,
+				reason: 'Kata ini berwazan أَفْعَلَ, yaitu bentuk IV.',
+				sources: ['fam:aln:aln-alana-iv', 'wkt:علن', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-add-taaddada',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'تَعَدَّدَ',
+				prompt: 'Akar kata kerja ini ع د د. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk II (فَعَّلَ)', 'Bentuk VII (اِنْفَعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
+				correct: 2,
+				reason: 'Kata ini berwazan تَفَعَّلَ, yaitu bentuk V.',
+				sources: ['fam:add:add-taaddada', 'wkt:عدد', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'bentuk-rhm-tarahama',
+				context: 'bentuk fi‘il bertambah',
+				arabic: 'تَرَاحَمَ',
+				prompt: 'Akar kata kerja ini ر ح م. Pada bentuk (wazan) ke berapa ia berada?',
+				choices: ['Bentuk VI (تَفَاعَلَ)', 'Bentuk III (فَاعَلَ)', 'Bentuk V (تَفَعَّلَ)'],
+				correct: 0,
+				reason: 'Kata ini berwazan تَفَاعَلَ, yaitu bentuk VI.',
+				sources: ['fam:rhm:rhm-tarahama', 'wkt:رحم', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-drb-tadarraba',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'تَدَرَّبَ',
+				prompt:
+					'Kata kerja bentuk V (تَفَعَّلَ) ini berarti “berlatih”. Apa arah makna yang umum bagi bentuk V?',
+				choices: [
+					'perbuatan yang mengenai diri pelaku',
+					'menerima, menjadi atau berusaha menjadi',
+					'meminta atau menganggap'
 				],
 				correct: 1,
 				reason:
 					'Bentuk V pada umumnya menyatakan menerima, menjadi atau berusaha menjadi. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:akl:akl-taakkala', 'wkt:ءكل', 'enwiki-verbs']
+				sources: ['fam:drb:drb-tadarraba', 'wkt:درب', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-shar-tasaara',
+				id: 'arah-dfa-tadafaa',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'تَشَاعَرَ',
+				arabic: 'تَدَافَعَ',
 				prompt:
-					'Kata kerja bentuk VI (تَفَاعَلَ) ini berarti “berpura-pura menjadi penyair”. Apa arah makna yang umum bagi bentuk VI?',
+					'Kata kerja bentuk VI (تَفَاعَلَ) ini berarti “saling mendorong”. Apa arah makna yang umum bagi bentuk VI?',
 				choices: [
-					'menerima, menjadi atau berusaha menjadi',
-					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
+					'perbuatan yang mengenai diri pelaku',
+					'perbuatan yang diarahkan kepada atau bersama orang lain',
 					'perbuatan timbal balik, atau berpura-pura'
 				],
 				correct: 2,
 				reason:
 					'Bentuk VI pada umumnya menyatakan perbuatan timbal balik, atau berpura-pura. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:shar:shar-tasaara', 'wkt:شعر', 'enwiki-verbs']
+				sources: ['fam:dfa:dfa-tadafaa', 'wkt:دفع', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
@@ -637,133 +637,133 @@ export const sharafRaw: Record<
 				prompt:
 					'Kata kerja bentuk VII (اِنْفَعَلَ) ini berarti “terikat”. Apa arah makna yang umum bagi bentuk VII?',
 				choices: [
+					'perbuatan timbal balik, atau berpura-pura',
 					'akibat atau pasif dari bentuk I',
-					'perbuatan yang diarahkan kepada atau bersama orang lain',
-					'membuat atau menjadikan'
+					'perbuatan yang diarahkan kepada atau bersama orang lain'
 				],
-				correct: 0,
+				correct: 1,
 				reason:
 					'Bentuk VII pada umumnya menyatakan akibat atau pasif dari bentuk I. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
 				sources: ['fam:aqd:aqd-inqada', 'wkt:عقد', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-nsf-intasafa',
+				id: 'arah-sna-istanaa',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'اِنْتَصَفَ',
+				arabic: 'اِصْطَنَعَ',
 				prompt:
-					'Kata kerja bentuk VIII (اِفْتَعَلَ) ini berarti “mencapai pertengahan”. Apa arah makna yang umum bagi bentuk VIII?',
+					'Kata kerja bentuk VIII (اِفْتَعَلَ) ini berarti “memesan untuk dibuat”. Apa arah makna yang umum bagi bentuk VIII?',
 				choices: [
-					'membuat atau menjadikan',
-					'akibat atau pasif dari bentuk I',
-					'perbuatan yang mengenai diri pelaku'
+					'perbuatan yang mengenai diri pelaku',
+					'menerima, menjadi atau berusaha menjadi',
+					'membuat atau menjadikan, atau memasuki suatu keadaan'
 				],
-				correct: 2,
+				correct: 0,
 				reason:
 					'Bentuk VIII pada umumnya menyatakan perbuatan yang mengenai diri pelaku. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:nsf:nsf-intasafa', 'wkt:نصف', 'enwiki-verbs']
+				sources: ['fam:sna:sna-istanaa', 'wkt:صنع', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-tam-istatama',
+				id: 'arah-abd-istabada',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'اِسْتَطْعَمَ',
+				arabic: 'اِسْتَعْبَدَ',
 				prompt:
-					'Kata kerja bentuk X (اِسْتَفْعَلَ) ini berarti “meminta diberi makan”. Apa arah makna yang umum bagi bentuk X?',
+					'Kata kerja bentuk X (اِسْتَفْعَلَ) ini berarti “menjadikan seseorang budak”. Apa arah makna yang umum bagi bentuk X?',
 				choices: [
 					'meminta atau menganggap',
 					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
-					'perbuatan yang diarahkan kepada atau bersama orang lain'
+					'perbuatan yang mengenai diri pelaku'
 				],
 				correct: 0,
 				reason:
 					'Bentuk X pada umumnya menyatakan meminta atau menganggap. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:tam:tam-istatama', 'wkt:طعم', 'enwiki-verbs']
+				sources: ['fam:abd:abd-istabada', 'wkt:عبد', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-amr-ammara',
+				id: 'arah-dhrb-darraba',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'أَمَّرَ',
+				arabic: 'ضَرَّبَ',
 				prompt:
-					'Kata kerja bentuk II (فَعَّلَ) ini berarti “mengangkat sebagai pemimpin atau amir”. Apa arah makna yang umum bagi bentuk II?',
+					'Kata kerja bentuk II (فَعَّلَ) ini berarti “mencampur”. Apa arah makna yang umum bagi bentuk II?',
 				choices: [
-					'perbuatan timbal balik, atau berpura-pura',
+					'perbuatan yang mengenai diri pelaku',
 					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
-					'meminta atau menganggap'
+					'akibat atau pasif dari bentuk I'
 				],
 				correct: 1,
 				reason:
 					'Bentuk II pada umumnya menyatakan membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:amr:amr-ammara', 'wkt:ءمر', 'enwiki-verbs']
+				sources: ['fam:dhrb:dhrb-darraba', 'wkt:ضرب', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'arah-sna-sanaa-iii',
+				id: 'arah-sbh-asbaha',
 				context: 'arah makna bentuk bertambah',
-				arabic: 'صَانَعَ',
+				arabic: 'أَسْبَحَ',
 				prompt:
-					'Kata kerja bentuk III (فَاعَلَ) ini berarti “membujuk dengan lembut”. Apa arah makna yang umum bagi bentuk III?',
+					'Kata kerja bentuk IV (أَفْعَلَ) ini berarti “membuat (seseorang) berenang”. Apa arah makna yang umum bagi bentuk IV?',
 				choices: [
-					'membuat atau menjadikan',
-					'perbuatan timbal balik, atau berpura-pura',
-					'perbuatan yang diarahkan kepada atau bersama orang lain'
-				],
-				correct: 2,
-				reason:
-					'Bentuk III pada umumnya menyatakan perbuatan yang diarahkan kepada atau bersama orang lain. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:sna:sna-sanaa-iii', 'wkt:صنع', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-zlm-azlama',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'أَظْلَمَ',
-				prompt:
-					'Kata kerja bentuk IV (أَفْعَلَ) ini berarti “menjadi gelap”. Apa arah makna yang umum bagi bentuk IV?',
-				choices: [
-					'perbuatan yang diarahkan kepada atau bersama orang lain',
-					'menerima, menjadi atau berusaha menjadi',
-					'membuat atau menjadikan'
-				],
-				correct: 2,
-				reason:
-					'Bentuk IV pada umumnya menyatakan membuat atau menjadikan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:zlm:zlm-azlama', 'wkt:ظلم', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-hwl-tahawwala',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'تَحَوَّلَ',
-				prompt:
-					'Kata kerja bentuk V (تَفَعَّلَ) ini berarti “berubah”. Apa arah makna yang umum bagi bentuk V?',
-				choices: [
-					'menerima, menjadi atau berusaha menjadi',
-					'membuat atau menjadikan',
-					'perbuatan yang mengenai diri pelaku'
-				],
-				correct: 0,
-				reason:
-					'Bentuk V pada umumnya menyatakan menerima, menjadi atau berusaha menjadi. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:hwl:hwl-tahawwala', 'wkt:حول', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'arah-bya-tabayaa-vi',
-				context: 'arah makna bentuk bertambah',
-				arabic: 'تَبَايَعَ',
-				prompt:
-					'Kata kerja bentuk VI (تَفَاعَلَ) ini berarti “saling berjual beli”. Apa arah makna yang umum bagi bentuk VI?',
-				choices: [
-					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
-					'perbuatan timbal balik, atau berpura-pura',
+					'perbuatan yang mengenai diri pelaku',
+					'membuat atau menjadikan, atau memasuki suatu keadaan',
 					'perbuatan yang diarahkan kepada atau bersama orang lain'
 				],
 				correct: 1,
 				reason:
+					'Bentuk IV pada umumnya menyatakan membuat atau menjadikan, atau memasuki suatu keadaan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:sbh:sbh-asbaha', 'wkt:سبح', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-shrb-tasharraba',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'تَشَرَّبَ',
+				prompt:
+					'Kata kerja bentuk V (تَفَعَّلَ) ini berarti “menyerap”. Apa arah makna yang umum bagi bentuk V?',
+				choices: [
+					'perbuatan yang mengenai diri pelaku',
+					'perbuatan timbal balik, atau berpura-pura',
+					'menerima, menjadi atau berusaha menjadi'
+				],
+				correct: 2,
+				reason:
+					'Bentuk V pada umumnya menyatakan menerima, menjadi atau berusaha menjadi. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:shrb:shrb-tasharraba', 'wkt:شرب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-shar-tasaara',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'تَشَاعَرَ',
+				prompt:
+					'Kata kerja bentuk VI (تَفَاعَلَ) ini berarti “berpura-pura menjadi penyair”. Apa arah makna yang umum bagi bentuk VI?',
+				choices: [
+					'perbuatan timbal balik, atau berpura-pura',
+					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
+					'perbuatan yang mengenai diri pelaku'
+				],
+				correct: 0,
+				reason:
 					'Bentuk VI pada umumnya menyatakan perbuatan timbal balik, atau berpura-pura. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
-				sources: ['fam:bya:bya-tabayaa-vi', 'wkt:بيع', 'enwiki-verbs']
+				sources: ['fam:shar:shar-tasaara', 'wkt:شعر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'arah-qdr-qaddara',
+				context: 'arah makna bentuk bertambah',
+				arabic: 'قَدَّرَ',
+				prompt:
+					'Kata kerja bentuk II (فَعَّلَ) ini berarti “menentukan”. Apa arah makna yang umum bagi bentuk II?',
+				choices: [
+					'akibat atau pasif dari bentuk I',
+					'perbuatan yang mengenai diri pelaku',
+					'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan'
+				],
+				correct: 2,
+				reason:
+					'Bentuk II pada umumnya menyatakan membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.',
+				sources: ['fam:qdr:qdr-qaddara', 'wkt:قدر', 'enwiki-verbs']
 			}
 		]
 	},
@@ -771,40 +771,28 @@ export const sharafRaw: Record<
 		lesson: [
 			{
 				kind: 'guided',
-				id: 'jenis-khdm-makhdum',
+				id: 'jenis-shd-shahid',
 				context: 'jenis kata dari pola',
-				arabic: 'مَخْدُوم',
-				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang dilayani”. Termasuk jenis kata apa?',
+				arabic: 'شَاهِد',
+				prompt: 'Kata ini berpola فَاعِل dan berarti “saksi”. Termasuk jenis kata apa?',
 				choices: ['Isim maf‘ūl', 'Isim fā‘il', 'Maṣdar'],
-				correct: 0,
+				correct: 1,
 				reason:
-					'Pola مَفْعُول dikenal untuk Isim maf‘ūl; artinya “yang dilayani” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:khdm:khdm-makhdum', 'wkt:خدم', 'enwiki-verbs']
+					'Pola فَاعِل dikenal untuk isim fā‘il; artinya “saksi” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:shd:shd-shahid', 'wkt:شهد', 'enwiki-verbs']
 			},
 			{
 				kind: 'guided',
-				id: 'jenis-qlb-miqlab',
+				id: 'jenis-aln-ilan-iii',
 				context: 'jenis kata dari pola',
-				arabic: 'مِقْلَب',
+				arabic: 'عِلَان',
 				prompt:
-					'Kata ini berpola مِفْعَل dan berarti “alat besi untuk membalik tanah sebelum menanam”. Termasuk jenis kata apa?',
-				choices: ['Isim makān/zamān', 'Maṣdar', 'Isim alat'],
-				correct: 2,
+					'Kata ini berpola فِعَال dan berarti “sikap terbuka terhadap orang lain”. Termasuk jenis kata apa?',
+				choices: ['Maṣdar', 'Isim fā‘il', 'Isim maf‘ūl'],
+				correct: 0,
 				reason:
-					'Pola مِفْعَل dikenal untuk Isim alat; artinya “alat besi untuk membalik tanah sebelum menanam” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:qlb:qlb-miqlab', 'wkt:قلب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-tjr-tijarah',
-				context: 'jenis kata dari pola',
-				arabic: 'تِجَارَة',
-				prompt: 'Kata ini berpola فِعَالَة dan berarti “perdagangan”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
-				correct: 1,
-				reason:
-					'Pola فِعَالَة bisa lebih dari satu jenis (Maṣdar, Isim jamid (benda)); artinya, “perdagangan”, menurut Wiktionary menetapkan Maṣdar.',
-				sources: ['fam:tjr:tjr-tijarah', 'wkt:تجر', 'enwiki-verbs']
+					'Pola فِعَال bisa lebih dari satu jenis (maṣdar, isim jamid (benda)); artinya, “sikap terbuka terhadap orang lain”, menurut Lane menetapkan maṣdar.',
+				sources: ['fam:aln:aln-ilan-iii', 'wkt:علن', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
@@ -812,11 +800,98 @@ export const sharafRaw: Record<
 				context: 'jenis kata dari pola',
 				arabic: 'صَغِير',
 				prompt: 'Kata ini berpola فَعِيل dan berarti “kecil”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣīghat mubālaghah', 'Ṣifah musyabbahah'],
+				choices: ['Ṣifah musyabbahah', 'Isim fā‘il', 'Ṣīghah mubālaghah'],
+				correct: 0,
+				reason:
+					'Pola فَعِيل bisa lebih dari satu jenis (ṣifah musyabbahah, ṣīghah mubālaghah, isim maf‘ūl, maṣdar, isim jamid (benda)); artinya, “kecil”, menurut Lane menetapkan ṣifah musyabbahah.',
+				sources: ['fam:sghr:sghr-saghir', 'wkt:صغر', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-jma-majmu',
+				context: 'jenis kata dari pola',
+				arabic: 'مَجْمُوع',
+				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang dikumpulkan”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
+				correct: 1,
+				reason:
+					'Pola مَفْعُول dikenal untuk isim maf‘ūl; artinya “yang dikumpulkan” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:jma:jma-majmu', 'wkt:جمع', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-fhm-fahim',
+				context: 'jenis kata dari pola',
+				arabic: 'فَهِيم',
+				prompt: 'Kata ini berpola فَعِيل dan berarti “yang sangat paham”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Ṣīghah mubālaghah', 'Ṣifah musyabbahah'],
+				correct: 1,
+				reason:
+					'Pola فَعِيل bisa lebih dari satu jenis (ṣifah musyabbahah, ṣīghah mubālaghah, isim maf‘ūl, maṣdar, isim jamid (benda)); artinya, “yang sangat paham”, menurut Lane menetapkan ṣīghah mubālaghah.',
+				sources: ['fam:fhm:fhm-fahim', 'wkt:فهم', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-aml-amil',
+				context: 'jenis kata dari pola',
+				arabic: 'عَامِل',
+				prompt: 'Kata ini berpola فَاعِل dan berarti “yang bekerja”. Termasuk jenis kata apa?',
+				choices: ['Isim maf‘ūl', 'Isim fā‘il', 'Maṣdar'],
+				correct: 1,
+				reason:
+					'Pola فَاعِل dikenal untuk isim fā‘il; artinya “yang bekerja” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:aml:aml-amil', 'wkt:عمل', 'enwiki-verbs']
+			}
+		],
+		checkpoint: [
+			{
+				kind: 'transfer',
+				id: 'jenis-hmd-mahmud',
+				context: 'jenis kata dari pola',
+				arabic: 'مَحْمُود',
+				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang dipuji”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
+				correct: 1,
+				reason:
+					'Pola مَفْعُول dikenal untuk isim maf‘ūl; artinya “yang dipuji” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:hmd:hmd-mahmud', 'wkt:حمد', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-ard-arid',
+				context: 'jenis kata dari pola',
+				arabic: 'عَرِيض',
+				prompt: 'Kata ini berpola فَعِيل dan berarti “lebar”. Termasuk jenis kata apa?',
+				choices: ['Ṣifah musyabbahah', 'Isim fā‘il', 'Ṣīghah mubālaghah'],
+				correct: 0,
+				reason:
+					'Pola فَعِيل bisa lebih dari satu jenis (ṣifah musyabbahah, ṣīghah mubālaghah, isim maf‘ūl, maṣdar, isim jamid (benda)); artinya, “lebar”, menurut Lane menetapkan ṣifah musyabbahah.',
+				sources: ['fam:ard:ard-arid', 'wkt:عرض', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-khdm-khaddam',
+				context: 'jenis kata dari pola',
+				arabic: 'خَدَّام',
+				prompt:
+					'Kata ini berpola فَعَّال dan berarti “orang yang banyak melayani”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Ṣīghah mubālaghah', 'Ṣifah musyabbahah'],
+				correct: 1,
+				reason:
+					'Pola فَعَّال dikenal untuk ṣīghah mubālaghah; artinya “orang yang banyak melayani” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:khdm:khdm-khaddam', 'wkt:خدم', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-nzl-manzil',
+				context: 'jenis kata dari pola',
+				arabic: 'مَنْزِل',
+				prompt: 'Kata ini berpola مَفْعِل dan berarti “tempat singgah”. Termasuk jenis kata apa?',
+				choices: ['Isim ālah', 'Maṣdar', 'Isim makān atau zamān'],
 				correct: 2,
 				reason:
-					'Pola فَعِيل bisa lebih dari satu jenis (Ṣifah musyabbahah, Ṣīghat mubālaghah, Isim maf‘ūl, Maṣdar, Isim jamid (benda)); artinya, “kecil”, menurut Lane menetapkan Ṣifah musyabbahah.',
-				sources: ['fam:sghr:sghr-saghir', 'wkt:صغر', 'enwiki-verbs']
+					'Pola مَفْعِل bisa lebih dari satu jenis (isim makān atau zamān, maṣdar); artinya, “tempat singgah”, menurut Lane menetapkan isim makān atau zamān.',
+				sources: ['fam:nzl:nzl-manzil', 'wkt:نزل', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
@@ -825,74 +900,24 @@ export const sharafRaw: Record<
 				arabic: 'فَعَال',
 				prompt:
 					'Kata ini berpola فَعَال dan berarti “perbuatan (baik atau buruk)”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
-				correct: 1,
+				choices: ['Maṣdar', 'Isim fā‘il', 'Isim maf‘ūl'],
+				correct: 0,
 				reason:
-					'Pola فَعَال bisa lebih dari satu jenis (Maṣdar, Isim jamid (benda)); artinya, “perbuatan (baik atau buruk)”, menurut Lane menetapkan Maṣdar.',
+					'Pola فَعَال bisa lebih dari satu jenis (maṣdar, isim jamid (benda)); artinya, “perbuatan (baik atau buruk)”, menurut Lane menetapkan maṣdar.',
 				sources: ['fam:fal:fal-faal', 'wkt:فعل', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-mrd-mumrid',
+				id: 'jenis-shd-mashhad',
 				context: 'jenis kata dari pola',
-				arabic: 'مُمْرِض',
-				prompt: 'Kata ini berpola مُفْعِل dan berarti “yang membuat sakit”. Termasuk jenis kata apa?',
-				choices: ['Isim maf‘ūl', 'Maṣdar', 'Isim fā‘il'],
-				correct: 2,
-				reason:
-					'Pola مُفْعِل dikenal untuk Isim fā‘il; artinya “yang membuat sakit” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:mrd:mrd-mumrid', 'wkt:مرض', 'enwiki-verbs']
-			}
-		],
-		checkpoint: [
-			{
-				kind: 'transfer',
-				id: 'jenis-sbh-sabuh',
-				context: 'jenis kata dari pola',
-				arabic: 'سَبُوح',
+				arabic: 'مَشْهَد',
 				prompt:
-					'Kata ini berpola فَعُول dan berarti “yang sangat banyak berenang”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣifah musyabbahah', 'Ṣīghat mubālaghah'],
-				correct: 2,
+					'Kata ini berpola مَفْعَل dan berarti “tempat orang hadir atau berkumpul”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
+				correct: 0,
 				reason:
-					'Pola فَعُول bisa lebih dari satu jenis (Ṣīghat mubālaghah, Maṣdar, Isim maf‘ūl, Isim jamid (benda)); artinya, “yang sangat banyak berenang”, menurut Lane menetapkan Ṣīghat mubālaghah.',
-				sources: ['fam:sbh:sbh-sabuh', 'wkt:سبح', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-ghyr-ghayur',
-				context: 'jenis kata dari pola',
-				arabic: 'غَيُور',
-				prompt: 'Kata ini berpola فَعُول dan berarti “sangat pencemburu”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣīghat mubālaghah', 'Ṣifah musyabbahah'],
-				correct: 1,
-				reason:
-					'Pola فَعُول bisa lebih dari satu jenis (Ṣīghat mubālaghah, Maṣdar, Isim maf‘ūl, Isim jamid (benda)); artinya, “sangat pencemburu”, menurut Lane menetapkan Ṣīghat mubālaghah.',
-				sources: ['fam:ghyr:ghyr-ghayur', 'wkt:غير', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-dwr-dawaran',
-				context: 'jenis kata dari pola',
-				arabic: 'دَوَرَان',
-				prompt: 'Kata ini berpola فَعَلَان dan berarti “perputaran”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
-				correct: 1,
-				reason:
-					'Pola فَعَلَان bisa lebih dari satu jenis (Maṣdar, Isim jamid (benda)); artinya, “perputaran”, menurut Wiktionary menetapkan Maṣdar.',
-				sources: ['fam:dwr:dwr-dawaran', 'wkt:دور', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-rsl-mursal',
-				context: 'jenis kata dari pola',
-				arabic: 'مُرْسَل',
-				prompt: 'Kata ini berpola مُفْعَل dan berarti “yang dikirim”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
-				correct: 2,
-				reason:
-					'Pola مُفْعَل bisa lebih dari satu jenis (Isim maf‘ūl, Maṣdar, Isim makān/zamān); artinya, “yang dikirim”, menurut Wiktionary menetapkan Isim maf‘ūl.',
-				sources: ['fam:rsl:rsl-mursal', 'wkt:رسل', 'enwiki-verbs']
+					'Pola مَفْعَل bisa lebih dari satu jenis (isim makān atau zamān, maṣdar); artinya, “tempat orang hadir atau berkumpul”, menurut Lane menetapkan isim makān atau zamān.',
+				sources: ['fam:shd:shd-mashhad', 'wkt:شهد', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
@@ -900,194 +925,172 @@ export const sharafRaw: Record<
 				context: 'jenis kata dari pola',
 				arabic: 'نَظِيف',
 				prompt: 'Kata ini berpola فَعِيل dan berarti “bersih”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣifah musyabbahah', 'Ṣīghat mubālaghah'],
-				correct: 1,
+				choices: ['Isim fā‘il', 'Ṣīghah mubālaghah', 'Ṣifah musyabbahah'],
+				correct: 2,
 				reason:
-					'Pola فَعِيل bisa lebih dari satu jenis (Ṣifah musyabbahah, Ṣīghat mubālaghah, Isim maf‘ūl, Maṣdar, Isim jamid (benda)); artinya, “bersih”, menurut Wiktionary menetapkan Ṣifah musyabbahah.',
+					'Pola فَعِيل bisa lebih dari satu jenis (ṣifah musyabbahah, ṣīghah mubālaghah, isim maf‘ūl, maṣdar, isim jamid (benda)); artinya, “bersih”, menurut Wiktionary menetapkan ṣifah musyabbahah.',
 				sources: ['fam:nzf:nzf-nazif', 'wkt:نظف', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-dhrb-midrab-ud',
+				id: 'jenis-glq-mighlaaq',
 				context: 'jenis kata dari pola',
-				arabic: 'مِضْرَاب',
-				prompt: 'Kata ini berpola مِفْعَال dan berarti “alat pemukul”. Termasuk jenis kata apa?',
-				choices: ['Isim alat', 'Isim makān/zamān', 'Maṣdar'],
-				correct: 0,
-				reason:
-					'Pola مِفْعَال bisa lebih dari satu jenis (Ṣīghat mubālaghah, Isim alat); artinya, “alat pemukul”, menurut Lane menetapkan Isim alat.',
-				sources: ['fam:dhrb:dhrb-midrab-ud', 'wkt:ضرب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-rbh-murbih',
-				context: 'jenis kata dari pola',
-				arabic: 'مُرْبِح',
-				prompt:
-					'Kata ini berpola مُفْعِل dan berarti “yang mendatangkan laba”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
-				correct: 0,
-				reason:
-					'Pola مُفْعِل dikenal untuk Isim fā‘il; artinya “yang mendatangkan laba” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:rbh:rbh-murbih', 'wkt:ربح', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-awdh-maadz-place',
-				context: 'jenis kata dari pola',
-				arabic: 'مَعَاذ',
-				prompt: 'Kata ini berpola مَفْعَل dan berarti “tempat berlindung”. Termasuk jenis kata apa?',
-				choices: ['Isim alat', 'Isim makān/zamān', 'Maṣdar'],
+				arabic: 'مِغْلَاق',
+				prompt: 'Kata ini berpola مِفْعَال dan berarti “kunci”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
 				correct: 1,
 				reason:
-					'Pola مَفْعَل bisa lebih dari satu jenis (Isim makān/zamān, Maṣdar); artinya, “tempat berlindung”, menurut Lane menetapkan Isim makān/zamān.',
-				sources: ['fam:awdh:awdh-maadz-place', 'wkt:عوذ', 'enwiki-verbs']
+					'Pola مِفْعَال bisa lebih dari satu jenis (ṣīghah mubālaghah, isim ālah); artinya, “kunci”, menurut Lane menetapkan isim ālah.',
+				sources: ['fam:glq:glq-mighlaaq', 'wkt:غلق', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-jml-jamil',
+				id: 'jenis-qlb-miqlab',
 				context: 'jenis kata dari pola',
-				arabic: 'جَمِيل',
-				prompt: 'Kata ini berpola فَعِيل dan berarti “indah”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣīghat mubālaghah', 'Ṣifah musyabbahah'],
+				arabic: 'مِقْلَب',
+				prompt:
+					'Kata ini berpola مِفْعَل dan berarti “alat besi untuk membalik tanah sebelum menanam”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
+				correct: 1,
+				reason:
+					'Pola مِفْعَل dikenal untuk isim ālah; artinya “alat besi untuk membalik tanah sebelum menanam” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:qlb:qlb-miqlab', 'wkt:قلب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-qad-qaid',
+				context: 'jenis kata dari pola',
+				arabic: 'قَاعِد',
+				prompt: 'Kata ini berpola فَاعِل dan berarti “yang duduk”. Termasuk jenis kata apa?',
+				choices: ['Isim maf‘ūl', 'Maṣdar', 'Isim fā‘il'],
 				correct: 2,
 				reason:
-					'Pola فَعِيل bisa lebih dari satu jenis (Ṣifah musyabbahah, Ṣīghat mubālaghah, Isim maf‘ūl, Maṣdar, Isim jamid (benda)); artinya, “indah”, menurut Wiktionary menetapkan Ṣifah musyabbahah.',
-				sources: ['fam:jml:jml-jamil', 'wkt:جمل', 'enwiki-verbs']
+					'Pola فَاعِل dikenal untuk isim fā‘il; artinya “yang duduk” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:qad:qad-qaid', 'wkt:قعد', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-jls-majlis',
+				id: 'jenis-drs-dirasah',
 				context: 'jenis kata dari pola',
-				arabic: 'مَجْلِس',
-				prompt: 'Kata ini berpola مَفْعِل dan berarti “tempat duduk”. Termasuk jenis kata apa?',
-				choices: ['Isim alat', 'Isim makān/zamān', 'Maṣdar'],
-				correct: 1,
-				reason:
-					'Pola مَفْعِل bisa lebih dari satu jenis (Isim makān/zamān, Maṣdar); artinya, “tempat duduk”, menurut Lane menetapkan Isim makān/zamān.',
-				sources: ['fam:jls:jls-majlis', 'wkt:جلس', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-dkhl-madkhal',
-				context: 'jenis kata dari pola',
-				arabic: 'مَدْخَل',
-				prompt: 'Kata ini berpola مَفْعَل dan berarti “tempat masuk”. Termasuk jenis kata apa?',
-				choices: ['Isim makān/zamān', 'Isim alat', 'Maṣdar'],
+				arabic: 'دِرَاسَة',
+				prompt: 'Kata ini berpola فِعَالَة dan berarti “belajar”. Termasuk jenis kata apa?',
+				choices: ['Maṣdar', 'Isim fā‘il', 'Isim maf‘ūl'],
 				correct: 0,
 				reason:
-					'Pola مَفْعَل bisa lebih dari satu jenis (Isim makān/zamān, Maṣdar); artinya, “tempat masuk”, menurut Lane menetapkan Isim makān/zamān.',
-				sources: ['fam:dkhl:dkhl-madkhal', 'wkt:دخل', 'enwiki-verbs']
+					'Pola فِعَالَة bisa lebih dari satu jenis (maṣdar, isim jamid (benda)); artinya, “belajar”, menurut Lane menetapkan maṣdar.',
+				sources: ['fam:drs:drs-dirasah', 'wkt:درس', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-sbr-sabbar',
+				id: 'jenis-khdm-khadim',
 				context: 'jenis kata dari pola',
-				arabic: 'صَبَّار',
-				prompt: 'Kata ini berpola فَعَّال dan berarti “sangat sabar”. Termasuk jenis kata apa?',
-				choices: ['Ṣīghat mubālaghah', 'Isim fā‘il', 'Ṣifah musyabbahah'],
-				correct: 0,
-				reason:
-					'Pola فَعَّال dikenal untuk Ṣīghat mubālaghah; artinya “sangat sabar” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:sbr:sbr-sabbar', 'wkt:صبر', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-mtr-mamtur',
-				context: 'jenis kata dari pola',
-				arabic: 'مَمْطُور',
-				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang dihujani”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
-				correct: 1,
-				reason:
-					'Pola مَفْعُول dikenal untuk Isim maf‘ūl; artinya “yang dihujani” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:mtr:mtr-mamtur', 'wkt:مطر', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-dfa-midfa',
-				context: 'jenis kata dari pola',
-				arabic: 'مِدْفَع',
-				prompt: 'Kata ini berpola مِفْعَل dan berarti “alat pendorong”. Termasuk jenis kata apa?',
-				choices: ['Isim makān/zamān', 'Isim alat', 'Maṣdar'],
-				correct: 1,
-				reason:
-					'Pola مِفْعَل dikenal untuk Isim alat; artinya “alat pendorong” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:dfa:dfa-midfa', 'wkt:دفع', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-akhr-muakhkhar',
-				context: 'jenis kata dari pola',
-				arabic: 'مُؤَخَّر',
-				prompt: 'Kata ini berpola مُفَعَّل dan berarti “bagian belakang”. Termasuk jenis kata apa?',
-				choices: ['Isim maf‘ūl', 'Isim fā‘il', 'Maṣdar'],
-				correct: 0,
-				reason:
-					'Pola مُفَعَّل bisa lebih dari satu jenis (Isim maf‘ūl, Maṣdar, Isim makān/zamān); artinya, “bagian belakang”, menurut Wiktionary menetapkan Isim maf‘ūl.',
-				sources: ['fam:akhr:akhr-muakhkhar', 'wkt:ءخر', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-dhrb-idtirab',
-				context: 'jenis kata dari pola',
-				arabic: 'اِضْطِرَاب',
-				prompt: 'Kata ini berpola اِفْتِعَال dan berarti “kegoncangan”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
-				correct: 2,
-				reason:
-					'Pola اِفْتِعَال dikenal untuk Maṣdar; artinya “kegoncangan” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:dhrb:dhrb-idtirab', 'wkt:ضرب', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-qsr-muqassir',
-				context: 'jenis kata dari pola',
-				arabic: 'مُقَصِّر',
-				prompt:
-					'Kata ini berpola مُفَعِّل dan berarti “yang lalai atau kurang”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Isim maf‘ūl', 'Maṣdar'],
-				correct: 0,
-				reason:
-					'Pola مُفَعِّل dikenal untuk Isim fā‘il; artinya “yang lalai atau kurang” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:qsr:qsr-muqassir', 'wkt:قصر', 'enwiki-verbs']
-			},
-			{
-				kind: 'transfer',
-				id: 'jenis-bya-baii',
-				context: 'jenis kata dari pola',
-				arabic: 'بَائِع',
-				prompt: 'Kata ini berpola فَاعِل dan berarti “penjual”. Termasuk jenis kata apa?',
+				arabic: 'خَادِم',
+				prompt: 'Kata ini berpola فَاعِل dan berarti “pelayan”. Termasuk jenis kata apa?',
 				choices: ['Isim maf‘ūl', 'Isim fā‘il', 'Maṣdar'],
 				correct: 1,
 				reason:
-					'Pola فَاعِل dikenal untuk Isim fā‘il; artinya “penjual” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
-				sources: ['fam:bya:bya-baii', 'wkt:بيع', 'enwiki-verbs']
+					'Pola فَاعِل dikenal untuk isim fā‘il; artinya “pelayan” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:khdm:khdm-khadim', 'wkt:خدم', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-hkm-mahkamah',
+				id: 'jenis-mlk-mamluk',
 				context: 'jenis kata dari pola',
-				arabic: 'مَحْكَمَة',
+				arabic: 'مَمْلُوك',
+				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang dimiliki”. Termasuk jenis kata apa?',
+				choices: ['Isim maf‘ūl', 'Isim fā‘il', 'Maṣdar'],
+				correct: 0,
+				reason:
+					'Pola مَفْعُول dikenal untuk isim maf‘ūl; artinya “yang dimiliki” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:mlk:mlk-mamluk', 'wkt:ملك', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-dfa-dafuu',
+				context: 'jenis kata dari pola',
+				arabic: 'دَفُوع',
 				prompt:
-					'Kata ini berpola مَفْعَلَة dan berarti “tempat memutuskan perkara”. Termasuk jenis kata apa?',
-				choices: ['Isim alat', 'Maṣdar', 'Isim makān/zamān'],
-				correct: 2,
+					'Kata ini berpola فَعُول dan berarti “yang kuat atau sering mendorong dan menolak”. Termasuk jenis kata apa?',
+				choices: ['Ṣīghah mubālaghah', 'Isim fā‘il', 'Ṣifah musyabbahah'],
+				correct: 0,
 				reason:
-					'Pola مَفْعَلَة bisa lebih dari satu jenis (Isim makān/zamān, Maṣdar); artinya, “tempat memutuskan perkara”, menurut Lane menetapkan Isim makān/zamān.',
-				sources: ['fam:hkm:hkm-mahkamah', 'wkt:حكم', 'enwiki-verbs']
+					'Pola فَعُول bisa lebih dari satu jenis (ṣīghah mubālaghah, maṣdar, isim maf‘ūl, isim jamid (benda)); artinya, “yang kuat atau sering mendorong dan menolak”, menurut Lane menetapkan ṣīghah mubālaghah.',
+				sources: ['fam:dfa:dfa-dafuu', 'wkt:دفع', 'enwiki-verbs']
 			},
 			{
 				kind: 'transfer',
-				id: 'jenis-khrj-kharuj',
+				id: 'jenis-aqd-maqud',
 				context: 'jenis kata dari pola',
-				arabic: 'خَرُوج',
-				prompt: 'Kata ini berpola فَعُول dan berarti “yang sering keluar”. Termasuk jenis kata apa?',
-				choices: ['Isim fā‘il', 'Ṣifah musyabbahah', 'Ṣīghat mubālaghah'],
+				arabic: 'مَعْقُود',
+				prompt: 'Kata ini berpola مَفْعُول dan berarti “yang diikat”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
 				correct: 2,
 				reason:
-					'Pola فَعُول bisa lebih dari satu jenis (Ṣīghat mubālaghah, Maṣdar, Isim maf‘ūl, Isim jamid (benda)); artinya, “yang sering keluar”, menurut Lane menetapkan Ṣīghat mubālaghah.',
-				sources: ['fam:khrj:khrj-kharuj', 'wkt:خرج', 'enwiki-verbs']
+					'Pola مَفْعُول dikenal untuk isim maf‘ūl; artinya “yang diikat” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:aqd:aqd-maqud', 'wkt:عقد', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-sbh-sabuh',
+				context: 'jenis kata dari pola',
+				arabic: 'سَبُوح',
+				prompt:
+					'Kata ini berpola فَعُول dan berarti “yang sangat banyak berenang”. Termasuk jenis kata apa?',
+				choices: ['Ṣīghah mubālaghah', 'Isim fā‘il', 'Ṣifah musyabbahah'],
+				correct: 0,
+				reason:
+					'Pola فَعُول bisa lebih dari satu jenis (ṣīghah mubālaghah, maṣdar, isim maf‘ūl, isim jamid (benda)); artinya, “yang sangat banyak berenang”, menurut Lane menetapkan ṣīghah mubālaghah.',
+				sources: ['fam:sbh:sbh-sabuh', 'wkt:سبح', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-jml-jamal-keindahan',
+				context: 'jenis kata dari pola',
+				arabic: 'جَمَال',
+				prompt: 'Kata ini berpola فَعَال dan berarti “keindahan”. Termasuk jenis kata apa?',
+				choices: ['Isim fā‘il', 'Maṣdar', 'Isim maf‘ūl'],
+				correct: 1,
+				reason:
+					'Pola فَعَال bisa lebih dari satu jenis (maṣdar, isim jamid (benda)); artinya, “keindahan”, menurut Lane menetapkan maṣdar.',
+				sources: ['fam:jml:jml-jamal-keindahan', 'wkt:جمل', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-rkz-markaz',
+				context: 'jenis kata dari pola',
+				arabic: 'مَرْكَز',
+				prompt:
+					'Kata ini berpola مَفْعَل dan berarti “tempat sesuatu ditancapkan”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
+				correct: 0,
+				reason:
+					'Pola مَفْعَل bisa lebih dari satu jenis (isim makān atau zamān, maṣdar); artinya, “tempat sesuatu ditancapkan”, menurut Lane menetapkan isim makān atau zamān.',
+				sources: ['fam:rkz:rkz-markaz', 'wkt:ركز', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-shrb-mashrab',
+				context: 'jenis kata dari pola',
+				arabic: 'مَشْرَب',
+				prompt:
+					'Kata ini berpola مَفْعَل dan berarti “tempat atau waktu minum”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
+				correct: 0,
+				reason:
+					'Pola مَفْعَل bisa lebih dari satu jenis (isim makān atau zamān, maṣdar); artinya, “tempat atau waktu minum”, menurut Lane menetapkan isim makān atau zamān.',
+				sources: ['fam:shrb:shrb-mashrab', 'wkt:شرب', 'enwiki-verbs']
+			},
+			{
+				kind: 'transfer',
+				id: 'jenis-dhrb-midrab',
+				context: 'jenis kata dari pola',
+				arabic: 'مِضْرَب',
+				prompt: 'Kata ini berpola مِفْعَل dan berarti “alat pemukul”. Termasuk jenis kata apa?',
+				choices: ['Isim makān atau zamān', 'Isim ālah', 'Maṣdar'],
+				correct: 1,
+				reason:
+					'Pola مِفْعَل dikenal untuk isim ālah; artinya “alat pemukul” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.',
+				sources: ['fam:dhrb:dhrb-midrab', 'wkt:ضرب', 'enwiki-verbs']
 			}
 		]
 	}

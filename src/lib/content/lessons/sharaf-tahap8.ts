@@ -92,9 +92,9 @@ export const mizanLesson: Lesson = {
 			note: 'Akar ر ك ب. Alif sesudah huruf akar pertama dan kasra sebelum huruf terakhir: فَاعِل. Pola ini nama pelaku untuk kata kerja bentuk I.'
 		},
 		{
-			arabic: 'مَرْكُوب',
-			meaning: 'yang dinaiki',
-			note: 'Akar ر ك ب. مَـ di awal dan wāw sesudah huruf akar kedua: مَفْعُول, nama objek (yang dikenai perbuatan).'
+			arabic: 'مَكْتُوب',
+			meaning: 'yang ditulis',
+			note: 'Akar ك ت ب. مَـ di awal dan wāw sesudah huruf akar kedua: مَفْعُول, nama objek (yang dikenai perbuatan).'
 		},
 		{
 			arabic: 'جَلَسَ الطَّالِبُ.',
@@ -109,7 +109,7 @@ export const mizanLesson: Lesson = {
 	],
 	patterns: [
 		'Timbang dengan فَعَلَ: ف = akar 1, ع = akar 2, ل = akar 3. Huruf yang bukan akar disalin ke wazan, begitu pula harakatnya. Huruf akar yang digandakan digandakan juga pada wazan (قَدَّمَ: فَعَّلَ).',
-		'Akar menyatukan keluarga kata (كَتَبَ، كَاتِب، مَكْتَب); wazan menunjukkan bentuk dan jenisnya (فَعَلَ, فَاعِل, مَفْعَل). Tebak akar dengan membuang huruf tambahan, lalu periksa dengan kamus.',
+		'Akar menyatukan keluarga kata (كَتَبَ، كَاتِب، مَكْتُوب); wazan menunjukkan bentuk dan jenisnya (فَعَلَ, فَاعِل, مَفْعُول). Tebak akar dengan membuang huruf tambahan, lalu periksa dengan kamus.',
 		'Tiga wazan pertama kata kerja bentuk I berbeda pada harakat huruf kedua: فَعَلَ, فَعِلَ, فَعُلَ. Pada akar lemah atau berhamzah (akar yang memuat و، ي atau ء) huruf pokok bisa berubah atau hilang, sehingga akar tidak selalu tampil utuh. Perubahan itu (iʿlāl dan ibdāl) belum dibahas di halaman ini.',
 		'Lāzim: tidak butuh objek langsung (جَلَسَ، ذَهَبَ، خَرَجَ). Muta‘addī: butuh objek langsung yang manṣūb (كَتَبَ، فَتَحَ، أَكَلَ). Harakat tengah muḍāri‘ tidak menentukan hal ini; arti kata yang menentukannya.'
 	],
@@ -125,9 +125,9 @@ export const mizanLesson: Lesson = {
 			answer: 'Akar ر س ل. أَ di depan adalah tambahan, sehingga wazannya أَفْعَلَ.'
 		},
 		{
-			arabic: 'مَرْكُوب',
+			arabic: 'مَكْتُوب',
 			prompt: 'Sebut akar dan wazannya, lalu apa yang dinyatakan wazan itu?',
-			answer: 'Akar ر ك ب, wazan مَفْعُول: nama yang dikenai perbuatan, “yang dinaiki”.'
+			answer: 'Akar ك ت ب, wazan مَفْعُول: nama yang dikenai perbuatan, “yang ditulis”.'
 		},
 		{
 			arabic: 'ذَهَبَ الْوَلَدُ إِلَى الْمَدْرَسَةِ.',
@@ -187,7 +187,7 @@ export const mazidLesson: Lesson = {
 		{
 			arabic: 'أَسْمَعَ',
 			meaning: 'ia memperdengarkan (bentuk IV, أَفْعَلَ)',
-			note: 'Bentuk IV pada umumnya membuat atau menjadikan: “membuat (seseorang) mendengar”. Bentuk II dan IV bisa berarti hampir sama; kamus yang menentukan.'
+			note: 'Bentuk IV pada umumnya membuat atau menjadikan, atau memasuki suatu keadaan: di sini “membuat (seseorang) mendengar”. Bentuk II dan IV bisa berarti hampir sama; kamus yang menentukan.'
 		},
 		{
 			arabic: 'تَسَمَّعَ',
@@ -217,7 +217,7 @@ export const mazidLesson: Lesson = {
 	],
 	patterns: [
 		'Bentuk II فَعَّلَ (huruf kedua digandakan), III فَاعَلَ, IV أَفْعَلَ, V تَفَعَّلَ, VI تَفَاعَلَ, VII اِنْفَعَلَ, VIII اِفْتَعَلَ, X اِسْتَفْعَلَ. Hafalkan wazannya dulu; lihat huruf tambahan di awal dan di tengah.',
-		'Arah makna umum: II membuat sesuatu terjadi atau menekankan; III kepada atau bersama orang lain; IV membuat atau menjadikan; V menerima atau berusaha menjadi; VI timbal balik atau berpura-pura; VII akibat atau pasif dari bentuk I; VIII mengenai diri pelaku; X meminta atau menganggap.',
+		'Arah makna umum: II membuat sesuatu terjadi atau menekankan; III kepada atau bersama orang lain; IV membuat atau menjadikan, atau memasuki suatu keadaan; V menerima atau berusaha menjadi; VI timbal balik atau berpura-pura; VII akibat atau pasif dari bentuk I; VIII mengenai diri pelaku; X meminta atau menganggap.',
 		'Arah makna adalah kecenderungan. Sebagian kata mengikuti arah itu, sebagian tidak (misalnya sebuah kata bentuk IV yang tidak berobjek). Karena itu, baca arti dari kamus dan pakai arah makna untuk menebak, bukan untuk memastikan.',
 		'Satu akar yang sama bisa muncul pada banyak bentuk (سَمِعَ، سَمَّعَ، أَسْمَعَ، تَسَمَّعَ، تَسَامَعَ، اِسْتَمَعَ); itulah satu keluarga kata. Buka halaman akar untuk melihat daftar bentuknya dan sumbernya.'
 	],
@@ -278,7 +278,7 @@ export const jenisLesson: Lesson = {
 		{ id: 's8-jenis-self-makan', exerciseIndex: 3, competencyIds: ['CB-31'], skill: 'meaning' }
 	],
 	intro:
-		'Setelah akar ditemukan, pola yang tersisa memberi petunjuk jenis kata. Beberapa pola dikenal untuk satu jenis saja (فَاعِل isim fā‘il, مَفْعُول isim maf‘ūl, مِفْعَال isim ālah). Pola lain bisa lebih dari satu jenis, misalnya مَفْعَل yang dapat berarti tempat, waktu, atau maṣdar mīmī; di situ artinya yang memutuskan. Contoh pelajaran ini diambil dari keluarga akar proyek, dengan jenis kata yang ditetapkan sumber (Lane dan data kata kerja Wiktionary), bukan ditebak.',
+		'Setelah akar ditemukan, pola yang tersisa memberi petunjuk jenis kata, tetapi jarang memutuskannya sendiri. Hanya sebagian pola condong ke satu jenis menurut klasifikasi proyek (فَاعِل isim fā‘il, مَفْعُول isim maf‘ūl, فَعَّال ṣīghah mubālaghah, مِفْعَل isim ālah). Banyak pola lain bisa lebih dari satu jenis: مِفْعَال isim ālah atau ṣīghah mubālaghah; فَعُول ṣīghah mubālaghah, maṣdar, isim maf‘ūl atau isim jāmid; مَفْعَل isim makān, isim zamān atau maṣdar mīmī. Di situ artinya yang memutuskan. Contoh pelajaran ini diambil dari keluarga akar proyek, dengan jenis kata yang ditetapkan sumber (Lane dan data kata kerja Wiktionary), bukan ditebak.',
 	examples: [
 		{
 			arabic: 'رَاكِب',
@@ -286,8 +286,8 @@ export const jenisLesson: Lesson = {
 			note: 'Pola فَاعِل dari kata kerja bentuk I: isim fā‘il, nama pelaku.'
 		},
 		{
-			arabic: 'مَرْكُوب',
-			meaning: 'yang dinaiki',
+			arabic: 'مَكْتُوب',
+			meaning: 'yang ditulis',
 			note: 'Pola مَفْعُول: isim maf‘ūl, nama yang dikenai perbuatan.'
 		},
 		{
@@ -308,7 +308,7 @@ export const jenisLesson: Lesson = {
 		{
 			arabic: 'مِضْرَاب',
 			meaning: 'alat pemukul, pemetik',
-			note: 'Pola مِفْعَال: isim ālah (nama alat). Lane mencatat مِضْرَاب sebagai alat yang dipakai memetik kecapi.'
+			note: 'Pola مِفْعَال bisa isim ālah atau ṣīghah mubālaghah. Untuk مِضْرَاب, Lane mencatat alat yang dipakai memetik kecapi, jadi isim ālah.'
 		},
 		{
 			arabic: 'مِقْلَب',
@@ -329,11 +329,32 @@ export const jenisLesson: Lesson = {
 			arabic: 'شَاعِر',
 			meaning: 'penyair',
 			note: 'Pola فَاعِل: isim fā‘il dari شَعَرَ.'
+		},
+		{
+			arabic: 'مُقَصِّر',
+			meaning: 'yang lalai atau kurang',
+			note: 'Pola مُفَعِّل: isim fā‘il dari kata kerja bentuk II (قَصَّرَ). Bentuk bertambah memakai مُـ di awal.'
+		},
+		{
+			arabic: 'مُرْسَل',
+			meaning: 'yang dikirim, yang diutus',
+			note: 'Pola مُفْعَل: dari kata kerja bentuk IV (أَرْسَلَ). Polanya juga cocok untuk maṣdar atau tempat; arti “yang dikirim” menunjuk isim maf‘ūl.'
+		},
+		{
+			arabic: 'مَجْلِس',
+			meaning: 'tempat duduk, majelis',
+			note: 'Pola مَفْعِل (kasra pada huruf akar ketiga): isim makān atau zamān; arti “tempat duduk” menunjuk tempat.'
+		},
+		{
+			arabic: 'اِضْطِرَاب',
+			meaning: 'kegoncangan, kekacauan',
+			note: 'Pola اِفْتِعَال: maṣdar kata kerja bentuk VIII (اِضْطَرَبَ).'
 		}
 	],
 	patterns: [
-		'Pola yang dikenal untuk satu jenis: فَاعِل (pelaku), مَفْعُول (yang dikenai perbuatan), مِفْعَال dan مِفْعَل (alat, pada umumnya), فَعَّال dan فَعُول (ṣīghah mubālaghah: banyak atau sering).',
-		'Pola yang bisa lebih dari satu jenis: فَعِيل (ṣifah musyabbahah, isim maf‘ūl, atau maṣdar), مَفْعَل (isim makān, isim zamān, atau maṣdar mīmī), فِعَال (maṣdar atau kata benda lain). Di sini arti dan kamus yang memutuskan.',
+		'Pola yang condong ke satu jenis menurut klasifikasi proyek: فَاعِل (pelaku), مَفْعُول (yang dikenai perbuatan), فَعَّال (ṣīghah mubālaghah: banyak atau sering) dan مِفْعَل (alat). Dari bentuk bertambah: مُفْعِل (bentuk IV) dan مُفَعِّل (bentuk II) untuk pelaku, dengan مُـ di awal dan kasra sebelum huruf terakhir.',
+		'Pola yang bisa lebih dari satu jenis: فَعِيل (ṣifah musyabbahah, ṣīghah mubālaghah, isim maf‘ūl, maṣdar atau isim jāmid), فَعُول (ṣīghah mubālaghah, maṣdar, isim maf‘ūl atau isim jāmid), مِفْعَال (isim ālah atau ṣīghah mubālaghah), مَفْعَل, مَفْعِل dan مَفْعَلَة (isim makān, isim zamān atau maṣdar mīmī), serta مُفْعَل dan مُفَعَّل (isim maf‘ūl bentuk IV dan II, tetapi polanya juga cocok untuk maṣdar atau tempat). Di sini arti dan kamus yang memutuskan.',
+		'Maṣdar kata kerja bentuk I tidak punya satu pola. Latihan memakai فَعَلَان, فِعَال, فِعَالَة dan فَعَال (pola ini juga bisa kata benda biasa, isim jāmid), serta اِفْتِعَال sebagai maṣdar bentuk VIII. Untuk bentuk I, arti dan kamus yang memastikan.',
 		'Maṣdar mīmī dibentuk dengan مَـ di awal dan menyatakan perbuatannya, mis. مَقْعَد “duduk”. Bentuknya sama dengan isim makān, jadi artinya menentukan: “tempat duduk” (isim makān) atau “duduk” (maṣdar mīmī).',
 		'Jangan menebak dari pola saja bila polanya ambigu. Cari arti di kamus atau di halaman keluarga akar, yang mencatat sumber dan jenis tiap kata.'
 	],
@@ -341,7 +362,8 @@ export const jenisLesson: Lesson = {
 		{
 			arabic: 'مِفْتَاح',
 			prompt: 'Kata ini berpola مِفْعَال dan berarti “kunci”. Jenis katanya apa?',
-			answer: 'Isim ālah: nama alat untuk membuka.'
+			answer:
+				'Isim ālah. Pola مِفْعَال bisa isim ālah atau ṣīghah mubālaghah; arti “kunci” (alat untuk membuka) menunjuk isim ālah.'
 		},
 		{
 			arabic: 'أَكُول',
@@ -349,9 +371,9 @@ export const jenisLesson: Lesson = {
 			answer: 'Ṣīghah mubālaghah: bentuk yang menyatakan banyak atau sering.'
 		},
 		{
-			arabic: 'مَكْتَب',
-			prompt: 'Berpola مَفْعَل dan berarti “tempat menulis, meja tulis, kantor”. Jenis katanya?',
-			answer: 'Isim makān: nama tempat perbuatan menulis.'
+			arabic: 'مَلْعَب',
+			prompt: 'Berpola مَفْعَل dan berarti “tempat bermain”. Jenis katanya?',
+			answer: 'Isim makān: nama tempat perbuatan bermain.'
 		},
 		{
 			arabic: 'مَشْرَب',
