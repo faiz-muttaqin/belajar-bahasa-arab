@@ -79,7 +79,8 @@ export const abd: RootFamily = {
 			pattern: 'فَعْل',
 			glossId: 'budak; hamba; manusia sebagai hamba Penciptanya',
 			link: 'Lane mencatat عَبْدٌ sebagai budak laki-laki (lawan حُرّ), juga hamba atau penyembah Allah, dan manusia karena ia dimiliki dan dipelihara Penciptanya. Ibnu Fāris menulis فالأول العبد وهو المملوك, “yang pertama ialah العبد, yaitu yang dimiliki”, dengan jamak العبيد, dan menjelaskan bahwa orang umum membedakan عباد الله dari العبيد yang dimiliki.',
-			note: 'Lane menyebut عَبْد semula sifat yang dipakai sebagai kata benda; jenis tidak ditetapkan.',
+			awaitsUstadz: true,
+			note: 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa. Lane menyebut عَبْد semula sifat yang dipakai sebagai kata benda; jenis tidak ditetapkan.',
 			senseIndex: 0,
 			sources: [L(49), M1, W],
 			confidence: 'high'

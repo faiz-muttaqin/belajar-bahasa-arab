@@ -112,9 +112,9 @@ export const ras: RootFamily = {
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
 			glossId: 'mengangkat sebagai kepala; menjadikan pemimpin',
-			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu terjadi pada objek (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Data kata kerja Wiktionary memberi arti mengangkat sebagai pemimpin atau ketua, dan halaman Appendix menuliskan bentuk II. Lane memuat رأّس dalam arti lain untuk biawak yang keluar sarang dengan kepala di depan. Arti dari Wiktionary sejalan dengan arah itu.',
+			link: 'Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu terjadi pada objek (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris). Data kata kerja Wiktionary memberi arti mengangkat sebagai pemimpin atau ketua, dan halaman Appendix menuliskan bentuk II. Lane mencatat رَأَّسْتُهُ (maṣdar تَرْئِيس) sebagai “aku menjadikannya رَئِيس atas kaum itu”, dan رَأَّسُوهُ عَلَى أَنْفُسِهِمْ sebagai “mereka menjadikannya pemimpin atas diri mereka”, sehingga arti itu didukung langsung. Lane memuat juga رأّس dalam arti lain untuk biawak yang keluar sarang dengan kepala di depan. Artinya sejalan dengan arah itu.',
 			sources: [verb('رأس-II-1', true), L(37), W],
-			confidence: 'medium'
+			confidence: 'high'
 		},
 		{
 			id: 'ras-taraassa',

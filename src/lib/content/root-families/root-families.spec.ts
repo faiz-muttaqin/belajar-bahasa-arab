@@ -36,6 +36,9 @@ const laneEntry = (root: string, locator: string) =>
 	laneData.roots[root]?.flatMap((article) => article.entries).find((e) => e.locator === locator);
 const verbIds = new Set([...formI.verbs, ...mazid.verbs].map((verb) => verb.id));
 
+/** A synthetic root (three identical letters, no Arabic word has it): never curated, so these tests do not break when a wave adds a real root. */
+const SYNTHETIC_ROOT = 'ظظظ';
+
 describe('curated root families', () => {
 	it('pass the validator', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
@@ -87,10 +90,18 @@ describe('curated root families', () => {
 		}
 	});
 
+	it('shows no modern sense that the source does not record', () => {
+		for (const family of rootFamilies) {
+			for (const branch of family.branches) {
+				expect(branch.glossId ?? '', branch.id).not.toMatch(/arti modern|modern sense/iu);
+			}
+		}
+	});
+
 	it('finds a family by letters with or without spaces', () => {
 		expect(rootFamilyByRoot('غ ف ر')?.slug).toBe('ghfr');
 		expect(rootFamilyByRoot('غفر')?.slug).toBe('ghfr');
-		expect(rootFamilyByRoot('نظر')).toBeUndefined();
+		expect(rootFamilyByRoot(SYNTHETIC_ROOT)).toBeUndefined();
 	});
 
 	describe('every cited locator exists in the stored data', () => {

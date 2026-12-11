@@ -188,6 +188,8 @@ export const thwb: RootFamily = {
 			pattern: 'فَعَّال',
 			glossId: 'penjual pakaian; (juga) yang banyak kembali kepada Allah',
 			link: 'Lane mencatat ثَوَّابٌ sebagai penjual pakaian atau kain (rujukan Abū Zayd, Tahdhīb), dan sebagai sama dengan تَوَّاب, yang banyak kembali dari maksiat kepada ketaatan. Pola فَعَّال pada umumnya menyatakan yang banyak melakukan atau menjadikan perbuatan itu pekerjaannya (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); kedua arti di Lane sejalan.',
+			awaitsUstadz: true,
+			note: 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.',
 			kindEvidence: L(566),
 			sources: [L(566), W],
 			confidence: 'high'

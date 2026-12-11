@@ -114,7 +114,7 @@ export const sna: RootFamily = {
 			lemma: 'مَصْنَع',
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَل',
-			glossId: 'tempat pembuatan; (arti modern) pabrik',
+			glossId: 'tempat pembuatan; pabrik',
 			link: 'Lane menyebut مَصْنَعٌ dapat dipakai sebagai maṣdar dan sebagai nama tempat dan waktu, dan juga sebagai tangki atau waduk penampung air hujan (مَصْنَعَة). Ibnu Fāris menulis والمصانع: ما يصنع من بئر وغيرها للسقي, “yang dibangun berupa sumur dan sebagainya untuk menyiram”. Halaman Appendix Wiktionary memberi arti “pabrik; pemintalan; tempat usaha”.',
 			note: 'Arti “pabrik” adalah arti masa kini dari Wiktionary; Lane dan Ibnu Fāris menyebut tangki air dan sumur.',
 			register: 'msa',

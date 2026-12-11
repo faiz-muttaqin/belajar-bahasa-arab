@@ -75,7 +75,7 @@ export const fhm: RootFamily = {
 			lemma: 'فَهَّامَة',
 			kind: 'mubalaghah',
 			pattern: 'فَعَّالَة',
-			glossId: 'yang sangat sangat paham',
+			glossId: 'yang amat sangat paham (bentuk penguat ganda)',
 			link: 'Lane menyebut فَهَّامَةٌ sebagai bentuk yang bermakna lebih kuat lagi daripada فَهِيم: “doubly intensive”, sangat paham. Pola فَعَّالَة pada umumnya menyatakan yang sangat atau banyak melakukan perbuatan (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di Lane sejalan.',
 			kindEvidence: L(2125),
 			sources: [L(2126), L(2125), W],

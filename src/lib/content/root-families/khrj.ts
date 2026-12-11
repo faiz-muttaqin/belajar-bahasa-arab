@@ -166,7 +166,7 @@ export const khrj: RootFamily = {
 			kind: 'masdar',
 			pattern: 'إِفْعَال',
 			verbForm: 4,
-			glossId: 'pengeluaran; penyutradaraan (arti modern)',
+			glossId: 'pengeluaran',
 			link: 'Maṣdar أَخْرَجَ. Lane menulis [إِخْرَاجٌ] dalam kurung siku sebagai maṣdar اخرجهُ, dan data kata kerja Wiktionary serta halaman Appendix (IV-vn) memuatnya.',
 			note: 'Arti modern seperti “penyutradaraan” tidak ada di sumber ini dan tidak dipakai.',
 			senseIndex: 0,

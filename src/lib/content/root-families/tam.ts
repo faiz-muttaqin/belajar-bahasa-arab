@@ -100,7 +100,7 @@ export const tam: RootFamily = {
 			lemma: 'طُعْمَة',
 			kind: 'belum-ditentukan',
 			pattern: 'فُعْلَة',
-			glossId: 'sumber penghidupan; rezeki yang ditetapkan',
+			glossId: 'sumber penghidupan; rezeki yang ditetapkan; (menurut Wiktionary) hidangan; umpan',
 			link: 'Ibnu Fāris menulis والطعمة: المأكلة, “makanan atau sumber nafkah”, dengan contoh ضيعة yang dijadikan طعمة bagi seseorang, dan فلان خبيث الطعمة, “nafkahnya buruk”. Lane mencatat طُعْمَةٌ sebagai sarana penghidupan yang ditetapkan, misalnya tanah yang dihibahkan. Halaman Appendix Wiktionary memberi arti hidangan dan umpan.',
 			note: 'Arti “umpan” dicatat Wiktionary dan Lane (untuk طُعْم), tidak dibahas Ibnu Fāris. Jenis tidak ditetapkan.',
 			sources: [L(495), M2, W],

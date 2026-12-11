@@ -169,7 +169,7 @@ export const rkb: RootFamily = {
 			kind: 'isim-maful',
 			pattern: 'مُفَعَّل',
 			verbForm: 2,
-			glossId: 'yang disusun; yang tersusun; senyawa',
+			glossId: 'yang disusun; yang tersusun',
 			link: 'Pasif رَكَّبَ. Lane mencatat مُرَكَّبٌ dalam kurung siku sebagai “yang ditaruh satu bagian di atas bagian lain, dipasang pada sesuatu, tersusun”, dengan contoh permata pada cincin, dan sebagai kiasan “asal”. Dalam penggunaan lain Lane juga mencatat orang yang dipinjami kuda untuk berperang.',
 			note: 'Arti “senyawa” dan arti modern tidak ada di sumber ini dan tidak dipakai di sini.',
 			kindEvidence: verb('ركب-II-1', true),

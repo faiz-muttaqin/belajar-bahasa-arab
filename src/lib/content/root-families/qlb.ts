@@ -172,7 +172,7 @@ export const qlb: RootFamily = {
 			kind: 'masdar',
 			pattern: 'اِنْفِعَال',
 			verbForm: 7,
-			glossId: 'perubahan total; pembalikan; kudeta (arti modern)',
+			glossId: 'perubahan total; pembalikan',
 			link: 'Maṣdar اِنْقَلَبَ. Lane menyebut اِنْقِلَاب sepadan dengan مُنْقَلَب, maṣdar انقلب, dan data kata kerja Wiktionary memuatnya sebagai maṣdar bentuk VII.',
 			note: 'Arti modern “kudeta” tidak ada di sumber ini dan tidak dipakai.',
 			senseIndex: 1,

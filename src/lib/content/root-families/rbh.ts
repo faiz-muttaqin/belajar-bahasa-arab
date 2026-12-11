@@ -76,11 +76,11 @@ export const rbh: RootFamily = {
 		{
 			id: 'rbh-marbah',
 			lemma: 'مَرْبَح',
-			kind: 'isim-makan-zaman',
+			kind: 'masdar',
 			pattern: 'مَفْعَل',
-			glossId: 'laba; tempat atau saat beroleh laba',
+			glossId: 'laba; keuntungan',
 			link: 'Halaman Appendix Wiktionary mencatat مَرْبَح sebagai kata benda dengan arti “keuntungan” dan juga sebagai salah satu maṣdar رَبِحَ (I-vn-head).',
-			note: 'Hanya dari Wiktionary; Lane dan Ibnu Fāris tidak menguraikannya. Jenis dipilih menurut pola مَفْعَل yang pada umumnya nama tempat atau waktu.',
+			note: 'Hanya dari Wiktionary; Lane dan Ibnu Fāris tidak menguraikannya. Jenis maṣdar dipilih karena halaman Appendix menuliskannya di antara maṣdar bentuk I (I-vn-head).',
 			kindEvidence: W,
 			sources: [W],
 			confidence: 'low'
@@ -114,7 +114,8 @@ export const rbh: RootFamily = {
 			kind: 'fiil',
 			pattern: 'فَعَّلَ',
 			verbForm: 2,
-			glossId: 'memberi laba; (menurut Lane) memelihara monyet',
+			glossId:
+				'memelihara monyet di tempat tinggalnya; (arti “memberi laba” diragukan, lihat catatan)',
 			link: 'Lane mencatat ربّحهُ sebagai ragam bentuk IV, “memberinya laba”, tetapi kata ini disebut tidak dikenal dari penutur klasik, dan ربّح (maṣdar تَرْبِيح) juga berarti memelihara monyet (رُبَّاح) di tempat tinggalnya. Halaman Appendix Wiktionary menuliskan bentuk II akar ini. Bentuk II (فَعَّلَ) sering menyatakan membuat sesuatu terjadi pada objek (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris).',
 			note: 'Lane mencatat bahwa arti “memberi laba” untuk bentuk II tidak diriwayatkan dari penutur klasik (kutipan Mṣb); arti itu tidak dipakai sebagai arti utama.',
 			sources: [L(208), L(210), W],

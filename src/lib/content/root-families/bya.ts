@@ -123,6 +123,8 @@ export const bya: RootFamily = {
 			verbForm: 3,
 			glossId: 'jual beli timbal balik; pengambilan janji setia',
 			link: 'Maṣdar بَايَعَ. Lane menulis inf. n. مُبَايَعَةٌ dan بِيَاعٌ untuk بَايَعْتُهُ, dan menyebut مُبَايَعَة dalam penjelasan بَيْعَة sebagai tindakan berjanji setia.',
+			awaitsUstadz: true,
+			note: 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.',
 			kindEvidence: L(2148),
 			sources: [L(2148), L(2155), verb('بايع-III-1', true)],
 			confidence: 'high'
