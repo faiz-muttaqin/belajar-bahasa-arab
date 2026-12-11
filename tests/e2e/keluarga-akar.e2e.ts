@@ -189,7 +189,7 @@ test.describe('Keluarga kata in the word detail cards', () => {
 
 	test('a root that is not curated gets no Keluarga kata section', async ({ page }) => {
 		await page.goto('/rujukan/fiil/kata-kerja/2/');
-		await page.getByRole('button', { name: /ضَرَبَ/ }).first().click();
+		await page.getByRole('button', { name: /جَذَبَ/ }).first().click();
 		await expect(page.getByRole('dialog')).toBeVisible();
 		await expect(page.locator('[data-root-family-card]')).toHaveCount(0);
 	});

@@ -126,7 +126,7 @@ test.describe('root assets are read only when needed', () => {
 			if (response.url().includes('/data/akar/') && !response.ok()) failed.push(response.url());
 		});
 		await page.goto('/rujukan/fiil/kata-kerja/2/');
-		await page.getByRole('button', { name: /ضَرَبَ/ }).first().click();
+		await page.getByRole('button', { name: /جَذَبَ/ }).first().click();
 		await expect(page.getByRole('dialog')).toBeVisible();
 		// Let the whole request chain settle: a stray card request would follow the map.
 		await page.waitForLoadState('networkidle');

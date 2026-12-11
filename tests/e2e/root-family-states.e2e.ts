@@ -117,7 +117,7 @@ test.describe('"Keluarga kata" card states', () => {
 		page
 	}) => {
 		await page.goto('/rujukan/fiil/kata-kerja/2/');
-		await page.getByRole('button', { name: /ضَرَبَ/ }).first().click();
+		await page.getByRole('button', { name: /جَذَبَ/ }).first().click();
 		await expect(page.getByRole('dialog')).toBeVisible();
 		await page.waitForLoadState('networkidle');
 		await expect(page.getByRole('dialog').getByText(/keluarga kata/i)).toHaveCount(0);
