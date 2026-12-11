@@ -10,11 +10,7 @@
 		stepLevels,
 		vocabularyCollectionLevels
 	} from '#lib/content/jenjang-map.js';
-	import {
-		companionLevelNotes,
-		companionsFor,
-		formatCheckedOn
-	} from '#lib/content/jenjang-companions.js';
+	import { companionLevelNotes, companionsFor } from '#lib/content/jenjang-companions.js';
 	import MixedText from './MixedText.svelte';
 	import CompanionLink from './CompanionLink.svelte';
 
