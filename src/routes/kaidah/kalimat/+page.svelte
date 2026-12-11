@@ -2,6 +2,7 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
 	import FormChangeSteps from '#lib/components/learning/FormChangeSteps.svelte';
 	import SentenceDissection from '#lib/components/learning/SentenceDissection.svelte';
 	import SentenceGloss from '#lib/components/learning/SentenceGloss.svelte';
@@ -9,10 +10,22 @@
 	import { changeSequencesForSentenceRule } from '#lib/content/change-sequences.js';
 	import { annotationsForSentenceRule } from '#lib/content/grammar-annotations.js';
 	import { dissectionsForSentenceRule } from '#lib/content/sentence-dissection.js';
-	import { allSentenceRules as sentenceRules } from '#lib/content/sentence-rules-extended.js';
+	import {
+		allSentenceRules as sentenceRules,
+		sentenceExtraRules
+	} from '#lib/content/sentence-rules-extended.js';
+	import { sentenceKb05bRules } from '#lib/content/sentence-rules-kb05b.js';
+	import { sentenceRules as firstRules } from '#lib/content/sentence-rules.js';
 
-	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17; 17–19 are KB-05b. */
-	const basicCount = 6;
+	/** The first G-04 release (basic) and the later groups; section numbers come from the data. */
+	const basicCount = firstRules.length;
+	const numberOf = (id: string) => sentenceRules.findIndex((rule) => rule.id === id) + 1;
+	const rangeOf = (list: readonly { id: string }[]) =>
+		`${numberOf(list[0]!.id)}–${numberOf(list[list.length - 1]!.id)}`;
+	const firstRange = rangeOf(firstRules);
+	const extraRange = rangeOf(sentenceExtraRules);
+	const kbRange = rangeOf(sentenceKb05bRules);
+	const scopeText = `Bagian ${firstRange} memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan inna, serta هَلْ. Bagian ${extraRange} menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian fi‘il dengan pelaku jamak. Bagian ${kbRange} menambahkan seruan dengan يَا (munādā), ungkapan takjub (مَا أَفْعَلَ dan أَفْعِلْ بِ), dan isim tafḍīl (أَفْعَلُ مِنْ, الْأَكْبَرُ dan الْكُبْرَى, serta iḍāfah). Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat (belum untuk bagian ${kbRange}); contoh, penjelasan dan jawaban latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.`;
 </script>
 
 <PageIntro
@@ -42,14 +55,8 @@
 		Kalimat Arab dibaca dari kanan ke kiri; urutan glos mengikuti kata masing-masing.
 	</p>
 	<p class="text-sm text-muted-foreground" data-scope-note>
-		<strong>Cakupan.</strong> Bagian 1–6 memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan
-		inna, serta هَلْ. Bagian 7–16 menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins
-		dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian
-		fi‘il dengan pelaku jamak. Bagian 17–19 menambahkan seruan dengan يَا (munādā), ungkapan takjub (مَا
-		أَفْعَلَ dan أَفْعِلْ بِ), dan isim tafḍīl (أَفْعَلُ مِنْ, الْأَكْبَرُ dan الْكُبْرَى, serta iḍāfah). Setiap bagian menyebut
-		batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah
-		JavaScript dimuat (belum untuk bagian 17–19); contoh, penjelasan dan jawaban latihan tetap terbaca
-		tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.
+		<strong>Cakupan.</strong>
+		<MixedText text={scopeText} />
 	</p>
 	<nav aria-label="Pilih kaidah kalimat" class="flex flex-wrap gap-2">
 		{#each sentenceRules as rule (rule.id)}
@@ -57,7 +64,7 @@
 				href="#{rule.id}"
 				class="inline-flex min-h-11 items-center rounded-full border bg-card px-4 text-sm font-semibold hover:border-primary hover:text-primary"
 			>
-				{rule.title}
+				<MixedText text={rule.title} />
 			</a>
 		{/each}
 	</nav>
@@ -72,9 +79,9 @@
 				</span>
 				<ArabicText text={rule.arabicTerm} />
 			</div>
-			<h2 id="{rule.id}-title" class="text-2xl font-semibold">{rule.title}</h2>
-			<p class="max-w-3xl">{rule.summary}</p>
-			<p class="max-w-3xl text-muted-foreground">{rule.keyRule}</p>
+			<h2 id="{rule.id}-title" class="text-2xl font-semibold"><MixedText text={rule.title} /></h2>
+			<p class="max-w-3xl"><MixedText text={rule.summary} /></p>
+			<p class="max-w-3xl text-muted-foreground"><MixedText text={rule.keyRule} /></p>
 
 			<div class="grid gap-4 lg:grid-cols-2">
 				{#each rule.examples as example (example.id)}
@@ -84,16 +91,16 @@
 
 			<p class="max-w-3xl border-s-4 border-primary ps-4 text-sm">
 				<strong>Batas kaidah:</strong>
-				{rule.limitation}
+				<MixedText text={rule.limitation} />
 			</p>
 
 			<details class="max-w-3xl rounded-xl border bg-card p-4">
 				<summary class="min-h-11 cursor-pointer font-semibold">
-					Latihan · {rule.exercise.question}
+					Latihan · <MixedText text={rule.exercise.question} />
 				</summary>
 				<div class="space-y-2 pt-3">
-					<p class="font-semibold">{rule.exercise.answer}</p>
-					<p class="text-sm text-muted-foreground">{rule.exercise.reason}</p>
+					<p class="font-semibold"><MixedText text={rule.exercise.answer} /></p>
+					<p class="text-sm text-muted-foreground"><MixedText text={rule.exercise.reason} /></p>
 				</div>
 			</details>
 
@@ -105,7 +112,8 @@
 					{#each rule.sources as source (source.url + source.name)}
 						<li>
 							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external references -->
-							<a href={source.url} class="break-words underline">{source.name}</a>
+							<a href={source.url} class="break-words underline"><MixedText text={source.name} /></a
+							>
 						</li>
 					{/each}
 				</ul>

@@ -225,6 +225,8 @@ export const msaTopicLevels: Readonly<Record<string, LevelId>> = {
 
 /** Catatan untuk butir yang isinya melewati batas jenjang. Tampil ke pelajar, jadi tanpa ID internal. */
 export const mappingNotes: Readonly<Record<string, string>> = {
+	'g04.munada':
+		'Riset kurikulum (bagian 3.2) menyebut munādā di L5 (bentuk dasar) dan lagi di L7 (sebagai salah satu manṣūbāt). Dipetakan ke L5 karena yang diajarkan di sini adalah bentuk dasarnya: يَا, nama atau nakirah berḍamma, muḍāf manṣūb, dan أَيُّهَا.',
 	'step-u1':
 		'Bacaan shalat adalah pintu masuk proyek (ADR-004 D-4); madrasah tidak memulai dari shalat, jadi langkah ini dikelompokkan ke L1.',
 	'step-u4':

@@ -47,8 +47,13 @@ test('KB-05b prerenders the four kaidah as static RTL cards and lists them by le
 	expect(frasa).toContain('id="ordinal-numbers"');
 	expect(kalimat).toMatch(/lang="ar" dir="rtl"/);
 	const index = await readFile('build/kaidah/index.html', 'utf8');
-	for (const id of ['g04.munada', 'g04.taajjub', 'g04.ism-tafdil', 'g03.ordinal-numbers'])
-		expect(index.includes(id) || index.includes(id.slice(4))).toBe(true);
+	for (const href of [
+		'kaidah/kalimat/#munada',
+		'kaidah/kalimat/#taajjub',
+		'kaidah/kalimat/#ism-tafdil',
+		'kaidah/frasa/#ordinal-numbers'
+	])
+		expect(index).toContain(`href="../${href}"`);
 	const daftar = await readFile('build/kaidah/daftar/index.html', 'utf8');
 	for (const id of ['g04.munada', 'g04.taajjub', 'g04.ism-tafdil', 'g03.ordinal-numbers'])
 		expect(daftar).toContain(`data-kaidah="${id}"`);
@@ -115,6 +120,49 @@ test.describe('KB-05b without JavaScript at 375 px', () => {
 			'Seruan dengan yā: munādā'
 		);
 		await expect(levels.locator('[data-kaidah-level="L7"]')).toContainText('Ta‘ajjub');
+		await noOverflow(page);
+	});
+});
+
+test.describe('KB-05b mixed Arabic and Indonesian text', () => {
+	test.use({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
+
+	test('Arabic inside the prose, the scope note and the sources is marked lang="ar" dir="rtl"', async ({
+		page
+	}) => {
+		await page.goto('/kaidah/kalimat/');
+		const scope = page.locator('[data-scope-note]');
+		await expect(scope.locator('[lang="ar"][dir="rtl"]').first()).toBeVisible();
+		await expect(scope).toContainText('لَا larangan');
+		const munada = page.locator('section#munada');
+		await expect(munada.locator('p [lang="ar"][dir="rtl"]').first()).toBeVisible();
+		for (const id of ['munada', 'taajjub', 'ism-tafdil']) {
+			const section = page.locator(`section#${id}`);
+			// No Arabic letter may sit in a paragraph outside an element marked as Arabic.
+			const bare = await section.locator('p, summary, li').evaluateAll((nodes) =>
+				nodes.flatMap((node) => {
+					const clone = node.cloneNode(true) as HTMLElement;
+					clone.querySelectorAll('[lang="ar"]').forEach((el) => el.remove());
+					return /[\u0600-\u06FF]/u.test(clone.textContent ?? '')
+						? [clone.textContent!.slice(0, 60)]
+						: [];
+				})
+			);
+			expect(bare, id).toEqual([]);
+		}
+		await page.goto('/kaidah/frasa/');
+		const ordinal = page.locator('section#ordinal-numbers');
+		await expect(ordinal.locator('p [lang="ar"][dir="rtl"]').first()).toBeVisible();
+	});
+
+	test('the ordinal rule shows a sourced table of 1 to 10 in both genders', async ({ page }) => {
+		await page.goto('/kaidah/frasa/#ordinal-numbers');
+		const table = page.locator('[data-ordinal-table]');
+		await expect(table.getByRole('table')).toBeVisible();
+		await expect(table.locator('tbody tr')).toHaveCount(10);
+		await expect(table).toContainText('الْأُولَى');
+		await expect(table).toContainText('الثَّانِي');
+		await expect(table).toContainText('الْعَاشِرَة');
 		await noOverflow(page);
 	});
 });

@@ -76,7 +76,7 @@
 		object2: 'border-chart-5/50 bg-chart-5/10',
 		question: 'border-chart-4/50 bg-chart-4/10',
 		adjunct: 'border-border bg-secondary/70',
-		vocative: 'border-chart-1/50 bg-chart-1/10'
+		vocative: 'border-primary/60 bg-primary/10'
 	};
 </script>
 

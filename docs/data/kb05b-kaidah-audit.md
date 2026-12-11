@@ -43,11 +43,21 @@ Bentuk kosakata yang dipakai (حَدِيقَة, مَرْحَلَة, غُرْفَ
 | عَلِيٌّ أَكْبَرُ الطُّلَّابِ                                             | muḍāf ke isim ma‘rifah                              | Bentuk tetap dipakai; bentuk yang menyesuaikan (أَكَابِرُ الطُّلَّابِ) tidak dicontohkan. |
 | الدَّرْسُ الثَّالِثُ, السَّنَةُ الثَّانِيَةُ, الْمَرْحَلَةُ الْأُولَى, فِي الصَّفِّ الْخَامِسِ | na‘t bilangan urutan sesuai jenis dan kasus         | LibreTexts tabel 1 sampai 12.                                                    |
 
+## Perbaikan setelah tinjauan PR #138
+
+- **Isim tafḍīl:** keyRule memakai empat bentuk (sesuai Madinah 86 bagian 2: tanpa الْ, dengan الْ, muḍāf ke nakirah, muḍāf ke ma‘rifah). Bentuk (4) boleh menyesuaikan jenis dan jumlah, sehingga فُعْلَى dapat menjadi muḍāf (كُبْرَى الْبَنَاتِ); jawaban latihan dan penjelasan contoh disamakan. Alasan tanpa tanwin pada أَكْبَرُ dan أَصْغَرُ dicatat: sifat berpola أَفْعَلُ termasuk mamnū‘ min aṣ-ṣarf (Qaṭr an-Nadā, contoh أَحْمَرُ).
+- **Munādā:** rujukan Madinah 82 bagian 4 ditambahkan untuk أَيُّهَا. Kompetensi diganti dari CB-20 (tanya jawab) ke CB-09 (iḍāfah, karena munādā muḍāf) dan CR-03; catatan jenjang menjelaskan L5 dan L7.
+- **أَجْمِلْ:** “mabnī ‘alā sukūn” dibuang. Halaman menyebut Madinah (berbentuk amr) dan Qaṭr an-Nadā (fi‘il māḍī yang berubah bentuk) dan tidak memilih.
+- **Bilangan urutan:** tabel bersumber 1 sampai 10, mudzakkar dan mu’annath, termasuk الثَّانِي sebagai isim manqūṣ. Sumber tambahan: Qaṭr an-Nadā, bab ‘adad (bilangan urutan berpola fā‘il).
+- **Tampilan:** teks Arab di prosa halaman kaidah dirender lewat `MixedText` (`lang="ar" dir="rtl"`); nomor bagian dihitung dari data; peran “Munādā / yang dipanggil” berwarna sendiri.
+- **Istilah:** `tsulātsī` dan `ḍamma muqaddara (tidak tampak)` seperti di bagian lain proyek.
+
 ## Butir terbuka untuk tinjauan ustadz akhir
 
 1. **Contoh tanpa kalimat sumber.** Semua kalimat baru; pola dicocokkan ke sumber, bukan kalimatnya.
 2. **Hanya pola dasar.** Munādā mutsannā dan jamak, nakirah ghair maqṣūdah, musyabbah bil-muḍāf, `ya’ mutakallim`, isim tafḍīl dual dan jamak, أَخْيَرُ dan أَشَرُّ, dan bentuk pengganti ta‘ajjub tidak dibahas. Tiap bagian menyebut batasnya di halaman.
-3. **Penilaian “muḍāf ilaih berالْ”.** Madinah 86 menyebut bentuk muḍāf ke isim ma‘rifah boleh tetap atau menyesuaikan; contoh memakai bentuk tetap.
-4. **Istilah.** Qaṭr an-Nadā memakai “isim tafḍīl”; Madinah memakai “preference noun”. Halaman memakai istilah Qaṭr.
-5. **Anotasi VP-01 (penjelajah peran kata)** untuk 13 kartu baru (munādā, ta‘ajjub, isim tafḍīl) belum dibuat. Halaman menyembunyikan penjelajah bila tidak ada anotasi; kartu tetap berglos dan berlabel peran. Peran baru “Munādā / yang dipanggil” hanya ada di kartu G-04, belum di model anotasi.
-6. **Pemetaan jenjang dan kompetensi** adalah asumsi penyusun (draft) seperti pemetaan KB-01; belum ditinjau pengajar.
+3. **Bentuk (4) isim tafḍīl.** Madinah 86 menyebut muḍāf ke isim ma‘rifah boleh tetap atau menyesuaikan; contoh memakai bentuk tetap, dan bentuk yang menyesuaikan hanya disebut di aturan.
+4. **Status أَجْمِلْ بِ.** Madinah: berbentuk amr; Qaṭr an-Nadā: fi‘il māḍī yang berubah bentuk. Perbedaan itu ditampilkan, tidak diputuskan.
+5. **Istilah.** Qaṭr an-Nadā memakai “isim tafḍīl”; Madinah memakai “preference noun”. Halaman memakai istilah Qaṭr.
+6. **Anotasi VP-01 (penjelajah peran kata)** untuk 13 kartu baru (munādā, ta‘ajjub, isim tafḍīl) belum dibuat. Halaman menyembunyikan penjelajah bila tidak ada anotasi; kartu tetap berglos dan berlabel peran. Peran baru “Munādā / yang dipanggil” hanya ada di kartu G-04, belum di model anotasi.
+7. **Pemetaan jenjang dan kompetensi** adalah asumsi penyusun (draft) seperti pemetaan KB-01; belum ditinjau pengajar.

@@ -151,7 +151,8 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 		sources: [
 			ajurrumiyyahSource('Bāb al-munādā: lima jenis munādā'),
 			qatrSource('Bāb al-maf‘ūl manṣūb: “wa minhu al-munādā”'),
-			madinah(82, 2, 'Vocative: partikel dan jenis munādā')
+			madinah(82, 2, 'Vocative: partikel dan jenis munādā'),
+			madinah(82, 4, 'Vocative: memanggil isim berالْ dengan أَيُّهَا')
 		],
 		reviewStatus: 'draft'
 	},
@@ -161,9 +162,9 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 		arabicTerm: 'التَّعَجُّبُ',
 		summary: 'Ungkapan takjub punya dua pola yang bermakna sama: مَا أَفْعَلَهُ dan أَفْعِلْ بِهِ.',
 		keyRule:
-			'Qaṭr an-Nadā menyebut dua bentuk ta‘ajjub: مَا أَفْعَلَ زَيْدًا dan أَفْعِلْ بِهِ. Pada bentuk pertama, مَا adalah mubtada’ yang bermakna “sesuatu yang besar”, أَفْعَلَ adalah fi‘il māḍī dengan fā‘il ḍamīr yang kembali ke مَا, isim sesudahnya maf‘ūl bih manṣūb, dan seluruh jumlah fi‘liyyah menjadi khabar مَا. Bentuk kedua bermakna sama: أَفْعِلْ berbentuk amr tetapi bermakna takjub, dan isim sesudah بِ majrūr secara lafaẓ (secara makna ia pelakunya). Keduanya hanya dibentuk dari fi‘il ṡulāṡī yang positif, bisa bertingkat, lengkap (tāmm), aktif, dan bukan fi‘il warna atau cacat.',
+			'Qaṭr an-Nadā menyebut dua bentuk ta‘ajjub: مَا أَفْعَلَ زَيْدًا dan أَفْعِلْ بِهِ. Pada bentuk pertama, مَا adalah mubtada’ yang bermakna “sesuatu yang besar”, أَفْعَلَ adalah fi‘il māḍī dengan fā‘il ḍamīr yang kembali ke مَا, isim sesudahnya maf‘ūl bih manṣūb, dan seluruh jumlah fi‘liyyah menjadi khabar مَا. Bentuk kedua bermakna sama: أَفْعِلْ berbentuk amr tetapi bermakna takjub, dan isim sesudah بِ majrūr secara lafaẓ (secara makna ia pelakunya). Keduanya hanya dibentuk dari fi‘il tsulātsī yang positif, bisa bertingkat, lengkap (tāmm), aktif, dan bukan fi‘il warna atau cacat.',
 		limitation:
-			'Hanya bentuk dasar dari fi‘il ṡulāṡī yang memenuhi syarat. Untuk fi‘il yang tidak memenuhi syarat (misalnya yang bukan ṡulāṡī, atau yang menyatakan warna) dipakai pengganti seperti مَا أَشَدَّ ditambah maṣdar; itu tidak dibahas. Isim yang dikagumi pada bentuk pertama selalu ma‘rifah di sini. Tidak dibahas: أَفْعِلْ بِ dengan ḍamīr atau kata tunjuk, bentuk negatif, dan ta‘ajjub dengan kāna. مَا ta‘ajjub berbeda dari مَا tanya dan مَا nafi; ketiganya sama-sama mabnī.',
+			'Hanya bentuk dasar dari fi‘il tsulātsī yang memenuhi syarat. Untuk fi‘il yang tidak memenuhi syarat (misalnya yang bukan tsulātsī, atau yang menyatakan warna) dipakai pengganti seperti مَا أَشَدَّ ditambah maṣdar; itu tidak dibahas. Isim yang dikagumi pada bentuk pertama selalu ma‘rifah di sini. Tidak dibahas: أَفْعِلْ بِ dengan ḍamīr atau kata tunjuk, bentuk negatif, dan ta‘ajjub dengan kāna. مَا ta‘ajjub berbeda dari مَا tanya dan مَا nafi; ketiganya sama-sama mabnī.',
 		examples: [
 			ex(
 				'tj-garden',
@@ -203,12 +204,17 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 					nasb('اللَّيْلَ', 'malam itu', 'object', 'Maf‘ūl bih, yang dikagumi')
 				],
 				'Alangkah panjangnya malam itu!',
-				'أَطْوَلَ dibentuk dari طَالَ, fi‘il ṡulāṡī yang bisa bertingkat. Isim yang dikagumi, اللَّيْلَ, ma‘rifah dan manṣūb.'
+				'أَطْوَلَ dibentuk dari طَالَ, fi‘il tsulātsī yang bisa bertingkat. Isim yang dikagumi, اللَّيْلَ, ma‘rifah dan manṣūb.'
 			),
 			ex(
 				'tj-afil',
 				[
-					plain('أَجْمِلْ', 'indahnya', 'verb', 'Fi‘il ta‘ajjub berbentuk amr · mabnī ‘alā sukūn'),
+					plain(
+						'أَجْمِلْ',
+						'indahnya',
+						'verb',
+						'Fi‘il ta‘ajjub berbentuk amr (para ahli berbeda pendapat tentang statusnya)'
+					),
 					jarr(
 						'بِالْحَدِيقَةِ',
 						'taman itu',
@@ -217,7 +223,7 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 					)
 				],
 				'Alangkah indahnya taman itu!',
-				'Bentuk kedua bermakna sama dengan مَا أَجْمَلَ الْحَدِيقَةَ. أَجْمِلْ berbentuk perintah tetapi bukan perintah; بِ ditambahkan, sehingga isim sesudahnya majrūr dengan kasra.'
+				'Bentuk kedua bermakna sama dengan مَا أَجْمَلَ الْحَدِيقَةَ. أَجْمِلْ berbentuk perintah tetapi bukan perintah; بِ ditambahkan, sehingga isim sesudahnya majrūr dengan kasra. Madinah menyebut أَجْمِلْ berbentuk amr; Qaṭr an-Nadā menyebutnya fi‘il māḍī yang bentuknya berubah dan بِ ditambahkan untuk memperbaiki lafaz. Halaman ini tidak memilih salah satu.'
 			)
 		],
 		exercise: {
@@ -241,20 +247,25 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 		summary:
 			'Isim tafḍīl menyatakan “lebih” atau “paling”. Polanya أَفْعَلُ untuk mudzakkar dan فُعْلَى untuk mu’annath. Bentuknya bergantung pada cara memakainya.',
 		keyRule:
-			'Madinah Arabic menjelaskan tiga cara memakai isim tafḍīl. (1) Tanpa الْ dan tanpa muḍāf ilaih, ia diikuti مِنْ dan yang dibandingkan, dan selalu tunggal mudzakkar, apa pun jenis dan jumlah yang dibandingkan: الْبِنْتُ أَصْغَرُ مِنَ الْوَلَدِ. (2) Dengan الْ, ia menyesuaikan jenis dan jumlah isim yang diterangkan, sebagai na‘t: الْأَكْبَرُ (mudzakkar), الْكُبْرَى (mu’annath). (3) Sebagai muḍāf: sebelum isim nakirah ia tetap tunggal mudzakkar; sebelum isim ma‘rifah (misalnya الطُّلَّابِ) pada contoh di sini ia tetap tunggal mudzakkar, dan muḍāf ilaih-nya majrūr. Pola ini hanya dibentuk dari fi‘il ṡulāṡī yang positif, bisa bertingkat, lengkap, aktif, dan bukan fi‘il warna atau cacat.',
+			'Madinah Arabic menjelaskan empat bentuk pemakaian isim tafḍīl. (1) Tanpa الْ dan tanpa muḍāf ilaih, ia diikuti مِنْ dan yang dibandingkan, dan selalu tunggal mudzakkar, apa pun jenis dan jumlah yang dibandingkan: الْبِنْتُ أَصْغَرُ مِنَ الْوَلَدِ. (2) Dengan الْ, ia menyesuaikan jenis dan jumlah isim yang diterangkan, sebagai na‘t: الْأَكْبَرُ (mudzakkar), الْكُبْرَى (mu’annath). (3) Sebagai muḍāf ke isim nakirah, ia selalu tunggal mudzakkar. (4) Sebagai muḍāf ke isim ma‘rifah, ia boleh tetap tunggal mudzakkar (أَكْبَرُ الطُّلَّابِ) atau menyesuaikan jenis dan jumlah, sehingga فُعْلَى pun dapat dipakai sebagai muḍāf, misalnya كُبْرَى الْبَنَاتِ. Tanpa tanwin pada أَكْبَرُ dan أَصْغَرُ bukan karena iḍāfah saja: sifat berpola أَفْعَلُ termasuk isim yang tidak menerima tanwin (mamnū‘ min aṣ-ṣarf), berbeda dari مَفْتُوحٌ. Pola ini hanya dibentuk dari fi‘il tsulātsī yang positif, bisa bertingkat, lengkap, aktif, dan bukan fi‘il warna atau cacat.',
 		limitation:
-			'Hanya bentuk tunggal. Tidak dibahas: dual dan jamak (الْأَكْبَرَانِ، الْأَكَابِرُ), bentuk khusus أَخْيَرُ dan أَشَرُّ, isim tafḍīl dari fi‘il yang tidak memenuhi syarat (dipakai أَشَدُّ ditambah maṣdar), serta فُعْلَى pada posisi naṣb dan jarr. Muḍāf ilaih berالْ boleh juga mengikuti jenis dan jumlah (أَكَابِرُ الطُّلَّابِ); contoh di sini memakai bentuk tetap. Dibedakan dari sifat musyabbahah berpola أَفْعَلُ untuk warna dan cacat (أَحْمَرُ), yang feminin-nya فَعْلَاءُ.',
+			'Hanya bentuk tunggal. Tidak dibahas: dual dan jamak (الْأَكْبَرَانِ، الْأَكَابِرُ), bentuk khusus أَخْيَرُ dan أَشَرُّ, isim tafḍīl dari fi‘il yang tidak memenuhi syarat (dipakai أَشَدُّ ditambah maṣdar), serta فُعْلَى pada posisi naṣb dan jarr (tandanya diperkirakan karena alif maqṣūrah). Pada bentuk (4), contoh di sini memakai bentuk yang tetap (أَكْبَرُ الطُّلَّابِ); bentuk yang menyesuaikan (أَكَابِرُ الطُّلَّابِ, كُبْرَى الْبَنَاتِ) tidak dicontohkan. Dibedakan dari sifat musyabbahah berpola أَفْعَلُ untuk warna dan cacat (أَحْمَرُ), yang feminin-nya فَعْلَاءُ.',
 		examples: [
 			ex(
 				'tf-min-big',
 				[
 					raf('الْمَسْجِدُ', 'masjid itu', 'topic', 'Mubtada’'),
-					raf('أَكْبَرُ', 'lebih besar', 'predicate', 'Khabar · isim tafḍīl, tanpa tanwin'),
+					raf(
+						'أَكْبَرُ',
+						'lebih besar',
+						'predicate',
+						'Khabar · isim tafḍīl, tanpa tanwin karena mamnū‘ min aṣ-ṣarf'
+					),
 					plain('مِنَ', 'daripada', 'particle', 'Ḥarf jarr · menandai yang dibandingkan'),
 					jarr('الْبَيْتِ', 'rumah itu', 'adjunct', 'Majrūr · yang dibandingkan')
 				],
 				'Masjid itu lebih besar daripada rumah itu.',
-				'أَكْبَرُ tanpa الْ dan tanpa muḍāf ilaih, jadi diikuti مِنْ. الْبَيْتِ majrūr karena مِنْ.'
+				'أَكْبَرُ tanpa الْ dan tanpa muḍāf ilaih, jadi diikuti مِنْ. Ia tidak bertanwin karena sifat berpola أَفْعَلُ tidak menerima tanwin (mamnū‘ min aṣ-ṣarf), berbeda dari مَفْتُوحٌ. الْبَيْتِ majrūr karena مِنْ.'
 			),
 			ex(
 				'tf-min-feminine',
@@ -265,7 +276,7 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 					jarr('الْوَلَدِ', 'anak laki-laki itu', 'adjunct', 'Majrūr · yang dibandingkan')
 				],
 				'Anak perempuan itu lebih kecil daripada anak laki-laki itu.',
-				'Meski الْبِنْتُ feminin, أَصْغَرُ tidak berubah: pola tanpa الْ dan tanpa muḍāf ilaih selalu tunggal mudzakkar. Bentuk feminin فُعْلَى muncul bersama الْ, seperti الصُّغْرَى.'
+				'Meski الْبِنْتُ feminin, أَصْغَرُ tidak berubah: pola tanpa الْ dan tanpa muḍāf ilaih selalu tunggal mudzakkar. Bentuk feminin فُعْلَى muncul bersama الْ (الصُّغْرَى) atau sebagai muḍāf ke isim ma‘rifah (كُبْرَى الْبَنَاتِ).'
 			),
 			ex(
 				'tf-al-masc',
@@ -290,13 +301,13 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 						'الْكُبْرَى',
 						'yang terbesar',
 						'adjunct',
-						'Na‘t isim tafḍīl berالْ · feminin فُعْلَى, marfū‘ dengan ḍamma taqdīriyyah',
-						'ḍamma taqdīriyyah'
+						'Na‘t isim tafḍīl berالْ · feminin فُعْلَى, marfū‘ dengan ḍamma yang tidak tampak',
+						'ḍamma muqaddara (tidak tampak)'
 					),
 					raf('قَرِيبَةٌ', 'dekat', 'predicate', 'Khabar', 'tanwin ḍamm')
 				],
 				'Kamar yang terbesar itu dekat.',
-				'الْغُرْفَةُ mu’annath, maka na‘t-nya memakai bentuk feminin الْكُبْرَى, bukan الْأَكْبَرُ. Alif maqṣūrah tidak dapat memuat ḍamma, jadi tandanya diperkirakan.'
+				'الْغُرْفَةُ mu’annath, maka na‘t-nya memakai bentuk feminin الْكُبْرَى, bukan الْأَكْبَرُ. Alif maqṣūrah tidak dapat memuat ḍamma, jadi tandanya tidak tampak dan hanya diperkirakan.'
 			),
 			ex(
 				'tf-idafah',
@@ -313,14 +324,15 @@ export const sentenceKb05bRules: readonly SentenceRule[] = [
 			question:
 				'Mengapa أَصْغَرُ pada الْبِنْتُ أَصْغَرُ مِنَ الْوَلَدِ tidak berubah menjadi bentuk feminin, padahal الْبِنْتُ feminin?',
 			answer:
-				'Karena أَصْغَرُ tidak memakai الْ dan tidak menjadi muḍāf: dalam pola أَفْعَلُ مِنْ ia selalu tunggal mudzakkar. Bentuk feminin الصُّغْرَى baru dipakai bila isim tafḍīl berالْ dan menerangkan isim feminin.',
+				'Karena أَصْغَرُ tidak memakai الْ dan tidak menjadi muḍāf: dalam pola أَفْعَلُ مِنْ ia selalu tunggal mudzakkar. Bentuk feminin الصُّغْرَى dipakai bila isim tafḍīl berالْ dan menerangkan isim feminin, atau bila ia menjadi muḍāf ke isim ma‘rifah (misalnya كُبْرَى الْبَنَاتِ).',
 			reason:
-				'Madinah Arabic: isim tafḍīl tanpa الْ dan tanpa muḍāf ilaih tidak berubah; dengan الْ ia menyesuaikan jenis dan jumlah.'
+				'Madinah Arabic: isim tafḍīl tanpa الْ dan tanpa muḍāf ilaih tidak berubah; dengan الْ, atau sebagai muḍāf ke isim ma‘rifah, ia boleh menyesuaikan jenis dan jumlah.'
 		},
 		sources: [
 			madinah(86, 2, 'The forms of af‘al of preference: empat bentuk pemakaian'),
 			madinah(86, 4, 'Syarat fi‘il asal isim tafḍīl dan feminin فُعْلَى'),
-			qatrSource('Bāb at-ta‘ajjub: syarat pembentukan fi‘il ta‘ajjub dan isim tafḍīl')
+			qatrSource('Bāb at-ta‘ajjub: syarat pembentukan fi‘il ta‘ajjub dan isim tafḍīl'),
+			qatrSource('Bāb “mawāni‘ ṣarf al-ism tis‘ah”: sifat berpola أَفْعَلُ, contoh أَحْمَرُ')
 		],
 		reviewStatus: 'draft'
 	}

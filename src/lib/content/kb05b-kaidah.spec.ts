@@ -10,7 +10,8 @@ import {
 	validateKaidahRegistry
 } from './kaidah-registry.js';
 import { evidenceItems } from './lessons/index.js';
-import { ordinalPhraseRules } from './phrase-rules-kb05b.js';
+import { ordinalNumbersTable, ordinalPhraseRules } from './phrase-rules-kb05b.js';
+import { validateReferenceTable } from '#lib/domain/reference/table.js';
 import { phraseRules, validatePhraseRules } from './phrase-rules.js';
 import { allSentenceRules } from './sentence-rules-extended.js';
 import { sentenceKb05bRules } from './sentence-rules-kb05b.js';
@@ -157,6 +158,48 @@ describe('KB-05b: munādā, ta‘ajjub, isim tafḍīl and bilangan urutan', () 
 		const jarr = find('on-jarr').tokens;
 		expect(jarr[1]!.irab).toBe('jarr');
 		expect(jarr[2]!.irab).toBe('jarr');
+	});
+
+	it('lists the ordinals 1 to 10 in both genders from a sourced table', () => {
+		expect(validateReferenceTable(ordinalNumbersTable)).toEqual([]);
+		expect(ordinalNumbersTable.rows).toHaveLength(10);
+		expect(ordinalNumbersTable.sources.some((url) => url.includes('libretexts.org'))).toBe(true);
+		const byId = new Map(ordinalNumbersTable.rows.map((row) => [row.id, row]));
+		expect(byId.get('urutan-1')!.cells).toMatchObject({
+			masculine: 'الْأَوَّل',
+			feminine: 'الْأُولَى'
+		});
+		expect(byId.get('urutan-2')!.cells.masculine).toBe('الثَّانِي');
+		expect(byId.get('urutan-2')!.explanation).toMatch(/manqūṣ/u);
+		// From the second on, the feminine form is the masculine one plus the tā’ marbūṭah.
+		for (const [id, row] of byId) {
+			if (id === 'urutan-1') continue;
+			const { masculine, feminine } = row.cells as Record<string, string>;
+			expect(feminine!.startsWith(masculine!.replace(/ِ$/u, '')), id).toBe(true);
+			expect(feminine!.endsWith('ة'), id).toBe(true);
+		}
+		expect(ordinalPhraseRules[0]!.sources.length).toBeGreaterThanOrEqual(3);
+	});
+
+	it('states the four uses of isim tafḍīl and the reason it has no tanwin', () => {
+		const tafdil = rule('ism-tafdil');
+		expect(tafdil.keyRule).toContain('empat bentuk');
+		expect(tafdil.keyRule).toContain('كُبْرَى الْبَنَاتِ');
+		expect(tafdil.keyRule).toContain('mamnū‘ min aṣ-ṣarf');
+		expect(tafdil.sources.some((source) => source.name.includes('empat bentuk'))).toBe(true);
+	});
+
+	it('records the disagreement about the status of af‘il bi instead of choosing', () => {
+		const text = JSON.stringify(rule('taajjub'));
+		expect(text).toContain('berbeda pendapat');
+		expect(text).toContain('Qaṭr an-Nadā menyebutnya fi‘il māḍī');
+		expect(text).not.toContain('mabnī ‘alā sukūn');
+	});
+
+	it('cites the lesson on أَيُّهَا for the vocative with الْ', () => {
+		expect(rule('munada').sources.some((source) => source.url.endsWith('lesson-82/part-4'))).toBe(
+			true
+		);
 	});
 
 	it('writes every Arabic word with harakat and uses no em dash', () => {

@@ -7,7 +7,8 @@
  * justify the rule and the forms, not the phrases. Status `draft` until the single end-to-end
  * ustadz review. Audit: docs/data/kb05b-kaidah-audit.md.
  */
-import { madinah } from './annotation-builders.js';
+import { madinah, qatr } from './annotation-builders.js';
+import type { ReferenceTableData } from '#lib/domain/reference/table.js';
 import type { PhraseRule, PhraseSource } from './phrase-rules.js';
 
 const libreTexts: PhraseSource = {
@@ -22,6 +23,67 @@ const adjective: PhraseSource = {
 	locator: madinah.adjective.locator
 };
 
+const qatrAdad: PhraseSource = {
+	name: 'Qaṭr an-Nadā (Wikisource Arab)',
+	url: qatr.types.url,
+	locator:
+		'Bāb al-‘adad: “wa fā‘il ka-thālith wa rābi‘ ‘alā al-qiyās dā’iman” (bilangan urutan berpola fā‘il)'
+};
+
+/**
+ * Pertama sampai kesepuluh, mudzakkar dan mu’annath. Pasangan dan urutannya dari tabel
+ * LibreTexts (bab 5.6); harakat dicek pada entri Wiktionary tiap kata (ditulis tanpa tanda akhir,
+ * seperti di kamus). Draft sampai tinjauan ustadz akhir.
+ */
+export const ordinalNumbersTable: ReferenceTableData = {
+	id: 'bilangan-urutan',
+	title: 'Bilangan urutan 1 sampai 10',
+	caption: 'Pertama sampai kesepuluh, bentuk mudzakkar dan mu’annath.',
+	reviewStatus: 'draft',
+	sources: [libreTexts.url, 'https://en.wiktionary.org/wiki/Category:Arabic_ordinal_numbers'],
+	columns: [
+		{ key: 'number', label: 'Bilangan', lang: 'id' },
+		{ key: 'masculine', label: 'Mudzakkar', lang: 'ar', hideable: true },
+		{ key: 'feminine', label: 'Mu’annath', lang: 'ar', hideable: true }
+	],
+	rows: (
+		[
+			[
+				'satu',
+				'pertama',
+				'الْأَوَّل',
+				'الْأُولَى',
+				'Bentuk mu’annath tidak beraturan: الْأُولَى, bukan bentuk beraturan dengan ـَة.'
+			],
+			[
+				'dua',
+				'kedua',
+				'الثَّانِي',
+				'الثَّانِيَة',
+				'الثَّانِي adalah isim manqūṣ (berakhir yā’ yang didahului kasra): ḍamma dan kasra pada akhirnya tidak tampak, sedangkan fatḥa pada naṣb tampak (الثَّانِيَ).'
+			],
+			['tiga', 'ketiga', 'الثَّالِث', 'الثَّالِثَة', ''],
+			['empat', 'keempat', 'الرَّابِع', 'الرَّابِعَة', ''],
+			['lima', 'kelima', 'الْخَامِس', 'الْخَامِسَة', ''],
+			[
+				'enam',
+				'keenam',
+				'السَّادِس',
+				'السَّادِسَة',
+				'LibreTexts mencatat bahwa “enam” tidak beraturan, tetapi akarnya س د س, sehingga bilangan urutannya سَادِس.'
+			],
+			['tujuh', 'ketujuh', 'السَّابِع', 'السَّابِعَة', ''],
+			['delapan', 'kedelapan', 'الثَّامِن', 'الثَّامِنَة', ''],
+			['sembilan', 'kesembilan', 'التَّاسِع', 'التَّاسِعَة', ''],
+			['sepuluh', 'kesepuluh', 'الْعَاشِر', 'الْعَاشِرَة', '']
+		] as const
+	).map(([cardinal, ordinal, masculine, feminine, explanation], index) => ({
+		id: 'urutan-' + (index + 1),
+		cells: { number: ordinal + ' (' + cardinal + ')', masculine, feminine },
+		...(explanation ? { explanation } : {})
+	}))
+};
+
 export const ordinalPhraseRules: readonly PhraseRule[] = [
 	{
 		id: 'ordinal-numbers',
@@ -30,7 +92,7 @@ export const ordinalPhraseRules: readonly PhraseRule[] = [
 		summary:
 			'Bilangan urutan dipakai seperti kata sifat: ia mengikuti benda yang diterangkan dalam jenis, ma‘rifah atau nakirah, dan i‘rab.',
 		keyRule:
-			'LibreTexts (bab 5.6) menjelaskan bahwa bilangan urutan berfungsi sebagai kata sifat dan harus sesuai dengan jenis benda yang diterangkan. Bentuk mu’annath memakai ـَة, kecuali “pertama” yang tidak beraturan: الْأَوَّلُ (mudzakkar) dan الْأُولَى (mu’annath). Sebagai na‘t, bilangan urutan ikut man‘ūt-nya dalam ma‘rifah dan kasus: marfū‘ pada الدَّرْسُ الثَّالِثُ, majrūr sesudah ḥarf jarr pada فِي الصَّفِّ الْخَامِسِ.',
+			'LibreTexts (bab 5.6) menjelaskan bahwa bilangan urutan berfungsi sebagai kata sifat dan harus sesuai dengan jenis benda yang diterangkan. Bentuk mu’annath memakai ـَة, kecuali “pertama” yang tidak beraturan: الْأَوَّلُ (mudzakkar) dan الْأُولَى (mu’annath). Tabel di bawah memuat pasangan 1 sampai 10; الثَّانِي adalah isim manqūṣ, sehingga akhirnya tidak tampak berubah pada rafa‘ dan jarr. Sebagai na‘t, bilangan urutan ikut man‘ūt-nya dalam ma‘rifah dan kasus: marfū‘ pada الدَّرْسُ الثَّالِثُ, majrūr sesudah ḥarf jarr pada فِي الصَّفِّ الْخَامِسِ.',
 		limitation:
 			'Hanya pertama sampai kesepuluh; الْحَادِيَ عَشَرَ dan seterusnya tidak dibahas. Bilangan urutan berbeda dari bilangan pokok (ثَلَاثَةٌ), yang aturan jenisnya berlawanan dan punya tamyīz sendiri (lihat kaidah tamyiz bilangan di /kaidah/klausa/). Untuk jam, bilangan urutan mu’annath dipakai dengan pengecualian jam satu (الْوَاحِدَةُ); lihat pelajaran angka, jam, hari dan bulan.',
 		examples: [
@@ -93,12 +155,12 @@ export const ordinalPhraseRules: readonly PhraseRule[] = [
 						gloss: 'pertama',
 						role: 'Na‘t · “pertama” mu’annath, tidak beraturan',
 						irab: 'raf',
-						marker: 'ḍamma taqdīriyyah'
+						marker: 'ḍamma muqaddara (tidak tampak)'
 					}
 				],
 				translation: 'Tahap pertama.',
 				explanation:
-					'Bentuk mu’annath dari الْأَوَّلُ adalah الْأُولَى, bukan bentuk beraturan dengan ـَة. Alif maqṣūrah tidak dapat memuat ḍamma, jadi tandanya diperkirakan.'
+					'Bentuk mu’annath dari الْأَوَّلُ adalah الْأُولَى, bukan bentuk beraturan dengan ـَة. Alif maqṣūrah tidak dapat memuat ḍamma, jadi tandanya tidak tampak dan hanya diperkirakan.'
 			},
 			{
 				id: 'on-jarr',
@@ -134,7 +196,7 @@ export const ordinalPhraseRules: readonly PhraseRule[] = [
 				'الدَّرْسُ mudzakkar, jadi bilangan urutannya mudzakkar (الثَّالِثُ). الْمَرْحَلَةُ mu’annath, jadi bilangan urutannya memakai ـَة (الثَّالِثَةُ). Keduanya ma‘rifah dan marfū‘.',
 			reason: 'Bilangan urutan adalah na‘t: ia mengikuti man‘ūt dalam jenis, ma‘rifah dan kasus.'
 		},
-		sources: [libreTexts, adjective],
+		sources: [libreTexts, qatrAdad, adjective],
 		reviewStatus: 'draft'
 	}
 ];
