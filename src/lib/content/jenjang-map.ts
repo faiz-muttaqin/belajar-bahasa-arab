@@ -65,7 +65,8 @@ export const branchLevels: Readonly<Record<string, LevelId>> = {
 	'branch-conversation': 'L1',
 	'branch-reference': 'L6',
 	'branch-sharaf-reference': 'L6',
-	'branch-irab-reference': 'L7'
+	'branch-irab-reference': 'L7',
+	'branch-balaghah': 'L8'
 };
 
 /** Kompetensi RM-02 (`competencies.ts`) ke jenjang. */
@@ -271,6 +272,8 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Mengenal tiga jenis kata dikelompokkan ke L1 (riset kurikulum, bagian 4.3); pembagian kalimah yang rinci adalah bahan L7. Prasyarat lunaknya, lokasi dengan ḥarf jarr (L2) dan pelaku dan tindakan (L4), berjenjang lebih tinggi.',
 	'CR-03':
 		'Empat keadaan akhir kata adalah dasar i‘rab dan dikelompokkan ke L5 (awal i‘rab); i‘rab lengkap dan ‘alāmat far‘iyyah adalah bahan L7. Kaidah L2 dan L4 yang menaut kompetensi ini memakainya sebagai rujukan, bukan prasyarat.',
+	'branch-balaghah':
+		'Balāghah adalah jenjang L8. Riset kurikulum (bagian 4.5, kekurangan 13) mengusulkan cabang Pendalaman dulu, bukan jalur utama, sehingga jenjang ini belum punya langkah di peta; pelajaran tasybīh ada di cabang. Cabang ini ditaruh di Tahap 7 hanya sebagai tempat tampil.',
 	'branch-reference':
 		'Cabang rujukan yang kompetensinya berada di L2, L5 dan L6; satu jenjang di sini hanya penanda rujukan tashrif, bukan batas isinya.',
 	'g04.ism-istifham':

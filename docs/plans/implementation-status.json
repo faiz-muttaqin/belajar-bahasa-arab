@@ -9,6 +9,18 @@
 	},
 	"plans": [
 		{
+			"file": "balaghah.md",
+			"status": "partial",
+			"evidence": [
+				"src/lib/content/balaghah-tasybih.ts",
+				"src/lib/content/balaghah-tasybih.spec.ts",
+				"src/routes/belajar/balaghah-tasybih/+page.svelte",
+				"tests/e2e/balaghah-tasybih.e2e.ts"
+			],
+			"remaining": "Hanya BL-01 (tasybīh) yang ada, sebagai draf di cabang Pendalaman. BL-00 dan BL-02 sampai BL-12 belum ditulis. Pertanyaan pemilik terbuka: urutan, Jawāhir al-Balāghah, kompetensi balāghah, tempat cabang dan pencocokan QuranEnc ke Kemenag.",
+			"next": "Jawaban pemilik atas enam pertanyaan di rencana; lalu BL-02 sampai BL-04 (bayān), titik cek BL-05, dan ma‘ānī sesudah L7."
+		},
+		{
 			"file": "doa-dzikir.md",
 			"status": "partial",
 			"evidence": [
