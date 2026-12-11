@@ -35,6 +35,8 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u7': 'L2',
 	'step-u8': 'L2',
 	'step-l3-angka': 'L3',
+	'step-m7-amr': 'L5',
+	'step-m7-modus': 'L5',
 	'step-u9-01': 'L4',
 	'step-u9-02': 'L4',
 	'step-u9-03': 'L5',
@@ -93,6 +95,8 @@ export const competencyLevels: Readonly<Record<string, LevelId>> = {
 	'CB-24': 'L5',
 	'CB-25': 'L1',
 	'CB-26': 'L3',
+	'CB-27': 'L4',
+	'CB-28': 'L4',
 	'CR-01': 'L6',
 	'CR-02': 'L2',
 	'CR-03': 'L5'
@@ -160,6 +164,13 @@ export const kaidahLevels: Readonly<Record<string, LevelId>> = {
 	'g04.khabar-types': 'L2',
 	'g04.two-objects': 'L7',
 	'g04.agreement-plural': 'L4',
+	// KB-05a. Riset kurikulum (bagian 3.2, L4): amr, lā nāhiyah, أَنْ dan لِـ + muḍāri‘, لَمْ, لَنْ, maṣdar ṣarīḥ.
+	'g04.amr': 'L4',
+	'g04.an-li-nasb': 'L4',
+	'g04.lam-majzum': 'L4',
+	'g04.lan-mansub': 'L4',
+	'g04.af-al-khamsah': 'L5',
+	'g04.masdar-sarih': 'L4',
 	// G-05
 	'g05.coordination': 'L5',
 	'g05.relative-clauses': 'L5',
@@ -258,6 +269,14 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Dikelompokkan ke L5 karena riset kurikulum (bagian 4.3) menaruh ‘aṭf pada kaidah klausa di L5. Sandaran lain menunjuk jenjang lebih rendah (‘aṭf di fase E madrasah dan ABY 1A unit 6), dan tawābi‘ dalam pembahasan i‘rab, termasuk i‘rab ma‘ṭūf, adalah bahan L7.',
 	'g05.tamyiz-numbers':
 		'Kaidah ini memuat tamyīz bilangan 3 sampai 10, 11 sampai 99, mi’ah dan alf; riset kurikulum (bagian 4.3) menaruh isi yang sama di L3 (kini dikenalkan di langkah angka, jam, hari dan bulan), sedangkan ‘adad dan ma‘dūd lengkap ada di L7 (bagian 3.6). Dikelompokkan ke L7 sebagai asumsi penyusun.',
+	'step-m7-amr':
+		'Isi langkah ini (amr, lā nāhiyah, lam, lan, أَنْ dan lām kay) adalah bahan L4 pada riset kurikulum (bagian 3.2), dan kaidah serta kompetensinya tetap berjenjang L4. Tahap 7 diajarkan sesudah Tahap 6 yang berjenjang L5, dan jenjang tidak boleh turun dari tahap ke tahap, sehingga langkahnya dikelompokkan ke L5 sebagai asumsi penyusun.',
+	'step-m7-modus':
+		'Sama dengan langkah perintah: isinya L4, tetapi langkah dikelompokkan ke L5 mengikuti urutan tahap. Al-af‘āl al-khamsah, bagian terakhir pelajarannya, adalah bahan L5 pada riset (bagian 3.2).',
+	'g04.af-al-khamsah':
+		'Riset kurikulum (bagian 3.2) menaruh al-af‘āl al-khamsah di L5, bersama muḍāri‘ marfū‘, manṣūb dan majzūm. Contohnya memakai لَنْ dan لَمْ (L4), sehingga kaidah ini bergantung pada kaidah L4.',
+	'g04.masdar-sarih':
+		'Riset kurikulum (bagian 3.2, 4.3 dan 4.5) menaruh maṣdar ṣarīḥ di L4. Kaidah maṣdar sebagai bahan sharaf (G-02) tetap di L6.',
 	'g02.masdar-vs-fiil':
 		'Riset kurikulum menaruh maṣdar ṣarīḥ di L4 (bagian 3.2, 4.3 dan 4.5) dan maṣdar sebagai bahan sharaf di L6. Kaidah maṣdar di sini dikelompokkan ke L6 sebagai asumsi penyusun.',
 	'g02.amal-isim-fail':

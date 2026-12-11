@@ -8,6 +8,7 @@ import {
 import { dissectionExercises, dissectionsForSentenceRule } from './sentence-dissection.js';
 import { annotationsForSentenceRule, grammarAnnotations } from './grammar-annotations.js';
 import { sentenceRules, validateSentenceRules } from './sentence-rules.js';
+import { sentenceMoodRules } from './sentence-rules-mood.js';
 import {
 	allSentenceRules,
 	sentenceExtraRules,
@@ -42,7 +43,9 @@ describe('G-04 issue #17: ten new rule groups', () => {
 		expect(sentenceExtraRules.every((item) => item.reviewStatus === 'draft')).toBe(true);
 		expect(validateSentenceRules(sentenceExtraRules)).toEqual([]);
 		expect(validateExtraSentenceRules(sentenceExtraRules)).toEqual([]);
-		expect(allSentenceRules).toHaveLength(sentenceRules.length + sentenceExtraRules.length);
+		expect(allSentenceRules).toHaveLength(
+			sentenceRules.length + sentenceExtraRules.length + sentenceMoodRules.length
+		);
 	});
 
 	it('keeps the original 18 cards out of the new list, so the D-05b frames are unchanged', () => {
@@ -157,11 +160,11 @@ describe('G-04 issue #17: ten new rule groups', () => {
 });
 
 describe('G-04 annotations (VP-01) for every card on the page', () => {
-	it('annotate all 60 cards, with the duplicated sentences sharing one annotation', () => {
+	it('annotate all 85 cards, with the duplicated sentences sharing one annotation', () => {
 		const annotated = allSentenceRules.flatMap((item) => annotationsForSentenceRule(item.id));
-		expect(annotated).toHaveLength(60);
+		expect(annotated).toHaveLength(85);
 		const unique = new Set(annotated.map((item) => item.id));
-		expect(unique.size).toBe(58);
+		expect(unique.size).toBe(83);
 		for (const item of allSentenceRules)
 			expect(annotationsForSentenceRule(item.id), item.id).toHaveLength(item.examples.length);
 	});

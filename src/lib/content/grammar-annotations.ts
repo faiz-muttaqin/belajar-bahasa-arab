@@ -37,6 +37,7 @@ import { phraseEdgeAnnotations } from './phrase-edge-annotations.js';
 import { allSentenceRules } from './sentence-rules-extended.js';
 import { sentenceOriginalAnnotations } from './sentence-annotations.js';
 import { sentenceExtraAnnotations } from './sentence-annotations-extra.js';
+import { sentenceMoodAnnotations } from './sentence-annotations-mood.js';
 import type { SentenceRuleId } from './sentence-rules.js';
 import { phraseRules, type PhraseRuleId } from './phrase-rules.js';
 
@@ -1013,7 +1014,8 @@ export const grammarAnnotations: readonly AnnotatedSentence[] = [
 	...phraseEdgeAnnotations,
 	...grammarOnlyAnnotations,
 	...sentenceOriginalAnnotations,
-	...sentenceExtraAnnotations
+	...sentenceExtraAnnotations,
+	...sentenceMoodAnnotations
 ];
 
 /** G-03 rules whose examples have word-role annotations (the basic three plus the edge cases). */

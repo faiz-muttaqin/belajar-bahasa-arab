@@ -6,12 +6,12 @@ import { roadmap, roadmapReferencePaths } from './roadmap.js';
 import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 
 describe('RM-02 published lesson mapping', () => {
-	it('maps all 31 lessons exactly once into 29 steps and seven stages', () => {
+	it('maps all 33 lessons exactly once into 31 steps and eight stages', () => {
 		const lessons = [...lessonsFor('iqra'), ...lessonsFor('belajar')];
 		const steps = roadmap.stages.flatMap((stage) => stage.steps);
-		expect(lessons).toHaveLength(31);
-		expect(steps).toHaveLength(29);
-		expect(roadmap.stages).toHaveLength(7);
+		expect(lessons).toHaveLength(33);
+		expect(steps).toHaveLength(31);
+		expect(roadmap.stages).toHaveLength(8);
 		expect(steps.flatMap((step) => step.lessonIds).sort()).toEqual(
 			lessons.map((lesson) => lesson.id).sort()
 		);
@@ -55,7 +55,7 @@ describe('RM-02 published lesson mapping', () => {
 				.every((branch) => branch.links.length === 0)
 		).toBe(true);
 		expect(roadmap.stages.filter((stage) => stage.checkpoint.status === 'available')).toHaveLength(
-			7
+			8
 		);
 		expect(roadmap.stages[0]!.checkpoint.path).toBe('belajar/checkpoint-iqra/');
 		expect(roadmap.stages[0]!.checkpoint.questionCount).toBe(20);
@@ -71,6 +71,8 @@ describe('RM-02 published lesson mapping', () => {
 		expect(roadmap.stages[5]!.checkpoint.questionCount).toBe(60);
 		expect(roadmap.stages[6]!.checkpoint.path).toBe('belajar/checkpoint-6/');
 		expect(roadmap.stages[6]!.checkpoint.questionCount).toBe(40);
+		expect(roadmap.stages[7]!.checkpoint.path).toBe('belajar/checkpoint-7/');
+		expect(roadmap.stages[7]!.checkpoint.questionCount).toBe(40);
 		expect(roadmap.stages.every((stage) => stage.checkpoint.status === 'available')).toBe(true);
 		for (const path of roadmapReferencePaths)
 			expect(existsSync(`src/routes/${path}+page.svelte`)).toBe(true);

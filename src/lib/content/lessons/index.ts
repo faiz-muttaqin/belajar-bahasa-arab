@@ -5,6 +5,7 @@ import { foundationLessons } from './foundation.js';
 import { sentenceReadingLessons } from './sentence-reading.js';
 import { intermediateLessons } from './intermediate.js';
 import { kataTanyaLesson } from './kata-tanya.js';
+import { modusFiilLessons } from './modus-fiil.js';
 import { validateLessons, type LessonSummary, type LessonTrack } from './types.js';
 import { wordClassesLesson } from './word-classes.js';
 import type { ProgressLesson } from '#lib/progress/lessons.js';
@@ -22,6 +23,7 @@ import { stage1CheckpointGroups } from '../checkpoints-stage1.js';
 import { stage4CheckpointGroups } from '../checkpoints-stage4.js';
 import { stage5CheckpointGroups } from '../checkpoints-stage5.js';
 import { stage6CheckpointGroups } from '../checkpoints-stage6.js';
+import { stage7CheckpointGroups } from '../checkpoints-stage7.js';
 import { roadmap, roadmapReferencePaths } from '../roadmap.js';
 import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 
@@ -36,7 +38,8 @@ const lessons = [
 	),
 	...sentenceReadingLessons,
 	numberLesson,
-	...intermediateLessons
+	...intermediateLessons,
+	...modusFiilLessons
 ];
 validateLessons(lessons);
 validateRoadmap(roadmap, competencies, lessons, roadmapReferencePaths);
@@ -46,7 +49,8 @@ const publishedCheckpointGroups = [
 	...stage3CheckpointGroups,
 	...stage4CheckpointGroups,
 	...stage5CheckpointGroups,
-	...stage6CheckpointGroups
+	...stage6CheckpointGroups,
+	...stage7CheckpointGroups
 ];
 for (const group of publishedCheckpointGroups) {
 	const lesson = lessons.find((item) => item.id === group.lessonId);

@@ -12,6 +12,7 @@
  */
 import { ajurrumiyyahUrl, qatr } from './annotation-builders.js';
 import { sentenceRules } from './sentence-rules.js';
+import { sentenceMoodRules } from './sentence-rules-mood.js';
 import type {
 	SentenceExample,
 	SentenceRole,
@@ -720,8 +721,15 @@ export const sentenceExtraRules: readonly SentenceRule[] = [
 	}
 ];
 
-/** Every G-04 example on /kaidah/kalimat/: the original six groups first, then the ten new ones. */
-export const allSentenceRules: readonly SentenceRule[] = [...sentenceRules, ...sentenceExtraRules];
+/**
+ * Every G-04 example on /kaidah/kalimat/: the original six groups first, then the ten new ones,
+ * then the six mood and command groups of KB-05a.
+ */
+export const allSentenceRules: readonly SentenceRule[] = [
+	...sentenceRules,
+	...sentenceExtraRules,
+	...sentenceMoodRules
+];
 
 export function validateExtraSentenceRules(rules: readonly SentenceRule[]): string[] {
 	const errors: string[] = [];

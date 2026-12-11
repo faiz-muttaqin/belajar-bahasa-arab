@@ -36,6 +36,8 @@ Latihan makna pada pelajaran shalat melatih arti “-ku” dengan kata dari tasb
 
 Pelajaran kata tanya (KB-02 · L1) dan pelajaran angka, jam, hari dan bulan (KB-02 · L3) memuat latihan makna 16 dan 19 soal dengan sumber per butir, serta dua pemeriksaan diri tiap pelajaran. Kalimat contoh, soal dan pembahasan ditulis proyek; Madinah Arabic dan Wiktionary dicatat hanya untuk urutan, istilah dan bentuk kata. Angka 3 sampai 10 yang berlawanan jenis dengan benda yang dihitung hanya dikenali, belum dilatih; aturan ‘adad dan ma‘dūd ada di kaidah tamyiz bilangan (halaman Klausa). Keduanya masih draf dan belum ditinjau ustadz.
 
+Pelajaran perintah dan larangan (KB-05a · L4, CB-27) dan pelajaran muḍāri‘ setelah lam, lan, an dan lām kay (KB-05a · L4, CB-28) berada di Tahap 7 peta belajar, dengan latihan makna 12 soal tiap pelajaran dan titik cek 40 soal. Kalimat, soal dan pembahasan ditulis proyek; Madinah Arabic (pelajaran 36, 37, 40), Al-Ājurrūmiyyah, Wikipedia Arab dan tabel konjugasi Wiktionary dicatat hanya untuk urutan, istilah dan bentuk kata, dan setiap bentuk fi‘il adalah sel tabel yang dicatat proyek. Bentuk jamak feminin, fi‘il mazīd dan perintah untuk orang ketiga belum dicakup. Keduanya masih draf dan belum ditinjau ustadz. [Audit](../data/kb05a-modus-audit.md).
+
 ## Jalur fondasi Iqra
 
 | ID           | Pelajaran                                                 | Kompetensi                                                          |

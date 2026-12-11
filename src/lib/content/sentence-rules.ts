@@ -77,7 +77,14 @@ export type SentenceRuleId =
 	| 'ism-istifham'
 	| 'khabar-types'
 	| 'two-objects'
-	| 'agreement-plural';
+	| 'agreement-plural'
+	// KB-05a groups, see sentence-rules-mood.ts.
+	| 'amr'
+	| 'an-li-nasb'
+	| 'lam-majzum'
+	| 'lan-mansub'
+	| 'af-al-khamsah'
+	| 'masdar-sarih';
 
 export type SentenceRule = {
 	id: SentenceRuleId;

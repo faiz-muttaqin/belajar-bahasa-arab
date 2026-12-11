@@ -255,6 +255,18 @@ export const competencies: readonly Competency[] = [
 		prerequisites(['CB-25', 'CB-11'])
 	),
 	node(
+		'CB-27',
+		'Perintah dan larangan',
+		'Saya bisa mengenali dan memahami perintah (amr) serta larangan dengan لَا untuk laki-laki, perempuan dan jamak.',
+		prerequisites(['CB-14', 'CB-15'])
+	),
+	node(
+		'CB-28',
+		'Muḍāri‘ setelah partikel dan maṣdar ṣarīḥ',
+		'Saya bisa membaca akhir muḍāri‘ setelah لَمْ, لَنْ, أَنْ dan lām kay, termasuk saat nūn atau huruf ‘illah gugur, dan mengenali maṣdar ṣarīḥ dan أَنْ + fi‘il.',
+		prerequisites(['CB-15', 'CB-27'])
+	),
+	node(
 		'CR-01',
 		'Tabel tashrif istilahi',
 		'Saya bisa menggunakan tabel tashrif sebagai rujukan bentuk yang sudah dipahami.',

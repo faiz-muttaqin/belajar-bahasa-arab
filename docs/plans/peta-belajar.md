@@ -304,6 +304,13 @@ Gunakan kontrak `EvidenceItem`, `LearningAttempt` dan `competencyUnderstanding` 
 
 Titik cek `/belajar/checkpoint-iqra/` menyediakan 20 bacaan Arab baru (5 per tema) dengan petunjuk yang dapat dibuka, termasuk tanpa JavaScript. **Tidak dinilai otomatis dan tidak disimpan sebagai bukti memahami/membaca** karena teks/opsi jawaban tidak bisa mengukur pelafalan. Pengujian lisan dengan pendengar nyata serta audit kebahasaan tetap menjadi pekerjaan berikutnya. Detail dan rencana IQA-02–05 dalam [spesifikasi cek mandiri Iqra](./iqra-reading-selfcheck.md). Berikutnya RM-07 uji pakai.
 
+### Tahap 7: perintah dan modus muḍāri‘ (KB-05a, 11 Desember 2026)
+
+- Tahap 7 menutup jalur utama dengan kalimat verbal lanjut (riset kurikulum, bagian 3.2 dan 4.5 nomor 6). Dua langkah: `step-m7-amr` (CB-27, perintah dan larangan, `lesson-m7-01`) dan `step-m7-modus` (CB-28, muḍāri‘ setelah lam, lan, an dan lām kay, `lesson-m7-02`). Kaidahnya ada di `/kaidah/kalimat/`: `amr`, `an-li-nasb`, `lam-majzum`, `lan-mansub`, `af-al-khamsah` dan `masdar-sarih`, ditambah `la-nahiyah` yang sudah ada.
+- Titik cek `/belajar/checkpoint-7/` berisi 40 soal transfer, 20 per kompetensi, dengan ID `rm06-stage7-*`, sumber per soal dan bukti memakai kontrak RM-05 tanpa rumus baru. Setiap bentuk fi‘il di soal adalah sel tabel konjugasi Wiktionary; uji unit memeriksanya.
+- Jenjang: kaidah L4 (af‘āl khamsah L5), kompetensi L4, tetapi kedua langkah dikelompokkan ke L5 karena uji KB-01 mensyaratkan jenjang awal tahap tidak turun. Alasannya ada di catatan pemetaan.
+- Draf, belum ditinjau ustadz. Audit: [KB-05a](../data/kb05a-modus-audit.md).
+
 ## Sumber
 
 - [Studi komparasi 19 sistem belajar](../research/2026-11-15-studi-komparasi-peta-belajar.md), dengan sumber per sistem.

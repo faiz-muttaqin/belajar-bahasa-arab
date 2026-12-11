@@ -87,6 +87,7 @@ const ROLE_SWATCH: Record<RoleId, Swatch> = {
 	'khabar-la': 'teal',
 	'harf-nafi': 'coral',
 	'harf-nahi': 'coral',
+	'harf-nashb': 'coral',
 	'harf-istifham': 'coral',
 	'ism-istifham': 'violet',
 	'maful-bih-kedua': 'amber',
