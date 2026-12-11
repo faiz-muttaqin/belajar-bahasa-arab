@@ -75,7 +75,7 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-17 | Gender dan jumlah                              | tunggal, dua, jamak                                                                    | B         | backlog             | none               | CB-10, CB-11        | none     | B9                             |
 | CB-18 | Keluarga akar kata                             | jadhr, wazn                                                                            | B         | backlog             | none               | CB-15               | none     | B10                            |
 | CB-19 | Kata tugas Al-Qur'an paling sering             | min, fī, inna, ʿalā, alladhī, mā, lā                                                   | B         | thread              | none               | CB-04, CB-07        | CB-01    | V-03                           |
-| CB-20 | Bertanya dan dialog pendek                     | none                                                                                   | B         | backlog             | none               | CB-04, CB-08        | none     | B8, B11                        |
+| CB-20 | Bertanya dan dialog pendek                     | none                                                                                   | B         | KB-06 (L1)          | none               | CB-04, CB-08        | none     | B8, B11                        |
 | CB-21 | Integrasi dan transfer                         | none                                                                                   | B         | backlog             | none               | CB-11, CB-15, CB-20 | none     | B11, B12                       |
 | CB-25 | Kata tanya dan kata tunjuk jauh                | ayna, min ayna, kam, mādhā, limādhā, matā, kayfa, li-man; dhālika, tilka               | B         | KB-02 (L1)          | none               | CB-04               | none     | KB-02                          |
 | CB-26 | Angka, jam, hari dan bulan                     | ʿadad, ʿadad tartībī, sāʿah, ayyām al-usbūʿ, shuhūr                                    | B         | KB-02 (L3)          | none               | CB-25, CB-11        | none     | KB-02                          |
@@ -84,6 +84,8 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-29 | Mīzān ṣarfī, akar dan lāzim–mutaʿaddī          | mīzān ṣarfī, fa‘ala, lāzim, mutaʿaddī                                                  | B         | KB-07a (L6)         | none               | CB-15, CB-18        | none     | KB-07a                         |
 | CB-30 | Bentuk kata kerja bertambah                    | fawāʾid al-mazīd, wazan II sampai X                                                    | B         | KB-07a (L6)         | none               | CB-29               | none     | KB-07a                         |
 | CB-31 | Jenis kata dari pola                           | ṣifah musyabbahah, ṣīghah mubālaghah, isim ālah, isim makān, maṣdar mīmī               | B         | KB-07a (L6)         | none               | CB-29               | none     | KB-07a                         |
+| CB-32 | Profesi, hobi dan meminta pengulangan          | mihnah, hiwāyah, uḥibbu, a‘id min faḍlika, mā ma‘nā                                    | B         | KB-06 (L4)          | none               | CB-20, CB-15        | none     | KB-06                          |
+| CB-33 | Menulis pendek dalam bahasa Arab               | talkhīṣ, waṣf, sard, rubrik penilaian diri                                             | B         | KB-06 (L5)          | none               | CB-14, CB-23, CB-24 | none     | KB-06                          |
 | CB-40 | Peta i‘rab                                     | marfūʿāt, manṣūbāt, majrūrāt, tawābiʿ                                                  | B         | KB-07b (L7)         | none               | CB-06, CB-09, CB-14 | none     | KB-07b                         |
 | CB-41 | Iʿrāb kalimat baru dengan alasan               | iʿrāb, ʿalāmah, sabab                                                                  | B         | KB-07b (L7)         | none               | CB-40, CB-28        | none     | KB-07b                         |
 | CR-01 | Tabel tashrif istilahi                         | tashrif istilahi                                                                       | reference | reference           | none               | CB-15               | CB-18    | R-02 (enam bab dasar tersedia) |
@@ -94,27 +96,30 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 
 Unit order follows ADR-004 D-4. Can-do goals are drafts; outcomes and evidence per node are in [CURRICULUM_COMPARISON.md §5](../research/CURRICULUM_COMPARISON.md#5-competency-records).
 
-| Unit        | Nodes                          | D-4 step                                       | Draft can-do (Indonesian learner voice)                                                                                                 |
-| ----------- | ------------------------------ | ---------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| U1          | CB-01 (+ CB-02 optional panel) | Unit 1: core shalat words                      | "Saya tahu arti kata inti yang saya ucapkan dalam shalat."                                                                              |
-| U2          | CB-03, CB-04                   | Pointing words with question words             | "Saya bisa memahami 'ini apa?' dan 'ini siapa?' tentang benda di sekitar."                                                              |
-| U3          | CB-05, CB-06                   | Definite al- (nominal sentence inserted by us) | "Saya bisa membedakan 'sebuah buku' dan 'buku tertentu', dan memahami kalimat pendek tanpa 'adalah'."                                   |
-| U4          | CB-07, CB-08                   | Huruf jarr and pronouns                        | "Saya bisa memahami di mana sesuatu berada dan siapa yang dibicarakan."                                                                 |
-| U5          | CB-09                          | Iḍāfah                                         | "Saya bisa memahami milik siapa sesuatu."                                                                                               |
-| U6          | CB-10                          | Feminine pointing words                        | "Saya mengenali kata tunjuk untuk kata berjenis feminin."                                                                               |
-| U7          | CB-11                          | Adjective phrase                               | "Saya bisa memahami deskripsi singkat sebuah benda."                                                                                    |
-| U8          | CB-12                          | Attached pronouns                              | "Saya bisa memahami 'bukuku', 'bukumu' dan sejenisnya."                                                                                 |
-| U9          | CB-13, CB-14                   | Most frequent verbs                            | "Saya memahami kata kerja paling sering dan siapa melakukan apa."                                                                       |
-| U10         | CB-15, CB-16                   | Not in D-4 (consolidation)                     | "Saya bisa membedakan aksi lampau dan bukan lampau, dan menjelaskan ism, fiʿl, ḥarf dengan contoh."                                     |
-| Thread      | CB-19                          | Not in D-4                                     | Each function word is introduced when it first appears in a unit.                                                                       |
-| Backlog     | CB-17, CB-18, CB-20, CB-21     | Not in D-4                                     | Old B-list items kept as can-do backlog (D-4 point 3).                                                                                  |
-| KB-02 (L1)  | CB-25                          | Not in D-4 (KB-02)                             | "Saya bisa memahami pertanyaan tentang tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh."     |
-| KB-02 (L3)  | CB-26                          | Not in D-4 (KB-02)                             | "Saya bisa membaca angka, jam, hari dan bulan pada pesan pendek."                                                                       |
-| KB-05a (L4) | CB-27, CB-28                   | Not in D-4 (KB-05a)                            | "Saya bisa memahami perintah dan larangan, dan membaca akhir muḍāri‘ setelah lam, lan, an dan lām kay."                                 |
-| KB-07a (L6) | CB-29, CB-30, CB-31            | Not in D-4 (KB-07a)                            | "Saya bisa menimbang kata untuk menemukan akar dan wazannya, membaca bentuk kata kerja bertambah, dan menebak jenis kata dari polanya." |
-| KB-07b (L7) | CB-40, CB-41                   | Not in D-4 (KB-07b)                            | "Saya bisa menempatkan kata benda pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru."                           |
-| Reference   | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                       |
-| Jalur A     | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                                |
+| Unit        | Nodes                          | D-4 step                                       | Draft can-do (Indonesian learner voice)                                                                                                                       |
+| ----------- | ------------------------------ | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| U1          | CB-01 (+ CB-02 optional panel) | Unit 1: core shalat words                      | "Saya tahu arti kata inti yang saya ucapkan dalam shalat."                                                                                                    |
+| U2          | CB-03, CB-04                   | Pointing words with question words             | "Saya bisa memahami 'ini apa?' dan 'ini siapa?' tentang benda di sekitar."                                                                                    |
+| U3          | CB-05, CB-06                   | Definite al- (nominal sentence inserted by us) | "Saya bisa membedakan 'sebuah buku' dan 'buku tertentu', dan memahami kalimat pendek tanpa 'adalah'."                                                         |
+| U4          | CB-07, CB-08                   | Huruf jarr and pronouns                        | "Saya bisa memahami di mana sesuatu berada dan siapa yang dibicarakan."                                                                                       |
+| U5          | CB-09                          | Iḍāfah                                         | "Saya bisa memahami milik siapa sesuatu."                                                                                                                     |
+| U6          | CB-10                          | Feminine pointing words                        | "Saya mengenali kata tunjuk untuk kata berjenis feminin."                                                                                                     |
+| U7          | CB-11                          | Adjective phrase                               | "Saya bisa memahami deskripsi singkat sebuah benda."                                                                                                          |
+| U8          | CB-12                          | Attached pronouns                              | "Saya bisa memahami 'bukuku', 'bukumu' dan sejenisnya."                                                                                                       |
+| U9          | CB-13, CB-14                   | Most frequent verbs                            | "Saya memahami kata kerja paling sering dan siapa melakukan apa."                                                                                             |
+| U10         | CB-15, CB-16                   | Not in D-4 (consolidation)                     | "Saya bisa membedakan aksi lampau dan bukan lampau, dan menjelaskan ism, fiʿl, ḥarf dengan contoh."                                                           |
+| Thread      | CB-19                          | Not in D-4                                     | Each function word is introduced when it first appears in a unit.                                                                                             |
+| Backlog     | CB-17, CB-18, CB-21            | Not in D-4                                     | Old B-list items kept as can-do backlog (D-4 point 3).                                                                                                        |
+| KB-02 (L1)  | CB-25                          | Not in D-4 (KB-02)                             | "Saya bisa memahami pertanyaan tentang tempat, asal, keadaan, jumlah, waktu, sebab dan pemilik, serta kata tunjuk untuk yang jauh."                           |
+| KB-02 (L3)  | CB-26                          | Not in D-4 (KB-02)                             | "Saya bisa membaca angka, jam, hari dan bulan pada pesan pendek."                                                                                             |
+| KB-05a (L4) | CB-27, CB-28                   | Not in D-4 (KB-05a)                            | "Saya bisa memahami perintah dan larangan, dan membaca akhir muḍāri‘ setelah lam, lan, an dan lām kay."                                                       |
+| KB-06 (L1)  | CB-20                          | Not in D-4 (KB-06)                             | "Saya bisa memahami tanya jawab pendek tentang orang dan benda." Kini memiliki langkah sendiri (salam, perkenalan dan asal).                                  |
+| KB-06 (L4)  | CB-32                          | Not in D-4 (KB-06)                             | "Saya bisa memahami percakapan pendek tentang profesi dan hobi, dan meminta lawan bicara mengulang, berbicara pelan-pelan atau menjelaskan arti sebuah kata." |
+| KB-06 (L5)  | CB-33                          | Not in D-4 (KB-06)                             | "Saya bisa menulis ringkasan serta paragraf deskriptif dan naratif pendek dalam bahasa Arab, lalu menilai tulisan saya per butir rubrik."                     |
+| KB-07a (L6) | CB-29, CB-30, CB-31            | Not in D-4 (KB-07a)                            | "Saya bisa menimbang kata untuk menemukan akar dan wazannya, membaca bentuk kata kerja bertambah, dan menebak jenis kata dari polanya."                       |
+| KB-07b (L7) | CB-40, CB-41                   | Not in D-4 (KB-07b)                            | "Saya bisa menempatkan kata benda pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru."                                                 |
+| Reference   | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                                             |
+| Jalur A     | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                                                      |
 
 ### Cakupan bacaan tingkat menengah
 
@@ -194,8 +199,10 @@ flowchart TD
       CB17["CB-17 Gender dan jumlah"]
       CB18["CB-18 Keluarga akar"]
       CB19["CB-19 Kata tugas Al-Qur'an"]
-      CB20["CB-20 Dialog pendek"]
       CB21["CB-21 Integrasi"]
+    end
+    subgraph KB6["KB-06"]
+      CB20["CB-20 Dialog pendek"]
     end
   end
 
@@ -339,6 +346,11 @@ Every edge with its reason. Hard edges also state why the next activity is impos
 | CB-18 | CB-29 | soft     | Finding the root of a word builds on the first reading of word families.                                             |
 | CB-29 | CB-30 | soft     | The derived forms are weighed with the same balance and root.                                                        |
 | CB-29 | CB-31 | soft     | The kind of a word is read from the pattern left once the root is taken out.                                         |
+| CB-20 | CB-32 | soft     | Asking for a profession or a hobby continues the short exchanges of introductions.                                   |
+| CB-15 | CB-32 | soft     | A hobby is stated with a non-past verb (uhibbu), so the non-past form is already known.                              |
+| CB-14 | CB-33 | soft     | A narrative and a summary need the doer and the action from verbal sentences.                                        |
+| CB-23 | CB-33 | soft     | A summary starts from the main idea of the text.                                                                     |
+| CB-24 | CB-33 | soft     | Summarising and describing a short document build on the function of each paragraph.                                 |
 | CB-06 | CB-40 | soft     | The nominal sentence gives mubtada’ and khabar, the first marfū‘ pair in the map.                                    |
 | CB-09 | CB-40 | soft     | Iḍāfah gives the muḍāf ilaih, a majrūr of the map.                                                                   |
 | CB-14 | CB-40 | soft     | The verbal sentence gives fā‘il and maf‘ūl bih, the first marfū‘ and manṣūb of the map.                              |

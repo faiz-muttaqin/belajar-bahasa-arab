@@ -43,7 +43,7 @@ describe('KB-02 lessons L1 and L3', () => {
 		const tahap2 = roadmap.stages[2]!.steps.map((step) => step.id);
 		const tahap3 = roadmap.stages[3]!.steps.map((step) => step.id);
 		expect(tahap2.slice(-2)).toEqual(['step-u3-02', 'step-l1-tanya']);
-		expect(tahap3.slice(-2)).toEqual(['step-u8', 'step-l3-angka']);
+		expect(tahap3.slice(-3)).toEqual(['step-u8', 'step-l3-angka', 'step-k1-berkenalan']);
 		for (const { lesson, step } of kb02) {
 			const found = roadmap.stages.flatMap((stage) => stage.steps).find((item) => item.id === step);
 			expect(found?.lessonIds).toEqual([lesson.id]);
