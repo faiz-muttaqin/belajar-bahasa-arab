@@ -1,0 +1,160 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { rootFamilies } from '#lib/content/root-families/index.js';
+import { classifyPattern, matchesRoot, patternsOf } from '#lib/domain/roots/classify.js';
+import { WORD_KIND_LABELS } from '#lib/domain/roots/types.js';
+import { sharafRaw } from './sharaf-questions-data.js';
+import {
+	jenisCheckpointQuestions,
+	jenisMeaningQuestions,
+	mazidCheckpointQuestions,
+	mazidMeaningQuestions,
+	mizanCheckpointQuestions,
+	mizanMeaningQuestions
+} from './sharaf-questions.js';
+
+// KB-07a: every generated question is compared with the data it was built from, so a change in the
+// root families or the verb data that breaks a question fails here (see scripts/build-tahap8-questions.ts).
+const branches = new Map(
+	rootFamilies.flatMap((family) =>
+		family.branches.map((branch) => [branch.id, { family, branch }] as const)
+	)
+);
+const verbs = new Map(
+	(
+		JSON.parse(readFileSync('data/wiktionary/verbs-form-i.json', 'utf8')) as {
+			verbs: { id: string; ar: string; transitive: boolean; page: string }[];
+		}
+	).verbs.map((verb) => [verb.page, verb] as const)
+);
+const ROMAN: Record<number, string> = {
+	2: 'II',
+	3: 'III',
+	4: 'IV',
+	5: 'V',
+	6: 'VI',
+	7: 'VII',
+	8: 'VIII',
+	10: 'X'
+};
+const all = (['cb29', 'cb30', 'cb31'] as const).flatMap((key) => [
+	...sharafRaw[key].lesson,
+	...sharafRaw[key].checkpoint
+]);
+const flat = (text: string) => text.normalize('NFC').replace(/[أإآٱ]/gu, 'ا');
+const nfc = (list: string[]) => list.map(flat);
+const spaced = (root: string) => [...root].join(' ');
+
+describe('KB-07a questions agree with the root families and verb data', () => {
+	it('has 8 to 9 lesson items and 20 checkpoint items per competency, all distinct', () => {
+		expect(sharafRaw.cb29.checkpoint).toHaveLength(20);
+		expect(sharafRaw.cb30.checkpoint).toHaveLength(20);
+		expect(sharafRaw.cb31.checkpoint).toHaveLength(20);
+		expect(
+			[mizanMeaningQuestions, mazidMeaningQuestions, jenisMeaningQuestions].map((q) => q.length)
+		).toEqual([9, 6, 6]);
+		expect(
+			[mizanCheckpointQuestions, mazidCheckpointQuestions, jenisCheckpointQuestions].map(
+				(q) => q.length
+			)
+		).toEqual([20, 20, 20]);
+		expect(new Set(all.map((item) => item.id)).size).toBe(all.length);
+		const checkpointWords = [
+			...sharafRaw.cb29.checkpoint,
+			...sharafRaw.cb30.checkpoint,
+			...sharafRaw.cb31.checkpoint
+		].map((item) => item.arabic);
+		expect(new Set(checkpointWords).size).toBe(60);
+	});
+
+	it('draws every family branch from confident, ustadz-free data', () => {
+		for (const item of all) {
+			for (const key of item.sources.filter((source) => source.startsWith('fam:'))) {
+				const [, , id] = key.split(':') as [string, string, string];
+				const entry = branches.get(id);
+				expect(entry, key).toBeDefined();
+				expect(entry!.family.slug, key).toBe(key.split(':')[1]);
+				expect(entry!.branch.lemma, item.id).toBe(item.arabic);
+				expect(entry!.branch.confidence, item.id).toBe('high');
+				expect(entry!.branch.awaitsUstadz, item.id).toBeFalsy();
+			}
+			expect(item.sources.length, item.id).toBeGreaterThanOrEqual(2);
+			expect(item.choices[item.correct], item.id).toBeTruthy();
+			expect(new Set(item.choices).size, item.id).toBe(3);
+		}
+	});
+
+	it('checks root, wazan, form, direction, kind and transitivity items against the data', () => {
+		for (const item of all) {
+			const key = item.sources.find((source) => source.startsWith('fam:'));
+			const entry = key ? branches.get(key.split(':')[2]!) : undefined;
+			const right = item.choices[item.correct]!;
+			if (item.id.startsWith('akar-')) {
+				const { family, branch } = entry!;
+				expect(right, item.id).toBe(spaced(family.root));
+				expect(matchesRoot(branch.lemma, family.root), item.id).toBe(true);
+				for (const choice of item.choices.filter((choice) => choice !== right))
+					expect(matchesRoot(branch.lemma, choice.replaceAll(' ', '')), item.id).toBe(false);
+			} else if (item.id.startsWith('wazan-')) {
+				const { family, branch } = entry!;
+				expect(right, item.id).toBe(branch.pattern);
+				expect(nfc(patternsOf(branch.lemma, family.root)), item.id).toContain(flat(right));
+				for (const choice of item.choices.filter((choice) => choice !== right))
+					expect(nfc(patternsOf(branch.lemma, family.root)), item.id).not.toContain(flat(choice));
+			} else if (item.id.startsWith('bentuk-')) {
+				const { branch } = entry!;
+				expect(branch.kind, item.id).toBe('fiil');
+				expect(right, item.id).toBe(`Bentuk ${ROMAN[branch.verbForm!]} (${branch.pattern})`);
+				expect(classifyPattern(branch.pattern!).verbForm, item.id).toBe(branch.verbForm);
+			} else if (item.id.startsWith('arah-')) {
+				const { branch } = entry!;
+				expect(branch.kind, item.id).toBe('fiil');
+				expect(branch.link, item.id).toContain('kaidah sharaf umum');
+				expect(branch.link, item.id).toMatch(/sejalan|mengikuti arah|dekat dengan/u);
+				expect(item.prompt, item.id).toContain(`bentuk ${ROMAN[branch.verbForm!]}`);
+			} else if (item.id.startsWith('jenis-')) {
+				const { branch } = entry!;
+				expect(right, item.id).toBe(WORD_KIND_LABELS[branch.kind]);
+				expect(item.prompt, item.id).toContain(branch.pattern!);
+				const pattern = classifyPattern(branch.pattern!);
+				expect(pattern.kinds, item.id).toContain(branch.kind);
+				if (pattern.status === 'ambigu') expect(branch.kindEvidence, item.id).toBeDefined();
+			} else if (item.id.startsWith('lazim-')) {
+				const page = item.sources.find((source) => source.startsWith('verb:'))!;
+				const verb = verbs.get(page.split(':').slice(1, -1).join(':'));
+				expect(verb, item.id).toBeDefined();
+				expect(verb!.ar, item.id).toBe(item.arabic);
+				expect(right.startsWith(verb!.transitive ? 'muta‘addī' : 'lāzim'), item.id).toBe(true);
+			}
+		}
+	});
+
+	it('gives each shown question a resolved, https source list', () => {
+		for (const question of [
+			...mizanMeaningQuestions,
+			...mazidMeaningQuestions,
+			...jenisMeaningQuestions,
+			...mizanCheckpointQuestions,
+			...mazidCheckpointQuestions,
+			...jenisCheckpointQuestions
+		]) {
+			expect(
+				question.sources.every((source) => source.href.startsWith('https://')),
+				question.id
+			).toBe(true);
+			expect(
+				question.sources.every((source) => source.label.trim()),
+				question.id
+			).toBe(true);
+		}
+		for (const question of [
+			...mizanCheckpointQuestions,
+			...mazidCheckpointQuestions,
+			...jenisCheckpointQuestions
+		]) {
+			expect(question.id.startsWith('rm06-stage8-')).toBe(true);
+			expect(question.kind).toBe('transfer');
+			expect(question.context.startsWith('Titik cek Tahap 8 · ')).toBe(true);
+		}
+	});
+});
