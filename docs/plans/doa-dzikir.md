@@ -1,6 +1,6 @@
 # Doa harian dan dzikir berdalil, dengan arah makna kata turunannya
 
-**10 Desember 2026 · Rencana atas arahan pemilik · Belum diimplementasikan**
+**10 Desember 2026 · Rencana atas arahan pemilik · Sebagian diimplementasikan: DZ-01 sampai DZ-05 sudah di main sebagai draf, menunggu tinjauan ustadz**
 
 Pemilik meminta bacaan doa sehari-hari dan dzikir sesuai dalil disertakan, terutama dengan penjelasan kata turunannya. Contohnya اِسْتِغْفَار dan مِغْفَر yang sama-sama berasal dari akar غ ف ر (menutup), tetapi wazan membawa masing-masing ke arah makna tertentu: اِسْتِفْعَال meminta (memohon ditutupi, yaitu ampunan), مِفْعَل alat (penutup kepala).
 

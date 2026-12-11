@@ -75,6 +75,9 @@ const sources = {
 	}
 } as const;
 
+/** The LibreTexts page this lesson cites; checked by source-notices.spec.ts (OER-04). */
+export const angkaWaktuLibretextsUrl = sources.libretexts.href;
+
 type SourceKey = keyof typeof sources;
 
 const question = (
