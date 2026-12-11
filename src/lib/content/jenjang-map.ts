@@ -143,6 +143,7 @@ export const kaidahLevels: Readonly<Record<string, LevelId>> = {
 	'g03.maqshur-manqush': 'L7',
 	'g03.kata-mabni': 'L7',
 	'g03.idafah-nasb-marifah': 'L5',
+	'g03.ordinal-numbers': 'L3',
 	// G-04
 	'g04.nominal': 'L1',
 	'g04.verbal': 'L4',
@@ -160,6 +161,9 @@ export const kaidahLevels: Readonly<Record<string, LevelId>> = {
 	'g04.khabar-types': 'L2',
 	'g04.two-objects': 'L7',
 	'g04.agreement-plural': 'L4',
+	'g04.munada': 'L5',
+	'g04.taajjub': 'L7',
+	'g04.ism-tafdil': 'L5',
 	// G-05
 	'g05.coordination': 'L5',
 	'g05.relative-clauses': 'L5',

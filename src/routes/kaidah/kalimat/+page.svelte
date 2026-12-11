@@ -11,14 +11,14 @@
 	import { dissectionsForSentenceRule } from '#lib/content/sentence-dissection.js';
 	import { allSentenceRules as sentenceRules } from '#lib/content/sentence-rules-extended.js';
 
-	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17. */
+	/** Rules 1–6 are the first G-04 release; 7–16 close the gaps listed in issue #17; 17–19 are KB-05b. */
 	const basicCount = 6;
 </script>
 
 <PageIntro
 	title="Susunan kalimat bahasa Arab"
 	section="kaidah"
-	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, dan kesesuaian fi'il."
+	description="Bangun kalimat Arab utuh: mubtada-khabar, fi'il-fa'il-maf'ul bih, aktif-pasif, negasi, kana dan inna beserta saudaranya, la nafiyah li-l-jins dan la nahiyah, kata tanya, khabar jumlah, dua objek, kesesuaian fi'il, seruan dengan ya, ta'ajjub dan isim tafdil."
 >
 	{#snippet lead()}
 		<p>
@@ -45,9 +45,11 @@
 		<strong>Cakupan.</strong> Bagian 1–6 memperkenalkan kalimat nominal, verbal, pasif, negasi, kāna dan
 		inna, serta هَلْ. Bagian 7–16 menambahkan saudara kāna dan inna, negasi nominal (لَيْسَ، مَا), لَا li-l-jins
 		dan لَا larangan, hamzah dan kata tanya berupa isim, bentuk khabar, fi‘il berobjek dua, serta kesesuaian
-		fi‘il dengan pelaku jamak. Setiap bagian menyebut batasnya sendiri. Penjelajah peran kata, urutan
-		perubahan dan latihan ketuk-kata tersedia setelah JavaScript dimuat; contoh, penjelasan dan jawaban
-		latihan tetap terbaca tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.
+		fi‘il dengan pelaku jamak. Bagian 17–19 menambahkan seruan dengan يَا (munādā), ungkapan takjub (مَا
+		أَفْعَلَ dan أَفْعِلْ بِ), dan isim tafḍīl (أَفْعَلُ مِنْ, الْأَكْبَرُ dan الْكُبْرَى, serta iḍāfah). Setiap bagian menyebut
+		batasnya sendiri. Penjelajah peran kata, urutan perubahan dan latihan ketuk-kata tersedia setelah
+		JavaScript dimuat (belum untuk bagian 17–19); contoh, penjelasan dan jawaban latihan tetap terbaca
+		tanpa JavaScript. Semua masih draf dan belum ditinjau pengajar.
 	</p>
 	<nav aria-label="Pilih kaidah kalimat" class="flex flex-wrap gap-2">
 		{#each sentenceRules as rule (rule.id)}
@@ -109,13 +111,15 @@
 				</ul>
 			</details>
 
-			<div class="max-w-3xl">
-				<WordRoleExplorer
-					sentences={annotationsForSentenceRule(rule.id)}
-					initialLayer="role"
-					heading="Jelajahi peran tiap kata pada contoh {rule.title}"
-				/>
-			</div>
+			{#if annotationsForSentenceRule(rule.id).length}
+				<div class="max-w-3xl">
+					<WordRoleExplorer
+						sentences={annotationsForSentenceRule(rule.id)}
+						initialLayer="role"
+						heading="Jelajahi peran tiap kata pada contoh {rule.title}"
+					/>
+				</div>
+			{/if}
 
 			{#each changeSequencesForSentenceRule(rule.id) as sequence (sequence.id)}
 				<div class="max-w-3xl">

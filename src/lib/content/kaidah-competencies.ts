@@ -78,6 +78,7 @@ export const kaidahCompetencies: Readonly<Record<string, readonly string[]>> = {
 	'g03.maqshur-manqush': ['CR-03', 'CB-14'],
 	'g03.kata-mabni': ['CB-08', 'CB-04', 'CB-12'],
 	'g03.idafah-nasb-marifah': ['CB-09', 'CB-05', 'CR-03'],
+	'g03.ordinal-numbers': ['CB-26'],
 	// G-04
 	'g04.nominal': ['CB-06'],
 	'g04.verbal': ['CB-14', 'CB-15'],
@@ -95,6 +96,9 @@ export const kaidahCompetencies: Readonly<Record<string, readonly string[]>> = {
 	'g04.khabar-types': ['CB-06', 'CB-07'],
 	'g04.two-objects': ['CB-14'],
 	'g04.agreement-plural': ['CB-14', 'CB-17'],
+	'g04.munada': ['CB-20', 'CR-03'],
+	'g04.taajjub': ['CB-14', 'CR-03'],
+	'g04.ism-tafdil': ['CB-11', 'CR-03'],
 	// G-05
 	'g05.coordination': ['CB-22'],
 	'g05.relative-clauses': ['CB-22'],
