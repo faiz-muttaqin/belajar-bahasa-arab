@@ -152,7 +152,7 @@ test.describe('VP-04 without JavaScript', () => {
 		// Browsers with scripting off render the <noscript> note; check it in the served HTML.
 		const html = await (await page.request.get('/progres/')).text();
 		expect(html).toContain('Aktifkan JavaScript untuk membaca status langkah');
-		await expect(coverage.locator('[data-coverage-static] li')).toHaveCount(7);
+		await expect(coverage.locator('[data-coverage-static] li')).toHaveCount(8);
 		await expect(coverage.locator('[data-coverage-static]')).toContainText(
 			'Tahap 2 · Benda dan pertanyaan: 4 langkah'
 		);
@@ -161,7 +161,7 @@ test.describe('VP-04 without JavaScript', () => {
 		await expect(coverage).not.toContainText('langkah selesai');
 		const evidence = page.locator('[data-roadmap-evidence="pending"]');
 		await expect(evidence).toContainText('belum ada angka bukti latihan');
-		await expect(evidence.locator('[data-evidence-static] li')).toHaveCount(7);
+		await expect(evidence.locator('[data-evidence-static] li')).toHaveCount(8);
 		await expect(evidence.locator('[data-evidence-empty]')).toHaveCount(0);
 	});
 });

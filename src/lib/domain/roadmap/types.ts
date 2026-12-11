@@ -50,7 +50,8 @@ export type RoadmapCheckpoint = SourcedDraft & {
 		| 'belajar/checkpoint-4/'
 		| 'belajar/checkpoint-5/'
 		| 'belajar/checkpoint-6/'
-		| 'belajar/checkpoint-7/';
+		| 'belajar/checkpoint-7/'
+		| 'belajar/checkpoint-8/';
 	/** Number of individually authored questions in the published checkpoint. */
 	questionCount?: number;
 };

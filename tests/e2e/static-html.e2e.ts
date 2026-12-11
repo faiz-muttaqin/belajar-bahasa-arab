@@ -112,7 +112,7 @@ test('the site fills the desktop area beside the navigation', async ({ page }) =
 	await page.goto('/belajar/');
 	await expect(page.getByRole('navigation', { name: 'Tahap peta belajar' })).toBeVisible();
 	const stages = page.locator('[data-roadmap-stage]');
-	await expect(stages).toHaveCount(8);
+	await expect(stages).toHaveCount(9);
 	const guide = await page.getByRole('navigation', { name: 'Tahap peta belajar' }).boundingBox();
 	const first = await stages.first().boundingBox();
 	expect(guide!.x).toBeGreaterThan(first!.x + first!.width);
