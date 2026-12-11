@@ -449,7 +449,7 @@
 			"copyrightStatus": "open-license",
 			"license": "Syarat QuranEnc (ADR-004 D-3): tanpa perubahan, atribusi ke QuranEnc.com, versi ditampilkan",
 			"usage": "quotation",
-			"caveat": "Versi 1.0.1 (diperiksa 11 Desember 2026 lewat API). Dipakai tanpa diubah dan tanpa terjemahan buatan proyek, hanya untuk ayat pendek yang dikutip (KB-08: QS 101:5 dan 55:58). Pemeriksaan silang ke quran.kemenag.go.id yang diminta D-3 belum dilakukan (halaman itu aplikasi JavaScript); dicatat sebagai celah di docs/plans/balaghah.md. Whole surah tetap tidak ditampilkan."
+			"caveat": "Versi 1.0.1 (diperiksa 11 Desember 2026 lewat API). Dipakai tanpa diubah dan tanpa terjemahan buatan proyek, hanya untuk ayat pendek yang dikutip (KB-08: QS 101:5 dan 55:58). Pencocokan ke quran.kemenag.go.id (D-3) dilakukan sesi utama pada 11 Desember 2026 dan hasilnya berbeda pada beberapa ayat, termasuk 101:5: lihat docs/content/quranenc-kemenag-cek-edisi.md. Versi QuranEnc disimpan per ayat di situs. Surah utuh tetap tidak ditampilkan."
 		},
 		{
 			"id": "mafatih-al-ulum-wikisource",
@@ -479,7 +479,7 @@
 			"copyrightStatus": "open-license",
 			"license": "CC BY-SA 4.0",
 			"usage": "quotation",
-			"caveat": "Syair asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dua setengah bait dikutip (KB-08, BL-01) dengan atribusi; harakat yang tidak ada di sumber ditambahkan proyek dan diberi label."
+			"caveat": "Syair asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dua syatr (setengah bait) dikutip (KB-08, BL-01) dengan atribusi; harakat yang tidak ada di sumber ditambahkan proyek dan diberi label."
 		}
 	],
 	"pages": [
@@ -1630,9 +1630,9 @@
 			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli al-Khwārizmī",
 			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
 			"checkedOn": "2026-12-11",
-			"useType": "rujukan-konsep",
+			"useType": "kutipan",
 			"usedBy": ["/belajar/balaghah-tasybih/"],
-			"note": "Satu definisi pendek dikutip. Salinan ini menulis bait Imru’ al-Qays dengan الخشف sedangkan Dalā’il al-I‘jāz menulis الحشف; selisih dicatat dan baitnya tidak dipakai."
+			"note": "Satu definisi pendek («التشبيه: تمثيل الشيء بالشيء») disalin persis dengan atribusi; ini kutipan, bukan rujukan saja. Salinan ini menulis bait Imru’ al-Qays dengan الخشف sedangkan Dalā’il al-I‘jāz menulis الحشف; selisih dicatat dan baitnya tidak dipakai. Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
 		},
 		{
 			"id": "ws-dalail-5",
@@ -1642,9 +1642,9 @@
 			"author": "Kontributor Wikisource Arab (riwayat halaman); teks asli ‘Abd al-Qāhir al-Jurjānī",
 			"license": "CC BY-SA 4.0 (salinan digital); teks asli domain publik",
 			"checkedOn": "2026-12-11",
-			"useType": "rujukan-konsep",
+			"useType": "kutipan",
 			"usedBy": ["/belajar/balaghah-tasybih/"],
-			"note": "Dipakai hanya untuk mencocokkan ejaan bait (الحشف); tidak ada kutipan."
+			"note": "Dipakai untuk mencocokkan ejaan bait; hanya dua kata (الحشف, ditulis di catatan selisih naskah) disebut di situs, tanpa kutipan lain."
 		},
 		{
 			"id": "ws-muallaqa-imru",
@@ -1654,9 +1654,9 @@
 			"author": "Kontributor Wikisource Arab (riwayat halaman); syair asli Imru’ al-Qays",
 			"license": "CC BY-SA 4.0 (salinan digital); syair asli domain publik",
 			"checkedOn": "2026-12-11",
-			"useType": "rujukan-bab",
+			"useType": "kutipan",
 			"usedBy": ["/belajar/balaghah-tasybih/"],
-			"note": "Dua baris dikutip: «وليل كموج البحر أرخى سدوله» dan «كجلمود صخر حطه السيل من عل». Rangka huruf dari sumber; harakat tambahan dari proyek."
+			"note": "Dua syatr (setengah bait) disalin dengan atribusi: «وليل كموج البحر أرخى سدوله» dan «كجلمود صخر حطه السيل من عل». Rangka huruf dari sumber; harakat tambahan (termasuk syaddah dan sukun yang tidak ada di sumber) dari proyek dan ditandai di halaman sebagai perubahan. Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
 		}
 	]
 }

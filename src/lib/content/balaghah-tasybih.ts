@@ -48,7 +48,7 @@ export const tasybihSources = {
 		usageType: 'verbatim'
 	},
 	quranenc: {
-		label: 'QuranEnc.com, terjemahan indonesian_affairs, versi 1.0.1 (Kementerian Agama)',
+		label: 'Terjemahan Kemenag melalui QuranEnc.com, versi 1.0.1 (kunci indonesian_affairs)',
 		href: 'https://quranenc.com/id/browse/indonesian_affairs',
 		usageType: 'verbatim'
 	}
@@ -139,6 +139,8 @@ export type TasybihSentence = {
 	/** Potongan teks Arab dari kalimat itu, per unsur yang disebut. */
 	parts: readonly { role: TasybihRole; arabic: string }[];
 	note?: string;
+	/** Diisi bila kalimat hanya mengganti kata pada contoh sumber terbuka (adaptasi CC BY-SA). */
+	adaptedFrom?: string;
 };
 
 /** Kalimat MSA ditulis proyek untuk pelajaran ini (`independent-original`). */
@@ -154,7 +156,9 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 			{ role: 'musyabbah-bih', arabic: 'الْأَسَدِ' },
 			{ role: 'wajh', arabic: 'الشَّجَاعَةِ' }
 		],
-		note: 'Sifat yang sama disebut sesudah فِي.'
+		note: 'Sifat yang sama disebut sesudah فِي.',
+		adaptedFrom:
+			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل كالأسد في شجاعته), dengan الرجل diganti الولد.'
 	},
 	{
 		id: 'tamm-mitsl',
@@ -216,7 +220,9 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 			{ role: 'musyabbah-bih', arabic: 'أَسَدٌ' },
 			{ role: 'wajh', arabic: 'الشَّجَاعَةِ' }
 		],
-		note: 'Bandingkan dengan kalimat pertama: hanya كَـ yang hilang.'
+		note: 'Bandingkan dengan kalimat pertama: hanya كَـ yang hilang.',
+		adaptedFrom:
+			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل أسد في الشجاعة), dengan الرجل diganti الولد.'
 	},
 	{
 		id: 'baligh-kitab',
@@ -231,6 +237,33 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 	}
 ];
 
+/**
+ * Kata dalam kalimat contoh yang belum ada di kosakata situs. Glos ditulis penyusun untuk
+ * pelajaran ini dan belum ditinjau ustadz; tidak ada sumber kamus per kata.
+ */
+export const tasybihGlossary: readonly { arabic: string; meaning: string; note?: string }[] = [
+	{ arabic: 'الْأَسَد', meaning: 'singa' },
+	{ arabic: 'الشَّجَاعَة', meaning: 'keberanian' },
+	{ arabic: 'الْقَمَر', meaning: 'bulan' },
+	{ arabic: 'الْبَحْر', meaning: 'laut' },
+	{ arabic: 'الْمِرْآة', meaning: 'cermin' },
+	{ arabic: 'الصَّفَاء', meaning: 'kejernihan' },
+	{ arabic: 'الثُّعْبَان', meaning: 'ular' },
+	{
+		arabic: 'الْتِوَاء',
+		meaning: 'kelok',
+		note: 'Bukan ال + kata: huruf ال adalah bagian dari bentuk الْتِوَاء (masdar dari الْتَوَى). Pada الْتِوَائِهِ, ـهِ berarti “-nya”.'
+	},
+	{ arabic: 'الْبُحَيْرَة', meaning: 'danau' },
+	{ arabic: 'الْجَبَل', meaning: 'gunung' },
+	{ arabic: 'الْقَلْعَة', meaning: 'benteng' },
+	{ arabic: 'السَّمَاء', meaning: 'langit' },
+	{ arabic: 'الزُّرْقَة', meaning: 'warna biru' },
+	{ arabic: 'الصَّدِيق', meaning: 'teman' },
+	{ arabic: 'الْفَتَاة', meaning: 'gadis' },
+	{ arabic: 'الْمُعَلِّم', meaning: 'guru' }
+];
+
 export type TasybihClassical = {
 	id: string;
 	arabic: string;
@@ -239,7 +272,8 @@ export type TasybihClassical = {
 	attribution: string;
 	source: (typeof tasybihSources)[keyof typeof tasybihSources];
 	parts: readonly { role: TasybihRole; arabic: string }[];
-	kind: TasybihKind;
+	/** Kosong bila baris tidak memuat semua unsur wajib, sehingga jenisnya tidak ditetapkan. */
+	kind?: TasybihKind;
 	/** Dari mana rangka huruf dan harakat berasal. */
 	textNote: string;
 	note: string;
@@ -249,7 +283,7 @@ export const tasybihClassical: readonly TasybihClassical[] = [
 	{
 		id: 'imru-al-qais-layl',
 		arabic: 'وَلَيْلٍ كَمَوْجِ الْبَحْرِ أَرْخَى سُدُولَهُ',
-		meaning: 'Dan malam yang seperti ombak laut telah menurunkan tirai-tirainya.',
+		meaning: 'Betapa banyak malam, seperti ombak laut, yang telah menurunkan tirai-tirainya.',
 		attribution: 'Imru’ al-Qays, Mu‘allaqah, bagian pertama sebuah bait',
 		source: tasybihSources.muallaqa,
 		parts: [
@@ -259,8 +293,8 @@ export const tasybihClassical: readonly TasybihClassical[] = [
 		],
 		kind: 'mursal-mujmal',
 		textNote:
-			'Rangka huruf mengikuti Wikisource Arab, yang hanya memberi sebagian harakat; harakat lengkap di sini ditambahkan proyek.',
-		note: 'Sifat yang sama tidak disebut. Bagian sesudah كَمَوْجِ الْبَحْرِ tidak dianalisis di pelajaran ini. Glos penyusun: سُدُول “tirai”.'
+			'Rangka huruf mengikuti Wikisource Arab, yang hanya memberi sebagian harakat. Harakat ditambahkan proyek (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
+		note: 'Sifat yang sama tidak disebut. Huruf وَ di awal dibaca sebagai wāw rubba (“betapa banyak”) dan tanwin pada لَيْلٍ menandai malam yang tidak tertentu; keduanya menunggu ustadz. Bagian sesudah كَمَوْجِ الْبَحْرِ tidak dianalisis di pelajaran ini. Glos penyusun: سُدُول “tirai”.'
 	},
 	{
 		id: 'imru-al-qais-jalmud',
@@ -272,10 +306,9 @@ export const tasybihClassical: readonly TasybihClassical[] = [
 			{ role: 'adat', arabic: 'كَـ' },
 			{ role: 'musyabbah-bih', arabic: 'جُلْمُودِ صَخْرٍ' }
 		],
-		kind: 'mursal-mujmal',
 		textNote:
-			'Rangka huruf dan harakat mengikuti Wikisource Arab; tanda sukun yang tidak ditulis di sumber tidak ditambahkan.',
-		note: 'Bagian pertama bait menyebut sifat kuda yang digambarkan pada bait-bait sebelumnya, sehingga yang diserupakan ada di bait itu dan tidak tertulis di baris ini. Glos penyusun: جُلْمُود “bongkahan batu besar”, حَطَّهُ “menjatuhkannya”.'
+			'Rangka huruf mengikuti Wikisource Arab, yang menulis السَيلُ tanpa syaddah dan hampir tanpa sukun. Harakat ditambahkan proyek: syaddah pada السَّيْل dan sukun pada جُلْمُود, صَخْر dan السَّيْل (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
+		note: 'Baris ini hanya memuat alat dan pembanding. Yang diserupakan (kuda, disebut pada bait sebelumnya dan digambarkan di bagian pertama bait ini) tidak ada di baris ini, jadi jenis tasybīh-nya tidak ditetapkan di sini. Glos penyusun: جُلْمُود “bongkahan batu besar”, حَطَّهُ “menjatuhkannya”.'
 	}
 ];
 
@@ -297,15 +330,17 @@ export type TasybihQuran = {
 	surahName: string;
 	/** Teks Tanzil Uthmani 1.1, tidak diubah. */
 	tanzil: string;
-	/** Terjemahan QuranEnc indonesian_affairs 1.0.1, tidak diubah. */
+	/** Terjemahan Kemenag melalui QuranEnc (indonesian_affairs), tidak diubah. */
 	translation: string;
+	/** Versi QuranEnc untuk ayat ini, disimpan per ayat. */
+	quranencVersion: string;
 	/** Kata Arab yang disebut dalam penjelasan; bukan potongan teks ayat. */
 	elements: readonly { role: TasybihRole; arabic?: string; text: string }[];
 	note: string;
 };
 
-export const tanzilTextVersion = 'Tanzil Uthmani 1.1';
-export const quranencTranslationVersion = 'indonesian_affairs 1.0.1';
+export const quranencEditionNote =
+	'Redaksi terjemahan di QuranEnc versi 1.0.1 bisa berbeda dari edisi terbaru di quran.kemenag.go.id; QS 101:5 termasuk yang berbeda.';
 
 export const tasybihQuran: readonly TasybihQuran[] = [
 	{
@@ -315,6 +350,7 @@ export const tasybihQuran: readonly TasybihQuran[] = [
 		surahName: 'Al-Qāri‘ah',
 		tanzil: 'وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ',
 		translation: 'dan gunung-gunung seperti bulu yang dihambur-hamburkan.',
+		quranencVersion: '1.0.1',
 		elements: [
 			{ role: 'musyabbah', arabic: 'ٱلْجِبَالُ', text: 'yang diserupakan' },
 			{ role: 'adat', arabic: 'كَـ', text: 'alat tasybīh, menempel pada kata berikutnya' },
@@ -330,6 +366,7 @@ export const tasybihQuran: readonly TasybihQuran[] = [
 		surahName: 'Ar-Raḥmān',
 		tanzil: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
 		translation: 'Seakan-akan mereka itu permata yakut dan marjan.',
+		quranencVersion: '1.0.1',
 		elements: [
 			{ role: 'adat', arabic: 'كَأَنَّ', text: 'alat tasybīh, pada kata pertama' },
 			{
@@ -392,7 +429,7 @@ export const tasybihQuestions: MeaningPractice = [
 	},
 	{
 		id: 'bl-01-musyabbah-bih',
-		kind: 'guided',
+		kind: 'transfer',
 		context: 'Kalimat dengan pembanding',
 		arabic: 'الْمُعَلِّمُ كَالْبَحْرِ فِي الْعِلْمِ',
 		prompt: 'Mana musyabbah bih, yaitu yang dijadikan pembanding?',
@@ -468,7 +505,7 @@ export const tasybihQuestions: MeaningPractice = [
 	},
 	{
 		id: 'bl-01-klasik-layl',
-		kind: 'transfer',
+		kind: 'guided',
 		context: 'Baris Mu‘allaqah Imru’ al-Qays',
 		arabic: 'وَلَيْلٍ كَمَوْجِ الْبَحْرِ أَرْخَى سُدُولَهُ',
 		prompt: 'Malam diserupakan dengan apa pada baris ini?',
@@ -480,23 +517,23 @@ export const tasybihQuestions: MeaningPractice = [
 	},
 	{
 		id: 'bl-01-quran-101-5-makna',
-		kind: 'transfer',
+		kind: 'guided',
 		context: 'QS 101:5, menunggu tinjauan ustadz',
 		arabic: 'وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ',
 		prompt: 'Menurut terjemahan QuranEnc yang tertera di halaman ini, gunung-gunung seperti apa?',
 		choices: [
 			'seperti bulu yang dihambur-hamburkan',
-			'seperti permata yakut dan marjan',
-			'seperti telur yang tersimpan dengan baik'
+			'seperti kapas yang tertiup angin',
+			'seperti batu yang keras dan berat'
 		],
 		correct: 0,
 		reason:
-			'Terjemahan yang tertera: “dan gunung-gunung seperti bulu yang dihambur-hamburkan.” Alat tasybīh pada ayat ini adalah huruf kāf pada ٱلْعِهْنِ.',
+			'Terjemahan yang tertera (QuranEnc 1.0.1): “dan gunung-gunung seperti bulu yang dihambur-hamburkan.” Alat tasybīh pada ayat ini adalah huruf kāf pada ٱلْعِهْنِ.',
 		sources: [tanzilSource, quranencSource]
 	},
 	{
 		id: 'bl-01-quran-55-58-pembanding',
-		kind: 'transfer',
+		kind: 'guided',
 		context: 'QS 55:58, menunggu tinjauan ustadz',
 		arabic: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
 		prompt: 'Mana bagian ayat yang menjadi pembanding (musyabbah bih)?',

@@ -10,9 +10,9 @@ Rencana ini menjabarkan baris KB-08 di [kurikulum berjenjang](./kurikulum-berjen
 - **Draf bersumber.** Mengikuti D-9, setiap butir terbit sebagai `draft` dengan sumber yang bisa diperiksa dan label "menunggu tinjauan ustadz". Tinjauan dilakukan sekali menyeluruh di akhir jalur.
 - **Pendampingan pengajar dianjurkan** (D-11 butir 1) dan ditulis di setiap halaman balāghah.
 - **Buku BTU Kemenag dan buku madrasah lain hanya menjadi urutan** (D-11 butir 2). Teks, latihan dan gambarnya tidak disalin.
-- **Contoh Al-Qur’an hanya satu ayat pendek per butir**, teks Tanzil Uthmani apa adanya (D-2), terjemahan QuranEnc `indonesian_affairs` apa adanya (D-3), tanpa terjemahan buatan proyek, tanpa surah utuh dan dengan label menunggu tinjauan ustadz. Penafsiran sifat yang dibandingkan tidak ditulis proyek.
+- **Contoh Al-Qur’an hanya satu ayat pendek per butir**, teks Tanzil Uthmani apa adanya (D-2), terjemahan Kemenag melalui QuranEnc `indonesian_affairs` apa adanya, dengan versi per ayat dan catatan bahwa redaksinya bisa berbeda dari edisi terbaru Kemenag (D-3; [hasil pemeriksaan edisi](../content/quranenc-kemenag-cek-edisi.md)), tanpa terjemahan buatan proyek, tanpa surah utuh dan dengan label menunggu tinjauan ustadz. Penafsiran sifat yang dibandingkan tidak ditulis proyek.
 - **Contoh syair klasik** hanya dari karya domain publik yang salinan digitalnya terbuka. Harakat yang tidak ada di sumber ditambahkan proyek dan diberi label.
-- **Contoh MSA** (kalimat pendek) ditulis proyek, memakai kosakata L1 sampai L5 yang sudah ada.
+- **Contoh MSA** (kalimat pendek) ditulis proyek dengan kosakata sederhana. Kata yang belum ada di kosakata situs (misalnya أسد, مرآة, ثعبان) diberi glos di halaman pelajaran; glos itu tulisan penyusun dan belum ditinjau ustadz. Dua kalimat (`tamm-asad`, `mufassal-asad`) adalah adaptasi contoh Wikipedia Arab dan diberi atribusi CC BY-SA.
 
 ## 2. Urutan cabang balāghah
 
@@ -79,15 +79,16 @@ Titik cek ini belum berupa soal. Latihan makna BL-01 saat ini belum mencatat buk
 
 Pekerjaan balāghah dibuat agar tabrakan dengan sesi lain (Tahap 8, Tahap 9 dan Percakapan) sekecil mungkin.
 
-| Berkas                                                                                  | Isi bagian balāghah                                                                                              |
-| --------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| `src/lib/content/balaghah-*.ts` (baru, satu modul per pelajaran)                        | Isi, sumber dan soal tiap pelajaran                                                                              |
-| `src/routes/belajar/balaghah-*/` (baru)                                                 | Halaman pelajaran, sama seperti `belajar/varian-tasyahud/`                                                       |
-| `src/lib/content/roadmap.ts`                                                            | Hanya tautan di `balaghahLinks` dan satu cabang `branch-balaghah`; tidak menyentuh tahap, langkah atau titik cek |
-| `src/lib/content/jenjang-map.ts`                                                        | Satu baris di `branchLevels` dan satu catatan di `mappingNotes`                                                  |
-| `src/lib/components/learning/JenjangOverview.svelte`                                    | Daftar cabang di kartu jenjang (berlaku untuk jenjang mana pun yang punya cabang)                                |
-| `data/sources/registry.json`                                                            | Sumber dan catatan per halaman yang dipakai balāghah                                                             |
-| `src/lib/content/competencies.ts`, `implementation-status.json` dan kepala rencana lain | **Tidak diubah** oleh KB-08                                                                                      |
+| Berkas                                                                                | Isi bagian balāghah                                                                                                 |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `src/lib/content/balaghah-*.ts` (baru, satu modul per pelajaran)                      | Isi, sumber dan soal tiap pelajaran                                                                                 |
+| `src/routes/belajar/balaghah-*/` (baru)                                               | Halaman pelajaran, sama seperti `belajar/varian-tasyahud/`                                                          |
+| `src/lib/content/roadmap.ts`                                                          | Hanya tautan di `balaghahLinks` dan satu cabang `branch-balaghah`; tidak menyentuh tahap, langkah atau titik cek    |
+| `src/lib/content/jenjang-map.ts`                                                      | Satu baris di `branchLevels` dan satu catatan di `mappingNotes`                                                     |
+| `src/lib/components/learning/JenjangOverview.svelte`                                  | Daftar cabang di kartu jenjang (berlaku untuk jenjang mana pun yang punya cabang)                                   |
+| `data/sources/registry.json`                                                          | Sumber dan catatan per halaman yang dipakai balāghah                                                                |
+| `src/lib/content/competencies.ts`, `IMPLEMENTATION_STATUS.md` dan kepala rencana lain | **Tidak diubah** oleh KB-08                                                                                         |
+| `docs/plans/implementation-status.json`                                               | Satu entri `balaghah.md` ditambahkan karena uji audit rencana mewajibkan setiap berkas di `docs/plans/` punya entri |
 
 Cabang ditaruh di `stage-7` hanya karena setiap cabang membutuhkan satu tahap sebagai tempat tampil (tahap terakhir yang ada saat BL-01 ditulis); itu bukan pernyataan bahwa balāghah mengikuti Tahap 7. Memindahkannya cukup mengubah `stageId`.
 
@@ -106,6 +107,8 @@ Hanya sumber yang lolos [kebijakan hak cipta](../data/copyright-policy.md) yang 
 | Tanzil Uthmani 1.1 (`tanzil-uthmani`)                               | CC BY 3.0, teks apa adanya, atribusi dan tautan ke tanzil.net       | Potongan ayat; sudah terdaftar                                                                                                                                                                                                                                  |
 | QuranEnc `indonesian_affairs` 1.0.1 (`quranenc-indonesian-affairs`) | Syarat QuranEnc (D-3): tanpa perubahan, atribusi, versi ditampilkan | Terjemahan ayat yang dikutip (terdaftar)                                                                                                                                                                                                                        |
 
+Wikisource menggolongkan halaman Mafātīḥ al-‘Ulūm dan Mu‘allaqah sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), jadi edisi cetak yang disalin tidak tercatat; ini dicatat di registri dan di [kebijakan hak cipta](../data/copyright-policy.md). Ketiga halaman Wikisource berstatus `kutipan` di registri karena teks pendeknya disalin dengan atribusi.
+
 ### Hanya sebagai urutan atau pembanding
 
 - Buku BTU Kemenag, KD KMA 183, CP 9941 dan 3302, KMA 939 dan 942/2024, Kepdirjen 6842/2015, silabus perguruan tinggi dan handbook UIN Jakarta: dipakai untuk urutan dan daftar topik saja, tanpa menyalin teks (D-11 butir 2). Rinciannya ada di riset kurikulum.
@@ -120,7 +123,7 @@ Hanya sumber yang lolos [kebijakan hak cipta](../data/copyright-policy.md) yang 
 
 Riset (kekurangan 13) menyebut contoh Qur’ani dan syair membutuhkan gerbang khusus. Usulan gerbang untuk setiap butir balāghah:
 
-1. Ayat: satu ayat pendek, teks Tanzil apa adanya, terjemahan QuranEnc apa adanya, versi keduanya ditampilkan, label "menunggu tinjauan ustadz", tanpa tafsir proyek. Unsur yang tafsirnya diperselisihkan (misalnya sifat yang sama pada tasybīh) ditulis "tidak disebut dalam ayat" dan diserahkan ke ustadz.
+1. Ayat: satu ayat pendek, teks Tanzil apa adanya dengan pemberitahuan Tanzil, terjemahan QuranEnc apa adanya dengan kredit Kemenag, versi QuranEnc disimpan per ayat dan ditampilkan, label "menunggu tinjauan ustadz", tanpa tafsir proyek. Unsur yang tafsirnya diperselisihkan (misalnya sifat yang sama pada tasybīh) ditulis "tidak disebut dalam ayat" dan diserahkan ke ustadz.
 2. Syair: karya domain publik, baris dikutip dengan penulis, karya dan tautan salinan; rangka huruf mengikuti salinan, harakat tambahan diberi label; terjemahan dan glos diberi label penyusun.
 3. Kutipan karya klasik hanya definisi atau contoh pendek, tidak satu bab.
 4. Selisih naskah dicatat, dan butir yang selisihnya belum diperiksa tidak dipakai (contoh: الحشف dan الخشف pada bait Imru’ al-Qays tentang hati burung; lihat halaman BL-01).
@@ -138,12 +141,13 @@ L9 di luar cakupan jalur utama dan tidak ada di madrasah (riset bagian 3.2 dan 4
 3. **Asrār al-Balāghah dan karya klasik lain.** Bolehkah penyusun mencari teksnya di tempat terbuka lain (misalnya Wikisource dengan teks bab), dengan aturan yang sama?
 4. **Kompetensi balāghah.** Apakah kompetensi baru (misalnya CB-29 dan seterusnya) ditambahkan ke graf kompetensi agar latihan makna balāghah mencatat bukti ke peta, atau latihan dibiarkan terlepas seperti latihan varian tasyahud?
 5. **Tempat cabang.** Cabang `branch-balaghah` ditaruh di Tahap 7 sebagai tempat tampil. Apakah lebih baik dipindah ke tahap lain atau dijadikan tahap opsional sendiri (seperti Iqra) setelah Tahap 8 dan 9 ada?
-6. **Pemeriksaan QuranEnc ke Kemenag.** D-3 meminta pencocokan terjemahan QuranEnc dengan quran.kemenag.go.id sebelum pemakaian pertama. Untuk QS 101:5 dan 55:58 pencocokan itu belum dilakukan (halaman Kemenag membutuhkan JavaScript dan tidak bisa dibaca otomatis). Siapa yang mencocokkannya?
+6. **Edisi terjemahan.** Sesi utama mencocokkan QuranEnc 1.0.1 dengan quran.kemenag.go.id pada 11 Desember 2026: 101:4 dan 55:58 sama, 101:5 dan beberapa ayat Al-Fatihah berbeda. Hasil lengkap di [pemeriksaan edisi](../content/quranenc-kemenag-cek-edisi.md); nama edisi QuranEnc belum bisa dipastikan. Apakah situs tetap memakai QuranEnc dengan catatan beda edisi, dan siapa yang menanyakan nama edisinya?
+7. **Balāghah di jalur utama atau cabang.** ADR-004 D-11 butir 1 menyebut jalur utama mencakup balāghah, sedangkan riset (kekurangan 13) dan rencana ini menaruhnya di cabang Pendalaman dulu. Mana yang dikehendaki pemilik, dan kapan balāghah naik ke jalur utama?
 
 ## 10. Yang belum dikerjakan (celah)
 
 - BL-00 dan BL-02 sampai BL-12 belum ditulis.
 - Semua butir BL-01 menunggu tinjauan ustadz akhir (D-9). Yang perlu perhatian khusus: terjemahan dan glos dua baris Imru’ al-Qays, harakat tambahan pada baris pertama, nama jenis tasybīh pada kalimat contoh dan penyebutan "sifat yang sama" pada tiap kalimat.
 - Latihan makna BL-01 belum mencatat bukti ke peta (tanpa kompetensi; pertanyaan 4).
-- Pemeriksaan QuranEnc ke Kemenag (pertanyaan 6) dan uji perangkat nyata untuk huruf Arab dan harakat belum dilakukan.
+- Nama edisi QuranEnc 1.0.1 belum pasti dan 101:5 berbeda dari edisi Kemenag terbaru (pertanyaan 6). Uji perangkat nyata untuk huruf Arab dan harakat belum dilakukan.
 - Pemeriksaan bahasa dilakukan penyusun terhadap sumber yang tercantum; tidak ada pemeriksaan bahasa terpisah (aturan sesi: tanpa Fable dan tanpa agen).

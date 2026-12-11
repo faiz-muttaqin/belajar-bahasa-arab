@@ -307,7 +307,7 @@ export const roadmap: Roadmap = {
 			stageId: 'stage-7',
 			title: 'Pendalaman: balāghah',
 			canDo:
-				'Saya bisa menunjuk unsur tasybīh pada kalimat pendek dan menjelaskan maknanya dengan kata sendiri. Pelajaran pertama dari rencana balāghah (jenjang L8); bukan bagian jalur utama.',
+				'Saya bisa menunjuk empat unsur tasybīh pada kalimat pendek dan menyebut jenis dasarnya. Pelajaran pertama dari rencana balāghah (jenjang L8); bukan bagian jalur utama.',
 			competencyIds: [],
 			status: 'available',
 			links: balaghahLinks,

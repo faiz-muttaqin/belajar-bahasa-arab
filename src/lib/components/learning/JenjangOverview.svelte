@@ -106,7 +106,7 @@
 					<ul class="space-y-1 text-base" data-jenjang-branches={level.id}>
 						{#each branchesAt(level.id) as branch (branch.id)}
 							<li>
-								Cabang Pendalaman:
+								Cabang opsional:
 								<a
 									href="#{branch.id}"
 									class="inline-flex min-h-11 items-center text-primary underline">{branch.title}</a

@@ -18,7 +18,7 @@ const USAGE = ['verbatim', 'quotation', 'original-synthesis', 'reference-only'];
 const OPEN = ['public-domain', 'open-license'];
 const MAX_QUOTE = 120; // Internal lint threshold, not a legal safe harbor.
 const ROLES = ['utama', 'pembanding'];
-const PAGE_USE = ['rujukan-konsep', 'rujukan-bab', 'bukti-leksikal'];
+const PAGE_USE = ['rujukan-konsep', 'rujukan-bab', 'bukti-leksikal', 'kutipan'];
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'));

@@ -61,6 +61,10 @@
 		<ArabicText text={data.definition.arabic} size="block" />
 		<figcaption class="text-sm text-muted-foreground">
 			<MixedText text={data.definition.attribution} />. {data.definition.meaning}
+			<a href={data.definition.source.href} rel="external" class="text-primary underline"
+				>Salinan sumber</a
+			>
+			(<a href={data.licenseUrl} rel="external" class="text-primary underline">CC BY-SA 4.0</a>).
 		</figcaption>
 	</figure>
 	<p class="max-w-[65ch] text-sm text-muted-foreground">
@@ -139,12 +143,36 @@
 									({data.roles[part.role].id}){/each}
 							</p>
 							{#if item.note}<p class="text-sm"><MixedText text={item.note} /></p>{/if}
+							{#if item.adaptedFrom}
+								<p class="text-sm" data-adapted>
+									<MixedText text={item.adaptedFrom} />
+									<a href={data.licenseUrl} rel="external" class="underline">CC BY-SA 4.0</a>.
+								</p>
+							{/if}
 						</li>
 					{/each}
 				</ul>
 			</article>
 		{/each}
 	</div>
+</section>
+
+<section id="kata" class="mt-10 scroll-mt-24 space-y-3" aria-labelledby="kata-heading">
+	<h2 id="kata-heading" class="text-2xl font-semibold">Kata baru dalam contoh</h2>
+	<p class="max-w-[65ch] text-pretty text-muted-foreground">
+		Kata-kata ini belum ada di kosakata situs. Glos ditulis penyusun untuk pelajaran ini dan belum
+		ditinjau ustadz.
+	</p>
+	<ul class="grid gap-x-6 gap-y-1 sm:grid-cols-2" data-glossary>
+		{#each data.glossary as word (word.arabic)}
+			<li class="min-w-0">
+				<ArabicText text={word.arabic} /> · {word.meaning}
+				{#if word.note}<span class="block text-sm text-muted-foreground"
+						><MixedText text={word.note} /></span
+					>{/if}
+			</li>
+		{/each}
+	</ul>
 </section>
 
 <section id="klasik" class="mt-10 scroll-mt-24 space-y-4" aria-labelledby="klasik-heading">
@@ -173,6 +201,7 @@
 					<a href={item.source.href} rel="external" class="text-primary underline"
 						>Buka salinan sumber</a
 					>
+					(<a href={data.licenseUrl} rel="external" class="text-primary underline">CC BY-SA 4.0</a>)
 				</p>
 			</article>
 		{/each}
@@ -186,11 +215,16 @@
 		class="max-w-[65ch] rounded-lg border bg-accent px-4 py-3 text-sm text-accent-foreground"
 		data-quran-notice
 	>
-		Dua ayat pendek, masing-masing satu ayat dan bukan surah utuh. Teks Arab: {data.tanzilTextVersion},
-		tanpa perubahan, dari
-		<a href="https://tanzil.net" rel="external" class="underline">tanzil.net</a>. Terjemahan:
-		QuranEnc.com, {data.quranencTranslationVersion}, tanpa perubahan. Proyek tidak menulis
-		terjemahan atau tafsir ayat; halaman ini hanya menunjuk unsur tasybīh pada teksnya.
+		Dua ayat pendek, masing-masing satu ayat dan bukan surah utuh. Teks Arab: {data.tanzilNotice},
+		<a href="https://tanzil.net" rel="external" class="underline">{data.tanzilTextVersion}</a>
+		(<a href={data.tanzilLicenseUrl} rel="external" class="underline">lisensi</a>), disalin persis
+		tanpa perubahan. Terjemahan: Terjemahan Kemenag melalui QuranEnc.com (<a
+			href={data.sources.quranenc.href}
+			rel="external"
+			class="underline">indonesian_affairs</a
+		>), versi tertera per ayat, tanpa perubahan.
+		<span data-quranenc-edition>{data.quranencEditionNote}</span>
+		Proyek tidak menulis terjemahan atau tafsir ayat; halaman ini hanya menunjuk unsur tasybīh pada teksnya.
 	</p>
 	<div class="grid gap-4 md:grid-cols-2">
 		{#each data.quran as item (item.id)}
@@ -200,12 +234,15 @@
 				<blockquote class="border-s-4 ps-3 text-pretty" cite="https://quranenc.com">
 					{item.translation}
 				</blockquote>
+				<p class="text-sm text-muted-foreground" data-translation-credit>
+					Terjemahan Kemenag melalui QuranEnc.com, versi {item.quranencVersion}.
+				</p>
 				<ul class="space-y-1 text-sm">
 					{#each item.elements as element, i (i)}
 						<li>
 							{data.roles[element.role].id}:
 							{#if element.arabic}<ArabicText text={element.arabic} />,
-							{/if}{element.text}
+							{/if}<MixedText text={element.text} />
 						</li>
 					{/each}
 				</ul>
@@ -228,8 +265,9 @@
 <section id="latihan" class="mt-10 scroll-mt-24 space-y-4" aria-labelledby="latihan-heading">
 	<h2 id="latihan-heading" class="text-2xl font-semibold">Latihan pemahaman</h2>
 	<p class="max-w-[65ch] text-pretty text-muted-foreground">
-		Sepuluh soal: lima dengan kalimat dari pelajaran, lima dengan kalimat baru, termasuk baris
-		klasik dan dua ayat. Jawaban latihan ini belum dicatat di peta belajar.
+		Sepuluh soal. Tujuh memakai contoh yang sudah tampil di halaman ini (kalimat pelajaran, baris
+		klasik atau ayat) dan tiga memakai kalimat yang belum tampil. Jawaban latihan ini belum dicatat
+		di peta belajar.
 	</p>
 	<MeaningPractice questions={data.questions} />
 </section>

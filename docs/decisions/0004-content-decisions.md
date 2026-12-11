@@ -28,6 +28,7 @@ The product owner's intent: open, non-commercial, educational reuse. A non-comme
 - Before first use: spot-check QuranEnc against quran.kemenag.go.id for al-Fatihah and the chosen short surahs, and record which edition it matches.
 - Courtesy request to LPMQ: [draft letter](../content/permission-request-lpmq.md) (also asks whether tashih applies).
 - Whole surahs stay off the site until the tashih question (PMA 44/2016) is answered.
+- Spot-check result of 11 December 2026: QuranEnc v1.0.1 differs from the edition now shown at quran.kemenag.go.id on several ayat, including 101:5; the QuranEnc edition name is not yet established. See [QuranEnc against Kemenag, edition check](../content/quranenc-kemenag-cek-edisi.md). The site therefore credits "Terjemahan Kemenag melalui QuranEnc.com, versi 1.0.1", stores the version per ayah, and notes that wording can differ from the latest edition.
 
 ## D-4 First units of the main path
 

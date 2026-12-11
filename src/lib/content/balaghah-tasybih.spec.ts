@@ -2,8 +2,10 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
 	quranGateLabel,
+	quranencEditionNote,
 	tasybihClassical,
 	tasybihDefinition,
+	tasybihGlossary,
 	tasybihKinds,
 	tasybihOpenPageUrls,
 	tasybihQuestions,
@@ -70,16 +72,34 @@ describe('KB-08 BL-01 tasybīh: unsur dan jenis', () => {
 		expect(adat).toEqual(expect.arrayContaining(['كَـ', 'مِثْلُ', 'يُشْبِهُ', 'كَأَنَّ']));
 	});
 
-	it('menandai contoh klasik dengan rangka huruf dari Wikisource dan sumber yang terdaftar', () => {
+	it('menandai contoh klasik dengan rangka huruf dari Wikisource, perubahan harakat dan sumber terdaftar', () => {
 		expect(tasybihClassical).toHaveLength(2);
 		for (const item of tasybihClassical) {
 			expect(item.textNote).toMatch(/Wikisource/);
+			expect(item.textNote).toMatch(/ditambahkan proyek/);
 			expect(item.source.href).toMatch(/^https:\/\/ar\.wikisource\.org\//);
 			expect(item.parts.map((part) => part.role)).toContain('musyabbah-bih');
 		}
+		// Baris kedua tidak memuat yang diserupakan, jadi jenisnya tidak ditetapkan.
+		const second = tasybihClassical[1]!;
+		expect(second.parts.map((part) => part.role)).not.toContain('musyabbah');
+		expect(second.kind).toBeUndefined();
+		expect(second.note).toMatch(/tidak ditetapkan/);
 		expect(tasybihDefinition.arabic).toBe('التشبيه: تمثيل الشيء بالشيء');
 		// Selisih naskah الحشف dan الخشف tidak dipakai sebagai contoh.
 		expect(JSON.stringify(tasybihClassical)).not.toMatch(/الْحَشَفُ|الْخَشَفُ/);
+	});
+
+	it('menandai adaptasi dari contoh Wikipedia dan memberi glos untuk kata baru', () => {
+		const adapted = tasybihSentences.filter((item) => item.adaptedFrom);
+		expect(adapted.map((item) => item.id).sort()).toEqual(['mufassal-asad', 'tamm-asad']);
+		const glossed = tasybihGlossary.map((word) => word.arabic.replaceAll(/[\u064B-\u0652]/g, ''));
+		for (const word of ['الاسد', 'المرآة', 'الثعبان', 'البحيرة', 'القلعة', 'الزرقة', 'التواء'])
+			expect(
+				glossed.map((item) => item.replace('أ', 'ا')),
+				word
+			).toContain(word.replace('أ', 'ا'));
+		expect(tasybihGlossary.find((word) => word.arabic === 'الْتِوَاء')?.note).toMatch(/Bukan ال/);
 	});
 });
 
@@ -92,6 +112,12 @@ describe('KB-08 BL-01 contoh Al-Qur’an (ADR-004 D-2 dan D-3)', () => {
 		);
 		expect(tasybihQuran[1]!.tanzil).toBe('كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ');
 		expect(tasybihQuran[1]!.translation).toBe('Seakan-akan mereka itu permata yakut dan marjan.');
+		// Versi QuranEnc disimpan per ayat, bukan per pelajaran.
+		for (const item of tasybihQuran) expect(item.quranencVersion).toBe('1.0.1');
+		expect(quranencEditionNote).toMatch(/101:5/);
+		expect(tasybihSources.quranenc.label).toMatch(
+			/Terjemahan Kemenag melalui QuranEnc\.com, versi 1\.0\.1/
+		);
 		// Satu ayat pendek per butir; tidak ada surah utuh.
 		for (const item of tasybihQuran) {
 			expect(item.tanzil.split(/\s+/).length).toBeLessThanOrEqual(6);
@@ -123,8 +149,8 @@ describe('KB-08 BL-01 contoh Al-Qur’an (ADR-004 D-2 dan D-3)', () => {
 describe('KB-08 BL-01 latihan makna', () => {
 	it('punya sepuluh soal dengan ID stabil, sumber dan tiga pilihan berbeda', () => {
 		expect(tasybihQuestions).toHaveLength(10);
-		expect(tasybihQuestions.filter((question) => question.kind === 'guided')).toHaveLength(5);
-		expect(tasybihQuestions.filter((question) => question.kind === 'transfer')).toHaveLength(5);
+		expect(tasybihQuestions.filter((question) => question.kind === 'guided')).toHaveLength(7);
+		expect(tasybihQuestions.filter((question) => question.kind === 'transfer')).toHaveLength(3);
 		const ids = tasybihQuestions.map((question) => question.id);
 		expect(new Set(ids).size).toBe(ids.length);
 		expect(new Set(tasybihQuestions.map((question) => question.arabic)).size).toBe(ids.length);
@@ -138,10 +164,24 @@ describe('KB-08 BL-01 latihan makna', () => {
 		expect(new Set(tasybihQuestions.map((question) => question.correct)).size).toBe(3);
 	});
 
-	it('memakai kalimat baru pada soal transfer', () => {
-		const lessonArabic = new Set(tasybihSentences.map((item) => item.arabic));
-		for (const question of tasybihQuestions.filter((item) => item.kind === 'transfer'))
-			expect(lessonArabic.has(question.arabic), question.id).toBe(false);
+	it('memakai teks yang belum tampil di halaman hanya pada soal transfer', () => {
+		const shown = new Set([
+			...tasybihSentences.map((item) => item.arabic),
+			...tasybihClassical.map((item) => item.arabic),
+			...tasybihQuran.map((item) => item.tanzil)
+		]);
+		for (const question of tasybihQuestions)
+			expect(shown.has(question.arabic), question.id).toBe(question.kind === 'guided');
+	});
+
+	it('tidak memakai pengecoh bergaya Qur’an tulisan proyek pada soal terjemahan ayat', () => {
+		const meaning = tasybihQuestions.find((question) => question.id === 'bl-01-quran-101-5-makna')!;
+		const others = meaning.choices.filter((_, index) => index !== meaning.correct);
+		const translations = tasybihQuran.map((item) => item.translation.toLowerCase());
+		for (const choice of others)
+			for (const translation of translations)
+				expect(translation.includes(choice.toLowerCase()), choice).toBe(false);
+		expect(others.join(' ')).not.toMatch(/yakut|marjan|telur|bulu/);
 	});
 });
 

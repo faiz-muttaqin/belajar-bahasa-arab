@@ -1,8 +1,14 @@
+import { LESSON_LICENSE } from '#lib/content/lessons/types.js';
+import {
+	TANZIL_LICENSE_URL,
+	TANZIL_NOTICE,
+	TANZIL_TEXT_VERSION
+} from '#lib/content/quran-vocabulary.js';
 import {
 	quranGateLabel,
-	quranencTranslationVersion,
-	tanzilTextVersion,
+	quranencEditionNote,
 	tasybihClassical,
+	tasybihGlossary,
 	tasybihDefinition,
 	tasybihKinds,
 	tasybihQuestions,
@@ -25,8 +31,12 @@ export const load = () => ({
 	variantNote: tasybihVariantNote,
 	quran: tasybihQuran,
 	quranGateLabel,
-	tanzilTextVersion,
-	quranencTranslationVersion,
+	tanzilNotice: TANZIL_NOTICE,
+	tanzilTextVersion: TANZIL_TEXT_VERSION,
+	tanzilLicenseUrl: TANZIL_LICENSE_URL,
+	quranencEditionNote,
+	licenseUrl: LESSON_LICENSE,
+	glossary: tasybihGlossary,
 	questions: tasybihQuestions,
 	sources: tasybihSources
 });

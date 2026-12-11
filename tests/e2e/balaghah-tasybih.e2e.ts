@@ -53,7 +53,22 @@ test.describe('KB-08 tasybīh without JavaScript at 375 px', () => {
 			page.getByRole('heading', { name: /Contoh Al-Qur’an · menunggu tinjauan ustadz/ })
 		).toBeVisible();
 		await expect(page.locator('[data-quran-notice]')).toContainText('tanzil.net');
-		await expect(page.locator('[data-quran-notice]')).toContainText('indonesian_affairs 1.0.1');
+		await expect(page.locator('[data-quran-notice]')).toContainText(
+			'Tanzil Quran Text © 2007–2021 Tanzil Project'
+		);
+		await expect(page.locator('[data-quran-notice]')).toContainText('Tanzil Uthmani 1.1');
+		await expect(page.locator('[data-quranenc-edition]')).toContainText('101:5');
+		const credits = page.locator('[data-translation-credit]');
+		await expect(credits).toHaveCount(2);
+		await expect(credits.first()).toContainText(
+			'Terjemahan Kemenag melalui QuranEnc.com, versi 1.0.1'
+		);
+		// Arabic inside the element notes is isolated right-to-left too.
+		await expect(
+			page.locator('[data-quran="qs-55-58"] li [lang="ar"][dir="rtl"]').first()
+		).toBeVisible();
+		await expect(page.locator('[data-glossary] li')).toHaveCount(16);
+		await expect(page.locator('[data-adapted]')).toHaveCount(2);
 
 		// Every Arabic run is isolated right-to-left.
 		const arabic = page.locator('[lang="ar"][dir="rtl"]');
@@ -84,6 +99,18 @@ test.describe('KB-08 tasybīh without JavaScript at 375 px', () => {
 			'Belum ada langkah di jalur utama'
 		);
 		await expect(l8.locator('[data-jenjang-branches="L8"]')).toContainText('Pendalaman: balāghah');
+		// Each level names its own branch instead of a generic label.
+		await expect(page.locator('[data-jenjang-branches="L0"]')).toContainText(
+			'Bunyi yang sering tertukar'
+		);
+		await expect(page.locator('[data-jenjang-branches="L1"]')).toContainText('Percakapan');
+		await expect(page.locator('[data-jenjang-branches="L1"]')).toContainText(
+			'Varian bacaan shalat'
+		);
+		await expect(page.locator('[data-jenjang-branches="L6"]')).toContainText('Pendalaman');
+		await expect(page.locator('[data-jenjang-branches="L0"]')).not.toContainText(
+			'Cabang Pendalaman'
+		);
 		await l8.getByRole('link', { name: 'Pendalaman: balāghah' }).click();
 		await expect(page).toHaveURL(/\/belajar\/#branch-balaghah$/);
 	});
