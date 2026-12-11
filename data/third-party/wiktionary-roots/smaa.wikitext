@@ -1,0 +1,50 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[hearing]]
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|س|م|ع|i<!--
+-->|I=+
+|I-vn-head=سَمْع،سَمَاع
+|I-ap=+
+|I-pp=+
+|II=+
+|II-vn=+
+|II-ap=+
+|II-pp=+
+|IV=+
+|IV-vn=+
+|IV-ap=+
+|IV-pp=+
+|V=+
+|V-head=تَسَمَّعَ،اِسَّمَّعَ
+|V-vn=+
+|V-ap=+
+|V-ap-head=مُتَسَمِّع،مُسَّمِّع
+|V-pp=+
+|V-pp-head=مُتَسَمَّع،مُسَّمَّع
+|VI=+
+|VI-vn=+
+|VI-ap=+
+|VI-pp=+
+|VIII=+
+|VIII-vn=+
+|VIII-ap=+
+|VIII-pp=+
+}}
+* {{l|ar|سَمَاعِ}}
+
+; Nouns
+* {{l|ar|سَمْع|t=hearing}}
+* {{l|ar|سُمْعَة|t=reputation}}
+* {{l|ar|سَمَّاعَة|t=stethoscope; speaker; headphone; earpiece}}
+
+; Adjectives
+* {{l|ar|سَمِيع|t=the All-Hearing (of God)}}
+* {{l|ar|سَمْعِيّ|t=auditory; of hearing}}
+* {{l|ar|سَمَاعِيّ|t=of hearing}}

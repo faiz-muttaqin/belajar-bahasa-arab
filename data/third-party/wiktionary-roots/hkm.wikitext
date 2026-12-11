@@ -1,0 +1,47 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|*ħ-k-m}}. Compare {{cog|he|ח־כ־ם}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[judge|judging]], [[wisdom]], or [[rule|ruling]]}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|a|I=to [[judge]], [[sentence]], [[adjudge]], [[govern]], [[command]], [[decide]]|I-vn-head=حُكْم،حُكُومَة
+|I2-pv=a|I2=to [[restrain]], to [[bridle]]|I2-vn-head=حَكْم
+|I3-pv=u|I3=+|I3-vn-head=حِكْمَة|I3-ap=-
+|II=to [[appoint]] as ruler
+|III=to [[prosecute]], [[interrogate]], put on trial
+|IV=to [[tighten]], to [[clench]], {{lb|ar|in a bysense|and so translatable}} to [[consolidate]], to [[increase]] in [[strength]]; to [[get hold of]], to [[seize]], to bring or [[maintain]] under [[control]], to [[grab]] [[tightly]] on {{+obj|ar|:عَلَى}}; to [[master]], to [[know]] well or to be [[proficient]] in, to be [[able]] in
+|V=to have one's own way, pass judgement, [[dominate]]
+|VI=to bring one another before a judge
+|VIII=to act according to one's own judgment
+|X=to be strong, become stronger, become [[ingrained]]
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|حُكْمِيّ|t=legal}}
+* {{l|ar|حَكَم|t=arbiter}}
+* {{l|ar|حِكْمَة|t=[[wisdom]], [[aphorism]]}}
+** {{l|ar|حِكْمِيّ|t=[[aphoristic]]}}
+* {{l|ar|حَكِيم|t=wise}}
+** {{l|ar|أَحْكَم|t=wiser}}
+* {{l|ar|حُكُومَة|t=government}}
+** {{l|ar|حُكُومِيّ|t=governmental}}
+* {{l|ar|مَحْكَمَة|t=[[court]]}}
+* {{l|ar|حَاكِمِيَّة|t=sovereignty, jurisdiction}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=309–311}}
+* {{R:ar:Freytag|volume=1|pages=411–412}}
+* {{R:ar:Kazimirski|volume=1|pages=470–472}}
+* {{R:ar:Lane|pages=616–618}}
+* {{R:ar:Steingass|pages=290–291}}
+* {{R:ar:Wahrmund|volume=1|pages=534–535}}
+* {{R:ar:Wehr-4|page=228–231}}
+* {{R:ar:Wehr-5-de|page=280–284}}

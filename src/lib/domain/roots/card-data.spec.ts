@@ -14,6 +14,9 @@ import {
 import { previewBranches } from './present.js';
 import { WORD_KIND_LABELS } from './types.js';
 
+/** A synthetic root (three identical letters, no Arabic word has it): never curated, so these tests do not break when a wave adds a real root. */
+const SYNTHETIC_ROOT = 'ظظظ';
+
 const emptyCatalog = {
 	schemaVersion: 1 as const,
 	version: 'a'.repeat(64),
@@ -57,7 +60,7 @@ describe('compact root assets (bundle split)', () => {
 			expect(roots[normalizeRoot([...family.root].join(' '))]).toBe(family.slug);
 			expect(rootFamilyByRoot(family.root)?.slug).toBe(family.slug);
 		}
-		expect(Object.hasOwn(roots, 'ضرب')).toBe(false);
+		expect(Object.hasOwn(roots, SYNTHETIC_ROOT)).toBe(false);
 	});
 
 	it('has unique slugs that cannot collide with the two index files', () => {

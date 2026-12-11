@@ -1,0 +1,34 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+The '' Dictionnaire du faisceau dialectal arabe andalou'' speculates that the West-Semites have come to use this root because of the excelling suitability of the vine-plant, {{m|ar|كرم|كَرْمة}}, for the production of fermented beverages.
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[nobility]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|u|I=to be [[noble]]|
+|I-ap=-
+|I-vn-head=كَرَم،كَرَامَة
+|II=to call (someone) [[noble]]
+|II-pp=[[honored]]
+|III=to [[vie]] (someone) in [[generosity]]; to treat with [[generosity]]
+|IV=to [[honor]], to make [[comfortable]]
+|IV-vn=[[hospitality]], [[hospitable]] [[reception]]
+|V=to [[show]] one's [[generous]] side, to be so [[kind]] ({{l|ar|على}}) in [[behalf]] of someone
+|VI= to show with [[generosity]] to each other|VI-pp=-
+}}
+
+; Nouns and adjectives
+* {{l|ar|كَرِيم|t=[[noble]], [[generous]]}}
+
+===References===
+* {{R:xaa:ELA|II|pages=1100–1101}}
+* {{R:ar:Dozy|volume=2|pages=459–460}}
+* {{R:ar:Freytag|volume=4|pages=28–29}}
+* {{R:ar:Kazimirski|volume=2|pages=888–890}}
+* {{R:ar:Wehr-4|page=962–963}}

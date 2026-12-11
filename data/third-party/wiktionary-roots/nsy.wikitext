@@ -1,0 +1,16 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[forget]]ting
+
+====Derived terms====
+{{ar-verb forms|ن|س|ي|i|I=+|I-vn-head=نَسْي،نِسْيَان|II=+|IV=+|VI=+}}
+
+====Adjectives====
+* {{l|ar|نَسَّاء}}
+* {{l|ar|نَسْيَان}}
+* {{l|ar|نَسْيٌ}}
+* {{l|ar|نَسِيّ}}

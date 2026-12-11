@@ -32485,6 +32485,9247 @@
 					"needsReview": true
 				}
 			]
+		},
+		"ركب": {
+			"slug": "rkb",
+			"page": "Appendix:Arabic roots/ر ك ب",
+			"revisionId": 93157816,
+			"core": ["forms words related to riding, perpetrate, commiting, striking with/on the knee"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["رُكُوب"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "رُكُوب",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَاكِب",
+					"role": "ap",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَرْكُوب",
+					"role": "pp",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَرْكِيب",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَكِّب",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَكَّب",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِرْكَاب",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْكِب",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْكَب",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرَكُّب",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَكِّب",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَكَّب",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرَاكُب",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَاكِب",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَاكَب",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِرْتِكَاب",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْتَكِب",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْتَكَب",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَكُوبَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعُولَة",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَرْكَب",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَرْكَبَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعَلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"بيع": {
+			"slug": "bya",
+			"page": "Appendix:Arabic roots/ب ي ع",
+			"revisionId": 93158940,
+			"core": [],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["بَيْع", "مَبِيع"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Wehr-4",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "بَيْع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "مَبِيع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "بَيْعَة",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "بَيَّاع",
+					"role": "term",
+					"gloss": "salesman",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"عبد": {
+			"slug": "abd",
+			"page": "Appendix:Arabic roots/ع ب د",
+			"revisionId": 93158092,
+			"core": [
+				"related to working, serving",
+				"related to worshiping",
+				"related to obedience, dependence"
+			],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "تَعْبِيد",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَبِّد",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَبَّد",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَعَبُّد",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَعَبِّد",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَعَبَّد",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِعْبَاد",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَعْبِد",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَعْبَد",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَبْد",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَابِد",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَعْبُود",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عُبَيْد",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فُعَيْل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["tashghir"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"ثوب": {
+			"slug": "thwb",
+			"page": "Appendix:Arabic roots/ث و ب",
+			"revisionId": 93158968,
+			"core": ["related to return"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["ثَوْب"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to reward",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": ["تَثَيُّب"],
+						"ap": ["مُتَثَيِّب"],
+						"pp": ["مُتَثَيَّب"]
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "1",
+						"pages": "165–166"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"page": "233"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"pages": "240–241"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "361–363"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "ثَوْب",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "تَثَيُّب",
+					"role": "vn",
+					"form": 5,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "مُتَثَيِّب",
+					"role": "ap",
+					"form": 5,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "مُتَثَيَّب",
+					"role": "pp",
+					"form": 5,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "ثَوْب",
+					"role": "term",
+					"gloss": "vestment",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ثُبَة",
+					"role": "term",
+					"gloss": "the place where water collects in a valley or low ground",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ثَوَاب",
+					"role": "term",
+					"gloss": "requital",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ثَوَّاب",
+					"role": "term",
+					"gloss": "who repents; who sells garments",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَثَاب",
+					"role": "term",
+					"gloss": "water drawing station",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَثَابَة",
+					"role": "term",
+					"gloss": "a place to which people return",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ثَيِّب",
+					"role": "term",
+					"gloss": "woman who returns to her family in separation from her husband",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"صور": {
+			"slug": "swr",
+			"page": "Appendix:Arabic roots/ص و ر",
+			"revisionId": 93158030,
+			"core": [],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["صَوْر"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I2",
+					"form": 1,
+					"explicit": {
+						"vn": ["صَوَر"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "2",
+						"pages": "531–532"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"pages": "1383–1384"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "1744–1745"
+					}
+				},
+				{
+					"name": "Steingass",
+					"params": {
+						"page": "597"
+					}
+				},
+				{
+					"name": "Wahrmund",
+					"params": {
+						"volume": "2",
+						"pages": "63–64"
+					}
+				},
+				{
+					"name": "Wehr-6-de",
+					"params": {
+						"page": "535–536"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "صَوْر",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "صَوَر",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "صُورَة",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَوْرَة",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَوْر",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَيِّر",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَوَّار",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَصْوَر",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"جمل": {
+			"slug": "jml",
+			"page": "Appendix:Arabic roots/ج م ل",
+			"revisionId": 93383249,
+			"core": ["related to camels"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to summarize",
+					"explicit": {
+						"vn": ["جَمْل"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to add up, treat as a whole, summarize",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "summarization, summation",
+					"apGloss": "wholesaler",
+					"ppGloss": "sum, summary, résumé, synopsis, compendium"
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"pages": "307–308"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "جَمْل",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَجْمِيل",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَمِّل",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَمَّل",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُجَامَلَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَامِل",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَامَل",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِجْمَال",
+					"role": "vn",
+					"form": 4,
+					"gloss": "summarization, summation",
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجْمِل",
+					"role": "ap",
+					"form": 4,
+					"gloss": "wholesaler",
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجْمَل",
+					"role": "pp",
+					"form": 4,
+					"gloss": "sum, summary, résumé, synopsis, compendium",
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جَمَل",
+					"role": "term",
+					"gloss": "camel",
+					"derivation": "listed",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جَمَّال",
+					"role": "term",
+					"gloss": "camel driver",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "جُمْلَة",
+					"role": "term",
+					"gloss": "whole, group, sentence, clause",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِجْمَالِيّ",
+					"role": "term",
+					"gloss": "comprehensive, general, overall; total amount",
+					"derivation": "listed",
+					"pattern": "اِفْعَالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "جَماَلِيّ",
+					"role": "term",
+					"gloss": "aesthetic",
+					"derivation": "listed",
+					"pattern": "فَعاَلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "جَمِيل",
+					"role": "term",
+					"gloss": "beautiful",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَجْمَل",
+					"role": "term",
+					"gloss": "more beautiful",
+					"derivation": "listed",
+					"pattern": "اَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَجْمِيلِيّ",
+					"role": "term",
+					"gloss": "cosmetic",
+					"derivation": "listed",
+					"pattern": "تَفْعِيلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"كرم": {
+			"slug": "krm",
+			"page": "Appendix:Arabic roots/ك ر م",
+			"revisionId": 93158540,
+			"core": ["Related to nobility"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to be noble",
+					"explicit": {
+						"vn": ["كَرَم", "كَرَامَة"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "absent"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to call (someone) noble",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppGloss": "honored"
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to vie (someone) in generosity; to treat with generosity",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to honor, to make comfortable",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "hospitality, hospitable reception"
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to show one's generous side, to be so kind (على) in behalf of someone",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to show with generosity to each other",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "2",
+						"pages": "459–460"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "4",
+						"pages": "28–29"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "2",
+						"pages": "888–890"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"page": "962–963"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "كَرَم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "كَرَامَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَكْرِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكَرِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكَرَّم",
+					"role": "pp",
+					"form": 2,
+					"gloss": "honored",
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُكَارَمَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكَارِم",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكَارَم",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِكْرَام",
+					"role": "vn",
+					"form": 4,
+					"gloss": "hospitality, hospitable reception",
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكْرِم",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُكْرَم",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَكَرُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَكَرِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَكَرَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَكَارُم",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَكَارِم",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "كَرِيم",
+					"role": "term",
+					"gloss": "noble, generous",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"رسم": {
+			"slug": "rsm",
+			"page": "Appendix:Arabic roots/ر س م",
+			"revisionId": 93157792,
+			"core": ["related to drawing or writing"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to draw, trace; to paint; to describe",
+					"explicit": {
+						"vn": ["رَسْم"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Wehr-3",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "رَسْم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرْسِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَسِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَسَّم",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرَسُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَسِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَسَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِرْتِسَام",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْتَسِم",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْتَسَم",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَسْمِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "رَسَّام",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "رَسْم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَسْمَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَرْسَم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَراسِم",
+					"role": "term",
+					"gloss": "ceremonies; etiquette, protocol; customs",
+					"derivation": "listed",
+					"pattern": "مَفاعِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"طعم": {
+			"slug": "tam",
+			"page": "Appendix:Arabic roots/ط ع م",
+			"revisionId": 93158066,
+			"core": ["related to savour"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to degust",
+					"explicit": {
+						"vn": ["طَعْم"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to inoculate",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to eat with; to inoculate",
+					"explicit": {
+						"vn": ["مُطَاعَمَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to feed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to degust; to be vaccinated",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to eat with each other",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to acquire flavour",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"gloss": "to degust; to ask to feed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "3",
+						"page": "57"
+					}
+				},
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "2",
+						"pages": "44–46"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "1853–1855"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"pages": "774-775"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "طَعْم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَطْعِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطَعِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطَعَّم",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُطَاعَمَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "explicit",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطَاعِم",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطَاعَم",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِطْعَام",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطْعِم",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُطْعَم",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَطَعُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَطَعِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَطَعَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَطَاعُم",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَطَاعِم",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِسْتِطْعَام",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَطْعِم",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَطْعَم",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "طَعْم",
+					"role": "term",
+					"gloss": "taste",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "طُعْم",
+					"role": "term",
+					"gloss": "truncheon for grafting; bait",
+					"derivation": "listed",
+					"pattern": "فُعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "طُعْمَة",
+					"role": "term",
+					"gloss": "dish; bait",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "طَعَام",
+					"role": "term",
+					"gloss": "food",
+					"derivation": "listed",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَطْعَم",
+					"role": "term",
+					"gloss": "eatery",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِطْعَم",
+					"role": "term",
+					"gloss": "someone who eats vehemently",
+					"derivation": "listed",
+					"pattern": "مِفْعَل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "طَعُوم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "masdar", "isim-maful", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "طَعِيم",
+					"role": "term",
+					"gloss": "camel meat that is neither fat nor meagre, so that one tastes both fat and bones when one eats it",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِطْعَام",
+					"role": "term",
+					"gloss": "someone who likes to feed others",
+					"derivation": "listed",
+					"pattern": "مِفْعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-ala"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"قلب": {
+			"slug": "qlb",
+			"page": "Appendix:Arabic roots/ق ل ب",
+			"revisionId": 93158500,
+			"core": ["related to turning, toppling"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["قَلْب"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "2",
+						"pages": "388–392"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "3",
+						"page": "485"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "2",
+						"pages": "796–798"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "2552–2555"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"pages": "917–919"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"pages": "1049–1051"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "قَلْب",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَقْلِيب",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقَلِّب",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقَلَّب",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِقْلَاب",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْلِب",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْلَب",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَقَلُّب",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَقَلِّب",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِنْقِلَاب",
+					"role": "vn",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "اِنْفِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْقَلِب",
+					"role": "ap",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْقَلَب",
+					"role": "pp",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 7
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قَلْب",
+					"role": "term",
+					"gloss": "heart",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قُلَّب",
+					"role": "term",
+					"gloss": "prone to turn",
+					"derivation": "listed",
+					"pattern": "فُعَّل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قَلَّاب",
+					"role": "term",
+					"gloss": "turning much",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "قَلَّابَة",
+					"role": "term",
+					"gloss": "stirring machine",
+					"derivation": "listed",
+					"pattern": "فَعَّالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-ala"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قَلِيب",
+					"role": "term",
+					"gloss": "well",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَقْلَب",
+					"role": "term",
+					"gloss": "dumpsite",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِقْلَب",
+					"role": "term",
+					"gloss": "hoe for earth",
+					"derivation": "listed",
+					"pattern": "مِفْعَل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "قُلْب",
+					"role": "term",
+					"gloss": "of pure stock",
+					"derivation": "listed",
+					"pattern": "فُعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قُلْبَة",
+					"role": "term",
+					"gloss": "redness; purity of stock",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قُلَاب",
+					"role": "term",
+					"gloss": "heart ailment",
+					"derivation": "listed",
+					"pattern": "فُعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قِلَاب",
+					"role": "term",
+					"gloss": "lupus",
+					"derivation": "listed",
+					"pattern": "فِعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"نصف": {
+			"slug": "nsf",
+			"page": "Appendix:Arabic roots/ن ص ف",
+			"revisionId": 93158712,
+			"core": [
+				"Forms terms related to dividing equally",
+				"Forms terms related to dividing fairly or treating justly"
+			],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["نَصْف"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Wehr-3",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "نَصْف",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَنْصِيف",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنَصِّف",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنَصَّف",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُنَاصَفَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنَاصِف",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنَاصَف",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِنْصَاف",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْصِف",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْصَف",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَنَصُّف",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَنَصِّف",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَنَصَّف",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِنْتِصَاف",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْتَصِف",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْتَصَف",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِنْصَاف",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَنْصِف",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَنْصَف",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِنْصَاف",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "نِصْف",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "نَصَف",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "نِصْفِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"نسي": {
+			"slug": "nsy",
+			"page": "Appendix:Arabic roots/ن س ي",
+			"revisionId": 93158701,
+			"core": ["Related to forgetting"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["نَسْي", "نِسْيَان"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "نَسْي",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "نِسْيَان",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "نَسَّاء",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "نَسْيَان",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "نَسْيٌ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "نَسِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"خرج": {
+			"slug": "khrj",
+			"page": "Appendix:Arabic roots/خ ر ج",
+			"revisionId": 93157651,
+			"core": ["Related to going out, exiting"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["خُرُوج"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "خُرُوج",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "خَارِج",
+					"role": "ap",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَخْرُوج",
+					"role": "pp",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "إِخْرَاج",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُخْرِج",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُخْرَج",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَخَرُّج",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَخَرِّج",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَخَرَّج",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَخَارُج",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَخَارِج",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَخَارَج",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِخْرَاج",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَخْرِج",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَخْرَج",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "خارِج",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فاعِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"درب": {
+			"slug": "drb",
+			"page": "Appendix:Arabic roots/د ر ب",
+			"revisionId": 93157710,
+			"core": ["related to training"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to accustom oneself",
+					"explicit": {
+						"vn": ["دَرَب", "دُرْبَة"],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to drill, to train",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to enter the land of the enemy; to go fight the Greeks",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to train, to exercise",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "1",
+						"pages": "428–430"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "2",
+						"page": "19"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"page": "684"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "866–867"
+					}
+				},
+				{
+					"name": "Vollers-Beitr.",
+					"params": {
+						"part": "III",
+						"page": "296–297"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"page": "318"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "دَرَب",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "دُرْبَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَدْرِيب",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَرِّب",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَرَّب",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِدْرَاب",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدْرِب",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدْرَب",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَدَرُّب",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَدَرِّب",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَرِّب",
+					"role": "term",
+					"gloss": "trainer, coach",
+					"derivation": "listed",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "دَرْبُوب",
+					"role": "term",
+					"gloss": "tractable",
+					"derivation": "listed",
+					"pattern": "فَعْلُوب",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"ءكل": {
+			"slug": "akl",
+			"page": "Appendix:Arabic roots/ء ك ل",
+			"revisionId": 93630375,
+			"core": [
+				"related to food and eating",
+				"hence, related to eating away from, corrosion, itching and the like"
+			],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to eat, to consume, to swallow, to devour",
+					"explicit": {
+						"vn": ["أَكْل", "مَأْكَل"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to give something to eat, to feed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to eat together with another, share in another's meal",
+					"explicit": {
+						"vn": ["مُؤَاكَلَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to give something to eat, to feed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to be devoured, to be consumed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to be devoured, to be consumed",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "1",
+						"page": "31"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"pages": "46–47"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"page": "43"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "71–73"
+					}
+				},
+				{
+					"name": "Steingass",
+					"params": {
+						"page": "69"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"page": "27"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "أَكْل",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "مَأْكَل",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "مُؤَاكَلَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أُكْل",
+					"role": "term",
+					"gloss": "food, fruit",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أُكُل",
+					"role": "term",
+					"gloss": "food, fruit",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكَّال",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكُول",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكِيل",
+					"role": "term",
+					"gloss": "who eats much",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكْلَة",
+					"role": "term",
+					"gloss": "a food",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أُكْلَة",
+					"role": "term",
+					"gloss": "bit of food",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكِلَة",
+					"role": "term",
+					"gloss": "a female camel which suffers itching from hair on hair or on her fetus; gangrene",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أُكَال",
+					"role": "term",
+					"gloss": "the state of a female camel which suffers itching from hair or hair on her fetus; cankering, decay",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِكْلَة",
+					"role": "term",
+					"gloss": "manner or state of eating",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أُكُولَة",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَكِيلَة",
+					"role": "term",
+					"gloss": "a sheep or goat set apart to be eaten",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَأْكَل",
+					"role": "term",
+					"gloss": "place or time for eating",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَأْكَلَة",
+					"role": "term",
+					"gloss": "provision; place for eating",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِئْكَلَة",
+					"role": "term",
+					"gloss": "vessel to eat from",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"ذهب": {
+			"slug": "dhhb",
+			"page": "Appendix:Arabic roots/ذ ه ب",
+			"revisionId": 93157761,
+			"core": ["related to going", "related to gold"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to go, to leave",
+					"explicit": {
+						"vn": ["ذَهَاب"],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "journey, departure",
+					"apGloss": "going"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to gild, gold-plate",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to cause to go away, make disappear",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "2",
+						"page": "97"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"page": "785"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "ذَهَاب",
+					"role": "vn",
+					"form": 1,
+					"gloss": "journey, departure",
+					"derivation": "explicit",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَذْهِيب",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُذَهِّب",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُذَهَّب",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِذْهَاب",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُذْهِب",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُذْهَب",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَذْهَب",
+					"role": "term",
+					"gloss": "sect, doctrine, way",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَذَاهِب",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفَاعِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَذْهَبَ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعَلَ",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَمَذْهَبَ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "تَمَفْعَلَ",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ذَهَب",
+					"role": "term",
+					"gloss": "gold",
+					"derivation": "listed",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ذَهَبِيّ",
+					"role": "term",
+					"gloss": "golden",
+					"derivation": "listed",
+					"pattern": "فَعَلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَذْهَبِيّ",
+					"role": "term",
+					"gloss": "sectarian, denominational",
+					"derivation": "listed",
+					"pattern": "مَفْعَلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَذْهَبِيّة",
+					"role": "term",
+					"gloss": "sectarianism",
+					"derivation": "listed",
+					"pattern": "مَفْعَلِيّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"سمع": {
+			"slug": "smaa",
+			"page": "Appendix:Arabic roots/س م ع",
+			"revisionId": 93157908,
+			"core": ["related to hearing"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["سَمْع", "سَمَاع"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "سَمْع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمَاع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَامِع",
+					"role": "ap",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَسْمُوع",
+					"role": "pp",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَسْمِيع",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسَمِّع",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسَمَّع",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِسْمَاع",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْمِع",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْمَع",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَسَمُّع",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَسَمِّع",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَسَمَّع",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَسَامُع",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَسَامِع",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَسَامَع",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِمَاع",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَمِع",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَمَع",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمَاعِ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَالِ",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمْع",
+					"role": "term",
+					"gloss": "hearing",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سُمْعَة",
+					"role": "term",
+					"gloss": "reputation",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمَّاعَة",
+					"role": "term",
+					"gloss": "stethoscope; speaker; headphone; earpiece",
+					"derivation": "listed",
+					"pattern": "فَعَّالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-ala"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمِيع",
+					"role": "term",
+					"gloss": "the All-Hearing (of God)",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "سَمْعِيّ",
+					"role": "term",
+					"gloss": "auditory; of hearing",
+					"derivation": "listed",
+					"pattern": "فَعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "سَمَاعِيّ",
+					"role": "term",
+					"gloss": "of hearing",
+					"derivation": "listed",
+					"pattern": "فَعَالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"قعد": {
+			"slug": "qad",
+			"page": "Appendix:Arabic roots/ق ع د",
+			"revisionId": 96159804,
+			"core": ["related to sitting"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to sit",
+					"explicit": {
+						"vn": ["قُعُود", "مَقْعَد"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to retire",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "regular"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to sit on",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "قُعُود",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَقْعَد",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِقْعَاد",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْعِد",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْعَد",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَقَاعُد",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَقَاعِد",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَقَاعَد",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِنْقِعَاد",
+					"role": "vn",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "اِنْفِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْقَعِد",
+					"role": "ap",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْقَعَد",
+					"role": "pp",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 7
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِقْتِعَاد",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْتَعِد",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُقْتَعَد",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "قَاعِدَة",
+					"role": "term",
+					"gloss": "base",
+					"derivation": "listed",
+					"pattern": "فَاعِلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-fail", "masdar"],
+						"verbForm": 1
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَقْعَد",
+					"role": "term",
+					"gloss": "seat",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"صنع": {
+			"slug": "sna",
+			"page": "Appendix:Arabic roots/ص ن ع",
+			"revisionId": 93158025,
+			"core": ["related to building and designing"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to produce, manufacture, stage, design",
+					"explicit": {
+						"vn": ["صَنْع", "صُنْع", "صَنِيع"],
+						"ap": [],
+						"pp": []
+					},
+					"apGloss": "maker, producer, manufacturer, creator, artisan, worker, servant",
+					"ppGloss": "product, produce"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to manufacture, process, industrialize",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "fabrication, working, treating, industrialization"
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to cooperate, flatter, bribe",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to pretend, speak or write in a stilted way, become industrialized",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "hypocrisy, dissimulation, dissemblement, affectedness, affectation, mannerism",
+					"apGloss": "affected, stilted, mannered, industrialized"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to have something produced, to commission, manufacture, pretend, invent, use",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "production, making",
+					"ppGloss": "artificial, synthetic, affected, simulated, imitated, sham, bogus, phony"
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"gloss": "to have someone make something",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Wehr-4",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "صَنْع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صُنْع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنِيع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَصْنِيع",
+					"role": "vn",
+					"form": 2,
+					"gloss": "fabrication, working, treating, industrialization",
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُصَنِّع",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُصَنَّع",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُصَانَعَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُصَانِع",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُصَانَع",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَصَنُّع",
+					"role": "vn",
+					"form": 5,
+					"gloss": "hypocrisy, dissimulation, dissemblement, affectedness, affectation, mannerism",
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَصَنِّع",
+					"role": "ap",
+					"form": 5,
+					"gloss": "affected, stilted, mannered, industrialized",
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَصَنَّع",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِصْنَاع",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَصْنِع",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَصْنَع",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنْعِيّ",
+					"role": "term",
+					"gloss": "artificial, synthetic",
+					"derivation": "listed",
+					"pattern": "فَعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "صَنْعَة",
+					"role": "term",
+					"gloss": "work, workmanship, manufacture, art, technical or artistic skill, business, trade, occupation, profession",
+					"derivation": "listed",
+					"pattern": "فَعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنَاع",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صِنَاعَة",
+					"role": "term",
+					"gloss": "art, skill, occupation, profession, manufacture, industry",
+					"derivation": "listed",
+					"pattern": "فِعَالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنَائِع",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "فَعَائِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنَائِعِيّ",
+					"role": "term",
+					"gloss": "artificial, synthetic, imitation, workmanlike, handicraft (attributive), industrial; artisan, craftsman",
+					"derivation": "listed",
+					"pattern": "فَعَائِلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "صِنَاعِيّ",
+					"role": "term",
+					"gloss": "artificial, synthetic, imitation, workmanlike, handicraft (attributive), industrial",
+					"derivation": "listed",
+					"pattern": "فِعَالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "صَنِيعَة",
+					"role": "term",
+					"gloss": "action, deed, benefit, favor, establishment",
+					"derivation": "listed",
+					"pattern": "فَعِيلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنَائِع",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "فَعَائِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَصْنَع",
+					"role": "term",
+					"gloss": "factory, mill, establishment",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَصَانِع",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "مَفَاعِل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَصْنَعِيَّة",
+					"role": "term",
+					"gloss": "wages",
+					"derivation": "listed",
+					"pattern": "مَفْعَلِيَّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِصْطِنَاعِيّ",
+					"role": "term",
+					"gloss": "artificial, synthetic, imitation",
+					"derivation": "listed",
+					"pattern": "اِفْتِعَالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "صَنْعَاء",
+					"role": "term",
+					"gloss": "Sanaa",
+					"derivation": "listed",
+					"pattern": "فَعْلَاء",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "صَنْعَائِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْلَائِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "صَنْعَانِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعْلَانِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"فهم": {
+			"slug": "fhm",
+			"page": "Appendix:Arabic roots/ف ه م",
+			"revisionId": 93158395,
+			"core": ["Related to understanding"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to understand",
+					"explicit": {
+						"vn": ["فَهْم"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to cause to understand",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to cause to understand",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "فَهْم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "فَاهِم",
+					"role": "ap",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَفْهُوم",
+					"role": "pp",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَفْهِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُفَهِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُفَهَّم",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِفْهَام",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُفْهِم",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُفْهَم",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَفَهُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَفَهِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَفَهَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَفَاهُم",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَفَاهِم",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَفَاهَم",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِفْهَام",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَفْهِم",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَفْهَم",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِفْهَامِيّ",
+					"role": "term",
+					"gloss": "interrogative",
+					"derivation": "listed",
+					"pattern": "اِسْتِفْعَالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عَلَامَةُ ٱسْتِفْهَام",
+					"role": "term",
+					"gloss": "question mark",
+					"derivation": "listed",
+					"pattern": "عَلَامَةُاسْتِفْعَال",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "فَهْم",
+					"role": "term",
+					"gloss": "understanding",
+					"derivation": "listed",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "فُهُوم",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "فُعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَفْهَام",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "اَفْعَال",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَفْهُوم",
+					"role": "term",
+					"gloss": "concept",
+					"derivation": "listed",
+					"pattern": "مَفْعُول",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-maful"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "فَهِم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعِل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "isim-jamid", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "فَهَّامَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَّالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-ala"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "فَهِيم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"شرب": {
+			"slug": "shrb",
+			"page": "Appendix:Arabic roots/ش ر ب",
+			"revisionId": 93157938,
+			"core": ["forms words relating to drinking, sipping"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "تَشْرِيب",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُشَرِّب",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُشَرَّب",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَشَرُّب",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَشَرِّب",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَشَرَّب",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَشْرَب",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِشْرَبَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مِفْعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "شَرَاب",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"ضرب": {
+			"slug": "dhrb",
+			"page": "Appendix:Arabic roots/ض ر ب",
+			"revisionId": 93158042,
+			"core": ["related to beating"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "3",
+						"pages": "11–13"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "2",
+						"pages": "16–19"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"pages": "746–749"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "ضَرْبَة",
+					"role": "term",
+					"gloss": "single act of beating",
+					"derivation": "listed",
+					"pattern": "فَعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ضَرِيبَة",
+					"role": "term",
+					"gloss": "tax",
+					"derivation": "listed",
+					"pattern": "فَعِيلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَضْرِب",
+					"role": "term",
+					"gloss": "place where something is beaten",
+					"derivation": "listed",
+					"pattern": "مَفْعِل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِضْرَب",
+					"role": "term",
+					"gloss": "instrument wherewith something is beaten",
+					"derivation": "listed",
+					"pattern": "مِفْعَل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مِضْرَاب",
+					"role": "term",
+					"gloss": "instrument wherewith something is beaten",
+					"derivation": "listed",
+					"pattern": "مِفْعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-ala"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "ضَرِيب",
+					"role": "term",
+					"gloss": "similar",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"دفع": {
+			"slug": "dfa",
+			"page": "Appendix:Arabic roots/د ف ع",
+			"revisionId": 93157725,
+			"core": ["related to pushing back or forth"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to push; to repel; to pay",
+					"explicit": {
+						"vn": ["دَفْع"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to drive, to compel",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to strive to repel; to defend from",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to press forward, to become impelled or repelled",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to strive to repel each other, to push one another",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"gloss": "to press forward, to become impelled or repelled",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "1",
+						"pages": "448–450"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"page": "41"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"pages": "712–714"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "890–892"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"pages": "329–330"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "دَفْع",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَدْفِيع",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَفِّع",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَفَّع",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُدَافَعَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَافِع",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُدَافَع",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَدَفُّع",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَدَفِّع",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَدَافُع",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَدَافِع",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِنْدِفَاع",
+					"role": "vn",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "اِنْفِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْدَفِع",
+					"role": "ap",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْدَفَع",
+					"role": "pp",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 7
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "دَفْعَة",
+					"role": "term",
+					"gloss": "push, single impulsion",
+					"derivation": "listed",
+					"pattern": "فَعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "دُفْعَة",
+					"role": "term",
+					"gloss": "burst, what comes pushed forth at once",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِدْفَع",
+					"role": "term",
+					"gloss": "cannon",
+					"derivation": "listed",
+					"pattern": "مِفْعَل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَدْفَع",
+					"role": "term",
+					"gloss": "watercourse",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "دُفَّاع",
+					"role": "term",
+					"gloss": "main portion of water that pushes forth with a torrent",
+					"derivation": "listed",
+					"pattern": "فُعَّال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "دَفَّاع",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "دَفُوع",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["mubalaghah", "masdar", "isim-maful", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِدْفَع",
+					"role": "term",
+					"gloss": "who or what propels or impels",
+					"derivation": "listed",
+					"pattern": "مِفْعَل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-ala"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"ربح": {
+			"slug": "rbh",
+			"page": "Appendix:Arabic roots/ر ب ح",
+			"revisionId": 93157758,
+			"core": ["forms words relating to gain, profit, success, victory"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["رِبْح", "رَبَح", "رَبَاح", "رَبَاحَة", "مَرْبَح"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": ["مُرَابَحَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "regular"
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "رِبْح",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فِعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَبَح",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَبَاح",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَبَاحَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَرْبَح",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَابِح",
+					"role": "ap",
+					"form": 1,
+					"derivation": "regular",
+					"pattern": "فَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 1
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَرْبِيح",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَبِّح",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَبَّح",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُرَابَحَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "explicit",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَابِح",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرَابَح",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِرْبَاح",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْبِح",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُرْبَح",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرَبُّح",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَبِّح",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَبَّح",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَرَابُح",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَابِح",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَرَابَح",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَرْبَح",
+					"role": "term",
+					"gloss": "more winning, more gaining",
+					"derivation": "listed",
+					"pattern": "اَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مَرْبَح",
+					"role": "term",
+					"gloss": "gain",
+					"derivation": "listed",
+					"pattern": "مَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"عقد": {
+			"slug": "aqd",
+			"page": "Appendix:Arabic roots/ع ق د",
+			"revisionId": 93158268,
+			"core": ["related to knotting or bringing together", "related to believing"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to knot, tie, contract, come together, convene",
+					"explicit": {
+						"vn": ["عَقْد"],
+						"ap": [],
+						"pp": []
+					},
+					"apGloss": "legally competent to enter a contract",
+					"ppGloss": "knit, knotted; joined, interlocking, arched, vaulted, curdled"
+				},
+				{
+					"key": "I2",
+					"form": 1,
+					"gloss": "to have an impediment",
+					"explicit": {
+						"vn": ["عَقَد"],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to knot, tie, pile up, cluster, complicate",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "complication, entanglement, involvement, intricacy, complexity, confusion",
+					"ppGloss": "knotted, gnarled, thickened, complicated, snarled, involved, confused"
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to contract with",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to congeal, coagulate, thicken",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to be knit or knotted together, be intricate or complicated, congeal, coagulate, thicken",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "complexity, intricacy",
+					"ppPresence": "absent"
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to be interlinked, to make a contract, reach agreement",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "conclusion of a contract, contractual obligation; contract, treaty",
+					"apGloss": "under contract",
+					"ppPresence": "regular"
+				},
+				{
+					"key": "VII",
+					"form": 7,
+					"gloss": "to be knit or knotted together, entangled, to become contracted, to congeal, coagulate, thicken, to amass, to be concluded or effected, to be assembled",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "meeting, session"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to firmly believe",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "belief, faith, trust, confidence, conviction; creed, doctrine",
+					"ppGloss": "believed; article of faith, creed, doctrine, dogma, conviction, belief, opinion"
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"gloss": "to desire to copulate",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "2",
+						"pages": "147–151"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "3",
+						"pages": "191–193"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "2",
+						"pages": "311–314"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "2104–2107"
+					}
+				},
+				{
+					"name": "Steingass",
+					"params": {
+						"pages": "711–712"
+					}
+				},
+				{
+					"name": "Wahrmund",
+					"params": {
+						"volume": "2",
+						"pages": "283–284"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"pages": "734–736"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"pages": "858–860"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "عَقْد",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَقَد",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَعْقِيد",
+					"role": "vn",
+					"form": 2,
+					"gloss": "complication, entanglement, involvement, intricacy, complexity, confusion",
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَقِّد",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَقَّد",
+					"role": "pp",
+					"form": 2,
+					"gloss": "knotted, gnarled, thickened, complicated, snarled, involved, confused",
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُعَاقَدَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَاقِد",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَاقَد",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِعْقَاد",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعْقِد",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعْقَد",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَعَقُّد",
+					"role": "vn",
+					"form": 5,
+					"gloss": "complexity, intricacy",
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَعَقِّد",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "تَعَاقُد",
+					"role": "vn",
+					"form": 6,
+					"gloss": "conclusion of a contract, contractual obligation; contract, treaty",
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَعَاقِد",
+					"role": "ap",
+					"form": 6,
+					"gloss": "under contract",
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَعَاقَد",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِنْعِقَاد",
+					"role": "vn",
+					"form": 7,
+					"gloss": "meeting, session",
+					"derivation": "regular",
+					"pattern": "اِنْفِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْعَقِد",
+					"role": "ap",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 7
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُنْعَقَد",
+					"role": "pp",
+					"form": 7,
+					"derivation": "regular",
+					"pattern": "مُنْفَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 7
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِعْتِقَاد",
+					"role": "vn",
+					"form": 8,
+					"gloss": "belief, faith, trust, confidence, conviction; creed, doctrine",
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعْتَقِد",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعْتَقَد",
+					"role": "pp",
+					"form": 8,
+					"gloss": "believed; article of faith, creed, doctrine, dogma, conviction, belief, opinion",
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِعْقَاد",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَعْقِد",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَعْقَد",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عِقْد",
+					"role": "term",
+					"gloss": "necklace",
+					"derivation": "listed",
+					"pattern": "فِعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عُقُود",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "فُعُول",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عُقْدَة",
+					"role": "term",
+					"gloss": "knot, inch, joint, splice, node, nodule, problem, riddle",
+					"derivation": "listed",
+					"pattern": "فُعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عُقَد",
+					"role": "term",
+					"derivation": "listed",
+					"note": "bentuk jamak yang tercantum di Wiktionary",
+					"pattern": "فُعَل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَقَّاد",
+					"role": "term",
+					"gloss": "producer of cords, braids, and tassels",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عِقَادَة",
+					"role": "term",
+					"gloss": "manufacture of cords, braids, tassels",
+					"derivation": "listed",
+					"pattern": "فِعَالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَقِيد",
+					"role": "term",
+					"gloss": "party to a contract, colonel, lieutenant; inspissated, thickened",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَقِيدَة",
+					"role": "term",
+					"gloss": "creed, doctrine, dogma, belief, conviction",
+					"derivation": "listed",
+					"pattern": "فَعِيلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عَقَدِيّ",
+					"role": "term",
+					"gloss": "dogmatic, pertaining to doctrine",
+					"derivation": "listed",
+					"pattern": "فَعَلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عَقِيدِيَّة",
+					"role": "term",
+					"gloss": "dogmatism, devotion to doctrine",
+					"derivation": "listed",
+					"pattern": "فَعِيلِيَّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عَقَائِدِيّ",
+					"role": "term",
+					"gloss": "dogmatic, ideological",
+					"derivation": "listed",
+					"pattern": "فَعَائِلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عَقَائِدِيَّة",
+					"role": "term",
+					"gloss": "dogmatism",
+					"derivation": "listed",
+					"pattern": "فَعَائِلِيَّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَعْقِد",
+					"role": "term",
+					"gloss": "place where something is knotted, junction, joint, seam",
+					"derivation": "listed",
+					"pattern": "مَفْعِل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَعْقَد",
+					"role": "term",
+					"gloss": "knottier, more complicated or difficult",
+					"derivation": "listed",
+					"pattern": "اَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَعَاقُدِيّ",
+					"role": "term",
+					"gloss": "contract (in compounds)",
+					"derivation": "listed",
+					"pattern": "تَفَاعُلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِعْتِقادِيّ",
+					"role": "term",
+					"gloss": "dogmatic; dogmatist",
+					"derivation": "listed",
+					"pattern": "اِفْتِعالِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "اِعْتِقَادِيَّة",
+					"role": "term",
+					"gloss": "dogmatism",
+					"derivation": "listed",
+					"pattern": "اِفْتِعَالِيَّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُعَاقِد",
+					"role": "term",
+					"gloss": "party in a contract",
+					"derivation": "listed",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عَقَّاد",
+					"role": "term",
+					"gloss": "notary; cord merchant",
+					"derivation": "listed",
+					"pattern": "فَعَّال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["mubalaghah"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "عُنْقُود",
+					"role": "term",
+					"gloss": "raceme, bunch of grapes",
+					"derivation": "listed",
+					"pattern": "فُنْعُول",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "عِنْقَاد",
+					"role": "term",
+					"gloss": "raceme, bunch of grapes",
+					"derivation": "listed",
+					"pattern": "فِنْعَال",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "يَعْقِيد",
+					"role": "term",
+					"gloss": "thickened honey",
+					"derivation": "listed",
+					"pattern": "يَفْعِيل",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"حكم": {
+			"slug": "hkm",
+			"page": "Appendix:Arabic roots/ح ك م",
+			"revisionId": 93157619,
+			"core": ["related to judging, wisdom, or ruling"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to judge, sentence, adjudge, govern, command, decide",
+					"explicit": {
+						"vn": ["حُكْم", "حُكُومَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I2",
+					"form": 1,
+					"gloss": "to restrain, to bridle",
+					"explicit": {
+						"vn": ["حَكْم"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I3",
+					"form": 1,
+					"explicit": {
+						"vn": ["حِكْمَة"],
+						"ap": [],
+						"pp": []
+					},
+					"apPresence": "absent"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to appoint as ruler",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"gloss": "to prosecute, interrogate, put on trial",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"gloss": "to tighten, to clench, (in a bysense, and so translatable) to consolidate, to increase in strength; to get hold of, to seize, to bring or maintain under control, to grab tightly on ; to master, to know well or to be proficient in, to be able in",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to have one's own way, pass judgement, dominate",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"gloss": "to bring one another before a judge",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to act according to one's own judgment",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"gloss": "to be strong, become stronger, become ingrained",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Dozy",
+					"params": {
+						"volume": "1",
+						"pages": "309–311"
+					}
+				},
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"pages": "411–412"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"pages": "470–472"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "616–618"
+					}
+				},
+				{
+					"name": "Steingass",
+					"params": {
+						"pages": "290–291"
+					}
+				},
+				{
+					"name": "Wahrmund",
+					"params": {
+						"volume": "1",
+						"pages": "534–535"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"page": "228–231"
+					}
+				},
+				{
+					"name": "Wehr-5-de",
+					"params": {
+						"page": "280–284"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "حُكْم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حُكُومَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فُعُولَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حَكْم",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فَعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حِكْمَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"pattern": "فِعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَحْكِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحَكِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحَكَّم",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُحَاكَمَة",
+					"role": "vn",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَلَة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحَاكِم",
+					"role": "ap",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 3
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحَاكَم",
+					"role": "pp",
+					"form": 3,
+					"derivation": "regular",
+					"pattern": "مُفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 3
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِحْكَام",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحْكِم",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحْكَم",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَحَكُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَحَكِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَحَكَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَحَاكُم",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَحَاكِم",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَحَاكَم",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِحْتِكَام",
+					"role": "vn",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "اِفْتِعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحْتَكِم",
+					"role": "ap",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 8
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُحْتَكَم",
+					"role": "pp",
+					"form": 8,
+					"derivation": "regular",
+					"pattern": "مُفْتَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 8
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِحْكَام",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَحْكِم",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَحْكَم",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حُكْمِيّ",
+					"role": "term",
+					"gloss": "legal",
+					"derivation": "listed",
+					"pattern": "فُعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "حَكَم",
+					"role": "term",
+					"gloss": "arbiter",
+					"derivation": "listed",
+					"pattern": "فَعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حِكْمَة",
+					"role": "term",
+					"gloss": "wisdom, aphorism",
+					"derivation": "listed",
+					"pattern": "فِعْلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حِكْمِيّ",
+					"role": "term",
+					"gloss": "aphoristic",
+					"derivation": "listed",
+					"pattern": "فِعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "حَكِيم",
+					"role": "term",
+					"gloss": "wise",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَحْكَم",
+					"role": "term",
+					"gloss": "wiser",
+					"derivation": "listed",
+					"pattern": "اَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حُكُومَة",
+					"role": "term",
+					"gloss": "government",
+					"derivation": "listed",
+					"pattern": "فُعُولَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حُكُومِيّ",
+					"role": "term",
+					"gloss": "governmental",
+					"derivation": "listed",
+					"pattern": "فُعُولِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مَحْكَمَة",
+					"role": "term",
+					"gloss": "court",
+					"derivation": "listed",
+					"pattern": "مَفْعَلَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-makan-zaman", "masdar"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "حَاكِمِيَّة",
+					"role": "term",
+					"gloss": "sovereignty, jurisdiction",
+					"derivation": "listed",
+					"pattern": "فَاعِلِيَّة",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"رءس": {
+			"slug": "ras",
+			"page": "Appendix:Arabic roots/ر ء س",
+			"revisionId": 93157760,
+			"core": ["related to the head"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to be in charge of, to preside over",
+					"explicit": {
+						"vn": ["رِئَاسَة"],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "leadership, management, presidency, supervision",
+					"apGloss": "being in charge, presiding over",
+					"ppGloss": "subordinate"
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"gloss": "to appoint as chief",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to be in charge of, to preside over",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"vnGloss": "management, chairmanship"
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"gloss": "to be or become the chief",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					},
+					"ppPresence": "absent"
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "رِئَاسَة",
+					"role": "vn",
+					"form": 1,
+					"gloss": "leadership, management, presidency, supervision",
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "رَأْس",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَأْسِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَئِيس",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رَئِيسِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "رِئَاسِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"جسم": {
+			"slug": "jsm",
+			"page": "Appendix:Arabic roots/ج س م",
+			"revisionId": 93158983,
+			"core": ["related to giving form or size to"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"gloss": "to enlarge",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"gloss": "to become corporeal; to take form; to grow larger",
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Wehr-3",
+					"params": {}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "تَجْسِيم",
+					"role": "vn",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "تَفْعِيل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَسِّم",
+					"role": "ap",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 2
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَسَّم",
+					"role": "pp",
+					"form": 2,
+					"derivation": "regular",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَجَسُّم",
+					"role": "vn",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "تَفَعُّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَجَسِّم",
+					"role": "ap",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعِّل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 5
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَجَسَّم",
+					"role": "pp",
+					"form": 5,
+					"derivation": "regular",
+					"pattern": "مُتَفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 5
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جَسَامَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعَالَة",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جِسْم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعْل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جُسْمَان",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فُعْلَان",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جُسَيْم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فُعَيْل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["tashghir"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُجَسَّم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مُفَعَّل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 2
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مُجَسَّمَة",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "مُفَعَّلَة",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَجْسَم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "اَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-tafdil", "sifah-musyabbahah"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جَسِيم",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فَعِيل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["sifah-musyabbahah", "mubalaghah", "isim-maful", "masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "جِسْمِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعْلِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "جِسْمَانِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعْلَانِيّ",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-mansub"]
+					},
+					"needsReview": false
+				}
+			]
+		},
+		"شعر": {
+			"slug": "shar",
+			"page": "Appendix:Arabic roots/ش ع ر",
+			"revisionId": 93157953,
+			"core": ["Related to knowledge, awareness, or hair"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [],
+			"branches": [
+				{
+					"lemma": "إِشْعَار",
+					"role": "vn",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "اِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُشْعِر",
+					"role": "ap",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 4
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُشْعَر",
+					"role": "pp",
+					"form": 4,
+					"derivation": "regular",
+					"pattern": "مُفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 4
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَشَاعُر",
+					"role": "vn",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "تَفَاعُل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَشَاعِر",
+					"role": "ap",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 6
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُتَشَاعَر",
+					"role": "pp",
+					"form": 6,
+					"derivation": "regular",
+					"pattern": "مُتَفَاعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 6
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "اِسْتِشْعَار",
+					"role": "vn",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "اِسْتِفْعَال",
+					"classification": {
+						"status": "unik",
+						"kinds": ["masdar"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَشْعِر",
+					"role": "ap",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعِل",
+					"classification": {
+						"status": "unik",
+						"kinds": ["isim-fail"],
+						"verbForm": 10
+					},
+					"needsReview": false
+				},
+				{
+					"lemma": "مُسْتَشْعَر",
+					"role": "pp",
+					"form": 10,
+					"derivation": "regular",
+					"pattern": "مُسْتَفْعَل",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["isim-maful", "masdar", "isim-makan-zaman"],
+						"verbForm": 10
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "شِعَار",
+					"role": "term",
+					"derivation": "listed",
+					"pattern": "فِعَال",
+					"classification": {
+						"status": "ambigu",
+						"kinds": ["masdar", "isim-jamid"]
+					},
+					"needsReview": true
+				}
+			]
+		},
+		"ءمر": {
+			"slug": "amr",
+			"page": "Appendix:Arabic roots/ء م ر",
+			"revisionId": 93157155,
+			"core": ["related to commanding or instructing"],
+			"verbForms": [
+				{
+					"key": "I",
+					"form": 1,
+					"explicit": {
+						"vn": ["أَمْر"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I2",
+					"form": 1,
+					"explicit": {
+						"vn": ["أَمْر", "إِمَارَة", "إِمْرَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I3",
+					"form": 1,
+					"explicit": {
+						"vn": ["أَمَارَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "I4",
+					"form": 1,
+					"explicit": {
+						"vn": ["أَمْر", "أَمَرة", "إمَارَة"],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "II",
+					"form": 2,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "III",
+					"form": 3,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "IV",
+					"form": 4,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "V",
+					"form": 5,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VI",
+					"form": 6,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "VIII",
+					"form": 8,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				},
+				{
+					"key": "X",
+					"form": 10,
+					"explicit": {
+						"vn": [],
+						"ap": [],
+						"pp": []
+					}
+				}
+			],
+			"references": [
+				{
+					"name": "Freytag",
+					"params": {
+						"volume": "1",
+						"pages": "58a–59b"
+					}
+				},
+				{
+					"name": "Kazimirski",
+					"params": {
+						"volume": "1",
+						"pages": "53a–55b"
+					}
+				},
+				{
+					"name": "Lane",
+					"params": {
+						"pages": "95b–99a"
+					}
+				},
+				{
+					"name": "Steingass",
+					"params": {
+						"pages": "76b–77a"
+					}
+				},
+				{
+					"name": "Wehr-4",
+					"params": {
+						"pages": "33a–34b"
+					}
+				}
+			],
+			"branches": [
+				{
+					"lemma": "أَمْر",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أَمْر",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "إِمَارَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "إِمْرَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أَمَارَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أَمْر",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أَمَرة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "إمَارَة",
+					"role": "vn",
+					"form": 1,
+					"derivation": "explicit",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true,
+					"note": "akar lemah: pola dan jenis diisi manual"
+				},
+				{
+					"lemma": "أَمِير",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمِيرَة",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمِيرِيّ",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إمْرَة",
+					"role": "term",
+					"gloss": "command, power",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِمَارَة",
+					"role": "term",
+					"gloss": "the state of someone being a commander (أَمِير)",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمَّار",
+					"role": "term",
+					"gloss": "always demanding, wont to command",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تَأْمُور",
+					"role": "term",
+					"gloss": "soul; pericardium",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "إِمْر",
+					"role": "term",
+					"gloss": "afflictive",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "مِئْمَر",
+					"role": "term",
+					"gloss": "counsel, advice",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمَر",
+					"role": "term",
+					"gloss": "stones",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمَار",
+					"role": "term",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "أَمَارَة",
+					"role": "term",
+					"gloss": "a mark to show the way; sign",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				},
+				{
+					"lemma": "تُؤْمُور",
+					"role": "term",
+					"gloss": "a sign of piled stones to show the way in the desert",
+					"derivation": "listed",
+					"note": "akar lemah: pola dan jenis diisi manual",
+					"classification": {
+						"status": "tidak-dikenal",
+						"kinds": []
+					},
+					"needsReview": true
+				}
+			]
 		}
 	}
 }

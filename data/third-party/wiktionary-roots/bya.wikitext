@@ -1,0 +1,25 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|Related to {{l|en|selling|gloss=to agree to transfer goods or provide services}}}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+|I-vn-head=بَيْع, مَبِيع
+|III=+
+|IV=+
+|VI=+
+|VII=+
+|VIII=+
+}}
+
+; Nouns
+* {{l|ar|بَيْعَة}}
+* {{l|ar|بَيَّاع|t=salesman}}
+
+===References===
+{{R:ar:Wehr-4|باع (بيع)}}

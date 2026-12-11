@@ -8,7 +8,7 @@ import { wiktionaryRootTitle } from '#lib/domain/roots/pilot-roots.js';
 import type { RootQuote, RootSourceRef } from '#lib/domain/roots/types.js';
 
 /**
- * Revision of each stored Wiktionary appendix page, pilot, KA-05 waves 1 to 3, DZ-03 (see manifest.json;
+ * Revision of each stored Wiktionary appendix page, pilot, KA-05 waves 1 to 4, DZ-03 (see manifest.json;
  * the spec compares). Roots of waves 2 and 3 without an appendix page have no entry here.
  */
 export const WIKTIONARY_REVISIONS = {
@@ -110,7 +110,37 @@ export const WIKTIONARY_REVISIONS = {
 	hsb: 95868626,
 	zlm: 93158088,
 	mlk: 93158642,
-	qdr: 93760393
+	qdr: 93760393,
+	rkb: 93157816,
+	bya: 93158940,
+	abd: 93158092,
+	thwb: 93158968,
+	swr: 93158030,
+	jml: 93383249,
+	krm: 93158540,
+	rsm: 93157792,
+	tam: 93158066,
+	qlb: 93158500,
+	nsf: 93158712,
+	nsy: 93158701,
+	khrj: 93157651,
+	drb: 93157710,
+	akl: 93630375,
+	dhhb: 93157761,
+	smaa: 93157908,
+	qad: 96159804,
+	sna: 93158025,
+	fhm: 93158395,
+	shrb: 93157938,
+	dhrb: 93158042,
+	dfa: 93157725,
+	rbh: 93157758,
+	aqd: 93158268,
+	hkm: 93157619,
+	ras: 93157760,
+	jsm: 93158983,
+	shar: 93157953,
+	amr: 93157155
 } as const;
 
 /**

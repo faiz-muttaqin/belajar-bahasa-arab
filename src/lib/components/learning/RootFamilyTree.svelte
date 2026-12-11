@@ -192,8 +192,9 @@
 									<p
 										class="max-w-[70ch] rounded-lg bg-accent p-2 text-sm text-pretty text-accent-foreground"
 									>
-										Kata ini termasuk Asmaul Husna atau muncul dalam bacaan shalat. Penjelasan
-										keagamaannya menunggu tinjauan ustadz; halaman ini hanya menjelaskan bahasanya.
+										Kata ini berkaitan dengan istilah keagamaan, misalnya nama Allah, bacaan shalat,
+										ibadah, atau keyakinan. Penjelasan keagamaannya menunggu tinjauan ustadz;
+										halaman ini hanya menjelaskan bahasanya.
 									</p>
 								{/if}
 								<details>

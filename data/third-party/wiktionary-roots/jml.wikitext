@@ -1,0 +1,68 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Etymology===
+Probably from {{l|ar|جَمَل|t=camel}} in senses of “carrying together” as well as anything amene or polite, since the view of the camel in Arabic societies was definitely contrary to that espoused by Europeans, in which {{cog|de|Kamel}} was a term of abuse, though there are also extensions from {{ar-root|ج م م|nocat=1}} in either sense, given that {{cog|akk|gamālum}} means “to do a favour”, “to oblige”, “to perform”, as {{cog|he|גָּמַל|tr=gāmál}}, and the sense of summing up is also popular in {{ar-root|ج م ع|nocat=1}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[camel]]s}}
+
+====Derived terms====
+* {{l|ar|جَمَل|t=camel}}
+* {{l|ar|جَمَّال|t=camel driver|pos={{ar-occupational noun|nocat=1|lc=1}}}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[summing]], [[total]]}}
+
+====Derived terms====
+{{ar-verb forms
+|a|I=to summarize
+|I-vn-head=جَمْل
+|II=+
+|III=+
+|IV=to add up, treat as a whole, summarize
+|IV-vn=summarization, summation
+|IV-ap=wholesaler
+|IV-pp=sum, summary, résumé, synopsis, compendium
+}}
+* {{l|ar|جُمْلَة|t=whole, group, sentence, clause}}
+* {{l|ar|إِجْمَالِيّ|t=comprehensive, general, overall; total amount}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[beauty]]}}
+
+====Derived terms====
+;Verbs and verb derivatives
+{{ar-verb forms
+|u|I=to be beautiful, proper
+|I-vn-head=جَمَال|I-vn=beauty
+|I-ap=-
+|II=to make beautiful
+|II-vn=beautification, embellishment, cosmetics
+|III=to be polite to
+|III-vn-head=مُجَامَلَة
+|III-vn=courtesy, civility, flattery
+|IV=to act nicely
+|IV-pp=-<!-- Wehr doesn't show an object (ه), so intransitive, and probably has no passive -->
+|V=to make oneself pretty
+|V-pp=-<!-- intransitive, so probably has no passive -->
+|VI=to be courteous to each other
+|VI-pp=-<!-- intransitive, so probably has no passive -->
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|جَماَلِيّ|t=aesthetic}}
+* {{l|ar|جَمِيل|t=beautiful}}
+** {{l|ar|أَجْمَل|t=more beautiful}}
+* {{l|ar|تَجْمِيلِيّ|t=cosmetic}}
+
+===References===
+* {{R:xaa:ELA|II|pages=284–285}}
+* {{R:ar:Freytag|volume=1|pages=307–308}}
+* {{R:ar:Wehr-4|جمل}}

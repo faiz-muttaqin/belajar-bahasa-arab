@@ -1,0 +1,71 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to knotting or bringing together
+# related to believing
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|a|I=to [[knot]], [[tie]], [[contract]], come together, convene
+|I-vn-head=عَقْد
+|I-ap=legally competent to enter a contract
+|I-pp=knit, knotted; joined, interlocking, arched, vaulted, curdled
+|I2-pv=i
+|I2-vn-head=عَقَد
+|I2=to have an impediment|
+|I2-pp=-
+|II=to knot, tie, pile up, cluster, complicate
+|II-vn=complication, entanglement, involvement, intricacy, complexity, confusion
+|II-pp=knotted, gnarled, thickened, complicated, snarled, involved, confused
+|III=to contract with
+|IV=to [[congeal]], [[coagulate]], [[thicken]]
+|V=to be knit or knotted together, be intricate or complicated, congeal, coagulate, thicken
+|V-vn=complexity, intricacy
+|V-pp=-
+|VI=to be interlinked, to make a contract, reach agreement
+|VI-vn=conclusion of a contract, contractual obligation; contract, treaty
+|VI-ap=under contract
+|VI-pp=+
+|VII=to be knit or knotted together, entangled, to become contracted, to congeal, coagulate, thicken, to amass, to be concluded or effected, to be assembled
+|VII-vn=meeting, session
+|VIII=to firmly believe
+|VIII-vn=belief, faith, trust, confidence, conviction; creed, doctrine
+|VIII-pp=believed; article of faith, creed, doctrine, dogma, conviction, belief, opinion
+|X=to desire to copulate
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|عِقْد|t=necklace}}; plural {{l|ar|عُقُود}}
+* {{l|ar|عُقْدَة|t=knot, inch, joint, splice, node, nodule, problem, riddle}}; plural {{l|ar|عُقَد}}
+* {{l|ar|عَقَّاد|t=producer of cords, braids, and tassels}}
+* {{l|ar|عِقَادَة|t=manufacture of cords, braids, tassels}}
+* {{l|ar|عَقِيد|t=party to a contract, colonel, lieutenant; inspissated, thickened}}
+* {{l|ar|عَقِيدَة|t=creed, doctrine, dogma, belief, conviction}}, plural {{m|ar|عَقَائِد}}
+** {{l|ar|عَقَدِيّ|t=dogmatic, pertaining to doctrine}}
+** {{l|ar|عَقِيدِيَّة|t=dogmatism, devotion to doctrine}}
+** {{l|ar|عَقَائِدِيّ|t=dogmatic, ideological}}
+** {{l|ar|عَقَائِدِيَّة|t=dogmatism}}
+* {{l|ar|مَعْقِد|t=place where something is knotted, junction, joint, seam}}
+* {{l|ar|أَعْقَد|t=knottier, more complicated or difficult}}
+* {{l|ar|تَعَاقُدِيّ|t=contract (in compounds)}}
+* {{l|ar|اِعْتِقادِيّ|t=dogmatic; dogmatist}}
+* {{l|ar|اِعْتِقَادِيَّة|t=dogmatism}}
+* {{l|ar|مُعَاقِد|t=party in a contract}}
+* {{l|ar|عَقَّاد|t=notary; cord merchant}}
+* {{l|ar|عُنْقُود|t=raceme, bunch of grapes}}
+* {{l|ar|عِنْقَاد|t=raceme, bunch of grapes}}
+* {{l|ar|يَعْقِيد|t=thickened honey}}
+
+====References====
+* {{R:ar:Dozy|volume=2|pages=147–151}}
+* {{R:ar:Freytag|volume=3|pages=191–193}}
+* {{R:ar:Kazimirski|volume=2|pages=311–314}}
+* {{R:ar:Lane|pages=2104–2107}}
+* {{R:ar:Steingass|pages=711–712|عقد}}
+* {{R:ar:Wahrmund|volume=2|pages=283–284|عقد}}
+* {{R:ar:Wehr-4|pages=734–736}}
+* {{R:ar:Wehr-5-de|pages=858–860}}

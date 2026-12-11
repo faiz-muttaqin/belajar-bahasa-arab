@@ -1,0 +1,30 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Altered already in {{w|Central Semitic}} from {{ar-root|ص ر ر|nocat=1}} attesting senses of “tying around” since {{cog|akk|-}}.
+
+===Root===
+{{ar-root|ص و ر}}
+
+# related to [[bend]]ing, [[inclination]]
+# related to [[form]], [[appearance]], [[image]]s
+
+====Derived terms====
+{{ar-verb forms|I=+|I-vn-head=صَوْر|I2-vn-head=صَوَر|a|I2-pv=i|I2=+|II=+|IV=+|V=+|VII=+}}
+
+* {{l|ar|صُورَة}}
+* {{l|ar|صَوْرَة}}
+* {{l|ar|صَوْر}}
+* {{l|ar|صَيِّر}}
+* {{l|ar|صَوَّار}}
+* {{l|ar|أَصْوَر}}
+
+===Further reading===
+* {{R:ar:Freytag|volume=2|pages=531–532}}
+* {{R:ar:Kazimirski|volume=1|pages=1383–1384}}
+* {{R:ar:Lane|pages=1744–1745}}
+* {{R:ar:Steingass|page=597}}
+* {{R:ar:Wahrmund|volume=2|pages=63–64}}
+* {{R:ar:Wehr-6-de|page=535–536}}
+* {{R:Yaqut|W3|page=432 l. 15}}
