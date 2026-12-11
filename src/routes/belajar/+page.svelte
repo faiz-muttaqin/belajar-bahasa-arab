@@ -25,11 +25,18 @@
 	<p class="mt-2 text-base text-muted-foreground">
 		{data.map.mainLessons} pelajaran jalur utama · Mulai dari {data.start.title.toLowerCase()}.
 	</p>
-	<a
-		href="#jenjang"
-		class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
-		>Lihat jenjang L0 sampai L9</a
-	>
+	<div class="flex flex-wrap gap-x-5">
+		<a
+			href="#jenjang"
+			class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
+			>Lihat jenjang L0 sampai L9</a
+		>
+		<a
+			href={resolve('belajar/sumber/')}
+			class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
+			>Sumber belajar</a
+		>
+	</div>
 </div>
 
 <LearningRoadmap

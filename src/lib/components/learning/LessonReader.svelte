@@ -4,6 +4,7 @@
 	import ChevronLeft from '@lucide/svelte/icons/chevron-left';
 	import ChevronRight from '@lucide/svelte/icons/chevron-right';
 	import { analyzedText } from '#lib/content/lessons/analysis.js';
+	import type { learningSourcesForLesson } from '#lib/content/learning-sources.js';
 	import { stripHarakat } from '#lib/domain/arabic/harakat.js';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import { Button } from '#lib/components/ui/button/index.js';
@@ -29,12 +30,14 @@
 		lesson,
 		previous,
 		next,
-		evidenceItems
+		evidenceItems,
+		learningSources = []
 	}: {
 		lesson: Lesson;
 		previous?: LessonLink;
 		next?: LessonLink;
 		evidenceItems: readonly EvidenceItem[];
+		learningSources?: ReturnType<typeof learningSourcesForLesson>;
 	} = $props();
 
 	let showHarakat = $state(true);
@@ -393,6 +396,24 @@
 			>
 		{/if}
 	</nav>
+
+	{#if learningSources.length}
+		<section aria-labelledby="sumber-terkait" class="space-y-3 border-t pt-4">
+			<h2 id="sumber-terkait" class="text-xl font-semibold">Sumber terkait</h2>
+			<ul class="space-y-2">
+				{#each learningSources as source (source.id)}
+					<li>
+						<p class="text-base text-muted-foreground">{source.topic}</p>
+						<a
+							href={resolve(`belajar/sumber/#sumber-${source.id}`)}
+							class="inline-flex min-h-11 items-center text-primary underline underline-offset-4"
+							><MixedText text={source.title} /></a
+						>
+					</li>
+				{/each}
+			</ul>
+		</section>
+	{/if}
 
 	<details class="border-t text-base text-muted-foreground">
 		<summary class="min-h-11 cursor-pointer py-3 font-medium">Rujukan dan lisensi</summary>

@@ -283,6 +283,22 @@
 			"caveat": "The original medieval text is in the public domain; the Wikisource copy is published under CC BY-SA 4.0. Cited by chapter for G-05 (bab al-mawṣūl); no passage is copied into the site."
 		},
 		{
+			"id": "buku-kemenag-mts-viii-2020",
+			"title": "Bahasa Arab MTs Kelas VIII, Masrukhin (KSKK Madrasah, cetakan pertama 2020)",
+			"url": "https://sikurma.kemenag.go.id/portal/Buku/detail/cExQcUxIVHdoUkZNOWMyNDBqV0hldz09",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "KB-11 L3. Edisi dan Bab 1 الساعة (hlm. 1) diperiksa dari PDF pada 11 Desember 2026. Tahun pada katalog SIKURMA berbeda dari tahun cetak pada buku. Situs mencantumkan metadata dan tautan."
+		},
+		{
+			"id": "uin-jakarta-tarjamah-sharaf",
+			"title": "Module handbook Sharaf, S1 Tarjamah UIN Syarif Hidayatullah Jakarta",
+			"url": "https://docs.google.com/document/d/1MWXRjzgpcUjmGxkVbFnw-HiomBOBfRKc/export?format=pdf",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "KB-11 L6. Semester dan topik mata kuliah diperiksa pada hlm. 1–2, 11 Desember 2026. Situs mencantumkan padanan topik, metadata dan tautan."
+		},
+		{
 			"id": "kursus-yt-l0-imla-alittihad",
 			"title": "Belajar Imla (Alittihad Global Movement), YouTube",
 			"url": "https://www.youtube.com/playlist?list=PL_hA9XP6XajX248MhA0iprRuPBye8lMpU",
@@ -336,7 +352,7 @@
 			"url": "https://www.youtube.com/playlist?list=PLDdg5h3IPwvGDRBSI2-TpoL4mrxLTuMeZ",
 			"copyrightStatus": "copyrighted",
 			"usage": "reference-only",
-			"caveat": "Tautan pendamping KB-09 untuk jenjang L3. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+			"caveat": "Pendamping KB-09 L3, playlist diperiksa 10 Desember 2026. Untuk KB-11, judul dan deskripsi episode Bab 1 B (https://www.youtube.com/watch?v=205EZZ7os-U) diperiksa pada 11 Desember 2026 untuk topik angka. Situs mencantumkan metadata dan tautan."
 		},
 		{
 			"id": "kursus-yt-l3-takallam-1",

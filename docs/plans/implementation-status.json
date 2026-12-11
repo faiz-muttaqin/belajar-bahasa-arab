@@ -119,10 +119,12 @@
 				"src/lib/content/kb05b-kaidah.spec.ts",
 				"src/lib/content/checkpoints-stage7.ts",
 				"src/lib/content/checkpoints-stage8.ts",
-				"src/lib/content/checkpoints-stage9.ts"
+				"src/lib/content/checkpoints-stage9.ts",
+				"src/routes/belajar/sumber/+page.svelte",
+				"tests/e2e/kb11-sumber-belajar.e2e.ts"
 			],
-			"remaining": "KB-01 sampai KB-05, KB-07 dan KB-09 sudah di main: #125, #128, #129, #126, #134 (pemetaan KB-02), #138 dan #139 (KB-05), #143 dan #142 (KB-07), serta #137 (KB-09). KB-06 sudah masuk lewat #145. Pilot KB-08 (tasybīh) sudah masuk lewat #144. KB-10 dan KB-11 masih direncanakan. Titik cek jenjang belum ditinjau ustadz.",
-			"next": "Lanjutkan pengembangan balāghah setelah pilot KB-08 dan rencana KB-10. Mulai KB-11 dari pilot L3 dan L6 dengan pemetaan buku, video dan mata kuliah ke pelajaran yang tersedia.",
+			"remaining": "KB-01 sampai KB-05, KB-07 dan KB-09 sudah di main: #125, #128, #129, #126, #134 (pemetaan KB-02), #138 dan #139 (KB-05), #143 dan #142 (KB-07), serta #137 (KB-09). KB-06 sudah masuk lewat #145. Pilot KB-08 (tasybīh) sudah masuk lewat #144. KB-10 masih direncanakan. Pilot KB-11 L3 dan L6 tersedia; perluasan padanan buku, video dan mata kuliah masih terbuka. Titik cek jenjang belum ditinjau ustadz.",
+			"next": "Lanjutkan pengembangan balāghah setelah pilot KB-08 dan rencana KB-10. Perluas KB-11 ke jenjang lain setelah setiap padanan diperiksa.",
 			"checkedOn": "2026-12-11"
 		},
 		{

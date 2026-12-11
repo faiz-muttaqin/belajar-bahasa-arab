@@ -193,6 +193,11 @@
 								<MixedText text={companionLevelNotes[level.id] ?? ''} />
 							</p>
 						{/if}
+						<a
+							href={resolve(`belajar/sumber/?jenjang=${level.id}`)}
+							class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
+							>Sumber belajar {level.id}</a
+						>
 					</div>
 				</details>
 			</li>
