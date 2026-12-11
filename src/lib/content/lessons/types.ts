@@ -62,6 +62,38 @@ export type MeaningQuestion = {
 
 export type MeaningPractice = readonly [MeaningQuestion, MeaningQuestion, ...MeaningQuestion[]];
 
+/**
+ * KB-06: a short writing task in Arabic. The learner writes outside the site (or in a box that
+ * keeps nothing), compares with the sample and scores each rubric criterion for themselves.
+ * Only the self-assessment per criterion is stored (an attempt with `selfAssessed: true`); the
+ * text the learner types is never stored, exported or sent anywhere (ONBOARDING_SPEC §6).
+ */
+export type WritingCriterion = {
+	/** Stable across content revisions; becomes the evidence item ID. */
+	id: string;
+	/** One observable statement the learner can answer "sudah" or "belum" to. */
+	text: string;
+};
+
+export type WritingTask = {
+	/** Stable across content revisions, never derived from array position. */
+	id: string;
+	kind: 'ringkasan' | 'deskriptif' | 'naratif';
+	title: string;
+	/** The assignment in Indonesian: situation, what to write, how long. */
+	prompt: string;
+	/** For a summary task: the short Arabic text to summarise. */
+	source?: { arabic: string; meaning: string };
+	/** Words the learner may use, each with its meaning. */
+	words: readonly { arabic: string; meaning: string }[];
+	/** Sentence frames the learner may complete or copy the pattern of. */
+	frames: readonly { arabic: string; meaning: string }[];
+	/** A model answer written by the project; one of several possible answers. */
+	sample: { arabic: string; meaning: string; note: string };
+	criteria: readonly [WritingCriterion, WritingCriterion, ...WritingCriterion[]];
+	sources: MeaningQuestion['sources'];
+};
+
 export type Lesson = {
 	id: string;
 	slug: string;
@@ -83,6 +115,8 @@ export type Lesson = {
 	analysis?: readonly AnalysisGroup[];
 	analysisGlossary?: GlossaryText;
 	meaningPractice?: MeaningPractice;
+	/** KB-06: writing tasks with a rubric and a self-assessment per criterion. */
+	writing?: readonly [WritingTask, ...WritingTask[]];
 	/** Explicit, source-backed self-check subset of the existing exercises. */
 	selfChecks?: readonly {
 		id: string;
@@ -144,6 +178,35 @@ export function validateLessons(lessons: readonly Lesson[]) {
 				))
 		) {
 			throw new Error(`Invalid meaning practice: ${lesson.id}`);
+		}
+
+		for (const task of lesson.writing ?? []) {
+			if (
+				!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(task.id) ||
+				![task.title, task.prompt, task.sample.arabic, task.sample.meaning, task.sample.note].every(
+					(text) => text.trim()
+				) ||
+				!task.words.length ||
+				!task.frames.length ||
+				!task.sources.length ||
+				task.sources.some(
+					(source) => !source.label.trim() || !source.href.startsWith('https://')
+				) ||
+				task.criteria.some(
+					(criterion) => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(criterion.id) || !criterion.text.trim()
+				) ||
+				new Set(task.criteria.map((criterion) => criterion.id)).size !== task.criteria.length ||
+				(task.kind === 'ringkasan' && !task.source?.arabic.trim())
+			) {
+				throw new Error(`Invalid writing task: ${lesson.id} (${task.id})`);
+			}
+		}
+		const writingIds = (lesson.writing ?? []).flatMap((task) => [
+			task.id,
+			...task.criteria.map((criterion) => criterion.id)
+		]);
+		if (new Set(writingIds).size !== writingIds.length) {
+			throw new Error(`Duplicate writing ID: ${lesson.id}`);
 		}
 
 		if (

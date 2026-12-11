@@ -35,6 +35,7 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u7': 'L2',
 	'step-u8': 'L2',
 	'step-l3-angka': 'L3',
+	'step-k1-berkenalan': 'L1',
 	'step-u9-01': 'L4',
 	'step-u9-02': 'L4',
 	'step-u9-03': 'L5',
@@ -48,9 +49,11 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u11-04': 'L5',
 	'step-u11-05': 'L5',
 	'step-u11-06': 'L5',
+	'step-w5-menulis': 'L5',
 	'step-u12': 'L5',
 	'step-m7-amr': 'L5',
-	'step-m7-modus': 'L5'
+	'step-m7-modus': 'L5',
+	'step-k2-kegiatan': 'L5'
 };
 
 /** Cabang peta belajar (`roadmap.branches`) ke jenjang. */
@@ -97,6 +100,8 @@ export const competencyLevels: Readonly<Record<string, LevelId>> = {
 	'CB-26': 'L3',
 	'CB-27': 'L4',
 	'CB-28': 'L4',
+	'CB-29': 'L4',
+	'CB-30': 'L5',
 	'CR-01': 'L6',
 	'CR-02': 'L2',
 	'CR-03': 'L5'
@@ -244,6 +249,10 @@ export const mappingNotes: Readonly<Record<string, string>> = {
 		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1 (ḍamīr munfaṣil) dan L2 (lokasi). Dikelompokkan ke L2 sebagai asumsi penyusun karena langkahnya juga memuat bahan L2; akibatnya L1 belum punya langkah khusus untuk ḍamīr munfaṣil.',
 	'step-l3-angka':
 		'Angka, jam, hari dan bulan adalah bahan L3 pada riset kurikulum (bagian 3.2 dan 4.5). Langkah ini ditaruh di Tahap 3 bersama pelajaran L2, sehingga tahap itu mencakup L2 dan L3.',
+	'step-k1-berkenalan':
+		'Salam, perkenalan dan asal adalah bahan L1 pada riset kurikulum (bagian 2.4, 2.5 dan 4.5). Langkah ini ditaruh di akhir Tahap 3 karena memakai kata ganti dan kata depan dari tahap itu, sehingga tahap itu mencakup L1 sampai L3.',
+	'step-k2-kegiatan':
+		'Profesi, hobi dan meminta pengulangan adalah bahan L4 pada riset kurikulum (bagian 3.2 dan 4.5 no. 5). Langkah ini ada di Tahap 7 karena ungkapan permintaannya memakai bentuk perintah, dan jenjang tidak boleh turun dari tahap ke tahap, sehingga dikelompokkan ke L5 sebagai asumsi penyusun.',
 	'step-u6': 'Langkah ini ada di Tahap 3, tetapi kata tunjuk feminin adalah bahan L1 pada riset.',
 	'step-u3-02':
 		'Riset kurikulum (bagian 4.3) menaruh langkah ini di L1. Pembagian kalimah yang rinci (aqsām al-kalimah) adalah bahan L7; mengenal tiga jenis kata saja dikelompokkan ke L1.',

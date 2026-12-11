@@ -97,7 +97,19 @@ const tasyahudLinks = [
 	{ path: 'belajar/varian-tasyahud/', label: 'Latihan varian tasyahud' },
 	{ path: 'rujukan/bacaan-shalat/', label: 'Rujukan bacaan shalat' }
 ] as const satisfies readonly { path: Path; label: string }[];
-export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks].map((link) => link.path);
+/** KB-06: the conversation lessons, linked from the optional Percakapan branch (text only). */
+const conversationLinks = [
+	{ path: 'belajar/salam-dan-perkenalan/', label: 'Salam, perkenalan dan asal' },
+	{
+		path: 'belajar/profesi-hobi-dan-meminta-pengulangan/',
+		label: 'Profesi, hobi dan meminta pengulangan'
+	}
+] as const satisfies readonly { path: Path; label: string }[];
+export const roadmapReferencePaths = [
+	...referenceLinks,
+	...tasyahudLinks,
+	...conversationLinks
+].map((link) => link.path);
 export type RoadmapReferencePath = (typeof roadmapReferencePaths)[number];
 
 export const roadmap: Roadmap = {
@@ -151,7 +163,8 @@ export const roadmap: Roadmap = {
 				step('step-u6', 'Kata tunjuk feminin', ['lesson-u6-01'], ['CB-10']),
 				step('step-u7', 'Sifat atau kabar', ['lesson-u7-01'], ['CB-11']),
 				step('step-u8', 'Kata ganti melekat', ['lesson-u8-01'], ['CB-12']),
-				step('step-l3-angka', 'Angka, jam, hari dan bulan', ['lesson-l3-01'], ['CB-26'])
+				step('step-l3-angka', 'Angka, jam, hari dan bulan', ['lesson-l3-01'], ['CB-26']),
+				step('step-k1-berkenalan', 'Salam, perkenalan dan asal', ['lesson-k1-01'], ['CB-20'])
 			],
 			'Pahami pesan dua sampai tiga kalimat',
 			['CB-07', 'CB-09', 'CB-12']
@@ -217,7 +230,8 @@ export const roadmap: Roadmap = {
 					['lesson-u11-06'],
 					['CB-12', 'CB-22', 'CB-23', 'CB-24'],
 					[]
-				)
+				),
+				step('step-w5-menulis', 'Tulis ringkasan dan paragraf pendek', ['lesson-w5-01'], ['CB-30'])
 			],
 			'Temukan inti bacaan',
 			['CB-22', 'CB-23', 'CB-24']
@@ -241,6 +255,12 @@ export const roadmap: Roadmap = {
 					'Muḍāri‘ setelah lam, lan, an dan lām kay',
 					['lesson-m7-02'],
 					['CB-28']
+				),
+				step(
+					'step-k2-kegiatan',
+					'Profesi, hobi dan meminta pengulangan',
+					['lesson-k2-01'],
+					['CB-29']
 				)
 			],
 			'Perintah dan modus muḍāri‘',
@@ -274,10 +294,11 @@ export const roadmap: Roadmap = {
 			id: 'branch-conversation',
 			stageId: 'stage-4',
 			title: 'Percakapan',
-			canDo: byId.get('CB-20')!.canDo,
-			competencyIds: ['CB-20'],
-			status: 'planned',
-			links: [],
+			canDo:
+				'Saya bisa memahami percakapan pendek tentang salam, perkenalan, asal, profesi dan hobi, dan meminta lawan bicara mengulang.',
+			competencyIds: [],
+			status: 'available',
+			links: conversationLinks,
 			sources,
 			reviewStatus: 'draft'
 		},

@@ -5,12 +5,15 @@ import { foundationLessons } from './foundation.js';
 import { sentenceReadingLessons } from './sentence-reading.js';
 import { intermediateLessons } from './intermediate.js';
 import { kataTanyaLesson } from './kata-tanya.js';
+import { menulisLesson } from './menulis.js';
 import { modusFiilLessons } from './modus-fiil.js';
+import { berkenalanLesson, kegiatanLesson } from './percakapan.js';
 import { validateLessons, type LessonSummary, type LessonTrack } from './types.js';
 import { wordClassesLesson } from './word-classes.js';
 import type { ProgressLesson } from '#lib/progress/lessons.js';
 import { competencies } from '../competencies.js';
 import { collectEvidenceItems } from '../evidence.js';
+import { collectWritingEvidenceItems } from '../writing-evidence.js';
 import { collectG06EvidenceItems, g06ReadingPractice } from '../g06-evidence.js';
 import {
 	collectKaidahEvidenceItems,
@@ -33,13 +36,16 @@ const lessons = [
 		lesson.id === 'lesson-u3-01'
 			? [lesson, wordClassesLesson, kataTanyaLesson]
 			: lesson.id === 'lesson-u8-01'
-				? [lesson, angkaWaktuLesson]
+				? [lesson, angkaWaktuLesson, berkenalanLesson]
 				: [lesson]
 	),
 	...sentenceReadingLessons,
 	numberLesson,
-	...intermediateLessons,
-	...modusFiilLessons
+	...intermediateLessons.flatMap((lesson) =>
+		lesson.id === 'lesson-u11-06' ? [lesson, menulisLesson] : [lesson]
+	),
+	...modusFiilLessons,
+	kegiatanLesson
 ];
 validateLessons(lessons);
 validateRoadmap(roadmap, competencies, lessons, roadmapReferencePaths);
@@ -65,7 +71,8 @@ export const evidenceItems = [
 	...collectEvidenceItems(lessons),
 	...collectCheckpointEvidenceItems(publishedCheckpointGroups),
 	...collectG06EvidenceItems(lessons),
-	...collectKaidahEvidenceItems(lessons)
+	...collectKaidahEvidenceItems(lessons),
+	...collectWritingEvidenceItems(lessons)
 ];
 if (new Set(evidenceItems.map((item) => item.id)).size !== evidenceItems.length)
 	throw new Error('Duplicate evidence item across lessons and checkpoints');

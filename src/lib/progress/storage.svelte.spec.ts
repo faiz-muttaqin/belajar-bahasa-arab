@@ -13,6 +13,7 @@ import {
 import type { DynamicChoice } from './dynamic-choices.js';
 import { parseProgressBackup, serializeProgress } from './lessons.js';
 import { kaidahComposePractice, kaidahRecallPractice } from '#lib/content/lessons/index.js';
+import { writingTasks } from '#lib/content/lessons/menulis.js';
 import type { LearningAttempt } from '#lib/domain/roadmap/evidence.js';
 
 // TEST FIXTURE — NOT A LESSON. The browser runner uses its own isolated origin.
@@ -349,5 +350,49 @@ describe('D-06 schema v4 migration and example choices', () => {
 			'fixture-kaidah-recall'
 		]);
 		expect(restored.find((item) => item.itemId === recall.itemId)?.skill).toBe('recall');
+	});
+
+	it('keeps only the self-assessment of a writing criterion: no text field in the store or the backup (KB-06)', async () => {
+		// No new store: a writing self-assessment is a normal attempt, so the database stays at v4.
+		expect(progressDatabaseVersion).toBe(4);
+		const criterion = writingTasks[0]!.criteria[0]!;
+		const attempt: LearningAttempt = {
+			id: 'fixture-writing-criterion',
+			itemId: criterion.id,
+			lessonId: 'lesson-w5-01',
+			contentRevision: 1,
+			competencyIds: ['CB-30'],
+			skill: 'structure',
+			outcome: 'correct',
+			assisted: false,
+			selfAssessed: true,
+			seenWhileAuthoring: false,
+			at: 100
+		};
+		await saveAttempt(attempt);
+		const { attempts } = await readProgressSnapshot();
+		expect(attempts).toHaveLength(1);
+		expect(Object.keys(attempts[0]!).sort()).toEqual(
+			[
+				'assisted',
+				'at',
+				'competencyIds',
+				'contentRevision',
+				'id',
+				'itemId',
+				'lessonId',
+				'outcome',
+				'selfAssessed',
+				'seenWhileAuthoring',
+				'skill'
+			].sort()
+		);
+		const exported = serializeProgress([], [], attempts);
+		expect(exported).toContain(criterion.id);
+		await clearTestProgress();
+		await importProgressBackup(parseProgressBackup(exported));
+		expect((await readProgressSnapshot()).attempts.map((item) => item.itemId)).toEqual([
+			criterion.id
+		]);
 	});
 });

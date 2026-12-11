@@ -6,11 +6,11 @@ import { roadmap, roadmapReferencePaths } from './roadmap.js';
 import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 
 describe('RM-02 published lesson mapping', () => {
-	it('maps all 33 lessons exactly once into 31 steps and eight stages', () => {
+	it('maps all 36 lessons exactly once into 34 steps and eight stages', () => {
 		const lessons = [...lessonsFor('iqra'), ...lessonsFor('belajar')];
 		const steps = roadmap.stages.flatMap((stage) => stage.steps);
-		expect(lessons).toHaveLength(33);
-		expect(steps).toHaveLength(31);
+		expect(lessons).toHaveLength(36);
+		expect(steps).toHaveLength(34);
 		expect(roadmap.stages).toHaveLength(8);
 		expect(steps.flatMap((step) => step.lessonIds).sort()).toEqual(
 			lessons.map((lesson) => lesson.id).sort()
@@ -30,14 +30,30 @@ describe('RM-02 published lesson mapping', () => {
 		expect(homes.sort()).toEqual(competencies.map((node) => node.id).sort());
 		expect(roadmap.stages[4]!.steps[2]!.competencyIds).toContain('CB-20');
 		expect(roadmap.stages[4]!.steps[2]!.primaryCompetencyIds).not.toContain('CB-20');
+		// KB-06: CB-20 lives in the introductions step; the Percakapan branch only links to lessons.
+		expect(
+			roadmap.stages
+				.flatMap((stage) => stage.steps)
+				.find((step) => step.primaryCompetencyIds.includes('CB-20'))?.id
+		).toBe('step-k1-berkenalan');
 		expect(
 			roadmap.branches.find((branch) => branch.id === 'branch-conversation')?.competencyIds
-		).toEqual(['CB-20']);
+		).toEqual([]);
 	});
 
 	it('keeps foundations optional, future work unlinked and reference links real', () => {
 		expect(roadmap.stages[0]!).toMatchObject({ optional: true, track: 'iqra', number: 0 });
-		expect(roadmap.branches.filter((branch) => branch.status === 'planned')).toHaveLength(2);
+		expect(roadmap.branches.filter((branch) => branch.status === 'planned')).toHaveLength(1);
+		expect(roadmap.branches.find((branch) => branch.id === 'branch-conversation')).toMatchObject({
+			status: 'available',
+			links: [
+				{ path: 'belajar/salam-dan-perkenalan/', label: 'Salam, perkenalan dan asal' },
+				{
+					path: 'belajar/profesi-hobi-dan-meminta-pengulangan/',
+					label: 'Profesi, hobi dan meminta pengulangan'
+				}
+			]
+		});
 		expect(roadmap.branches.find((branch) => branch.id === 'branch-shalat-variants')).toMatchObject(
 			{
 				stageId: 'stage-1',
@@ -74,7 +90,11 @@ describe('RM-02 published lesson mapping', () => {
 		expect(roadmap.stages[7]!.checkpoint.path).toBe('belajar/checkpoint-7/');
 		expect(roadmap.stages[7]!.checkpoint.questionCount).toBe(40);
 		expect(roadmap.stages.every((stage) => stage.checkpoint.status === 'available')).toBe(true);
+		const lessonPaths = lessonsFor('belajar').map((lesson) => `belajar/${lesson.slug}/`);
 		for (const path of roadmapReferencePaths)
-			expect(existsSync(`src/routes/${path}+page.svelte`)).toBe(true);
+			// A reference is a static page, or (KB-06 Percakapan links) a published lesson page.
+			expect(existsSync(`src/routes/${path}+page.svelte`) || lessonPaths.includes(path), path).toBe(
+				true
+			);
 	});
 });

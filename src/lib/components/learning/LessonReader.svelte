@@ -18,6 +18,7 @@
 	import MixedText from './MixedText.svelte';
 	import MeaningPractice from './MeaningPractice.svelte';
 	import SelfAssessment from './SelfAssessment.svelte';
+	import WritingPractice from './WritingPractice.svelte';
 	import SentenceBreakdown from './SentenceBreakdown.svelte';
 	import FormChangeSteps from './FormChangeSteps.svelte';
 	import { changeSequencesForLesson } from '#lib/content/change-sequences.js';
@@ -121,6 +122,14 @@
 					class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
 				>
 					Coba latihan makna
+				</a>
+			{/if}
+			{#if lesson.writing}
+				<a
+					href="#menulis"
+					class="inline-flex min-h-11 items-center font-medium text-primary underline underline-offset-4"
+				>
+					Coba latihan menulis
 				</a>
 			{/if}
 		</div>
@@ -311,6 +320,16 @@
 				{/each}
 			</ol>
 		</section>
+
+		{#if lesson.writing}
+			<WritingPractice
+				tasks={lesson.writing}
+				lessonId={lesson.id}
+				contentRevision={lesson.revision}
+				competencyIds={lesson.competencies}
+				{evidenceItems}
+			/>
+		{/if}
 
 		<section
 			aria-labelledby="pola"
