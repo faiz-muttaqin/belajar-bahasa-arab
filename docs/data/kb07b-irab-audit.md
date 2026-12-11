@@ -24,13 +24,13 @@ Butir peta yang **belum** punya kaidah, ditandai di `/kaidah/peta-irab/` dan tid
 
 ## Yang ditambahkan
 
-| Bagian       | Isi                                                                                                                                                                                            | Lokasi                                                  |
-| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| Kompetensi   | CB-40 (peta i‘rab) dan CB-41 (i‘rab kalimat baru dengan alasan), lima prasyarat lunak. ID dipilih jauh di atas yang dipakai tugas paralel (Tahap 8, Percakapan, balāghah) supaya tidak bentrok | `competencies.ts`, `COMPETENCY_GRAPH.md`                |
-| Pelajaran    | `lesson-i9-01` (8 soal makna, 11 contoh) dan `lesson-i9-02` (6 soal makna, bedah per kata enam kalimat)                                                                                        | `lessons/irab-lessons.ts`                               |
-| Tahap 9      | Dua langkah dan titik cek 40 soal di `/belajar/checkpoint-9/`, ID `rm06-stage9-*`                                                                                                              | `roadmap.ts`, `checkpoints-stage9.ts`                   |
-| Peta rujukan | `/kaidah/peta-irab/`: enam kelompok, 38 butir, tautan ke kaidah, contoh dari bank kalimat, tautan sumber; cabang rujukan `branch-irab-reference` di Tahap 9                                    | `irab-map.ts`, `routes/kaidah/peta-irab/`, `roadmap.ts` |
-| Jenjang      | CB-40, CB-41 dan kedua langkah ke L7                                                                                                                                                           | `jenjang-map.ts`                                        |
+| Bagian       | Isi                                                                                                                                                                                                                                      | Lokasi                                                  |
+| ------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Kompetensi   | CB-40 (peta i‘rab) dan CB-41 (i‘rab kalimat baru dengan alasan), lima prasyarat lunak. ID dipilih CB-40 dan CB-41 supaya tidak bentrok dengan CB-29 sampai CB-31 milik Tahap 8 (KB-07a) dan tugas paralel lain; lompatan nomor disengaja | `competencies.ts`, `COMPETENCY_GRAPH.md`                |
+| Pelajaran    | `lesson-i9-01` (8 soal makna, 11 contoh) dan `lesson-i9-02` (6 soal makna, bedah per kata enam kalimat)                                                                                                                                  | `lessons/irab-lessons.ts`                               |
+| Tahap 9      | Dua langkah dan titik cek 40 soal di `/belajar/checkpoint-9/`, ID `rm06-stage9-*`                                                                                                                                                        | `roadmap.ts`, `checkpoints-stage9.ts`                   |
+| Peta rujukan | `/kaidah/peta-irab/`: enam kelompok, 38 butir, tautan ke kaidah, contoh dari bank kalimat, tautan sumber; cabang rujukan `branch-irab-reference` di Tahap 9                                                                              | `irab-map.ts`, `routes/kaidah/peta-irab/`, `roadmap.ts` |
+| Jenjang      | CB-40, CB-41 dan kedua langkah ke L7                                                                                                                                                                                                     | `jenjang-map.ts`                                        |
 
 ## Sumber dan cara diperiksa
 
@@ -62,7 +62,7 @@ Kompetensi dan kedua langkah dipetakan ke L7 (riset bagian 3.2: i‘rab dan marf
 - Madinah Arabic hanya dibaca bagian pembukanya (bagian 1); bagian lain tiap pelajaran tidak dibuka.
 - Penjelasan “mengapa” tiap tanda adalah ringkasan penulis berdasarkan daftar Al-Ājurrūmiyyah dan kaidah situs ini; beberapa rumusan (misalnya munādā mufrad nakirah maqṣūdah mabnī pada ḍamma) diambil dari bab munādā Al-Ājurrūmiyyah dan kaidah `g04.munada`.
 - Kalimat bank diberi harakat penuh oleh penulis; dua kalimat (S19 tamyīz tiga sampai sepuluh, S20 munādā) mengikuti pola contoh kaidah G-05 dan KB-05b, bukan kalimat baru dari sumber.
-- Peta melompat dari Tahap 7 ke Tahap 9 karena Tahap 8 (sharaf) dikerjakan di tugas lain.
+- Tahap 8 (sharaf, KB-07a) sudah ada di peta; Tahap 9 mengikutinya. Nomor kompetensi melompat dari CB-31 ke CB-40 dengan sengaja.
 - Semua butir berstatus draf dan belum ditinjau ustadz.
 
 ## Untuk daftar tinjauan ustadz akhir

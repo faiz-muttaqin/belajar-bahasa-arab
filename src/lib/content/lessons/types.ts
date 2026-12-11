@@ -5,6 +5,10 @@ import type { EvidenceSkill } from '#lib/domain/roadmap/evidence.js';
 /** Pages lessons link to. Kept narrow: see SectionPath in navigation.ts for why. */
 type RelatedPage =
 	| 'rujukan/fiil/'
+	| 'kaidah/sharaf/'
+	| 'kaidah/participle/'
+	| 'kaidah/masdar/'
+	| 'akar/'
 	| 'rujukan/harf/'
 	| 'rujukan/isim/'
 	| 'rujukan/kata-tanya/'

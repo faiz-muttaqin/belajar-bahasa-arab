@@ -72,9 +72,11 @@ function stage(
 										? { path: 'belajar/checkpoint-6/' as const, questionCount: 40 }
 										: number === 7
 											? { path: 'belajar/checkpoint-7/' as const, questionCount: 40 }
-											: number === 9
-												? { path: 'belajar/checkpoint-9/' as const, questionCount: 40 }
-												: {}),
+											: number === 8
+												? { path: 'belajar/checkpoint-8/' as const, questionCount: 60 }
+												: number === 9
+													? { path: 'belajar/checkpoint-9/' as const, questionCount: 40 }
+													: {}),
 			sources,
 			reviewStatus: 'draft'
 		},
@@ -95,6 +97,13 @@ const referenceLinks = [
 	{ path: 'rujukan/', label: 'Jenis kata' },
 	{ path: 'kosakata/', label: 'Kosakata' }
 ] as const satisfies readonly { path: Path; label: string }[];
+const sharafLinks = [
+	{ path: 'rujukan/fiil/', label: 'Tabel tashrif dan 22 wazan' },
+	{ path: 'kaidah/sharaf/', label: 'Kaidah sharaf' },
+	{ path: 'kaidah/participle/', label: 'Isim fā‘il dan maf‘ūl' },
+	{ path: 'kaidah/masdar/', label: 'Maṣdar' },
+	{ path: 'akar/', label: 'Keluarga akar' }
+] as const satisfies readonly { path: Path; label: string }[];
 const irabLinks = [
 	{ path: 'kaidah/peta-irab/', label: 'Peta i‘rab' },
 	{ path: 'kaidah/kalimat/', label: 'Kalimat' },
@@ -104,9 +113,12 @@ const tasyahudLinks = [
 	{ path: 'belajar/varian-tasyahud/', label: 'Latihan varian tasyahud' },
 	{ path: 'rujukan/bacaan-shalat/', label: 'Rujukan bacaan shalat' }
 ] as const satisfies readonly { path: Path; label: string }[];
-export const roadmapReferencePaths = [...referenceLinks, ...tasyahudLinks, ...irabLinks].map(
-	(link) => link.path
-);
+export const roadmapReferencePaths = [
+	...referenceLinks,
+	...tasyahudLinks,
+	...sharafLinks,
+	...irabLinks
+].map((link) => link.path);
 export type RoadmapReferencePath = (typeof roadmapReferencePaths)[number];
 
 export const roadmap: Roadmap = {
@@ -256,6 +268,23 @@ export const roadmap: Roadmap = {
 			['CB-27', 'CB-28']
 		),
 		stage(
+			8,
+			'Sharaf sistematis',
+			'Saya bisa menimbang sebuah kata untuk menemukan akar dan wazannya, membaca bentuk kata kerja bertambah, dan menebak jenis kata dari polanya.',
+			[
+				step(
+					'step-s8-mizan',
+					'Mīzān ṣarfī, akar, lāzim dan muta‘addī',
+					['lesson-s8-01'],
+					['CB-29']
+				),
+				step('step-s8-mazid', 'Bentuk bertambah (fawā’id al-mazīd)', ['lesson-s8-02'], ['CB-30']),
+				step('step-s8-jenis', 'Dari pola ke jenis kata', ['lesson-s8-03'], ['CB-31'])
+			],
+			'Sharaf sistematis',
+			['CB-29', 'CB-30', 'CB-31']
+		),
+		stage(
 			9,
 			'Nahwu i‘rab',
 			'Saya bisa menempatkan kata pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru.',
@@ -303,6 +332,18 @@ export const roadmap: Roadmap = {
 			competencyIds: ['CB-20'],
 			status: 'planned',
 			links: [],
+			sources,
+			reviewStatus: 'draft'
+		},
+		{
+			id: 'branch-sharaf-reference',
+			stageId: 'stage-8',
+			title: 'Rujukan sharaf',
+			canDo:
+				'Saya bisa membuka tabel tashrif, kaidah sharaf dan keluarga akar untuk memeriksa wazan dan jenis kata.',
+			competencyIds: [],
+			status: 'available',
+			links: sharafLinks,
 			sources,
 			reviewStatus: 'draft'
 		},

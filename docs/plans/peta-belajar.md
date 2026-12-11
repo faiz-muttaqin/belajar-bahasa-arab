@@ -313,7 +313,7 @@ Titik cek `/belajar/checkpoint-iqra/` menyediakan 20 bacaan Arab baru (5 per tem
 
 ### Tahap 9: nahwu i‘rab (KB-07b, 12 Desember 2026)
 
-- Tahap 9 memakai jenjang L7 (riset kurikulum, bagian 3.2 dan 4.5 nomor 8 dan 11). Dua langkah: `step-i9-peta` (CB-40, peta i‘rab, `lesson-i9-01`) dan `step-i9-irab` (CB-41, i‘rab kalimat baru dengan alasan, `lesson-i9-02`). Nomor 8 (sharaf) dikerjakan di tugas lain; peta untuk sementara melompat dari Tahap 7 ke Tahap 9.
+- Tahap 9 memakai jenjang L7 (riset kurikulum, bagian 3.2 dan 4.5 nomor 8 dan 11). Dua langkah: `step-i9-peta` (CB-40, peta i‘rab, `lesson-i9-01`) dan `step-i9-irab` (CB-41, i‘rab kalimat baru dengan alasan, `lesson-i9-02`). Tahap 8 (sharaf, KB-07a) mendahuluinya; nomor kompetensi melompat dari CB-31 ke CB-40 dengan sengaja.
 - Semua kaidah yang disebut di kekurangan 8 (kāna, inna, al-asmā’ al-khamsa, khabar muqaddam, lā li-l-jins, istitsnā’, tamyīz, ḥāl, syarat) sudah ada di `/kaidah/`; tidak ada kaidah baru. Peta rujukan ada di `/kaidah/peta-irab/` dan hanya menaut ke kaidah yang ada, dengan lima butir yang belum punya kaidah ditandai.
 - Titik cek `/belajar/checkpoint-9/` berisi 40 soal transfer (ID `rm06-stage9-*`), 20 per kompetensi, dengan tepat satu jawaban benar per soal. Bukti memakai kontrak RM-05 tanpa rumus baru.
 - Draf, belum ditinjau ustadz. Audit: [KB-07b](../data/kb07b-irab-audit.md).

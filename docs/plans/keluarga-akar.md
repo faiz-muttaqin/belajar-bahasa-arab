@@ -1,6 +1,6 @@
 # Keluarga akar: makna inti dan cabang kata
 
-**1 Desember 2026 · Rencana atas arahan pemilik · KA-01 sampai KA-04, KA-05 gelombang 1 sampai 4, dan DZ-03 diimplementasikan**
+**1 Desember 2026 · Rencana atas arahan pemilik · sebagian diimplementasikan: KA-01 sampai KA-04 dan KA-05 gelombang 1 sampai 4 sudah di main, DZ-03 juga; sisa KA-05, KA-06 dan tinjauan ustadz belum selesai**
 
 Pelajar memahami kata lebih dalam bila melihat makna inti akarnya dan bagaimana makna itu bercabang ke kata-kata turunan. Contoh dari pemilik, akar غ ف ر:
 
