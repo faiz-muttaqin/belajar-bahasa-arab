@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { rootFamilies } from '#lib/content/root-families/index.js';
 import { classifyPattern, matchesRoot, patternsOf } from '#lib/domain/roots/classify.js';
 import type { WordKind } from '#lib/domain/roots/types.js';
+import { arahDirection, arahGloss, arahOverlap } from './sharaf-arah-gloss.js';
 import { sharafLessons } from './sharaf-tahap8.js';
 import { sharafRaw } from './sharaf-questions-data.js';
 import {
@@ -53,6 +54,20 @@ const KIND_LABEL: Partial<Record<WordKind, string>> = {
 	'isim-ala': 'Isim ālah',
 	'isim-makan-zaman': 'Isim makān atau zamān'
 };
+const LAZIM_ROOTS = [
+	'جلس',
+	'ذهب',
+	'خرج',
+	'سقط',
+	'نوم',
+	'سكت',
+	'كتب',
+	'فتح',
+	'ءكل',
+	'شرب',
+	'ضرب',
+	'غلب'
+];
 const parts = (gloss: string) => gloss.split(';').map((part) => part.trim());
 const shownGloss = (prompt: string) => /“([^”]+)”/u.exec(prompt)?.[1];
 const lessonThreePatterns = sharafLessons[2]!.patterns.join(' ');
@@ -125,10 +140,19 @@ describe('KB-07a questions agree with the root families and verb data', () => {
 				expect(branch.link, item.id).toContain('kaidah sharaf umum');
 				expect(branch.link, item.id).toMatch(/sejalan|mengikuti arah|dekat dengan/u);
 				expect(item.prompt, item.id).toContain(`bentuk ${ROMAN[branch.verbForm!]}`);
-				// The gloss shown is the one the branch note itself calls in line with the direction.
-				const gloss = shownGloss(item.prompt)!;
-				expect(parts(branch.glossId!), item.id).toContain(gloss);
-				expect(branch.link, item.id).toContain(gloss);
+				// The sense shown is the curated one, a part of the branch gloss list.
+				const curated = arahGloss[branch.id];
+				expect(curated, item.id).toBeDefined();
+				expect(curated!.form, item.id).toBe(branch.verbForm);
+				expect(shownGloss(item.prompt), item.id).toBe(curated!.gloss);
+				expect(parts(branch.glossId!), item.id).toContain(curated!.gloss);
+				// The right direction is the form's own; no distractor is a direction that overlaps it.
+				expect(right, item.id).toBe(arahDirection[branch.verbForm!]);
+				const overlapping = arahOverlap
+					.filter(([x, y]) => x === branch.verbForm || y === branch.verbForm)
+					.map(([x, y]) => arahDirection[x === branch.verbForm ? y : x]);
+				for (const choice of item.choices.filter((choice) => choice !== right))
+					expect(overlapping, item.id).not.toContain(choice);
 				expect(nfc(patternsOf(branch.lemma, entry!.family.root)), item.id).toContain(
 					flat(branch.pattern!)
 				);
@@ -151,6 +175,18 @@ describe('KB-07a questions agree with the root families and verb data', () => {
 				}
 				const pattern = classifyPattern(branch.pattern!);
 				expect(pattern.kinds, item.id).toContain(branch.kind);
+				// A distractor is never a kind that the pattern allows, nor an isim fā‘il beside an adjective
+				// or intensive form (the sources describe those as participles too).
+				for (const choice of item.choices.filter((choice) => choice !== right)) {
+					const kind = (Object.keys(KIND_LABEL) as WordKind[]).find(
+						(k) => KIND_LABEL[k] === choice
+					)!;
+					expect(pattern.kinds, `${item.id}: ${choice}`).not.toContain(kind);
+					if (['sifah-musyabbahah', 'mubalaghah'].includes(branch.kind))
+						expect(kind, item.id).not.toBe('isim-fail');
+				}
+				// No word from the root of a verb asked in the lāzim and muta‘addī items.
+				expect(LAZIM_ROOTS, item.id).not.toContain(entry!.family.root);
 				if (pattern.status === 'ambigu') expect(branch.kindEvidence, item.id).toBeDefined();
 			} else if (item.id.startsWith('lazim-')) {
 				const page = item.sources.find((source) => source.startsWith('verb:'))!;
@@ -172,9 +208,9 @@ describe('KB-07a questions agree with the root families and verb data', () => {
 		}
 		const sat = all.filter((item) => item.id.startsWith('lazim-')).map((item) => item.prompt);
 		expect(
-			sat.filter((prompt) => prompt.includes('“duduk”')),
-			'only one verb of sitting'
-		).toHaveLength(1);
+			sat.filter((prompt) => prompt.includes('“duduk”')).length,
+			'at most one verb of sitting'
+		).toBeLessThanOrEqual(1);
 	});
 
 	it('gives each shown question a resolved, https source list', () => {

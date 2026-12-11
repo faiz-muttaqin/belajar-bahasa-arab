@@ -343,7 +343,7 @@ export const jenisLesson: Lesson = {
 		{
 			arabic: 'مَجْلِس',
 			meaning: 'tempat duduk, majelis',
-			note: 'Pola مَفْعِل (kasra pada huruf akar ketiga): isim makān atau zamān; arti “tempat duduk” menunjuk tempat.'
+			note: 'Pola مَفْعِل (kasra pada huruf akar kedua): isim makān atau zamān; arti “tempat duduk” menunjuk tempat.'
 		},
 		{
 			arabic: 'اِضْطِرَاب',

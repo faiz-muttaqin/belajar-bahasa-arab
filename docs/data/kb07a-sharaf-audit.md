@@ -11,7 +11,7 @@ Tanggal: 11 Desember 2026. Status: draf, belum ditinjau ustadz (ADR-004 D-9). Sk
 
 ## Asal data soal
 
-Soal dibuat dari cabang keluarga akar dengan `confidence: high`, tanpa `awaitsUstadz`, dengan `glossId`, bukan register `msa`; dan dari `data/wiktionary/verbs-form-i.json` untuk dua belas kata kerja pilihan (lāzim: جلس ذهب خرج قعد نام سكت; muta‘addī: كتب فتح أكل شرب ضرب غلب), yang semuanya cocok dengan tanda `transitive` Wiktionary. Tanda itu tidak dipakai di luar dua belas kata kerja ini karena tidak andal secara umum. Soal "arah makna" hanya memakai cabang yang catatan `link`-nya menyatakan arah itu sejalan.
+Soal dibuat dari cabang keluarga akar dengan `confidence: high`, tanpa `awaitsUstadz`, dengan `glossId`, bukan register `msa`; dan dari `data/wiktionary/verbs-form-i.json` untuk dua belas kata kerja pilihan (lāzim: جلس ذهب خرج سقط نام سكت; muta‘addī: كتب فتح أكل شرب ضرب غلب), yang semuanya cocok dengan tanda `transitive` Wiktionary. Tanda itu tidak dipakai di luar dua belas kata kerja ini karena tidak andal secara umum. Soal "arah makna" hanya memakai cabang yang catatan `link`-nya menyatakan arah itu sejalan.
 
 `src/lib/content/lessons/sharaf-questions.spec.ts` membandingkan tiap soal dengan data sumbernya: lemma, kepercayaan, `awaitsUstadz`, akar (`matchesRoot`), wazan (`patternsOf`), bentuk (`verbForm`), jenis kata (`kind`) dan lāzim atau muta‘addī. `sharaf-tahap8.spec.ts` memeriksa bahwa contoh satu kata di pelajaran adalah lemma keluarga akar.
 
@@ -26,7 +26,8 @@ Soal dibuat dari cabang keluarga akar dengan `confidence: high`, tanpa `awaitsUs
 
 - Soal jenis kata hanya memakai pola yang tercantum di pelajaran 3 (daftar `TAUGHT` di skrip; spec memeriksa tiap pola muncul di teks pelajaran).
 - Cabang yang wazannya berubah di permukaan karena i‘lāl (mis. مَعَاذ, بَائِع, اِدَّعَى) dikeluarkan: wazan tercatat harus sama dengan hasil `patternsOf` pada kata sebagaimana tertulis.
-- Soal arah makna menampilkan hanya bagian glos yang dinyatakan sejalan oleh catatan cabang (`directionGloss`); cabang tanpa bagian glos seperti itu dilewati. اِنْتَصَفَ dikeluarkan karena “mencapai pertengahan” tidak refleksif.
+- Soal arah makna memakai daftar kurasi `src/lib/content/lessons/sharaf-arah-gloss.ts`: untuk tiap cabang ada satu arti eksplisit (bagian dari `glossId`) yang catatan cabangnya sebut sejalan dengan arah bentuknya. Cabang di luar daftar dilewati (termasuk اِنْتَصَفَ, karena “mencapai pertengahan” tidak refleksif), dan spec membandingkan arti yang tampil dengan daftar itu. Pengecoh tidak boleh berupa arah yang tumpang tindih dengan jawaban (II–IV, IV–V, V–VII, V–VIII, III–VI, VIII–X, II–X, IV–X).
+- Pengecoh jenis kata tidak pernah berupa jenis yang boleh dimiliki polanya menurut `classifyPattern`, dan isim fā‘il tidak dijadikan pengecoh untuk ṣifah musyabbahah dan ṣīghah mubālaghah karena sumber menyebut kata-kata itu juga sebagai partisip. Soal jenis kata tidak memakai akar dari kata kerja soal lāzim dan muta‘addī, dan sebisa mungkin satu akar hanya sekali.
 - Isim maf‘ūl ditampilkan dengan arti partisip (“yang …”), bukan arti kata benda.
 - Arah bentuk IV dirumuskan “membuat atau menjadikan, atau memasuki suatu keadaan” dan tidak dipasangkan dengan bentuk V sebagai pengecoh, karena rumusannya tumpang tindih.
 

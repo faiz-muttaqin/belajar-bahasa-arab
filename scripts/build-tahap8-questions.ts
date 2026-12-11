@@ -13,6 +13,11 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { rootFamilies } from '../src/lib/content/root-families/index.js';
+import {
+	arahDirection as DIRECTION,
+	arahGloss,
+	arahOverlap as OVERLAP
+} from '../src/lib/content/lessons/sharaf-arah-gloss.js';
 import { classifyPattern, patternsOf } from '../src/lib/domain/roots/classify.js';
 import { WORD_KIND_LABELS, type RootFamily, type WordKind } from '../src/lib/domain/roots/types.js';
 
@@ -93,19 +98,26 @@ const FORM_CONFUSION: Record<number, number[]> = {
 	8: [7, 5, 6],
 	10: [4, 8, 7]
 };
-const DIRECTION: Record<number, string> = {
-	2: 'membuat sesuatu terjadi pada objek, atau mengulang dan menekankan perbuatan',
-	3: 'perbuatan yang diarahkan kepada atau bersama orang lain',
-	4: 'membuat atau menjadikan, atau memasuki suatu keadaan',
-	5: 'menerima, menjadi atau berusaha menjadi',
-	6: 'perbuatan timbal balik, atau berpura-pura',
-	7: 'akibat atau pasif dari bentuk I',
-	8: 'perbuatan yang mengenai diri pelaku',
-	10: 'meminta atau menganggap'
-};
 const usedRoots = new Map<string, number>();
 const usedBranches = new Set<string>();
-const take = (rows: readonly Row[], count: number, perRoot = 1): Row[] => {
+// The roots of the lāzim and muta‘addī verbs asked in CB-29: no other question uses them, so the quiz
+// does not ask the same word twice in different clothes (جَلَسَ and قَاعِد, for example).
+for (const root of [
+	'جلس',
+	'ذهب',
+	'خرج',
+	'سقط',
+	'نوم',
+	'سكت',
+	'كتب',
+	'فتح',
+	'ءكل',
+	'شرب',
+	'ضرب',
+	'غلب'
+])
+	usedRoots.set(root, 99);
+const take = (rows: readonly Row[], count: number, perRoot = 1, strict = true): Row[] => {
 	const out: Row[] = [];
 	for (const row of shuffle(rows)) {
 		if (out.length === count) break;
@@ -115,7 +127,7 @@ const take = (rows: readonly Row[], count: number, perRoot = 1): Row[] => {
 		usedBranches.add(row.id);
 		usedRoots.set(row.root, (usedRoots.get(row.root) ?? 0) + 1);
 	}
-	if (out.length < count)
+	if (strict && out.length < count)
 		throw new Error(`Not enough branches: wanted ${count}, got ${out.length}`);
 	return out;
 };
@@ -135,13 +147,6 @@ const glossForKind = (row: Row) => {
 	if (['isim-fail', 'isim-maful'].includes(row.kind))
 		return parts.find((part) => part.startsWith('yang ')) ?? parts[0]!;
 	return parts[0]!;
-};
-/** The gloss part that the branch note itself calls in line with the direction of the form, if any. */
-const directionGloss = (row: Row) => {
-	const parts = glossParts(row.glossId!);
-	const at = row.link.indexOf('kaidah sharaf umum');
-	const seg = at < 0 ? '' : row.link.slice(at);
-	return parts.find((part) => seg.includes(part)) ?? parts.find((part) => row.link.includes(part));
 };
 /** Weak and hamzated roots change on the surface (iʿlāl), so the stated pattern is not the visible one. */
 const flat = (text: string) => text.normalize('NFC').replace(/[أإآٱ]/gu, 'ا');
@@ -302,55 +307,36 @@ const formRows = pool.filter(
 		classifyPattern(r.pattern).status === 'unik'
 );
 const forms = [2, 3, 4, 5, 6, 7, 8, 10];
-function fillByForm(target: Row[], rows: readonly Row[], count: number) {
+function fillByForm(target: Row[], rows: readonly Row[], count: number, perRoot = 1) {
 	const byForm = new Map(forms.map((f) => [f, rows.filter((r) => r.verbForm === f)]));
 	console.log('rows per form', Object.fromEntries([...byForm].map(([f, r]) => [f, r.length])));
 	for (let round = 0; target.length < count && round < 40; round++) {
 		const form = forms[round % forms.length]!;
 		const candidates = byForm.get(form) ?? [];
 		try {
-			target.push(...take(candidates, 1));
+			target.push(...take(candidates, 1, perRoot));
 		} catch {
 			// this form has no unused branch left
 		}
 	}
 	if (target.length < count) throw new Error(`Only ${target.length} of ${count} branches`);
 }
-const NEG = /tidak jelas|tidak mengikuti|tidak dihubungkan|tidak persis/u;
-const sejalan = (row: Row) => {
-	const text = row.link;
-	const at = text.indexOf('kaidah sharaf umum');
-	if (at < 0) return false;
-	const seg = text.slice(at, at + 420);
-	return (
-		/sejalan|mengikuti arah|dekat dengan/u.test(seg) &&
-		!NEG.test(text.slice(Math.max(0, at - 160), at + 420))
-	);
-};
-// intasafa: “mencapai pertengahan” is not reflexive, so the note's “sejalan” is too generous for a quiz.
-const ARAH_SKIP = new Set(['nsf-intasafa']);
-const arahRows = pool.filter(
-	(r) =>
-		r.kind === 'fiil' &&
-		r.verbForm &&
-		DIRECTION[r.verbForm] &&
-		!ARAH_SKIP.has(r.id) &&
-		surfaceOk(r) &&
-		sejalan(r) &&
-		!!directionGloss(r)
-);
+// Only the branches curated in sharaf-arah-gloss.ts: each has an explicit sense that its note calls in line.
+const arahRows = pool.filter((r) => {
+	const entry = arahGloss[r.id];
+	if (!entry) return false;
+	if (r.verbForm !== entry.form || !glossParts(r.glossId!).includes(entry.gloss))
+		throw new Error(`Curated direction gloss does not match the branch: ${r.id}`);
+	return surfaceOk(r);
+});
 const arahPick: Row[] = [];
-fillByForm(arahPick, arahRows, 13);
+fillByForm(arahPick, arahRows, 13, 2);
 for (const row of arahPick) {
 	const form = row.verbForm!;
 	const others = shuffle(
 		forms.filter(
 			(f) =>
-				f !== form &&
-				!(form === 2 && f === 4) &&
-				!(form === 4 && f === 2) &&
-				!(form === 4 && f === 5) &&
-				!(form === 5 && f === 4)
+				f !== form && !OVERLAP.some(([x, y]) => (x === form && y === f) || (y === form && x === f))
 		)
 	).slice(0, 2);
 	const { choices, correct } = place(DIRECTION[form]!, [
@@ -361,7 +347,7 @@ for (const row of arahPick) {
 		id: `arah-${row.id}`,
 		context: 'arah makna bentuk bertambah',
 		arabic: row.lemma,
-		prompt: `Kata kerja bentuk ${ROMAN[form]} (${FORM_PATTERN[form]}) ini berarti “${directionGloss(row)}”. Apa arah makna yang umum bagi bentuk ${ROMAN[form]}?`,
+		prompt: `Kata kerja bentuk ${ROMAN[form]} (${FORM_PATTERN[form]}) ini berarti “${arahGloss[row.id]!.gloss}”. Apa arah makna yang umum bagi bentuk ${ROMAN[form]}?`,
 		choices,
 		correct,
 		reason: `Bentuk ${ROMAN[form]} pada umumnya menyatakan ${DIRECTION[form]}. Arti kata ini menurut sumber sejalan dengan arah itu. Arah wazan adalah pengetahuan sharaf umum, bukan ketentuan yang berlaku untuk setiap kata.`,
@@ -391,19 +377,23 @@ for (const row of bentukRows) {
 	});
 }
 // ---------- CB-31: from pattern to kind of word ----------
-const CONFUSION: Partial<Record<WordKind, [WordKind, WordKind]>> = {
-	'isim-fail': ['isim-maful', 'masdar'],
-	'isim-maful': ['isim-fail', 'masdar'],
-	masdar: ['isim-fail', 'isim-maful'],
-	mubalaghah: ['isim-fail', 'sifah-musyabbahah'],
-	'sifah-musyabbahah': ['isim-fail', 'mubalaghah'],
-	'isim-ala': ['isim-makan-zaman', 'masdar'],
-	'isim-makan-zaman': ['isim-ala', 'masdar']
+// Distractor kinds by correct kind, in order of preference. A kind that the pattern itself allows is
+// never offered, and an isim fā‘il is never offered next to a sifah or an intensive form, because
+// the sources describe such words as participles too.
+const CONFUSION: Partial<Record<WordKind, WordKind[]>> = {
+	'isim-fail': ['isim-maful', 'masdar', 'isim-ala', 'isim-makan-zaman'],
+	'isim-maful': ['isim-fail', 'masdar', 'isim-ala', 'isim-makan-zaman'],
+	masdar: ['isim-fail', 'isim-maful', 'isim-ala', 'isim-makan-zaman'],
+	mubalaghah: ['isim-ala', 'isim-makan-zaman', 'masdar'],
+	'sifah-musyabbahah': ['isim-ala', 'isim-makan-zaman', 'masdar'],
+	'isim-ala': ['isim-makan-zaman', 'masdar', 'isim-maful', 'isim-fail'],
+	'isim-makan-zaman': ['isim-ala', 'isim-maful', 'isim-fail', 'sifah-musyabbahah']
 };
 const KIND_LABEL: Partial<Record<WordKind, string>> = {
 	'isim-fail': 'Isim fā‘il',
 	'isim-maful': 'Isim maf‘ūl',
 	masdar: 'Maṣdar',
+	'isim-jamid': 'Isim jāmid',
 	mubalaghah: 'Ṣīghah mubālaghah',
 	'sifah-musyabbahah': 'Ṣifah musyabbahah',
 	'isim-ala': 'Isim ālah',
@@ -458,17 +448,22 @@ const jenisCandidates = (kind: WordKind) =>
 			['unik', 'ambigu'].includes(classifyPattern(r.pattern).status)
 	);
 const jenisRows: Row[] = [];
-for (const [kind, count] of quota) jenisRows.push(...take(jenisCandidates(kind), count, 2));
+for (const [kind, count] of quota) {
+	// one branch per root where possible, a second one from the same root only when a kind runs short
+	const first = take(jenisCandidates(kind), count, 1, false);
+	jenisRows.push(...first, ...take(jenisCandidates(kind), count - first.length, 2));
+}
 for (const row of shuffle(jenisRows)) {
 	const kind = row.kind as keyof typeof CONFUSION;
-	const wrong = CONFUSION[kind]!;
-	const { choices, correct } = place(labelOf(row.kind), [labelOf(wrong[0]), labelOf(wrong[1])]);
 	const cls = classifyPattern(row.pattern!);
+	const wrong = CONFUSION[kind]!.filter((k) => !cls.kinds.includes(k));
+	if (wrong.length < 2) throw new Error(`No kind distractors for ${row.id}`);
+	const { choices, correct } = place(labelOf(row.kind), [labelOf(wrong[0]!), labelOf(wrong[1]!)]);
 	const meaning = glossForKind(row);
 	const reason =
 		cls.status === 'unik'
 			? `Pola ${row.pattern} dikenal untuk ${inline(row.kind)}; artinya “${meaning}” sesuai. Penentuan jenis dari pola ini adalah klasifikasi proyek, dan arti kata dicek ke sumbernya.`
-			: `Pola ${row.pattern} bisa lebih dari satu jenis (${cls.kinds.map(inline).join(', ')}); artinya, “${meaning}”, menurut ${row.kindEvidence?.sourceId === 'lane' ? 'Lane' : 'Wiktionary'} menetapkan ${inline(row.kind)}.`;
+			: `Pola ${row.pattern} bisa lebih dari satu jenis (${cls.kinds.map(inline).join(', ')}). Dengan arti “${meaning}”, ${row.kindEvidence?.sourceId === 'lane' ? 'Lane' : 'Wiktionary'} menetapkannya sebagai ${inline(row.kind)}.`;
 	push('cb31', {
 		id: `jenis-${row.id}`,
 		context: 'jenis kata dari pola',
