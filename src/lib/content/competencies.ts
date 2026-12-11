@@ -58,7 +58,8 @@ function node(
 
 /**
  * Graph and lesson goals, written in Indonesian. The goals of CB-27 and CB-28 quote the particles
- * they are about (لَا, لَمْ, لَنْ, أَنْ); no Arabic sentence or lesson text is added here.
+ * they are about (لَا, لَمْ, لَنْ, أَنْ), and those of CB-29 to CB-31 the balance and the patterns
+ * they are about (فَعَلَ); no Arabic sentence or lesson text is added here.
  */
 export const competencies: readonly Competency[] = [
 	node(
@@ -268,6 +269,24 @@ export const competencies: readonly Competency[] = [
 		'Muḍāri‘ setelah partikel dan maṣdar ṣarīḥ',
 		'Saya bisa membaca akhir muḍāri‘ setelah لَمْ, لَنْ, أَنْ dan lām kay, termasuk saat nūn atau huruf ‘illah gugur, dan mengenali maṣdar ṣarīḥ dan أَنْ + fi‘il.',
 		prerequisites(['CB-15', 'CB-27'])
+	),
+	node(
+		'CB-29',
+		'Mīzān ṣarfī, akar dan lāzim–muta‘addī',
+		'Saya bisa menimbang sebuah kata dengan فَعَلَ untuk menemukan akar dan wazannya, dan membedakan kata kerja lāzim dari muta‘addī.',
+		prerequisites(['CB-15', 'CB-18'])
+	),
+	node(
+		'CB-30',
+		'Bentuk kata kerja bertambah',
+		'Saya bisa mengenali bentuk kata kerja II sampai X dari wazannya dan membaca arah maknanya yang umum.',
+		prerequisites(['CB-29'])
+	),
+	node(
+		'CB-31',
+		'Jenis kata dari pola',
+		'Saya bisa menebak jenis kata (isim fā‘il, isim maf‘ūl, ṣifah musyabbahah, ṣīghah mubālaghah, isim ālah, isim makān atau zamān, maṣdar) dari polanya dan artinya.',
+		prerequisites(['CB-29'])
 	),
 	node(
 		'CB-32',

@@ -8,6 +8,7 @@ import { kataTanyaLesson } from './kata-tanya.js';
 import { menulisLesson } from './menulis.js';
 import { modusFiilLessons } from './modus-fiil.js';
 import { berkenalanLesson, kegiatanLesson } from './percakapan.js';
+import { sharafLessons } from './sharaf-tahap8.js';
 import { validateLessons, type LessonSummary, type LessonTrack } from './types.js';
 import { wordClassesLesson } from './word-classes.js';
 import type { ProgressLesson } from '#lib/progress/lessons.js';
@@ -27,6 +28,7 @@ import { stage4CheckpointGroups } from '../checkpoints-stage4.js';
 import { stage5CheckpointGroups } from '../checkpoints-stage5.js';
 import { stage6CheckpointGroups } from '../checkpoints-stage6.js';
 import { stage7CheckpointGroups } from '../checkpoints-stage7.js';
+import { stage8CheckpointGroups } from '../checkpoints-stage8.js';
 import { roadmap, roadmapReferencePaths } from '../roadmap.js';
 import { validateRoadmap } from '#lib/domain/roadmap/validate.js';
 
@@ -47,7 +49,8 @@ const lessons = [
 	// KB-06: read right after the second Tahap 7 lesson, wherever the array grows.
 	...modusFiilLessons.flatMap((lesson) =>
 		lesson.id === 'lesson-m7-02' ? [lesson, kegiatanLesson] : [lesson]
-	)
+	),
+	...sharafLessons
 ];
 validateLessons(lessons);
 validateRoadmap(roadmap, competencies, lessons, roadmapReferencePaths);
@@ -58,7 +61,8 @@ const publishedCheckpointGroups = [
 	...stage4CheckpointGroups,
 	...stage5CheckpointGroups,
 	...stage6CheckpointGroups,
-	...stage7CheckpointGroups
+	...stage7CheckpointGroups,
+	...stage8CheckpointGroups
 ];
 for (const group of publishedCheckpointGroups) {
 	const lesson = lessons.find((item) => item.id === group.lessonId);

@@ -53,7 +53,10 @@ export const stepLevels: Readonly<Record<string, LevelId>> = {
 	'step-u12': 'L5',
 	'step-m7-amr': 'L5',
 	'step-m7-modus': 'L5',
-	'step-k2-kegiatan': 'L5'
+	'step-k2-kegiatan': 'L5',
+	'step-s8-mizan': 'L6',
+	'step-s8-mazid': 'L6',
+	'step-s8-jenis': 'L6'
 };
 
 /** Cabang peta belajar (`roadmap.branches`) ke jenjang. */
@@ -61,7 +64,8 @@ export const branchLevels: Readonly<Record<string, LevelId>> = {
 	'branch-sounds': 'L0',
 	'branch-shalat-variants': 'L1',
 	'branch-conversation': 'L1',
-	'branch-reference': 'L6'
+	'branch-reference': 'L6',
+	'branch-sharaf-reference': 'L6'
 };
 
 /** Kompetensi RM-02 (`competencies.ts`) ke jenjang. */
@@ -100,6 +104,9 @@ export const competencyLevels: Readonly<Record<string, LevelId>> = {
 	'CB-26': 'L3',
 	'CB-27': 'L4',
 	'CB-28': 'L4',
+	'CB-29': 'L6',
+	'CB-30': 'L6',
+	'CB-31': 'L6',
 	'CB-32': 'L4',
 	'CB-33': 'L5',
 	'CR-01': 'L6',

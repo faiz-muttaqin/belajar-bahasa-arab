@@ -81,6 +81,9 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-26 | Angka, jam, hari dan bulan                     | ʿadad, ʿadad tartībī, sāʿah, ayyām al-usbūʿ, shuhūr                                    | B         | KB-02 (L3)          | none               | CB-25, CB-11        | none     | KB-02                          |
 | CB-27 | Perintah dan larangan                          | fiʿl al-amr, lā an-nāhiyah, bināʾ al-amr                                               | B         | KB-05a (L4)         | none               | CB-14, CB-15        | none     | KB-05a                         |
 | CB-28 | Muḍāriʿ setelah partikel, maṣdar ṣarīḥ         | lam, lan, an, lām kay, al-afʿāl al-khamsah, maṣdar ṣarīḥ, maṣdar muʾawwal              | B         | KB-05a (L4)         | none               | CB-15, CB-27        | none     | KB-05a                         |
+| CB-29 | Mīzān ṣarfī, akar dan lāzim–mutaʿaddī          | mīzān ṣarfī, fa‘ala, lāzim, mutaʿaddī                                                  | B         | KB-07a (L6)         | none               | CB-15, CB-18        | none     | KB-07a                         |
+| CB-30 | Bentuk kata kerja bertambah                    | fawāʾid al-mazīd, wazan II sampai X                                                    | B         | KB-07a (L6)         | none               | CB-29               | none     | KB-07a                         |
+| CB-31 | Jenis kata dari pola                           | ṣifah musyabbahah, ṣīghah mubālaghah, isim ālah, isim makān, maṣdar mīmī               | B         | KB-07a (L6)         | none               | CB-29               | none     | KB-07a                         |
 | CB-32 | Profesi, hobi dan meminta pengulangan          | mihnah, hiwāyah, uḥibbu, a‘id min faḍlika, mā ma‘nā                                    | B         | KB-06 (L4)          | none               | CB-20, CB-15        | none     | KB-06                          |
 | CB-33 | Menulis pendek dalam bahasa Arab               | talkhīṣ, waṣf, sard, rubrik penilaian diri                                             | B         | KB-06 (L5)          | none               | CB-14, CB-23, CB-24 | none     | KB-06                          |
 | CR-01 | Tabel tashrif istilahi                         | tashrif istilahi                                                                       | reference | reference           | none               | CB-15               | CB-18    | R-02 (enam bab dasar tersedia) |
@@ -111,6 +114,7 @@ Unit order follows ADR-004 D-4. Can-do goals are drafts; outcomes and evidence p
 | KB-06 (L1)  | CB-20                          | Not in D-4 (KB-06)                             | "Saya bisa memahami tanya jawab pendek tentang orang dan benda." Kini memiliki langkah sendiri (salam, perkenalan dan asal).                                  |
 | KB-06 (L4)  | CB-32                          | Not in D-4 (KB-06)                             | "Saya bisa memahami percakapan pendek tentang profesi dan hobi, dan meminta lawan bicara mengulang, berbicara pelan-pelan atau menjelaskan arti sebuah kata." |
 | KB-06 (L5)  | CB-33                          | Not in D-4 (KB-06)                             | "Saya bisa menulis ringkasan serta paragraf deskriptif dan naratif pendek dalam bahasa Arab, lalu menilai tulisan saya per butir rubrik."                     |
+| KB-07a (L6) | CB-29, CB-30, CB-31            | Not in D-4 (KB-07a)                            | "Saya bisa menimbang kata untuk menemukan akar dan wazannya, membaca bentuk kata kerja bertambah, dan menebak jenis kata dari polanya."                       |
 | Reference   | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                                             |
 | Jalur A     | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                                                      |
 
@@ -335,6 +339,10 @@ Every edge with its reason. Hard edges also state why the next activity is impos
 | CB-15 | CB-27 | soft     | The command and the prohibition are read against the past and the non-past forms.                                    |
 | CB-15 | CB-28 | soft     | The mood after lam, lan, an and lām kay is read on a non-past verb.                                                  |
 | CB-27 | CB-28 | soft     | The jazm sign of a verb is first met in the command and the prohibition (lā nāhiyah).                                |
+| CB-15 | CB-29 | soft     | The balance and the root are read on verbs whose past and non-past forms are already known.                          |
+| CB-18 | CB-29 | soft     | Finding the root of a word builds on the first reading of word families.                                             |
+| CB-29 | CB-30 | soft     | The derived forms are weighed with the same balance and root.                                                        |
+| CB-29 | CB-31 | soft     | The kind of a word is read from the pattern left once the root is taken out.                                         |
 | CB-20 | CB-32 | soft     | Asking for a profession or a hobby continues the short exchanges of introductions.                                   |
 | CB-15 | CB-32 | soft     | A hobby is stated with a non-past verb (uhibbu), so the non-past form is already known.                              |
 | CB-14 | CB-33 | soft     | A narrative and a summary need the doer and the action from verbal sentences.                                        |
