@@ -75,7 +75,7 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-17 | Gender dan jumlah                              | tunggal, dua, jamak                                                                    | B         | backlog             | none               | CB-10, CB-11        | none     | B9                             |
 | CB-18 | Keluarga akar kata                             | jadhr, wazn                                                                            | B         | backlog             | none               | CB-15               | none     | B10                            |
 | CB-19 | Kata tugas Al-Qur'an paling sering             | min, fī, inna, ʿalā, alladhī, mā, lā                                                   | B         | thread              | none               | CB-04, CB-07        | CB-01    | V-03                           |
-| CB-20 | Bertanya dan dialog pendek                     | none                                                                                   | B         | backlog             | none               | CB-04, CB-08        | none     | B8, B11                        |
+| CB-20 | Bertanya dan dialog pendek                     | none                                                                                   | B         | KB-06 (L1)          | none               | CB-04, CB-08        | none     | B8, B11                        |
 | CB-21 | Integrasi dan transfer                         | none                                                                                   | B         | backlog             | none               | CB-11, CB-15, CB-20 | none     | B11, B12                       |
 | CB-25 | Kata tanya dan kata tunjuk jauh                | ayna, min ayna, kam, mādhā, limādhā, matā, kayfa, li-man; dhālika, tilka               | B         | KB-02 (L1)          | none               | CB-04               | none     | KB-02                          |
 | CB-26 | Angka, jam, hari dan bulan                     | ʿadad, ʿadad tartībī, sāʿah, ayyām al-usbūʿ, shuhūr                                    | B         | KB-02 (L3)          | none               | CB-25, CB-11        | none     | KB-02                          |
@@ -192,8 +192,10 @@ flowchart TD
       CB17["CB-17 Gender dan jumlah"]
       CB18["CB-18 Keluarga akar"]
       CB19["CB-19 Kata tugas Al-Qur'an"]
-      CB20["CB-20 Dialog pendek"]
       CB21["CB-21 Integrasi"]
+    end
+    subgraph KB6["KB-06"]
+      CB20["CB-20 Dialog pendek"]
     end
   end
 

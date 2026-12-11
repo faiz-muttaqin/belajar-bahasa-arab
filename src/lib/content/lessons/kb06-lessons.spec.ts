@@ -247,6 +247,41 @@ describe('KB-06 writing practice', () => {
 		expect(competencyUnderstanding('CB-33', [attempt], evidenceItems).level).toBe(2);
 	});
 
+	it('gives every word of every model answer in the task word list, frames or source text', () => {
+		const strip = (word: string) =>
+			word
+				.normalize('NFC')
+				.replace(/[\u064B-\u0652\u0670]/gu, '')
+				.replace(/[أإآٱ]/gu, 'ا')
+				.replace(/^ال(?=.{2})/u, '');
+		const wordsOf = (text: string) =>
+			(text.match(/[\u0621-\u064A][\u064B-\u0652\u0670\u0621-\u064A]*/gu) ?? []).map(strip);
+		// Function words the learner already met well before Tahap 5; a leading و or ف is a prefix.
+		const function_ = new Set(['و', 'ف', 'في', 'الى', 'ثم', 'هي', 'هو']);
+		for (const task of writingTasks) {
+			const known = new Set(
+				[
+					...task.words.flatMap((item) => wordsOf(item.arabic)),
+					...task.frames.flatMap((item) => wordsOf(item.arabic)),
+					...(task.source ? wordsOf(task.source.arabic) : [])
+				].flatMap((word) => [word, word.replace(/^[وف](?=..)/u, '')])
+			);
+			for (const word of wordsOf(task.sample.arabic)) {
+				const bare = word.replace(/^[وف](?=..)/u, '');
+				// An attached pronoun (ـهُ) is checked against the verb that carries it.
+				const withoutPronoun = bare.replace(/(?<=..)[هك]$/u, '');
+				expect(
+					function_.has(word) ||
+						known.has(word) ||
+						known.has(bare) ||
+						known.has(withoutPronoun) ||
+						[...known].some((item) => item === withoutPronoun || item.startsWith(withoutPronoun)),
+					`${task.id}: ${word}`
+				).toBe(true);
+			}
+		}
+	});
+
 	// The main guarantee that no free text is stored is the e2e test (it types a unique string and
 	// searches every IndexedDB store and both web storages) and the storage spec (an attempt has
 	// only the evidence fields). This source check is a cheap early warning, not the proof.

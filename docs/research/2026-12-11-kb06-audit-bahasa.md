@@ -8,6 +8,7 @@ Cakupan: `lesson-k1-01` (salam, perkenalan dan asal), `lesson-k2-01` (profesi, h
 
 1. **Harakat.** Uji unit memeriksa bahwa setiap kata Arab di semua bidang pelajaran, termasuk catatan, pembahasan, tugas dan rubrik, berharakat.
 2. **Kosakata.** Setiap kata Arab dicocokkan ke korpus proyek (kosakata MSA, pelajaran, contoh kaidah G-01 sampai G-05). Kata yang tidak ada di korpus daftar di bawah dan diperiksa satu per satu.
+   2a. **Contoh jawaban menulis.** Uji unit memeriksa bahwa setiap kata di contoh jawaban tiap tugas ada di daftar kata, kerangka kalimat atau teks sumber tugas itu (awalan و dan ف, الْ, serta ḍamīr ـهُ diperhitungkan), kecuali kata fungsi yang sudah diajarkan jauh sebelum Tahap 5 (فِي, إِلَى, ثُمَّ, هُوَ, هِيَ). Bagian ini tidak diperiksa manual.
 3. **Bentuk dan kaidah.** Tiap kalimat dibaca ulang terhadap kaidah yang sudah diajarkan: kalimat nominal tanpa “adalah”, kata kerja lampau dengan pelaku perempuan (ـَتْ dan kasrah sebelum الْ), iḍāfah dengan kata ganti melekat (ـُكَ, ـُكِ, ـِي), objek manṣūb, dan ثُمَّ untuk urutan.
 4. **Sumber luar.** Satu putaran pencarian web (dua kueri) untuk ungkapan yang paling sering dipertanyakan. Hasilnya di bawah. Penyusun tidak membuka halaman satu per satu; yang tercatat adalah apa yang dilaporkan hasil pencarian.
 
@@ -37,7 +38,7 @@ Pencarian tidak menemukan halaman yang memuat persis bentuk ini. Bentuknya diban
 4. **لَا أَفْهَمُ.** dan **مَاذَا تَقُولُ؟** (K2). Bentuk sangat umum; tidak dicari secara khusus. مَاذَا تَقُولُ؟ untuk lawan bicara laki-laki; bentuk perempuan مَاذَا تَقُولِينَ؟ dicatat di pelajaran tetapi tidak dicari.
 5. **أَعِيدِي، مِنْ فَضْلِكِ.** (K2, bentuk perempuan dari أَعِدْ). Dibentuk dari pola perintah perempuan yang dibahas di pelajaran perintah dan larangan; tidak dicari.
 6. **Nama dan tempat**: إِنْدُونِيسِيَا, السُّعُودِيَّة, يُوسُف, مَرْيَم. Ejaan mengikuti lema Wiktionary yang dicatat; tidak dicocokkan ke kamus lain.
-7. **Tiga tugas menulis** (W5): kalimat contoh jawaban dan teks sumber ringkasan ditulis proyek hanya dari konstruksi yang sudah diajarkan sebelum Tahap 5 (kalimat nominal dengan sifat feminin, kata kerja lampau perempuan seperti ذَهَبَتْ, قَرَأَتْ dan كَتَبَتْ, ثُمَّ, objek manṣūb, dan الطُّلَّابُ di pelajaran bacaan). Sifat jamak sālim مُجْتَهِدُونَ yang belum diajarkan diganti dengan bentuk tunggal مُجْتَهِدٌ. Tidak ada rujukan langsung untuk kalimatnya; rujukan hanya untuk arti kata kerja dan benda.
+7. **Tiga tugas menulis** (W5): kalimat contoh jawaban dan teks sumber ringkasan ditulis proyek hanya dari konstruksi yang sudah diajarkan sebelum Tahap 5 (kalimat nominal dengan sifat feminin, kata kerja lampau perempuan seperti ذَهَبَتْ, قَرَأَتْ dan كَتَبَتْ, ثُمَّ, dan objek manṣūb). Sifat jamak sālim مُجْتَهِدُونَ yang belum diajarkan diganti dengan bentuk tunggal مُجْتَهِدٌ. Tidak ada rujukan langsung untuk kalimatnya; rujukan hanya untuk arti kata kerja dan benda.
 
 ## Kata di luar korpus proyek
 

@@ -226,7 +226,6 @@ export const berkenalanMeaningQuestions: MeaningPractice = [
 		['Kepada laki-laki', 'Kepada perempuan', 'Kepada banyak orang'],
 		1,
 		'Akhiran كِ (dengan kasrah) menunjuk perempuan. Untuk laki-laki akhirannya كَ (dengan fatḥah), seperti pada مَا اسْمُكَ؟. كَيْفَ حَالُكِ؟ berarti “Apa kabarmu?”.',
-		'madinah42',
 		'kayfaHalik'
 	),
 	question(

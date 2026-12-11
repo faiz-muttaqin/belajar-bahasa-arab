@@ -73,6 +73,7 @@ export const writingTasks: readonly [WritingTask, ...WritingTask[]] = [
 			{ arabic: 'ذَهَبَ', meaning: 'pergi' },
 			{ arabic: 'اِشْتَرَى', meaning: 'membeli' },
 			{ arabic: 'قَرَأَ', meaning: 'membaca' },
+			{ arabic: 'قَرَأَهُ', meaning: 'ia membacanya (ـهُ berarti “-nya”)' },
 			{ arabic: 'ثُمَّ', meaning: 'kemudian' },
 			{ arabic: 'السُّوقُ', meaning: 'pasar' },
 			{ arabic: 'الْمَسَاءُ', meaning: 'sore' },
@@ -133,6 +134,7 @@ export const writingTasks: readonly [WritingTask, ...WritingTask[]] = [
 		prompt:
 			'Tulis paragraf naratif pendek berisi tiga kejadian berurutan: Fatimah pergi ke sekolah pada pagi hari, membaca pelajaran lalu menulis tugas, dan pulang ke rumah pada sore hari.',
 		words: [
+			{ arabic: 'فَاطِمَةُ', meaning: 'Fatimah (nama perempuan)' },
 			{ arabic: 'ذَهَبَتْ', meaning: 'ia (perempuan) pergi' },
 			{ arabic: 'قَرَأَتْ', meaning: 'ia (perempuan) membaca' },
 			{ arabic: 'كَتَبَتْ', meaning: 'ia (perempuan) menulis' },
