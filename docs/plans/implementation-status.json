@@ -1,5 +1,5 @@
 {
-	"checkedOn": "2026-12-11",
+	"checkedOn": "2026-11-25",
 	"mainAssessment": "Routes/tests and merged work found; this is repository evidence, not proof of pedagogical or linguistic correctness.",
 	"states": {
 		"implemented": "All explicit acceptance criteria verified by code, tests, and any required manual evidence",
@@ -39,7 +39,8 @@
 				"tests/e2e/doa.e2e.ts"
 			],
 			"remaining": "DZ-01 sampai DZ-05 sudah di main: #127 (DZ-01, DZ-02, DZ-04, DZ-05), #130 (DZ-03) dan #133 (perbaikan). Belum selesai: tinjauan ustadz satu kali di akhir jalur, progres latihan DZ-05 belum disimpan, surah utuh dan terjemahan ayat menunggu soal tashih (ADR-004 D-3), dan tiga akar yang sudah ada (عوذ, سبح, برك) belum dihubungkan dari kata yang masih bertanda menunggu DZ-03.",
-			"next": "Tinjauan ustadz (ADR-004 D-9); keputusan kompetensi untuk latihan DZ-05; konversi rootPending ke keluarga akar."
+			"next": "Tinjauan ustadz (ADR-004 D-9); keputusan kompetensi untuk latihan DZ-05; konversi rootPending ke keluarga akar.",
+			"checkedOn": "2026-12-11"
 		},
 		{
 			"file": "dynamic-example-slots.md",
@@ -86,8 +87,9 @@
 				"src/routes/akar/[slug]/+page.svelte",
 				"tests/e2e/keluarga-akar.e2e.ts"
 			],
-			"remaining": "KA-05 next waves (roots without a Wiktionary appendix page or Lane article), KA-06 translation of English glosses, Maqayis page numbers against the Harun edition, real-device checks, end-to-end ustadz review. 42 roots and 637 branches are draft.",
-			"next": "KA-05 wave 2 or KA-06 after the owner tries /akar/"
+			"remaining": "KA-01 sampai KA-04 (#100) dan KA-05 gelombang 1 sampai 4 (#107, #110, #122, #140) sudah di main, dan DZ-03 (#130) menambah 16 akar doa dan dzikir. Sisa: akar yang belum punya halaman Wiktionary atau artikel Lane, KA-06 terjemahan glos Inggris, pencocokan halaman Maqāyīs dengan edisi Hārūn, uji perangkat nyata, dan tinjauan ustadz menyeluruh. Semua masih draft.",
+			"next": "KA-05 gelombang berikutnya atau KA-06, setelah pemilik mencoba /akar/.",
+			"checkedOn": "2026-12-11"
 		},
 		{
 			"file": "kosakata-msa-modern-dan-serapan.md",
@@ -112,10 +114,14 @@
 				"src/lib/content/msa-thematic-vocabulary.ts",
 				"src/lib/content/lessons/kata-tanya.ts",
 				"src/lib/content/lessons/angka-waktu.ts",
-				"src/lib/content/grammar-rules.ts"
+				"src/lib/content/grammar-rules.ts",
+				"src/lib/content/jenjang-companions.ts",
+				"src/lib/content/kb05b-kaidah.spec.ts",
+				"src/lib/content/checkpoints-stage7.ts"
 			],
-			"remaining": "KB-01 sampai KB-04 sudah di main (#125, #128, #129, #126). KB-05 dan KB-09 sedang dikerjakan. Belum ditandai mulai: KB-06, KB-07, KB-08 dan KB-10 (percakapan dan menulis, sharaf dan nahwu, balāghah, dan menyimak). Titik cek jenjang belum diuji oleh ustadz.",
-			"next": "Selesaikan KB-05 dan KB-09; lalu KB-06, KB-07, KB-08 dan KB-10 sesuai tabel tahapan."
+			"remaining": "KB-01 sampai KB-05 dan KB-09 sudah di main: #125, #128, #129, #126, #134 (pemetaan KB-02), #137 (KB-09), #138 dan #139 (KB-05). KB-06, KB-07 dan KB-08 sedang dikerjakan. KB-10 belum ditandai mulai. Titik cek jenjang belum diuji ustadz.",
+			"next": "Selesaikan KB-06, KB-07 dan KB-08; lalu KB-10 sesuai tabel tahapan.",
+			"checkedOn": "2026-12-11"
 		},
 		{
 			"file": "local-content-import.md",
