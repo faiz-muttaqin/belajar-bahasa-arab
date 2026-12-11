@@ -159,7 +159,7 @@ test.describe('KB-05b mixed Arabic and Indonesian text', () => {
 		await page.goto('/kaidah/frasa/#ordinal-numbers');
 		const table = page.locator('[data-ordinal-table]');
 		await expect(table.getByRole('table')).toBeVisible();
-		await expect(table.locator('tbody tr')).toHaveCount(10);
+		await expect(table.locator('tr[id^="bilangan-urutan-urutan-"]')).toHaveCount(10);
 		await expect(table).toContainText('الْأُولَى');
 		await expect(table).toContainText('الثَّانِي');
 		await expect(table).toContainText('الْعَاشِرَة');
