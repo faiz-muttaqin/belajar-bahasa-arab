@@ -9,7 +9,7 @@ describe('RM-03 static map presentation', () => {
 	it('uses stable lesson IDs and aggregates the current catalog minutes', () => {
 		const view = presentRoadmap(roadmap, competencies, lessons);
 		const vowelStep = view.stages[0]!.steps[1]!;
-		expect(view.mainLessons).toBe(33);
+		expect(view.mainLessons).toBe(35);
 		expect(vowelStep.lessons.map((lesson) => lesson.id)).toEqual([
 			'lesson-a2-01',
 			'lesson-a2-02',

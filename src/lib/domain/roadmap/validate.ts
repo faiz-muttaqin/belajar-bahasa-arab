@@ -119,7 +119,8 @@ export function validateRoadmap(
 			'checkpoint-5': { path: 'belajar/checkpoint-5/', count: 60 },
 			'checkpoint-6': { path: 'belajar/checkpoint-6/', count: 40 },
 			'checkpoint-7': { path: 'belajar/checkpoint-7/', count: 40 },
-			'checkpoint-8': { path: 'belajar/checkpoint-8/', count: 60 }
+			'checkpoint-8': { path: 'belajar/checkpoint-8/', count: 60 },
+			'checkpoint-9': { path: 'belajar/checkpoint-9/', count: 40 }
 		} as const;
 		if (
 			stage.checkpoint.status === 'available' &&

@@ -86,6 +86,8 @@ Status of every node: **not reviewed**. Titles are Indonesian; terms are transli
 | CB-31 | Jenis kata dari pola                           | ṣifah musyabbahah, ṣīghah mubālaghah, isim ālah, isim makān, maṣdar mīmī               | B         | KB-07a (L6)         | none               | CB-29               | none     | KB-07a                         |
 | CB-32 | Profesi, hobi dan meminta pengulangan          | mihnah, hiwāyah, uḥibbu, a‘id min faḍlika, mā ma‘nā                                    | B         | KB-06 (L4)          | none               | CB-20, CB-15        | none     | KB-06                          |
 | CB-33 | Menulis pendek dalam bahasa Arab               | talkhīṣ, waṣf, sard, rubrik penilaian diri                                             | B         | KB-06 (L5)          | none               | CB-14, CB-23, CB-24 | none     | KB-06                          |
+| CB-40 | Peta i‘rab                                     | marfūʿāt, manṣūbāt, majrūrāt, tawābiʿ                                                  | B         | KB-07b (L7)         | none               | CB-06, CB-09, CB-14 | none     | KB-07b                         |
+| CB-41 | Iʿrāb kalimat baru dengan alasan               | iʿrāb, ʿalāmah, sabab                                                                  | B         | KB-07b (L7)         | none               | CB-40, CB-28        | none     | KB-07b                         |
 | CR-01 | Tabel tashrif istilahi                         | tashrif istilahi                                                                       | reference | reference           | none               | CB-15               | CB-18    | R-02 (enam bab dasar tersedia) |
 | CR-02 | Tabel jenis ḥarf                               | ḥarf jarr, ʿaṭf, nafy, ...                                                             | reference | reference           | none               | CB-07               | CB-16    | R-01                           |
 | CR-03 | Iʿrāb: empat keadaan akhir kata                | rafʿ, naṣb, jarr, jazm                                                                 | reference | reference           | none               | CB-06, CB-14, CB-16 | none     | none                           |
@@ -115,6 +117,7 @@ Unit order follows ADR-004 D-4. Can-do goals are drafts; outcomes and evidence p
 | KB-06 (L4)  | CB-32                          | Not in D-4 (KB-06)                             | "Saya bisa memahami percakapan pendek tentang profesi dan hobi, dan meminta lawan bicara mengulang, berbicara pelan-pelan atau menjelaskan arti sebuah kata." |
 | KB-06 (L5)  | CB-33                          | Not in D-4 (KB-06)                             | "Saya bisa menulis ringkasan serta paragraf deskriptif dan naratif pendek dalam bahasa Arab, lalu menilai tulisan saya per butir rubrik."                     |
 | KB-07a (L6) | CB-29, CB-30, CB-31            | Not in D-4 (KB-07a)                            | "Saya bisa menimbang kata untuk menemukan akar dan wazannya, membaca bentuk kata kerja bertambah, dan menebak jenis kata dari polanya."                       |
+| KB-07b (L7) | CB-40, CB-41                   | Not in D-4 (KB-07b)                            | "Saya bisa menempatkan kata benda pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru."                                                 |
 | Reference   | CR-01, CR-02, CR-03            | Not in D-4                                     | Optional tables and reference pages; never gates.                                                                                                             |
 | Jalur A     | CA-01 to CA-06                 | Research doc §5.2                              | Optional foundation; CA-05 is the join point to Jalur B.                                                                                                      |
 
@@ -348,6 +351,11 @@ Every edge with its reason. Hard edges also state why the next activity is impos
 | CB-14 | CB-33 | soft     | A narrative and a summary need the doer and the action from verbal sentences.                                        |
 | CB-23 | CB-33 | soft     | A summary starts from the main idea of the text.                                                                     |
 | CB-24 | CB-33 | soft     | Summarising and describing a short document build on the function of each paragraph.                                 |
+| CB-06 | CB-40 | soft     | The nominal sentence gives mubtada’ and khabar, the first marfū‘ pair in the map.                                    |
+| CB-09 | CB-40 | soft     | Iḍāfah gives the muḍāf ilaih, a majrūr of the map.                                                                   |
+| CB-14 | CB-40 | soft     | The verbal sentence gives fā‘il and maf‘ūl bih, the first marfū‘ and manṣūb of the map.                              |
+| CB-40 | CB-41 | soft     | The map of groups is known before each word is given a case and a reason.                                            |
+| CB-28 | CB-41 | soft     | The mood of the muḍāri‘ after lam, lan and an is one of the cases to be explained.                                   |
 | CB-15 | CR-01 | soft     | A tashrif table is reference for forms already understood (research doc §6.1a).                                      |
 | CB-18 | CR-01 | optional | Root awareness helps but is not needed to use the table.                                                             |
 | CB-07 | CR-02 | soft     | At least one ḥarf type is understood in context.                                                                     |
