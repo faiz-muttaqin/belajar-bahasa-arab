@@ -110,7 +110,7 @@ describe('KB-08 BL-01 contoh Al-Qur’an (ADR-004 D-2 dan D-3)', () => {
 		expect(tasybihQuran[0]!.translation).toBe(
 			'dan gunung-gunung seperti bulu yang dihambur-hamburkan.'
 		);
-		expect(tasybihQuran[1]!.tanzil).toBe('كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ');
+		expect(tasybihQuran[1]!.tanzil).toBe('كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ');
 		expect(tasybihQuran[1]!.translation).toBe('Seakan-akan mereka itu permata yakut dan marjan.');
 		// Versi QuranEnc disimpan per ayat, bukan per pelajaran.
 		for (const item of tasybihQuran) expect(item.quranencVersion).toBe('1.0.1');
@@ -118,6 +118,15 @@ describe('KB-08 BL-01 contoh Al-Qur’an (ADR-004 D-2 dan D-3)', () => {
 		expect(tasybihSources.quranenc.label).toMatch(
 			/Terjemahan Kemenag melalui QuranEnc\.com, versi 1\.0\.1/
 		);
+		// Persis byte dari file Tanzil Uthmani 1.1 (55|58 dan 101|5), tanpa normalisasi apa pun:
+		// pada 55:58 syaddah mendahului fatḥah (U+0651 U+064E).
+		expect(tasybihQuran[0]!.tanzil).toBe(
+			'\u0648\u064E\u062A\u064E\u0643\u064F\u0648\u0646\u064F \u0671\u0644\u0652\u062C\u0650\u0628\u064E\u0627\u0644\u064F \u0643\u064E\u0671\u0644\u0652\u0639\u0650\u0647\u0652\u0646\u0650 \u0671\u0644\u0652\u0645\u064E\u0646\u0641\u064F\u0648\u0634\u0650'
+		);
+		expect(tasybihQuran[1]!.tanzil).toBe(
+			'\u0643\u064E\u0623\u064E\u0646\u0651\u064E\u0647\u064F\u0646\u0651\u064E \u0671\u0644\u0652\u064A\u064E\u0627\u0642\u064F\u0648\u062A\u064F \u0648\u064E\u0671\u0644\u0652\u0645\u064E\u0631\u0652\u062C\u064E\u0627\u0646\u064F'
+		);
+		expect(tasybihQuran[1]!.tanzil.normalize('NFC')).not.toBe(tasybihQuran[1]!.tanzil);
 		// Satu ayat pendek per butir; tidak ada surah utuh.
 		for (const item of tasybihQuran) {
 			expect(item.tanzil.split(/\s+/).length).toBeLessThanOrEqual(6);

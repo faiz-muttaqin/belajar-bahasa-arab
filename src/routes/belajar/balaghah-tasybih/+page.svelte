@@ -68,8 +68,11 @@
 		</figcaption>
 	</figure>
 	<p class="max-w-[65ch] text-sm text-muted-foreground">
-		Istilah dan pembagian jenis mengikuti artikel Wikipedia Arab tentang tasybīh (konsep saja;
-		kalimat contoh ditulis proyek).
+		Istilah dan pembagian jenis mengikuti
+		<a href={data.sources.wikipedia.href} rel="external" class="text-primary underline"
+			>artikel Wikipedia Arab tentang tasybīh</a
+		> (CC BY-SA 4.0). Dua kalimat contoh adalah adaptasi dari contoh artikel itu dan ditandai; kalimat
+		lain ditulis proyek.
 	</p>
 </section>
 
@@ -146,7 +149,10 @@
 							{#if item.adaptedFrom}
 								<p class="text-sm" data-adapted>
 									<MixedText text={item.adaptedFrom} />
-									<a href={data.licenseUrl} rel="external" class="underline">CC BY-SA 4.0</a>.
+									<a href={data.sources.wikipedia.href} rel="external" class="underline"
+										>Artikel sumber</a
+									>
+									(<a href={data.licenseUrl} rel="external" class="underline">CC BY-SA 4.0</a>).
 								</p>
 							{/if}
 						</li>
@@ -160,13 +166,19 @@
 <section id="kata" class="mt-10 scroll-mt-24 space-y-3" aria-labelledby="kata-heading">
 	<h2 id="kata-heading" class="text-2xl font-semibold">Kata baru dalam contoh</h2>
 	<p class="max-w-[65ch] text-pretty text-muted-foreground">
-		Kata-kata ini belum ada di kosakata situs. Glos ditulis penyusun untuk pelajaran ini dan belum
-		ditinjau ustadz.
+		Kata yang sudah ada di kosakata situs memakai artinya di sana dan bertautan ke entrinya. Kata
+		lain diberi glos penyusun untuk pelajaran ini, yang belum ditinjau ustadz.
 	</p>
 	<ul class="grid gap-x-6 gap-y-1 sm:grid-cols-2" data-glossary>
 		{#each data.glossary as word (word.arabic)}
 			<li class="min-w-0">
 				<ArabicText text={word.arabic} /> · {word.meaning}
+				{#if word.vocabularyId}
+					(<a
+						href={resolve(`kosakata/#kata-${word.vocabularyId}`)}
+						class="text-primary underline"
+						data-vocabulary-link>di kosakata</a
+					>){/if}
 				{#if word.note}<span class="block text-sm text-muted-foreground"
 						><MixedText text={word.note} /></span
 					>{/if}
@@ -178,9 +190,9 @@
 <section id="klasik" class="mt-10 scroll-mt-24 space-y-4" aria-labelledby="klasik-heading">
 	<h2 id="klasik-heading" class="text-2xl font-semibold">Contoh klasik bersumber</h2>
 	<p class="max-w-[65ch] text-pretty text-muted-foreground">
-		Dua baris dari Mu‘allaqah Imru’ al-Qays. Teks syair adalah domain publik; salinan digitalnya di
-		Wikisource Arab berlisensi CC BY-SA 4.0. Terjemahan dan glos adalah tulisan penyusun dan
-		menunggu tinjauan ustadz.
+		Dua syatr (setengah bait) dari Mu‘allaqah Imru’ al-Qays. Teks syair adalah domain publik;
+		salinan digitalnya di Wikisource Arab berlisensi CC BY-SA 4.0. Terjemahan dan glos adalah
+		tulisan penyusun dan menunggu tinjauan ustadz.
 	</p>
 	<div class="grid gap-4 md:grid-cols-2">
 		{#each data.classical as item (item.id)}

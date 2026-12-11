@@ -20,7 +20,7 @@ test('KB-08 prerenders the tasybīh page as static right-to-left HTML with its s
 	// Qur'an fragments are verbatim Tanzil text with the unchanged QuranEnc translation.
 	expect(html).toContain('وَتَكُونُ ٱلْجِبَالُ كَٱلْعِهْنِ ٱلْمَنفُوشِ');
 	expect(html).toContain('dan gunung-gunung seperti bulu yang dihambur-hamburkan.');
-	expect(html).toContain('كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ');
+	expect(html).toContain('كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ');
 	expect(html).toContain('Seakan-akan mereka itu permata yakut dan marjan.');
 	const map = await readFile('build/belajar/index.html', 'utf8');
 	expect(map).toContain('id="branch-balaghah"');
@@ -28,6 +28,12 @@ test('KB-08 prerenders the tasybīh page as static right-to-left HTML with its s
 	// The branch is not a main-path step.
 	expect(map).not.toMatch(/data-roadmap-step="[^"]*balaghah/);
 	expect(map).toContain('data-jenjang-branches="L8"');
+	// Glossary links to existing vocabulary entries must point at real anchors.
+	const vocabulary = await readFile('build/kosakata/index.html', 'utf8');
+	for (const id of ['asad', 'qamar', 'bahr', 'jabal', 'sama', 'sadiq'])
+		expect(vocabulary, id).toContain(`id="kata-msa-${id}"`);
+	// Tanzil text keeps its source byte order (shadda before fatha on 55:58).
+	expect(html).toContain('\u0646\u0651\u064E\u0647\u064F\u0646\u0651\u064E');
 });
 
 test.describe('KB-08 tasybīh without JavaScript at 375 px', () => {
@@ -68,6 +74,7 @@ test.describe('KB-08 tasybīh without JavaScript at 375 px', () => {
 			page.locator('[data-quran="qs-55-58"] li [lang="ar"][dir="rtl"]').first()
 		).toBeVisible();
 		await expect(page.locator('[data-glossary] li')).toHaveCount(16);
+		await expect(page.locator('[data-glossary] [data-vocabulary-link]')).toHaveCount(6);
 		await expect(page.locator('[data-adapted]')).toHaveCount(2);
 
 		// Every Arabic run is isolated right-to-left.

@@ -270,7 +270,7 @@
 			"copyrightStatus": "open-license",
 			"license": "CC BY-SA 4.0",
 			"usage": "reference-only",
-			"caveat": "Encyclopaedia articles used to check rule statements. The site writes its own sentences and does not copy article text."
+			"caveat": "Encyclopaedia articles used to check rule statements. The site writes its own sentences and does not copy article text, except two example sentences adapted from the تشبيه article (KB-08) with attribution under CC BY-SA 4.0."
 		},
 		{
 			"id": "ibn-aqil-wikisource",
@@ -469,7 +469,7 @@
 			"copyrightStatus": "open-license",
 			"license": "CC BY-SA 4.0",
 			"usage": "reference-only",
-			"caveat": "Teks asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dipakai hanya untuk mencocokkan ejaan bait yang dikutip (selisih الحشف dan الخشف); tidak ada kutipan di situs."
+			"caveat": "Teks asli domain publik; salinan digital di Wikisource berlisensi CC BY-SA 4.0. Dipakai untuk mencocokkan ejaan bait yang dikutip (selisih الحشف dan الخشف); hanya dua kata itu disebut di catatan situs, tanpa kutipan lain."
 		},
 		{
 			"id": "muallaqat-wikisource",
@@ -1618,9 +1618,9 @@
 			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
 			"license": "CC BY-SA 4.0",
 			"checkedOn": "2026-12-11",
-			"useType": "rujukan-konsep",
+			"useType": "kutipan",
 			"usedBy": ["/belajar/balaghah-tasybih/"],
-			"note": "Revisi 76459664 (7 September 2026). Istilah empat unsur dan pembagian jenis (tām, mursal, mu’akkad, mujmal, mufaṣṣal, balīgh). Tidak ada teks yang disalin; contoh kalimat ditulis proyek. Bagian tasybīh tamṡīlī, ḍimnī dan maqlūb pada artikel yang sama tidak dipakai."
+			"note": "Revisi 76459664 (7 September 2026). Istilah empat unsur dan pembagian jenis (tām, mursal, mu’akkad, mujmal, mufaṣṣal, balīgh) dipakai sebagai konsep. Dua kalimat contoh diadaptasi dengan atribusi dan tautan lisensi: «الرجل كالأسد في شجاعته» menjadi «الولد كالأسد في الشجاعة» dan «الرجل أسد في الشجاعة» menjadi «الولد أسد في الشجاعة». Bagian tasybīh tamṡīlī, ḍimnī dan maqlūb pada artikel yang sama tidak dipakai."
 		},
 		{
 			"id": "ws-mafatih-bab5",
@@ -1656,7 +1656,7 @@
 			"checkedOn": "2026-12-11",
 			"useType": "kutipan",
 			"usedBy": ["/belajar/balaghah-tasybih/"],
-			"note": "Dua syatr (setengah bait) disalin dengan atribusi: «وليل كموج البحر أرخى سدوله» dan «كجلمود صخر حطه السيل من عل». Rangka huruf dari sumber; harakat tambahan (termasuk syaddah dan sukun yang tidak ada di sumber) dari proyek dan ditandai di halaman sebagai perubahan. Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
+			"note": "Dua syatr (setengah bait) disalin dengan atribusi: «وليل كموج البحر أرخى سدوله» dan «كجلمود صخر حطه السيل من عل». Rangka huruf dari sumber; harakat tambahan dari proyek, dirinci di halaman sebagai perubahan dari sumber (baris pertama: semua kecuali ḍammah akhir; baris kedua: sukun, ḍammah dan syaddah tertentu). Wikisource menggolongkan halaman ini sebagai berasal dari sumber yang tidak diketahui (diperiksa sesi utama, 11 Desember 2026), sehingga edisi cetak yang disalin tidak tercatat."
 		}
 	]
 }

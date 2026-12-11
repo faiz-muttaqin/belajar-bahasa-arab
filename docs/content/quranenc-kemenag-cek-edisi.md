@@ -17,7 +17,7 @@ ADR-004 D-3 meminta terjemahan QuranEnc dicocokkan dengan quran.kemenag.go.id se
 | 1:1   | Dengan nama Allah Yang Maha Pengasih, Maha Penyayang.   | … Maha Pengasih lagi Maha Penyayang. | Berbeda                  |
 | 1:2   | … Tuhan seluruh alam                                    | … Tuhan semesta alam                 | Berbeda                  |
 | 1:3   | Maha Pengasih, Maha Penyayang                           | Maha Pengasih lagi Maha Penyayang    | Berbeda                  |
-| 1:4   | … Pembalasan                                            | … pembalasan                         | Sama, hanya beda kapital |
+| 1:4   | … pembalasan                                            | … Pembalasan                         | Sama, hanya beda kapital |
 | 1:5   | … kami mohon pertolongan                                | … kami memohon pertolongan           | Berbeda                  |
 | 1:6   | Tunjukilah kami jalan yang lurus                        | Bimbinglah kami ke jalan yang lurus  | Berbeda                  |
 | 101:4 | Pada hari itu manusia seperti laron yang beterbangan    | sama                                 | Sama                     |

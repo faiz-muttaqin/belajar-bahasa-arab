@@ -5,8 +5,9 @@
  * ke jenjang L8. Isinya tetap `draft` (ADR-004 D-9): bersumber, belum ditinjau ustadz.
  *
  * Pembagian bahan menurut asalnya:
- * - Kalimat MSA contoh ditulis proyek (`independent-original`); istilahnya mengikuti artikel
- *   Wikipedia Arab "تشبيه" (CC BY-SA 4.0, konsep saja, tidak ada teks yang disalin).
+ * - Kalimat MSA contoh ditulis proyek (`independent-original`) kecuali dua adaptasi; istilahnya mengikuti artikel
+ *   Wikipedia Arab "تشبيه" (CC BY-SA 4.0); dua kalimat (`tamm-asad`, `mufassal-asad`) adalah
+ *   adaptasi contoh artikel itu dan diberi atribusi.
  * - Contoh klasik adalah baris syair domain publik dari salinan Wikisource Arab (CC BY-SA 4.0).
  *   Rangka huruf mengikuti sumber; harakat yang tidak ada di sumber ditambahkan proyek dan
  *   diberi label.
@@ -143,7 +144,7 @@ export type TasybihSentence = {
 	adaptedFrom?: string;
 };
 
-/** Kalimat MSA ditulis proyek untuk pelajaran ini (`independent-original`). */
+/** Kalimat MSA untuk pelajaran ini: ditulis proyek, kecuali yang bertanda `adaptedFrom` (adaptasi CC BY-SA). */
 export const tasybihSentences: readonly TasybihSentence[] = [
 	{
 		id: 'tamm-asad',
@@ -158,7 +159,7 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 		],
 		note: 'Sifat yang sama disebut sesudah فِي.',
 		adaptedFrom:
-			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل كالأسد في شجاعته), dengan الرجل diganti الولد.'
+			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل كالأسد في شجاعته; CC BY-SA 4.0). Perubahan: الرجل menjadi الولد dan شجاعته menjadi الشجاعة.'
 	},
 	{
 		id: 'tamm-mitsl',
@@ -222,7 +223,7 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 		],
 		note: 'Bandingkan dengan kalimat pertama: hanya كَـ yang hilang.',
 		adaptedFrom:
-			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل أسد في الشجاعة), dengan الرجل diganti الولد.'
+			'Adaptasi contoh artikel Wikipedia Arab «تشبيه» (الرجل أسد في الشجاعة; CC BY-SA 4.0). Perubahan: الرجل menjadi الولد.'
 	},
 	{
 		id: 'baligh-kitab',
@@ -238,14 +239,20 @@ export const tasybihSentences: readonly TasybihSentence[] = [
 ];
 
 /**
- * Kata dalam kalimat contoh yang belum ada di kosakata situs. Glos ditulis penyusun untuk
- * pelajaran ini dan belum ditinjau ustadz; tidak ada sumber kamus per kata.
+ * Kata dalam kalimat contoh. Kata yang sudah ada di kosakata situs memakai artinya dan
+ * membawa `vocabularyId` (anchor di /kosakata/); sisanya glos ditulis penyusun untuk pelajaran
+ * ini, belum ditinjau ustadz, tanpa sumber kamus per kata.
  */
-export const tasybihGlossary: readonly { arabic: string; meaning: string; note?: string }[] = [
-	{ arabic: 'الْأَسَد', meaning: 'singa' },
+export const tasybihGlossary: readonly {
+	arabic: string;
+	meaning: string;
+	note?: string;
+	vocabularyId?: string;
+}[] = [
+	{ arabic: 'الْأَسَد', meaning: 'singa', vocabularyId: 'msa-asad' },
 	{ arabic: 'الشَّجَاعَة', meaning: 'keberanian' },
-	{ arabic: 'الْقَمَر', meaning: 'bulan' },
-	{ arabic: 'الْبَحْر', meaning: 'laut' },
+	{ arabic: 'الْقَمَر', meaning: 'bulan', vocabularyId: 'msa-qamar' },
+	{ arabic: 'الْبَحْر', meaning: 'laut', vocabularyId: 'msa-bahr' },
 	{ arabic: 'الْمِرْآة', meaning: 'cermin' },
 	{ arabic: 'الصَّفَاء', meaning: 'kejernihan' },
 	{ arabic: 'الثُّعْبَان', meaning: 'ular' },
@@ -255,11 +262,11 @@ export const tasybihGlossary: readonly { arabic: string; meaning: string; note?:
 		note: 'Bukan ال + kata: huruf ال adalah bagian dari bentuk الْتِوَاء (masdar dari الْتَوَى). Pada الْتِوَائِهِ, ـهِ berarti “-nya”.'
 	},
 	{ arabic: 'الْبُحَيْرَة', meaning: 'danau' },
-	{ arabic: 'الْجَبَل', meaning: 'gunung' },
+	{ arabic: 'الْجَبَل', meaning: 'gunung', vocabularyId: 'msa-jabal' },
 	{ arabic: 'الْقَلْعَة', meaning: 'benteng' },
-	{ arabic: 'السَّمَاء', meaning: 'langit' },
+	{ arabic: 'السَّمَاء', meaning: 'langit', vocabularyId: 'msa-sama' },
 	{ arabic: 'الزُّرْقَة', meaning: 'warna biru' },
-	{ arabic: 'الصَّدِيق', meaning: 'teman' },
+	{ arabic: 'الصَّدِيق', meaning: 'teman, sahabat', vocabularyId: 'msa-sadiq' },
 	{ arabic: 'الْفَتَاة', meaning: 'gadis' },
 	{ arabic: 'الْمُعَلِّم', meaning: 'guru' }
 ];
@@ -293,7 +300,7 @@ export const tasybihClassical: readonly TasybihClassical[] = [
 		],
 		kind: 'mursal-mujmal',
 		textNote:
-			'Rangka huruf mengikuti Wikisource Arab, yang hanya memberi sebagian harakat. Harakat ditambahkan proyek (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
+			'Rangka huruf mengikuti Wikisource Arab. Harakat ditambahkan proyek, kecuali ḍammah akhir pada سُدُولَهُ yang sudah ada di sumber (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
 		note: 'Sifat yang sama tidak disebut. Huruf وَ di awal dibaca sebagai wāw rubba (“betapa banyak”) dan tanwin pada لَيْلٍ menandai malam yang tidak tertentu; keduanya menunggu ustadz. Bagian sesudah كَمَوْجِ الْبَحْرِ tidak dianalisis di pelajaran ini. Glos penyusun: سُدُول “tirai”.'
 	},
 	{
@@ -307,7 +314,7 @@ export const tasybihClassical: readonly TasybihClassical[] = [
 			{ role: 'musyabbah-bih', arabic: 'جُلْمُودِ صَخْرٍ' }
 		],
 		textNote:
-			'Rangka huruf mengikuti Wikisource Arab, yang menulis السَيلُ tanpa syaddah dan hampir tanpa sukun. Harakat ditambahkan proyek: syaddah pada السَّيْل dan sukun pada جُلْمُود, صَخْر dan السَّيْل (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
+			'Rangka huruf mengikuti Wikisource Arab. Harakat ditambahkan proyek: sukun pada lām dan ḍammah pada mīm di جُلْمُود, sukun pada khā’ di صَخْر, syaddah pada sīn dan sukun pada yā’ di السَّيْل, serta sukun pada nūn di مِنْ. Harakat lain sama dengan sumber (perubahan dari sumber ditandai di sini, sesuai CC BY-SA).',
 		note: 'Baris ini hanya memuat alat dan pembanding. Yang diserupakan (kuda, disebut pada bait sebelumnya dan digambarkan di bagian pertama bait ini) tidak ada di baris ini, jadi jenis tasybīh-nya tidak ditetapkan di sini. Glos penyusun: جُلْمُود “bongkahan batu besar”, حَطَّهُ “menjatuhkannya”.'
 	}
 ];
@@ -364,7 +371,7 @@ export const tasybihQuran: readonly TasybihQuran[] = [
 		surah: 55,
 		ayah: 58,
 		surahName: 'Ar-Raḥmān',
-		tanzil: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
+		tanzil: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
 		translation: 'Seakan-akan mereka itu permata yakut dan marjan.',
 		quranencVersion: '1.0.1',
 		elements: [
@@ -535,7 +542,7 @@ export const tasybihQuestions: MeaningPractice = [
 		id: 'bl-01-quran-55-58-pembanding',
 		kind: 'guided',
 		context: 'QS 55:58, menunggu tinjauan ustadz',
-		arabic: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
+		arabic: 'كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ',
 		prompt: 'Mana bagian ayat yang menjadi pembanding (musyabbah bih)?',
 		choices: ['كَأَنَّ', 'ٱلْيَاقُوتُ وَٱلْمَرْجَانُ', 'هُنَّ'],
 		correct: 1,
