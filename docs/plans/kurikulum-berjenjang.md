@@ -1,6 +1,6 @@
 # Kurikulum berjenjang L0 sampai L9
 
-**Diperbarui 11 Desember 2026 · KB-01 sampai KB-05, KB-07 dan KB-09 sudah di `main`. KB-06 sedang dikerjakan dan pilot KB-08 sudah masuk `main`. KB-10 dan KB-11 masih direncanakan.**
+**Diperbarui 11 Desember 2026 · KB-01 sampai KB-07 dan KB-09 sudah di `main`. Pilot KB-08 juga sudah masuk `main`. KB-10 dan KB-11 masih direncanakan.**
 
 Pemilik meminta agar urutan dari buku pelajaran madrasah, perguruan tinggi dan pesantren dipakai sebagai kurikulum berjenjang yang bisa diikuti, contoh-contohnya diperluas, dan kursus di YouTube dipakai sebagai contoh cara mengajar. Rencana ini mengubah riset menjadi tugas.
 
