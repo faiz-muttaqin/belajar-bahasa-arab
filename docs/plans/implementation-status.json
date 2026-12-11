@@ -1,5 +1,5 @@
 {
-	"checkedOn": "2026-11-25",
+	"checkedOn": "2026-12-11",
 	"mainAssessment": "Routes/tests and merged work found; this is repository evidence, not proof of pedagogical or linguistic correctness.",
 	"states": {
 		"implemented": "All explicit acceptance criteria verified by code, tests, and any required manual evidence",
@@ -10,10 +10,24 @@
 	"plans": [
 		{
 			"file": "doa-dzikir.md",
-			"status": "planned",
-			"evidence": [],
-			"remaining": "DZ-01 to DZ-05: data contract and validator with required dalil, daily du'a and dhikr content, dhikr roots in the root families, /doa/ pages, meaning practice. Draft pending ustadz review.",
-			"next": "DZ-01, DZ-02, DZ-04 in one session; DZ-03 in the root-family session"
+			"status": "partial",
+			"evidence": [
+				"src/lib/content/doa-dzikir.ts",
+				"src/lib/content/doa-dzikir-check.ts",
+				"src/lib/content/doa-practice.ts",
+				"src/lib/domain/dalil/types.ts",
+				"src/lib/domain/dalil/validate.ts",
+				"src/routes/doa/+page.svelte",
+				"src/routes/doa/latihan/+page.svelte",
+				"data/third-party/hadith-api/hadith.json",
+				"data/third-party/hadith-api/README.md",
+				"src/lib/content/root-families/awdh.ts",
+				"src/lib/content/root-families/brk.ts",
+				"src/lib/content/root-families/sbh.ts",
+				"tests/e2e/doa.e2e.ts"
+			],
+			"remaining": "DZ-01 sampai DZ-05 sudah di main: #127 (DZ-01, DZ-02, DZ-04, DZ-05), #130 (DZ-03) dan #133 (perbaikan). Belum selesai: tinjauan ustadz satu kali di akhir jalur, progres latihan DZ-05 belum disimpan, surah utuh dan terjemahan ayat menunggu soal tashih (ADR-004 D-3), dan tiga akar yang sudah ada (عوذ, سبح, برك) belum dihubungkan dari kata yang masih bertanda menunggu DZ-03.",
+			"next": "Tinjauan ustadz (ADR-004 D-9); keputusan kompetensi untuk latihan DZ-05; konversi rootPending ke keluarga akar."
 		},
 		{
 			"file": "dynamic-example-slots.md",
@@ -76,10 +90,20 @@
 		},
 		{
 			"file": "kurikulum-berjenjang.md",
-			"status": "planned",
-			"evidence": [],
-			"remaining": "KB-01 to KB-10: level layer L0-L9 over the learning map, lessons for gaps 1-2, thematic vocabulary, expanded examples, advanced verbal forms, conversation and writing, sharaf and nahwu levels, balaghah, external companion links, listening plan.",
-			"next": "KB-01 to KB-04 in parallel sessions"
+			"status": "partial",
+			"evidence": [
+				"src/lib/content/jenjang-map.ts",
+				"src/lib/content/jenjang.ts",
+				"src/lib/content/jenjang-kaidah.ts",
+				"src/lib/content/jenjang.spec.ts",
+				"src/lib/components/learning/JenjangBadge.svelte",
+				"src/lib/content/msa-thematic-vocabulary.ts",
+				"src/lib/content/lessons/kata-tanya.ts",
+				"src/lib/content/lessons/angka-waktu.ts",
+				"src/lib/content/grammar-rules.ts"
+			],
+			"remaining": "KB-01 sampai KB-04 sudah di main (#125, #128, #129, #126). KB-05 dan KB-09 sedang dikerjakan. Belum ditandai mulai: KB-06, KB-07, KB-08 dan KB-10 (percakapan dan menulis, sharaf dan nahwu, balāghah, dan menyimak). Titik cek jenjang belum diuji oleh ustadz.",
+			"next": "Selesaikan KB-05 dan KB-09; lalu KB-06, KB-07, KB-08 dan KB-10 sesuai tabel tahapan."
 		},
 		{
 			"file": "local-content-import.md",
