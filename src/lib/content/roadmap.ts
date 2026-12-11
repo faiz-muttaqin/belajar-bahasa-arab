@@ -79,7 +79,9 @@ function stage(
 											? { path: 'belajar/checkpoint-7/' as const, questionCount: 40 }
 											: number === 8
 												? { path: 'belajar/checkpoint-8/' as const, questionCount: 60 }
-												: {}),
+												: number === 9
+													? { path: 'belajar/checkpoint-9/' as const, questionCount: 40 }
+													: {}),
 			sources,
 			reviewStatus: 'draft'
 		},
@@ -107,6 +109,11 @@ const sharafLinks = [
 	{ path: 'kaidah/masdar/', label: 'Maṣdar' },
 	{ path: 'akar/', label: 'Keluarga akar' }
 ] as const satisfies readonly { path: Path; label: string }[];
+const irabLinks = [
+	{ path: 'kaidah/peta-irab/', label: 'Peta i‘rab' },
+	{ path: 'kaidah/kalimat/', label: 'Kalimat' },
+	{ path: 'kaidah/klausa/', label: 'Klausa' }
+] as const satisfies readonly { path: Path; label: string }[];
 const tasyahudLinks = [
 	{ path: 'belajar/varian-tasyahud/', label: 'Latihan varian tasyahud' },
 	{ path: 'rujukan/bacaan-shalat/', label: 'Rujukan bacaan shalat' }
@@ -118,6 +125,7 @@ export const roadmapReferencePaths = [
 	...referenceLinks,
 	...tasyahudLinks,
 	...sharafLinks,
+	...irabLinks,
 	...balaghahLinks
 ].map((link) => link.path);
 export type RoadmapReferencePath = (typeof roadmapReferencePaths)[number];
@@ -284,6 +292,22 @@ export const roadmap: Roadmap = {
 			],
 			'Sharaf sistematis',
 			['CB-29', 'CB-30', 'CB-31']
+		),
+		stage(
+			9,
+			'Nahwu i‘rab',
+			'Saya bisa menempatkan kata pada peta i‘rab dan menyebut kasus, tanda dan alasannya pada kalimat baru.',
+			[
+				step(
+					'step-i9-peta',
+					'Peta i‘rab: marfū‘āt, manṣūbāt, majrūrāt dan tawābi‘',
+					['lesson-i9-01'],
+					['CB-40']
+				),
+				step('step-i9-irab', 'I‘rab kalimat baru dengan alasan', ['lesson-i9-02'], ['CB-41'])
+			],
+			'I‘rab kalimat baru',
+			['CB-40', 'CB-41']
 		)
 	],
 	branches: [
@@ -340,6 +364,18 @@ export const roadmap: Roadmap = {
 			competencyIds: ['CR-01', 'CR-02', 'CR-03'],
 			status: 'available',
 			links: referenceLinks,
+			sources,
+			reviewStatus: 'draft'
+		},
+		{
+			id: 'branch-irab-reference',
+			stageId: 'stage-9',
+			title: 'Rujukan i‘rab',
+			canDo:
+				'Saya bisa membuka peta i‘rab dan kaidah kalimat dan klausa saat menyebut i‘rab sebuah kata.',
+			competencyIds: [],
+			status: 'available',
+			links: irabLinks,
 			sources,
 			reviewStatus: 'draft'
 		},

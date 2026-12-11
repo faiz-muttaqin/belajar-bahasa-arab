@@ -289,6 +289,18 @@ export const competencies: readonly Competency[] = [
 		prerequisites(['CB-29'])
 	),
 	node(
+		'CB-40',
+		'Peta i‘rab: marfū‘āt, manṣūbāt, majrūrāt dan tawābi‘',
+		'Saya bisa menempatkan sebuah kata benda pada kalimat ke kelompok marfū‘āt, manṣūbāt atau majrūrāt, dan mengenali tābi‘ yang mengikuti kasus kata sebelumnya.',
+		prerequisites(['CB-06', 'CB-09', 'CB-14'])
+	),
+	node(
+		'CB-41',
+		'I‘rab kalimat baru dengan alasan',
+		'Saya bisa menyebut kasus sebuah kata pada kalimat baru, tanda akhirnya dan alasannya, termasuk setelah kāna, inna, lā, ḥarf jarr dan partikel muḍāri‘.',
+		prerequisites(['CB-40', 'CB-28'])
+	),
+	node(
 		'CR-01',
 		'Tabel tashrif istilahi',
 		'Saya bisa menggunakan tabel tashrif sebagai rujukan bentuk yang sudah dipahami.',
