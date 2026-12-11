@@ -57,13 +57,23 @@ export const hkm: RootFamily = {
 			lemma: 'حُكُومَة',
 			kind: 'masdar',
 			pattern: 'فُعُولَة',
-			glossId: 'pemerintahan; wewenang memutuskan; pemerintah',
-			link: 'Lane menyebut حُكُومَةٌ sebagai maṣdar حَكَمَ dan dipakai sebagai kata benda biasa, jamaknya حُكُومَات, dan juga wewenang memutuskan perkara. As (kutipan Lane) menyebut arti asalnya mengembalikan seseorang dari berbuat salah. Halaman Appendix Wiktionary memberi arti “pemerintah”.',
-			note: 'Arti “pemerintah” (lembaga) hanya dari Wiktionary; Lane memberi arti wewenang memutuskan.',
-			register: 'msa',
+			glossId: 'pemerintahan; wewenang memutuskan',
+			link: 'Lane menyebut حُكُومَةٌ sebagai maṣdar حَكَمَ dan dipakai sebagai kata benda biasa, jamaknya حُكُومَات, dan juga wewenang memutuskan perkara. As (kutipan Lane) menyebut arti asalnya mengembalikan seseorang dari berbuat salah.',
 			kindEvidence: L(2021),
-			sources: [L(2021), L(2008), verb('حكم-1'), W],
+			sources: [L(2021), L(2008), verb('حكم-1')],
 			confidence: 'high'
+		},
+		{
+			id: 'hkm-hukumah-msa',
+			lemma: 'حُكُومَة',
+			kind: 'belum-ditentukan',
+			pattern: 'فُعُولَة',
+			glossId: 'pemerintah (lembaga)',
+			register: 'msa',
+			link: 'Halaman Appendix Wiktionary memberi arti “pemerintah” (government) untuk حُكُومَة; arti lembaga ini tidak dicatat Lane, yang memberi arti wewenang memutuskan.',
+			note: 'Hanya dari Wiktionary.',
+			sources: [W],
+			confidence: 'low'
 		},
 		{
 			id: 'hkm-hakim',

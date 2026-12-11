@@ -101,12 +101,23 @@ export const aqd: RootFamily = {
 			lemma: 'عَقِيد',
 			kind: 'belum-ditentukan',
 			pattern: 'فَعِيل',
-			glossId: 'pihak dalam perjanjian; (makanan) yang dikentalkan; kolonel',
-			register: 'msa',
-			link: 'Lane mencatat عَقِيدٌ sebagai sepadan dengan مُعَاقِد, pihak yang bersepakat dalam akad. Ibnu Fāris menulis والعقيد: طعام يعقد بعسل, dan عسل عقيد, madu yang mengental. Halaman Appendix Wiktionary memberi arti “pihak akad; kolonel; mengental”.',
-			note: 'Arti “kolonel” hanya dari Wiktionary. Jenis tidak ditetapkan oleh sumber.',
+			glossId: 'pihak dalam perjanjian; (makanan) yang dikentalkan',
+			link: 'Lane mencatat عَقِيدٌ sebagai sepadan dengan مُعَاقِد, pihak yang bersepakat dalam akad. Ibnu Fāris menulis والعقيد: طعام يعقد بعسل, dan عسل عقيد, madu yang mengental. Halaman Appendix Wiktionary memberi arti “pihak akad; mengental”.',
+			note: 'Jenis tidak ditetapkan oleh sumber.',
 			sources: [L(2281), M1, W],
 			confidence: 'high'
+		},
+		{
+			id: 'aqd-aqid-msa',
+			lemma: 'عَقِيد',
+			kind: 'belum-ditentukan',
+			pattern: 'فَعِيل',
+			glossId: 'kolonel',
+			register: 'msa',
+			link: 'Halaman Appendix Wiktionary memberi arti “kolonel” untuk عَقِيد; arti ini tidak dicatat Lane atau Ibnu Fāris.',
+			note: 'Hanya dari Wiktionary. Jenis tidak ditetapkan oleh sumber.',
+			sources: [W],
+			confidence: 'low'
 		},
 		{
 			id: 'aqd-aqidah',

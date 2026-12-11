@@ -168,12 +168,24 @@ export const amr: RootFamily = {
 			kind: 'fiil',
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
-			glossId: 'saling bermusyawarah; bersekongkol',
-			register: 'msa',
-			link: 'Bentuk VI (تَفَاعَلَ) pada umumnya menyatakan perbuatan timbal balik (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber sejalan. Lane menunjuk تَآمَرَ ke bentuk VIII, yaitu saling meminta pertimbangan. Data kata kerja Wiktionary memberi arti bermusyawarah bersama dan bersekongkol.',
-			note: 'Arti “bersekongkol” hanya dari data kata kerja Wiktionary.',
+			glossId: 'saling bermusyawarah',
+			link: 'Bentuk VI (تَفَاعَلَ) pada umumnya menyatakan perbuatan timbal balik (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber sejalan. Lane menunjuk تَآمَرَ ke bentuk VIII, yaitu saling meminta pertimbangan. Data kata kerja Wiktionary memberi arti bermusyawarah bersama.',
 			senseIndex: 1,
 			sources: [L(1277), verb('تآمر-VI-1', true), W],
+			confidence: 'medium'
+		},
+		{
+			id: 'amr-taamara-vi-msa',
+			lemma: 'تَآمَرَ',
+			kind: 'fiil',
+			pattern: 'تَفَاعَلَ',
+			verbForm: 6,
+			glossId: 'bersekongkol',
+			register: 'msa',
+			link: 'Data kata kerja Wiktionary memberi arti bersekongkol untuk تَآمَرَ, di samping arti bermusyawarah; arti ini tidak dicatat Lane.',
+			note: 'Arti “bersekongkol” hanya dari data kata kerja Wiktionary.',
+			senseIndex: 1,
+			sources: [verb('تآمر-VI-1', true)],
 			confidence: 'medium'
 		},
 		{

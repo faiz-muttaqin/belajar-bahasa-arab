@@ -90,10 +90,23 @@ describe('curated root families', () => {
 		}
 	});
 
-	it('shows no modern sense that the source does not record', () => {
+	it('labels no gloss as a modern sense and keeps a modern-register branch to its sources', () => {
 		for (const family of rootFamilies) {
 			for (const branch of family.branches) {
 				expect(branch.glossId ?? '', branch.id).not.toMatch(/arti modern|modern sense/iu);
+				if (branch.register === 'msa' && branch.confidence === 'high') {
+					const families = new Set(
+						branch.sources.map((source) =>
+							source.sourceId === 'wiktionary' || source.sourceId === 'wiktionary-roots'
+								? 'wiktionary'
+								: source.sourceId
+						)
+					);
+					expect(
+						families.size,
+						`${branch.id}: high confidence needs two source families`
+					).toBeGreaterThan(1);
+				}
 			}
 		}
 	});

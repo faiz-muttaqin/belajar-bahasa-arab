@@ -154,11 +154,22 @@ export const qad: RootFamily = {
 			kind: 'fiil',
 			pattern: 'تَفَاعَلَ',
 			verbForm: 6,
-			glossId: 'pensiun; enggan atau abai menunaikan hak',
-			link: 'Bentuk VI (تَفَاعَلَ) sering menyatakan perbuatan timbal balik atau berpura-pura (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber tidak jelas mengikutinya. Data kata kerja Wiktionary dan halaman Appendix memberi arti pensiun. Lane mencatat تقاعد بِهِ فُلَانٌ sebagai “si fulan tidak membayar haknya”.',
-			note: 'Arti “pensiun” hanya dari Wiktionary.',
+			glossId: 'enggan atau abai menunaikan hak',
+			link: 'Bentuk VI (تَفَاعَلَ) sering menyatakan perbuatan timbal balik atau berpura-pura (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber tidak jelas mengikutinya. Lane mencatat تقاعد بِهِ فُلَانٌ sebagai “si fulan tidak membayar haknya”.',
+			sources: [L(1013)],
+			confidence: 'medium'
+		},
+		{
+			id: 'qad-taqaada-msa',
+			lemma: 'تَقَاعَدَ',
+			kind: 'fiil',
+			pattern: 'تَفَاعَلَ',
+			verbForm: 6,
+			glossId: 'pensiun',
 			register: 'msa',
-			sources: [L(1013), verb('تقاعد-VI-1', true), W],
+			link: 'Data kata kerja Wiktionary dan halaman Appendix memberi arti pensiun untuk تَقَاعَدَ; arti ini tidak dicatat Lane.',
+			note: 'Arti “pensiun” hanya dari Wiktionary.',
+			sources: [verb('تقاعد-VI-1', true), W],
 			confidence: 'medium'
 		},
 		{

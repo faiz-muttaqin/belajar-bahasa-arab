@@ -112,6 +112,8 @@ export const bya: RootFamily = {
 			verbForm: 3,
 			glossId: 'berjual beli dengan seseorang; berjanji setia kepada seseorang',
 			link: 'Bentuk III (فَاعَلَ) pada umumnya menyatakan perbuatan yang diarahkan kepada orang lain (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di sumber sejalan. Lane menulis بَايَعْتُهُ sebagai bentuk dari البَيْع, dan بَايَعَا berarti keduanya saling menjual dan membeli. Data kata kerja Wiktionary memberi arti berjanji setia kepada seseorang dan membuat akad dengannya.',
+			awaitsUstadz: true,
+			note: 'Penjelasan keagamaan menunggu tinjauan ustadz; yang dijelaskan hanya arti bahasa.',
 			sources: [L(2148), verb('بايع-III-1', true), W],
 			confidence: 'high'
 		},

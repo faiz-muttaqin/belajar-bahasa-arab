@@ -82,13 +82,23 @@ export const rsm: RootFamily = {
 			id: 'rsm-marasim',
 			lemma: 'مَرَاسِم',
 			kind: 'belum-ditentukan',
-			glossId: 'tanda dan cap; (kiasan) perintah dan penetapan; upacara dan protokol',
-			link: 'Lane mencatat مَرَاسِمُ sebagai tanda, cap, dan bekas, dan dalam kurung siku, secara kiasan, perintah dan penetapan, kemungkinan singkatan مَرَاسِيم jamak مَرْسُوم. Halaman Appendix Wiktionary memberi arti “upacara; tata krama; protokol; adat”.',
-			note: 'Arti “upacara” dan “protokol” hanya dari Wiktionary; arti perintah dan penetapan adalah tambahan Lane dalam kurung siku. Jenis tidak ditetapkan.',
+			glossId: 'tanda dan cap; (kiasan) perintah dan penetapan',
+			link: 'Lane mencatat مَرَاسِمُ sebagai tanda, cap, dan bekas, dan dalam kurung siku, secara kiasan, perintah dan penetapan, kemungkinan singkatan مَرَاسِيم jamak مَرْسُوم.',
+			note: 'Arti perintah dan penetapan adalah tambahan Lane dalam kurung siku. Jenis tidak ditetapkan.',
 			senseIndex: 0,
-			sources: [L(1351), W],
-			confidence: 'medium',
-			register: 'msa'
+			sources: [L(1351)],
+			confidence: 'medium'
+		},
+		{
+			id: 'rsm-marasim-msa',
+			lemma: 'مَرَاسِم',
+			kind: 'belum-ditentukan',
+			glossId: 'upacara; tata krama; protokol',
+			register: 'msa',
+			link: 'Halaman Appendix Wiktionary memberi arti “upacara; tata krama; protokol; adat” untuk مَرَاسِم.',
+			note: 'Arti ini hanya dari Wiktionary; Lane dan Ibnu Fāris tidak mencatatnya. Jenis tidak ditetapkan.',
+			sources: [W],
+			confidence: 'low'
 		},
 		{
 			id: 'rsm-rassama',

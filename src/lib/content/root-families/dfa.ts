@@ -120,12 +120,23 @@ export const dfa: RootFamily = {
 			lemma: 'مِدْفَع',
 			kind: 'isim-ala',
 			pattern: 'مِفْعَل',
-			glossId: 'alat pendorong; meriam',
-			link: 'Lane menulis dalam kurung siku bahwa arti pokok مِدْفَعٌ ialah alat untuk mendorong atau menolak, dan darinya dalam bahasa Arab masa kini berarti meriam; ia juga kata sifat yang kuat mendorong. Halaman Appendix Wiktionary memberi arti “meriam” dan “yang mendorong atau menolak”.',
-			note: 'Ibnu Fāris memakai المدفع untuk arti lain (orang miskin yang ditolak; unta yang dimuliakan). Arti “meriam” adalah arti masa kini yang dicatat Lane dalam kurung siku.',
-			register: 'msa',
+			glossId: 'alat pendorong; yang kuat mendorong',
+			link: 'Lane menulis dalam kurung siku bahwa arti pokok مِدْفَعٌ ialah alat untuk mendorong atau menolak; ia juga kata sifat yang kuat mendorong. Halaman Appendix Wiktionary memberi arti “yang mendorong atau menolak”. مِفْعَل pada umumnya nama alat (kaidah sharaf umum, bukan dari Lane atau Ibnu Fāris); arti di Lane sejalan.',
+			note: 'Ibnu Fāris memakai المدفع untuk arti lain (orang miskin yang ditolak; unta yang dimuliakan).',
 			kindEvidence: L(867),
 			sources: [L(867), M1, W],
+			confidence: 'high'
+		},
+		{
+			id: 'dfa-midfa-msa',
+			lemma: 'مِدْفَع',
+			kind: 'isim-ala',
+			pattern: 'مِفْعَل',
+			glossId: 'meriam',
+			register: 'msa',
+			link: 'Lane mencatat dalam kurung siku bahwa dalam bahasa Arab masa kini مِدْفَعٌ berarti meriam, dan halaman Appendix Wiktionary memberi arti “meriam”.',
+			kindEvidence: L(867),
+			sources: [L(867), W],
 			confidence: 'high'
 		},
 		{

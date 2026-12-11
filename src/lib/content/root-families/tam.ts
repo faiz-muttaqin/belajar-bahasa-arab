@@ -87,13 +87,25 @@ export const tam: RootFamily = {
 			lemma: 'مَطْعَم',
 			kind: 'isim-makan-zaman',
 			pattern: 'مَفْعَل',
-			glossId: 'tempat makan; restoran',
+			glossId: 'tempat makan; tempat atau waktu makan',
 			link: 'Lane mencatat مَطْعَمٌ sebagai tempat makan (dan waktunya), sepadan dengan مَأْكَل. Halaman Appendix Wiktionary memberi arti “tempat makan” (eatery).',
-			note: 'Arti “restoran” adalah penggunaan masa kini dari Wiktionary; Lane hanya menyebut tempat makan.',
-			register: 'msa',
+			note: 'Jenis dipilih dari pernyataan Lane bahwa kata ini nama tempat.',
 			kindEvidence: L(503),
 			sources: [L(503), W],
 			confidence: 'medium'
+		},
+		{
+			id: 'tam-matam-msa',
+			lemma: 'مَطْعَم',
+			kind: 'isim-makan-zaman',
+			pattern: 'مَفْعَل',
+			glossId: 'restoran',
+			register: 'msa',
+			link: 'Halaman Appendix Wiktionary memberi arti “eatery” untuk مَطْعَم; arti “restoran” adalah penggunaan masa kini yang tidak dicatat Lane.',
+			note: 'Hanya dari Wiktionary.',
+			kindEvidence: W,
+			sources: [W],
+			confidence: 'low'
 		},
 		{
 			id: 'tam-tuamah',
