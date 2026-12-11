@@ -1,0 +1,27 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[beat]]ing
+
+====Derived terms====
+; Verbs
+{{ar-verb forms|ض|ر|ب|a|I=+}}
+{{ar-verb forms|ض|ر|ب|i|I=+|II=+|III=to [[fight]]|IV=+|V=+|VI=to [[fight]]; to [[conflict]]|VII=+|VIII=+|X=+}}
+
+; Nouns
+* {{l|ar|ضَرْبَة|t=single act of beating}}
+* {{l|ar|ضَرِيبَة|t=tax}}
+* {{l|ar|مَضْرِب|t=place where something is beaten}}
+* {{l|ar|مِضْرَب|t=instrument wherewith something is beaten}}
+* {{l|ar|مِضْرَاب|t=instrument wherewith something is beaten}}
+
+; Adjectives
+* {{l|ar|ضَرِيب|t=similar}}
+
+===References===
+* {{R:ar:Freytag|volume=3|pages=11–13}}
+* {{R:ar:Kazimirski|volume=2|pages=16–19}}
+* {{R:ar:Wehr-5-de|pages=746–749}}

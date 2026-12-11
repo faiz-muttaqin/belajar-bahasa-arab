@@ -892,6 +892,276 @@
 			"revisionId": 93760393,
 			"fetchedOn": "2026-12-10",
 			"sha256": "8dd5b816b66a3989b11a6dfcac53678d415b3d6367d54e953548fb8a961fad9a"
+		},
+		"rkb": {
+			"root": "ركب",
+			"slug": "rkb",
+			"title": "Appendix:Arabic roots/ر ك ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D9%83_%D8%A8",
+			"revisionId": 93157816,
+			"fetchedOn": "2026-12-11",
+			"sha256": "3026456d17374578afafce48db9038043ea6f3d6c8b8420580c8abe6efac0a16"
+		},
+		"bya": {
+			"root": "بيع",
+			"slug": "bya",
+			"title": "Appendix:Arabic roots/ب ي ع",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A8_%D9%8A_%D8%B9",
+			"revisionId": 93158940,
+			"fetchedOn": "2026-12-11",
+			"sha256": "a3382e7cf2f54d0479f517bf83f64dec447e331b6e14398178486d17608ce3b8"
+		},
+		"abd": {
+			"root": "عبد",
+			"slug": "abd",
+			"title": "Appendix:Arabic roots/ع ب د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D8%A8_%D8%AF",
+			"revisionId": 93158092,
+			"fetchedOn": "2026-12-11",
+			"sha256": "1c5c311cea9fb4471b18bdf1e3d83154b85529693e1a8304cc86b03c922a1b14"
+		},
+		"thwb": {
+			"root": "ثوب",
+			"slug": "thwb",
+			"title": "Appendix:Arabic roots/ث و ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AB_%D9%88_%D8%A8",
+			"revisionId": 93158968,
+			"fetchedOn": "2026-12-11",
+			"sha256": "92a8131d840b75f1a41e4255a226c36b8af99afc228f2084e11c86a4cf8c72c1"
+		},
+		"swr": {
+			"root": "صور",
+			"slug": "swr",
+			"title": "Appendix:Arabic roots/ص و ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B5_%D9%88_%D8%B1",
+			"revisionId": 93158030,
+			"fetchedOn": "2026-12-11",
+			"sha256": "1b833183d2b89ae56ebb5bf2916625132e7c273f42d1180c2bcfa7ac237d90d6"
+		},
+		"jml": {
+			"root": "جمل",
+			"slug": "jml",
+			"title": "Appendix:Arabic roots/ج م ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AC_%D9%85_%D9%84",
+			"revisionId": 93383249,
+			"fetchedOn": "2026-12-11",
+			"sha256": "0412bf1fa592fcfebfc1df19f76383e68d164f33cb9475fc8890c2af5ec8d9aa"
+		},
+		"krm": {
+			"root": "كرم",
+			"slug": "krm",
+			"title": "Appendix:Arabic roots/ك ر م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%83_%D8%B1_%D9%85",
+			"revisionId": 93158540,
+			"fetchedOn": "2026-12-11",
+			"sha256": "3eceb69d161b881414c4ea7f8377123d8fecbf3da54ac0be0a1ab146645a64b9"
+		},
+		"rsm": {
+			"root": "رسم",
+			"slug": "rsm",
+			"title": "Appendix:Arabic roots/ر س م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D8%B3_%D9%85",
+			"revisionId": 93157792,
+			"fetchedOn": "2026-12-11",
+			"sha256": "07157e3b7d11c82f07e77235c2ca7d7bb71c65e78f21c3085a2c8c96057582be"
+		},
+		"tam": {
+			"root": "طعم",
+			"slug": "tam",
+			"title": "Appendix:Arabic roots/ط ع م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B7_%D8%B9_%D9%85",
+			"revisionId": 93158066,
+			"fetchedOn": "2026-12-11",
+			"sha256": "a8a454379c2c5aad2a6b7d50bbbd915a5f4dd674a760bad04ee2aabd3bf7a124"
+		},
+		"qlb": {
+			"root": "قلب",
+			"slug": "qlb",
+			"title": "Appendix:Arabic roots/ق ل ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D9%84_%D8%A8",
+			"revisionId": 93158500,
+			"fetchedOn": "2026-12-11",
+			"sha256": "9e380540479f7e14b46eb8104a12856ab8a773c8a3fba036a4cf74dfcc67b86c"
+		},
+		"nsf": {
+			"root": "نصف",
+			"slug": "nsf",
+			"title": "Appendix:Arabic roots/ن ص ف",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%B5_%D9%81",
+			"revisionId": 93158712,
+			"fetchedOn": "2026-12-11",
+			"sha256": "95a0532f6b298664c7d8c050b54eee35f7e2cfae56b45f1f27496382c7a5ed0c"
+		},
+		"nsy": {
+			"root": "نسي",
+			"slug": "nsy",
+			"title": "Appendix:Arabic roots/ن س ي",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%86_%D8%B3_%D9%8A",
+			"revisionId": 93158701,
+			"fetchedOn": "2026-12-11",
+			"sha256": "0f3cb657a96449136157fcaf9cccf551776b8598180ae417abceb123d68a2137"
+		},
+		"khrj": {
+			"root": "خرج",
+			"slug": "khrj",
+			"title": "Appendix:Arabic roots/خ ر ج",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AE_%D8%B1_%D8%AC",
+			"revisionId": 93157651,
+			"fetchedOn": "2026-12-11",
+			"sha256": "7e30e9b05d0d1fad98beeefec59ed82a2ee94d8c4bd6466107a99b4819eb9aad"
+		},
+		"drb": {
+			"root": "درب",
+			"slug": "drb",
+			"title": "Appendix:Arabic roots/د ر ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AF_%D8%B1_%D8%A8",
+			"revisionId": 93157710,
+			"fetchedOn": "2026-12-11",
+			"sha256": "d13ff8332e2b7dbd15136b4dc276d181ff35f61cb3a8e5676e3475d059280a14"
+		},
+		"akl": {
+			"root": "ءكل",
+			"slug": "akl",
+			"title": "Appendix:Arabic roots/ء ك ل",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A1_%D9%83_%D9%84",
+			"revisionId": 93630375,
+			"fetchedOn": "2026-12-11",
+			"sha256": "84334c8e83f73c32e50793b1dbfbef90c5b3cf6d91910f9b0233acdaa5eccfee"
+		},
+		"dhhb": {
+			"root": "ذهب",
+			"slug": "dhhb",
+			"title": "Appendix:Arabic roots/ذ ه ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B0_%D9%87_%D8%A8",
+			"revisionId": 93157761,
+			"fetchedOn": "2026-12-11",
+			"sha256": "e66690670076c08d68a883fe23590c14c1b7fed81490a99cb0f1027d730aca5f"
+		},
+		"smaa": {
+			"root": "سمع",
+			"slug": "smaa",
+			"title": "Appendix:Arabic roots/س م ع",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B3_%D9%85_%D8%B9",
+			"revisionId": 93157908,
+			"fetchedOn": "2026-12-11",
+			"sha256": "e63650236c4b7a8c90c29f09517223c6f08c174d667d055ec9b25f510fe3a683"
+		},
+		"qad": {
+			"root": "قعد",
+			"slug": "qad",
+			"title": "Appendix:Arabic roots/ق ع د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%82_%D8%B9_%D8%AF",
+			"revisionId": 96159804,
+			"fetchedOn": "2026-12-11",
+			"sha256": "f5703127d5525806021109ca5eadb88f184ff58823f0332d1f0fc5e118ad63c9"
+		},
+		"sna": {
+			"root": "صنع",
+			"slug": "sna",
+			"title": "Appendix:Arabic roots/ص ن ع",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B5_%D9%86_%D8%B9",
+			"revisionId": 93158025,
+			"fetchedOn": "2026-12-11",
+			"sha256": "50d865b88a8a832b2e205c6a57febc9485a124b40c17f733cfed74399cd7c796"
+		},
+		"fhm": {
+			"root": "فهم",
+			"slug": "fhm",
+			"title": "Appendix:Arabic roots/ف ه م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D9%81_%D9%87_%D9%85",
+			"revisionId": 93158395,
+			"fetchedOn": "2026-12-11",
+			"sha256": "accf7e66d6680503284b80d4292ccb90aaf41026ef13deef98fbaf58d03efe47"
+		},
+		"shrb": {
+			"root": "شرب",
+			"slug": "shrb",
+			"title": "Appendix:Arabic roots/ش ر ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D8%B1_%D8%A8",
+			"revisionId": 93157938,
+			"fetchedOn": "2026-12-11",
+			"sha256": "dfdfad6e04373c2042e4cc87c53f09e2c748c21373ec850aa8a44ce3b3931399"
+		},
+		"dhrb": {
+			"root": "ضرب",
+			"slug": "dhrb",
+			"title": "Appendix:Arabic roots/ض ر ب",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B6_%D8%B1_%D8%A8",
+			"revisionId": 93158042,
+			"fetchedOn": "2026-12-11",
+			"sha256": "9f8518e18594d8fdf11eddcb33ded50fc1ba640d39f618f48fbf8051c9194e8a"
+		},
+		"dfa": {
+			"root": "دفع",
+			"slug": "dfa",
+			"title": "Appendix:Arabic roots/د ف ع",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AF_%D9%81_%D8%B9",
+			"revisionId": 93157725,
+			"fetchedOn": "2026-12-11",
+			"sha256": "50583b5033be3ac8b940538999bdaaff66fa61df9263a721e48f27ef2829ae17"
+		},
+		"rbh": {
+			"root": "ربح",
+			"slug": "rbh",
+			"title": "Appendix:Arabic roots/ر ب ح",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D8%A8_%D8%AD",
+			"revisionId": 93157758,
+			"fetchedOn": "2026-12-11",
+			"sha256": "9239c156fd4e324967e82a9ff39baf7f30bd22eb9fe64b7910dbcacb6c64b37f"
+		},
+		"aqd": {
+			"root": "عقد",
+			"slug": "aqd",
+			"title": "Appendix:Arabic roots/ع ق د",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B9_%D9%82_%D8%AF",
+			"revisionId": 93158268,
+			"fetchedOn": "2026-12-11",
+			"sha256": "6b031dac6e53aa6c2da86760c3110751e16e284c56d87a0429ee6096bb62b0b3"
+		},
+		"hkm": {
+			"root": "حكم",
+			"slug": "hkm",
+			"title": "Appendix:Arabic roots/ح ك م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AD_%D9%83_%D9%85",
+			"revisionId": 93157619,
+			"fetchedOn": "2026-12-11",
+			"sha256": "7fae6d922662482e0a8323fd5fe70642d0651e08f74f53faf961e3c8cf48bca1"
+		},
+		"ras": {
+			"root": "رءس",
+			"slug": "ras",
+			"title": "Appendix:Arabic roots/ر ء س",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B1_%D8%A1_%D8%B3",
+			"revisionId": 93157760,
+			"fetchedOn": "2026-12-11",
+			"sha256": "4855a1485c69128059f86c8e46590168452ad4cd859c7617ca2a77b62539a5bb"
+		},
+		"jsm": {
+			"root": "جسم",
+			"slug": "jsm",
+			"title": "Appendix:Arabic roots/ج س م",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%AC_%D8%B3_%D9%85",
+			"revisionId": 93158983,
+			"fetchedOn": "2026-12-11",
+			"sha256": "4f35a4f016eb58b2782c9a4203fa5671bc4b8eb1b9a1c5084c65bde06d7d9ac0"
+		},
+		"shar": {
+			"root": "شعر",
+			"slug": "shar",
+			"title": "Appendix:Arabic roots/ش ع ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%B4_%D8%B9_%D8%B1",
+			"revisionId": 93157953,
+			"fetchedOn": "2026-12-11",
+			"sha256": "d89ec994c7c6813dec71c3cc8c6f33bc98a648caf00fd1536a752a49d634a173"
+		},
+		"amr": {
+			"root": "ءمر",
+			"slug": "amr",
+			"title": "Appendix:Arabic roots/ء م ر",
+			"url": "https://en.wiktionary.org/wiki/Appendix%3AArabic_roots%2F%D8%A1_%D9%85_%D8%B1",
+			"revisionId": 93157155,
+			"fetchedOn": "2026-12-11",
+			"sha256": "a14c4f528be7c68cf0746c123d8b66b8ba982d68ad34e7e2b606e5aed8d61ddd"
 		}
 	},
 	"lemmas": {

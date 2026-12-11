@@ -1,0 +1,25 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Compare the {{cog|he|-}} word {{m|he|רֹאשׁ|tr=rōš}}, written with an {{m|he|א}} indicating the former presence of a [[glottal stop]], as in Arabic.
+
+===Root===
+{{ar-root-head}}
+
+# related to the [[head]]
+
+====Derived terms====
+; Verbs and verbal derivatives
+{{ar-verb forms|a|I=to be in [[charge]] of, to [[preside]] over|I-ap=being in [[charge]], [[presiding]] over|I-pp=[[subordinate]]
+|I-vn-head=رِئَاسَة|I-vn=[[leadership]], [[management]], [[presidency]], [[supervision]]
+|II=to [[appoint]] as [[chief]]
+|V=to be in [[charge]] of, to [[preside]] over|V-vn=[[management]], [[chairmanship]]
+|VIII=to be or become the [[chief]]|VIII-pp=-}}
+
+; Nouns and adjectives
+* {{l|ar|رَأْس||[[head]], [[chief]], [[top]], [[end]], [[cape]]}}
+* {{l|ar|رَأْسِيّ||[[head]], [[main]], [[principal]], [[vertical]]}}
+* {{l|ar|رَئِيس||[[head]], [[leader]], [[boss]], [[manager]], [[president]], etc.}}
+* {{l|ar|رَئِيسِيّ||[[main]], [[principal]]}}
+* {{l|ar|رِئَاسِيّ||[[supervisory]], [[presidential]], [[executive]]}}

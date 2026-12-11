@@ -1,0 +1,13 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words relating to [[drinking]], [[sipping]]
+
+====Derived terms====
+{{ar-verb forms|ش|ر|ب|i,a|I=+|II=+|V=+}}
+* {{l|ar|مَشْرَب}}
+* {{l|ar|مِشْرَبَة}}
+* {{l|ar|شَرَاب}}

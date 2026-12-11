@@ -187,13 +187,53 @@ export const DZ03_ROOTS: readonly ListedRoot[] = [
 	{ root: 'قدر', slug: 'qdr' }
 ];
 
-/** Every root with curated content: pilot, KA-05 waves 1 to 3, then DZ-03. */
+/**
+ * KA-05 wave 4: roots of lesson verbs and of the thematic vocabulary (KB-03) that still had no
+ * family, chosen by hand from `data/roots/ka05-candidates.json` (the ranking misreads some roots).
+ * Every one has a Wiktionary appendix page and a Lane article; a final weak radical is written as
+ * Wiktionary writes it and Lane spells it as ى (`lane`), and a hamza is written ء here and أ in Lane.
+ */
+export const KA05_WAVE4_ROOTS: readonly ListedRoot[] = [
+	{ root: 'ركب', slug: 'rkb' },
+	{ root: 'بيع', slug: 'bya' },
+	{ root: 'عبد', slug: 'abd' },
+	{ root: 'ثوب', slug: 'thwb' },
+	{ root: 'صور', slug: 'swr' },
+	{ root: 'جمل', slug: 'jml' },
+	{ root: 'كرم', slug: 'krm' },
+	{ root: 'رسم', slug: 'rsm' },
+	{ root: 'طعم', slug: 'tam' },
+	{ root: 'قلب', slug: 'qlb' },
+	{ root: 'نصف', slug: 'nsf' },
+	{ root: 'نسي', slug: 'nsy', lane: 'نسو and نسى' },
+	{ root: 'خرج', slug: 'khrj' },
+	{ root: 'درب', slug: 'drb' },
+	{ root: 'ءكل', slug: 'akl', lane: 'اكل' },
+	{ root: 'ذهب', slug: 'dhhb' },
+	{ root: 'سمع', slug: 'smaa' },
+	{ root: 'قعد', slug: 'qad' },
+	{ root: 'صنع', slug: 'sna' },
+	{ root: 'فهم', slug: 'fhm' },
+	{ root: 'شرب', slug: 'shrb' },
+	{ root: 'ضرب', slug: 'dhrb' },
+	{ root: 'دفع', slug: 'dfa' },
+	{ root: 'ربح', slug: 'rbh' },
+	{ root: 'عقد', slug: 'aqd' },
+	{ root: 'حكم', slug: 'hkm' },
+	{ root: 'رءس', slug: 'ras', lane: 'رأس' },
+	{ root: 'جسم', slug: 'jsm' },
+	{ root: 'شعر', slug: 'shar' },
+	{ root: 'ءمر', slug: 'amr', lane: 'امر' }
+];
+
+/** Every root with curated content: pilot, KA-05 waves 1 to 4, and DZ-03. */
 export const ALL_ROOTS: readonly ListedRoot[] = [
 	...PILOT_ROOTS,
 	...KA05_WAVE1_ROOTS,
 	...KA05_WAVE2_ROOTS,
 	...KA05_WAVE3_ROOTS,
-	...DZ03_ROOTS
+	...DZ03_ROOTS,
+	...KA05_WAVE4_ROOTS
 ];
 
 /** The roots whose Wiktionary appendix page is fetched and stored. */

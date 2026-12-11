@@ -1,0 +1,46 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[build]]ing and [[design]]ing
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=to [[produce]], [[manufacture]], [[stage]], [[design]]
+|I-vn-head=صَنْع, صُنْع, صَنِيع
+|I-ap=[[maker]], [[producer]], [[manufacturer]], [[creator]], [[artisan]], [[worker]], [[servant]]
+|I-pp=[[product]], [[produce]]
+|II=to [[manufacture]], [[process]], [[industrialize]]
+|II-vn=[[fabrication]], [[working]], [[treating]], [[industrialization]]
+|III=to [[cooperate]], [[flatter]], [[bribe]]
+|V=to [[pretend]], speak or write in a stilted way, become industrialized
+|V-vn=[[hypocrisy]], [[dissimulation]], [[dissemblement]], [[affectedness]], [[affectation]], [[mannerism]]
+|V-ap=[[affected]], [[stilted]], [[mannered]], [[industrialized]]
+|VIII=to have something produced, to [[commission]], [[manufacture]], pretend, [[invent]], [[use]]
+|VIII-vn=[[production]], making
+|VIII-pp=[[artificial]], [[synthetic]], [[affected]], [[simulated]], [[imitated]], [[sham]], [[bogus]], [[phony]]
+|X=to have someone make something
+}}
+
+; Nouns and other parts of speech
+* {{l|ar|صَنْعِيّ|t=[[artificial]], [[synthetic]]}}
+* {{l|ar|صَنْعَة|t=[[work]], [[workmanship]], [[manufacture]], [[art]], [[technical]] or [[artistic]] [[skill]], [[business]], [[trade]], [[occupation]], [[profession]]}}
+* {{l|ar|صَنَاع}}
+* {{l|ar|صِنَاعَة|t=[[art]], [[skill]], [[occupation]], [[profession]], [[manufacture]], [[industry]]}}; plural {{l|ar|صَنَائِع}}
+** {{l|ar|صَنَائِعِيّ|t=[[artificial]], [[synthetic]], [[imitation]], [[workman]]like, [[handicraft]] (attributive), [[industrial]]; [[artisan]], [[craftsman]]}}
+** {{l|ar|صِنَاعِيّ|t=[[artificial]], [[synthetic]], [[imitation]], [[workman]]like, [[handicraft]] (attributive), [[industrial]]}}
+* {{l|ar|صَنِيعَة|t=[[action]], [[deed]], [[benefit]], [[favor]], [[establishment]]}}; plural {{l|ar|صَنَائِع}}
+* {{l|ar|مَصْنَع|t=[[factory]], [[mill]], [[establishment]]}}; plural {{l|ar|مَصَانِع}}
+** {{l|ar|مَصْنَعِيَّة|t=[[wages]]}}
+* {{l|ar|اِصْطِنَاعِيّ|t=[[artificial]], [[synthetic]], [[imitation]]}}
+
+===See also===
+* {{l|ar|صَنْعَاء|t=[[Sanaa]]}}
+* {{l|ar|صَنْعَائِيّ}}
+* {{l|ar|صَنْعَانِيّ}}
+
+===References===
+* {{R:ar:Wehr-4|صنع}}

@@ -1,0 +1,12 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words relating to [[gain]], [[profit]], [[success]], [[victory]]
+
+====Derived terms====
+{{ar-verb forms|ر|ب|ح|i|I=+|I-ap=+|I-vn-head=رِبْح،رَبَح،رَبَاح،رَبَاحَة،مَرْبَح|II=+|II-vn=+|III=+|III-vn-head=مُرَابَحَة|IV=+|IV-ap=+|V=+|VI=+}}
+* {{l|ar|أَرْبَح|t=more [[winning]], more [[gaining]]|pos=[[elative]]}}
+* {{l|ar|مَرْبَح|t=[[gain]]|pos=noun}}

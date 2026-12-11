@@ -1,0 +1,43 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+From {{inh|ar|sem-pro|*ʔakal-||to eat; food}}. Compare {{cog|hbo|א־כ־ל|tr=ʾ-k-l}}. and {{cog|akk|'-k-l}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[food]] and [[eating]]}}
+# {{non-gloss|hence, related to eating away from, [[corrosion]], [[itching]] and the like}}
+
+====Derived terms====
+; Verbs:
+{{ar-verb forms|a,i|I=to eat, to consume, to swallow, to devour|I-vn-head=أَكْل,مَأْكَل
+|II=to give something to eat, to feed
+|III=to eat together with another, share in another's meal
+|III-vn-head=مُؤَاكَلَة
+|IV=to give something to eat, to feed
+|V=to be devoured, to be consumed|V-pp=-|VI-pp=-
+|VI=to be devoured, to be consumed
+|X=+}}
+; Nouns and adjectives:
+* {{l|ar|أُكْل|t=food, fruit}}, {{l|ar|أُكُل|t=food, fruit}}
+* {{l|ar|أَكَّال}}, {{l|ar|أَكُول}}, {{l|ar|أَكِيل|t=who eats much}}
+* {{l|ar|أَكْلَة|t=a food}}
+* {{l|ar|أُكْلَة|t=bit of food}}
+* {{l|ar|أَكِلَة|t=a [[female]] [[camel]] which suffers [[itch]]ing from [[hair]] on hair or on her [[fetus]]; [[gangrene]]}}
+* {{l|ar|أُكَال|t=the state of a [[female]] [[camel]] which suffers [[itch]]ing from [[hair]] or hair on her [[fetus]]; cankering, decay}}
+* {{l|ar|إِكْلَة|t=manner or state of eating}}
+* {{l|ar|أُكُولَة}} and {{l|ar|أَكِيلَة|t=a sheep or goat set apart to be eaten}}
+* {{l|ar|مَأْكَل|t=place or time for eating}}
+* {{l|ar|مَأْكَلَة|t=provision; place for eating}}
+* {{l|ar|مِئْكَلَة|t=vessel to eat from}}
+
+===References===
+* {{R:xaa:ELA|II|page=62}}
+* {{R:ar:Dozy|volume=1|page=31}}
+* {{R:ar:Freytag|volume=1|pages=46–47}}
+* {{R:ar:Kazimirski|volume=1|page=43}}
+* {{R:ar:Lane|pages=71–73}}
+* {{R:ar:Steingass|page=69}}
+* {{R:ar:Wehr-4|page=27}}

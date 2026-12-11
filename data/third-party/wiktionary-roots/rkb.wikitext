@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# forms words related to [[riding]], [[perpetrate]], [[commit]]ing, [[striking]] with/on the knee
+
+====Derived terms====
+{{ar-verb forms|ر|ك|ب|i|I=+
+|I-vn-head=رُكُوب
+|I-ap=+
+|I-pp=+
+|II=+
+|IV=+
+|V=+
+|VI=+
+|VIII=+
+|VIII-vn=+
+|VIII-ap=+
+|VIII-pp=+}}
+* {{l|ar|رَكُوبَة|}}
+* {{l|ar|مَرْكَب|}}
+* {{l|ar|مَرْكَبَة|}}

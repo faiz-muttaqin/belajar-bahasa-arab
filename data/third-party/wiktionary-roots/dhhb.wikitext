@@ -1,0 +1,39 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+The senses of “going” relate to {{ar-root|ذ و ب|nocat=1}} / {{m|ar|ذَابَ|t=to melt away}} and {{ar-root|ذ ه ل|nocat=1}} / {{m|ar|ذَهِلَ|t=to become diverted, distracted, absent-minded}} and conversely {{ar-root|ذ ه ن|nocat=1}} {{m|ar|ذَهِنَ|t=to have a retentive mind; to understand}} / {{m|ar|ذِهْن|t=mind}}.
+
+For the “gold” senses this can mean that the term references its coruscant appearance, replacing in Central Semitic, {{cog|he|זָהָב|tr=zāhāḇ}}, {{cog|syc|ܕܗܒܐ|tr=dahbā}}, {{cog|sem-srb|𐩹𐩠𐩨}}, the term for gold found in {{cog|hbo|חָרוּץ|tr=ḥārūṣ}}, {{cog|uga|𐎃𐎗𐎕|ts=ḫurāṣu}}, {{cog|akk|ḫurāṣum|𒆬𒄀|tr=ḫurāṣum}} but not attesting the base verb “to go” later in a language other than Arabic. Another explanation would be a reference to its economic significance from {{m|ar|ذُو}} + {{ar-root|و ه ب|nocat=1}} / {{m|ar|وَهَبَ|t=to grant, to give}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[going]]
+# related to [[gold]]
+
+====Derived terms====
+;Verbs
+{{ar-verb forms|ذ|ه|ب|a
+|I=to {{l|en|go}}, to {{l|en|leave}}
+|I-vn-head=ذَهَاب
+|I-vn={{l|en|journey}}, {{l|en|departure}}
+|I-ap= {{l|en|going}}
+|II=to {{l|en|gild}}, {{l|en|gold-plate}}
+|IV=to cause to {{l|en|go away}}, make {{l|en|disappear}}
+}}
+* {{l|ar|مَذْهَب|t=sect, doctrine, way}} pl. {{l|ar|مَذَاهِب}}
+** <b>Form Iq:</b> {{l|ar|مَذْهَبَ}} (derived from the noun)
+** <b>Form IIq:</b> {{l|ar|تَمَذْهَبَ}} (derived from the noun)
+
+;Other parts of speech
+* {{l|ar|ذَهَب|t={{l|en|gold}}}}
+** {{l|ar|ذَهَبِيّ|t={{l|en|golden}}}}
+* {{l|ar|مَذْهَبِيّ|t={{l|en|sectarian}}, {{l|en|denominational}}}}
+* {{l|ar|مَذْهَبِيّة|t={{l|en|sectarianism}}}}
+
+===References===
+* {{R:xaa:ELA|II|page=503}}
+* {{R:ar:Freytag|volume=2|page=97}}
+* {{R:ar:Kazimirski|volume=1|page=785}}
+* {{R:ar:Wehr-4}}
