@@ -1,0 +1,19 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+{{rfe|ar}}<!--Any cognates within Semitic or Afro-Asiatic?-->
+
+===Root===
+{{ar-root-head}}
+
+# related to [[sitting]]
+
+====Derived terms====
+{{ar-verb forms|a|I=to [[sit]]
+|I-vn-head=قُعُود, مَقْعَد
+|IV=+
+|VI=to [[retire]]
+|VIII=to [[sit]] [[on]]|VII-pp=+}}
+* {{l|ar|قَاعِدَة|g=m|t=[[base]]}}
+* {{l|ar|مَقْعَد|t=[[seat]]}}

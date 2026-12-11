@@ -1,0 +1,25 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Possibly this is not even a genuine root but the meanings of “to drill”, “to train” have developed from {{m|ar|دَرْب|t=path}} from {{der|ar|grc|Δέρβη|t=[[Derbe]]}}, a border town in [[Lycaonia]] at the {{w|Cilician Gates}}, since [[Derbe]] was a town to be passed for those who were drilled for war against the Greeks. The same even applies to Spain, the [[Pyrenees]] being called {{m|ar||الدُرُوب}}, to be passed for war against the Franks.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[train]]ing
+
+====Derived terms====
+{{ar-verb forms|i|I-vn-head=دَرَب,دُرْبَة|I-pp=-|II=to drill, to train|I=to [[accustom]] oneself|IV=to enter the land of the enemy; to go fight the Greeks|V=to train, to exercise|V-pp=-}}
+{{ar-verb forms|د ر ب س|Iq=to block, to shut|IIq=to come forth, to advance}}
+
+* {{l|ar|مُدَرِّب|t=trainer, coach}}
+* {{l|ar|دَرْبُوب|t=tractable}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=428–430}}
+* {{R:ar:Freytag|volume=2|page=19}}
+* {{R:ar:Kazimirski|volume=1|page=684}}
+* {{R:ar:Lane|pages=866–867}}
+* {{R:ar:Vollers-Beitr.|part=III|page=296–297}}
+* {{R:ar:Wehr-4|page=318}}

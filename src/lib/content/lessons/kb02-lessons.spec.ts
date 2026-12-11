@@ -97,9 +97,13 @@ describe('KB-02 lessons L1 and L3', () => {
 			expect(
 				items.filter((item) => item.skill === 'meaning' && item.kind !== 'self-assessment')
 			).toHaveLength(questions.length);
-			expect(items.filter((item) => item.kind === 'self-assessment').length).toBe(
-				lesson.selfChecks?.length
-			);
+			// G-06 recall items (`kaidah-recall-`) may also be filed under a lesson; they are not
+			// the lesson's own self-checks.
+			expect(
+				items.filter(
+					(item) => item.kind === 'self-assessment' && !item.id.startsWith('kaidah-recall-')
+				)
+			).toHaveLength(lesson.selfChecks?.length ?? 0);
 			for (const item of items) expect(item.competencyIds).toEqual(lesson.competencies);
 		}
 	});

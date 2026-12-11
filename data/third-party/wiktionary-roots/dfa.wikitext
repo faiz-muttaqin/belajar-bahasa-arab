@@ -1,0 +1,24 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[push back|pushing back]] or [[forth]]
+
+====Derived terms====
+{{ar-verb forms|I-vn-head=دَفْع|I=to push; to repel; to pay|II=to drive, to compel|III=to strive to repel; to defend from|V=to press forward, to become impelled or repelled|VI=to strive to repel each other, to push one another|VII=to press forward, to become impelled or repelled|V-pp=-|VI-pp=-}}
+
+* {{l|ar|دَفْعَة|t=push, single impulsion}}
+* {{l|ar|دُفْعَة|t=burst, what comes pushed forth at once}}
+* {{l|ar|مِدْفَع|t=cannon}}
+* {{l|ar|مَدْفَع|t=watercourse}}
+* {{l|ar|دُفَّاع|t=main portion of water that pushes forth with a torrent}}
+* {{l|ar|دَفَّاع}} and {{l|ar|دَفُوع}} and {{l|ar|مِدْفَع|t=who or what propels or impels}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=448–450}}
+* {{R:ar:Freytag|volume=1|page=41}}
+* {{R:ar:Kazimirski|volume=1|pages=712–714}}
+* {{R:ar:Lane|pages=890–892}}
+* {{R:ar:Wehr-5-de|pages=329–330}}

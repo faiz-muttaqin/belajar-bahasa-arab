@@ -1,0 +1,25 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[return]]
+
+====Derived terms====
+; Verbs:
+{{ar-verb forms|I=+|I-vn-head=ثَوْب|II=+|III=+|IV=to reward|V=+|V-head=تَثَيَّبَ|V-vn-head=تَثَيُّب|V-ap-head=مُتَثَيِّب|V-pp-head=مُتَثَيَّب|VI=+|X=+}}
+
+* {{l|ar|ثَوْب|t=vestment}}
+* {{l|ar|ثُبَة|t=the place where water collects in a valley or low ground}}
+* {{l|ar|ثَوَاب|t=[[requital]]}}
+* {{l|ar|ثَوَّاب|t=who repents; who sells garments}}
+* {{l|ar|مَثَاب|t=water drawing station}}
+* {{l|ar|مَثَابَة|t=a place to which people return}}
+* {{l|ar|ثَيِّب|t=woman who returns to her family in separation from her husband}}
+
+===References===
+* {{R:ar:Dozy|volume=1|pages=165–166}}
+* {{R:ar:Freytag|volume=1|page=233}}
+* {{R:ar:Kazimirski|volume=1|pages=240–241}}
+* {{R:ar:Lane|pages=361–363}}

@@ -1,0 +1,31 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[turn]]ing, [[topple|toppling]]
+
+====Derived terms====
+{{ar-verb forms|I-vn-head=قَلْب|a|I=+|II=+|IV=+|V=+|VII=+|V-pp=-}}
+
+* {{l|ar|قَلْب|t=heart}}
+* {{l|ar|قُلَّب|t=prone to turn}}
+* {{l|ar|قَلَّاب|t=turning much}}
+* {{l|ar|قَلَّابَة|t=stirring machine}}
+* {{l|ar|قَلِيب|t=well}}
+* {{l|ar|مَقْلَب|t=dumpsite}}
+* {{l|ar|مِقْلَب|t=hoe for earth}}
+* {{l|ar|قُلْب|t=of pure stock}}
+* {{l|ar|قُلْبَة|t=redness; purity of stock}}
+* {{l|ar|قُلَاب|t=heart ailment}}
+* {{l|ar|قِلَاب|t=lupus}}
+
+===References===
+* {{R:xaa:ELA|II|pages=1051–1052}}
+* {{R:ar:Dozy|volume=2|pages=388–392}}
+* {{R:ar:Freytag|volume=3|page=485}}
+* {{R:ar:Kazimirski|volume=2|pages=796–798}}
+* {{R:ar:Lane|pages=2552–2555}}
+* {{R:ar:Wehr-4|pages=917–919}}
+* {{R:ar:Wehr-5-de|pages=1049–1051}}

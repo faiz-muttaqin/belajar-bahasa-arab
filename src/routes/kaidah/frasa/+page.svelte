@@ -2,6 +2,8 @@
 	import { resolve } from '$app/paths';
 	import PageIntro from '#lib/components/layout/PageIntro.svelte';
 	import ArabicText from '#lib/components/learning/ArabicText.svelte';
+	import MixedText from '#lib/components/learning/MixedText.svelte';
+	import ReferenceTable from '#lib/components/learning/ReferenceTable.svelte';
 	import PhraseGloss from '#lib/components/learning/PhraseGloss.svelte';
 	import FormChangeSteps from '#lib/components/learning/FormChangeSteps.svelte';
 	import WordRoleExplorer from '#lib/components/learning/WordRoleExplorer.svelte';
@@ -11,6 +13,8 @@
 	} from '#lib/content/grammar-annotations.js';
 	import { changeSequencesForPhraseRule } from '#lib/content/change-sequences.js';
 	import { IRAB_CASE_LABELS, phraseRules, type IrabCase } from '#lib/content/phrase-rules.js';
+	import { edgePhraseRules } from '#lib/content/phrase-rules-edge.js';
+	import { ordinalNumbersTable, ordinalPhraseRules } from '#lib/content/phrase-rules-kb05b.js';
 
 	const explorerRules: readonly AnnotatedPhraseRuleId[] = [
 		'naat-agreement',
@@ -24,6 +28,12 @@
 		'kata-mabni',
 		'idafah-nasb-marifah'
 	];
+	/** Section numbers are read from the data: basic rules, edge cases (issue #16) and KB-05b. */
+	const numberOf = (id: string) => phraseRules.findIndex((rule) => rule.id === id) + 1;
+	const edgeStart = numberOf(edgePhraseRules[0]!.id);
+	const basicRange = `1–${edgeStart - 1}`;
+	const edgeRange = `${edgeStart}–${numberOf(edgePhraseRules[edgePhraseRules.length - 1]!.id)}`;
+	const ordinalSection = numberOf(ordinalPhraseRules[0]!.id);
 	const caseLegend: readonly IrabCase[] = ['raf', 'nasb', 'jarr'];
 	const caseColor: Record<IrabCase, string> = {
 		raf: 'bg-chart-2',
@@ -35,7 +45,7 @@
 <PageIntro
 	title="Frasa dan i‘rab"
 	section="kaidah"
-	description="Nahwu frasa dan perubahan harakat akhir: ma‘rifah, nakirah, na‘at, idafah, jar–majrur, rafa, nasb, jarr, bentuk ganda dan jamak, ẓarf, al-asmā’ al-khamsa, mamnū‘ min aṣ-ṣarf, maqṣūr, manqūṣ dan kata mabnī."
+	description="Nahwu frasa dan perubahan harakat akhir: ma‘rifah, nakirah, na‘at, idafah, jar–majrur, rafa, nasb, jarr, bentuk ganda dan jamak, ẓarf, al-asmā’ al-khamsa, mamnū‘ min aṣ-ṣarf, maqṣūr, manqūṣ, kata mabnī dan bilangan urutan."
 >
 	{#snippet lead()}
 		<p>
@@ -60,12 +70,14 @@
 		{/each}
 	</div>
 	<p class="text-sm text-muted-foreground" data-scope-note>
-		<strong>Cakupan.</strong> Bagian 1–5 memperkenalkan tiga kasus dan tanda dasarnya. Bagian 6–12 memuat
-		kasus khusus: ẓarf, jamak muannath sālim (kasrah pada naṣb), al-asmā’ al-khamsa, jamak taksir dan
-		mamnū‘ min aṣ-ṣarf, maqṣūr dan manqūṣ, kata mabnī (ḍamīr dan isim isyārah), serta iḍāfah pada naṣb
-		dan iḍāfah ma‘rifah. Setiap bagian menyebut batasnya sendiri: tidak semua sebab mamnū‘ min aṣ-ṣarf,
-		tidak semua ḍamīr dan isim isyārah, dan tidak semua syarat al-asmā’ al-khamsa dicakup. Semua masih
-		draf dan belum ditinjau pengajar.
+		<strong>Cakupan.</strong> Bagian {basicRange} memperkenalkan tiga kasus dan tanda dasarnya. Bagian
+		{edgeRange}
+		memuat kasus khusus: ẓarf, jamak muannath sālim (kasrah pada naṣb), al-asmā’ al-khamsa, jamak taksir
+		dan mamnū‘ min aṣ-ṣarf, maqṣūr dan manqūṣ, kata mabnī (ḍamīr dan isim isyārah), serta iḍāfah pada
+		naṣb dan iḍāfah ma‘rifah. Bagian {ordinalSection} menambahkan bilangan urutan (pertama sampai kesepuluh)
+		sebagai na‘t, dengan tabel pasangan mudzakkar dan mu’annath. Setiap bagian menyebut batasnya sendiri:
+		tidak semua sebab mamnū‘ min aṣ-ṣarf, tidak semua ḍamīr dan isim isyārah, dan tidak semua syarat al-asmā’
+		al-khamsa dicakup. Semua masih draf dan belum ditinjau pengajar.
 	</p>
 	<nav aria-label="Pilih kaidah frasa" class="flex flex-wrap gap-2">
 		{#each phraseRules as rule (rule.id)}
@@ -73,7 +85,7 @@
 				href="#{rule.id}"
 				class="inline-flex min-h-11 items-center rounded-full border bg-card px-4 text-sm font-semibold hover:border-primary hover:text-primary"
 			>
-				{rule.title}
+				<MixedText text={rule.title} />
 			</a>
 		{/each}
 	</nav>
@@ -88,27 +100,32 @@
 				</span>
 				<ArabicText text={rule.arabicTerm} />
 			</div>
-			<h2 id="{rule.id}-title" class="text-2xl font-semibold">{rule.title}</h2>
-			<p class="max-w-3xl">{rule.summary}</p>
-			<p class="max-w-3xl text-muted-foreground">{rule.keyRule}</p>
+			<h2 id="{rule.id}-title" class="text-2xl font-semibold"><MixedText text={rule.title} /></h2>
+			<p class="max-w-3xl"><MixedText text={rule.summary} /></p>
+			<p class="max-w-3xl text-muted-foreground"><MixedText text={rule.keyRule} /></p>
 
 			<div class="grid gap-4 lg:grid-cols-2">
 				{#each rule.examples as example (example.id)}
 					<PhraseGloss {example} />
 				{/each}
 			</div>
+			{#if rule.id === ordinalPhraseRules[0]!.id}
+				<div class="max-w-3xl" data-ordinal-table>
+					<ReferenceTable table={ordinalNumbersTable} />
+				</div>
+			{/if}
 			<p class="max-w-3xl border-s-4 border-primary ps-4 text-sm">
 				<strong>Batas kaidah:</strong>
-				{rule.limitation}
+				<MixedText text={rule.limitation} />
 			</p>
 
 			<details class="max-w-3xl rounded-xl border bg-card p-4">
 				<summary class="min-h-11 cursor-pointer font-semibold">
-					Latihan · {rule.exercise.question}
+					Latihan · <MixedText text={rule.exercise.question} />
 				</summary>
 				<div class="space-y-2 pt-3">
-					<p class="font-semibold">{rule.exercise.answer}</p>
-					<p class="text-sm text-muted-foreground">{rule.exercise.reason}</p>
+					<p class="font-semibold"><MixedText text={rule.exercise.answer} /></p>
+					<p class="text-sm text-muted-foreground"><MixedText text={rule.exercise.reason} /></p>
 				</div>
 			</details>
 
@@ -120,9 +137,10 @@
 					{#each rule.sources as source (source.url + '|' + source.locator)}
 						<li>
 							<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- external source -->
-							<a href={source.url} class="break-words underline">{source.name}</a>
+							<a href={source.url} class="break-words underline"><MixedText text={source.name} /></a
+							>
 							{#if source.locator}<span class="text-muted-foreground">
-									· {source.locator}</span
+									· <MixedText text={source.locator} /></span
 								>{/if}
 						</li>
 					{/each}

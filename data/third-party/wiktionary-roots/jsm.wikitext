@@ -1,0 +1,27 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to giving form or size to
+cognate to Hebrew ג-ש-מ 
+גשמי means existing solid 
+
+====Descendants====
+; Verbs
+{{ar-verb forms|I=to enlarge|II=+|V=to become corporeal; to take form; to grow larger}}
+; Nouns
+* {{l|ar|جَسَامَة}}
+* {{l|ar|جِسْم}}
+* {{l|ar|جُسْمَان}}
+* {{l|ar|جُسَيْم}}
+* {{l|ar|مُجَسَّم}}, {{l|ar|مُجَسَّمَة}}
+; Adjectives
+* {{l|ar|أَجْسَم}}
+* {{l|ar|جَسِيم}}
+* {{l|ar|جِسْمِيّ}}
+* {{l|ar|جِسْمَانِيّ}}
+
+===References===
+* {{R:ar:Wehr-3}}

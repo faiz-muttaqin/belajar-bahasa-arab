@@ -1,0 +1,25 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to [[savour]]
+
+====Derived terms====
+{{ar-verb forms|I=to [[degust]]|I-vn-head=طَعْم|II=to [[inoculate]]|IV=to [[feed]]|III=to eat with; to [[inoculate]]|III-vn-head=مُطَاعَمَة|V=to [[degust]]; to be [[vaccinate]]d|VIII=to acquire flavour|VI=to eat with each other|VI-pp=-|VIII-pp=-|X=to [[degust]]; to ask to feed}}
+
+* {{l|ar|طَعْم|t=taste}}
+* {{l|ar|طُعْم|t=truncheon for grafting; bait}}
+* {{l|ar|طُعْمَة|t=dish; bait}}
+* {{l|ar|طَعَام|t=food}}
+* {{l|ar|مَطْعَم|t=eatery}}
+* {{l|ar|مِطْعَم|t=someone who eats vehemently}}
+* {{l|ar|طَعُوم}} and {{l|ar|طَعِيم|t=camel meat that is neither fat nor meagre, so that one tastes both fat and bones when one eats it}}
+* {{l|ar|مِطْعَام|t=someone who likes to feed others}}
+
+===References===
+* {{R:ar:Freytag|volume=3|page=57}}
+* {{R:ar:Dozy|volume=2|pages=44–46}}
+* {{R:ar:Lane|pages=1853–1855}}
+* {{R:ar:Wehr-5-de|pages=774-775}}

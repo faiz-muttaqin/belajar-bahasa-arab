@@ -147,6 +147,7 @@ export const kaidahLevels: Readonly<Record<string, LevelId>> = {
 	'g03.maqshur-manqush': 'L7',
 	'g03.kata-mabni': 'L7',
 	'g03.idafah-nasb-marifah': 'L5',
+	'g03.ordinal-numbers': 'L3',
 	// G-04
 	'g04.nominal': 'L1',
 	'g04.verbal': 'L4',
@@ -171,6 +172,9 @@ export const kaidahLevels: Readonly<Record<string, LevelId>> = {
 	'g04.lan-mansub': 'L4',
 	'g04.af-al-khamsah': 'L5',
 	'g04.masdar-sarih': 'L4',
+	'g04.munada': 'L5',
+	'g04.taajjub': 'L7',
+	'g04.ism-tafdil': 'L5',
 	// G-05
 	'g05.coordination': 'L5',
 	'g05.relative-clauses': 'L5',
@@ -232,6 +236,8 @@ export const msaTopicLevels: Readonly<Record<string, LevelId>> = {
 
 /** Catatan untuk butir yang isinya melewati batas jenjang. Tampil ke pelajar, jadi tanpa ID internal. */
 export const mappingNotes: Readonly<Record<string, string>> = {
+	'g04.munada':
+		'Riset kurikulum (bagian 3.2) menyebut munādā di L5 (bentuk dasar) dan lagi di L7 (sebagai salah satu manṣūbāt). Dipetakan ke L5 karena yang diajarkan di sini adalah bentuk dasarnya: يَا, nama atau nakirah berḍamma, muḍāf manṣūb, dan أَيُّهَا.',
 	'step-u1':
 		'Bacaan shalat adalah pintu masuk proyek (ADR-004 D-4); madrasah tidak memulai dari shalat, jadi langkah ini dikelompokkan ke L1.',
 	'step-u4':

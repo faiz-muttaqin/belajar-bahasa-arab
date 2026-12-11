@@ -130,7 +130,10 @@ test.describe('KB-01 phone width', () => {
 			};
 		});
 		expect(geometry.overviewTop).toBeGreaterThan(geometry.stageTop);
-		expect(geometry.height).toBeLessThan(4500);
+		// Budget = measured height plus about 10 percent. Measured 11 December 2026 at 320 px, without
+		// JavaScript, after KB-09 added the companion disclosures and the listening gap: 6355 px.
+		// 6355 * 1.1 is about 6990, rounded up to 7000. Re-measure and adjust if the overview grows.
+		expect(geometry.height, 'overview height at 320px').toBeLessThan(7000);
 		await page.getByRole('link', { name: 'Lihat jenjang L0 sampai L9' }).click();
 		await expect(page).toHaveURL(/#jenjang$/);
 		await expect(page.locator('#jenjang')).toBeInViewport();
@@ -162,3 +165,62 @@ test.describe('KB-01 with JavaScript', () => {
 		await expect(page).toHaveURL(/\/kaidah\/$/);
 	});
 });
+
+test.describe('KB-09 pendamping eksternal', () => {
+	test('the static HTML of /belajar/ carries every companion link with noopener noreferrer', async () => {
+		const html = await readFile('build/belajar/index.html', 'utf8');
+		const companionLinks = [...html.matchAll(/data-companion="([^"]+)"/g)].map((match) => match[1]);
+		// Eighteen level companions and two listening companions; L8 has none.
+		expect(companionLinks).toHaveLength(20);
+		expect(new Set(companionLinks).size).toBe(20);
+		expect(html).toContain(
+			'href="https://www.youtube.com/playlist?list=PL_hA9XP6XajX248MhA0iprRuPBye8lMpU"'
+		);
+		const external = [
+			...html.matchAll(/<a [^>]*href="https:\/\/www\.youtube\.com\/[^"]*"[^>]*>/g)
+		].map((match) => match[0]);
+		expect(external.length).toBeGreaterThanOrEqual(20);
+		for (const tag of external) expect(tag, tag).toContain('rel="noopener noreferrer"');
+		expect(html).toContain('Belum ada pendamping terverifikasi');
+		expect(html).toContain('Celah: menyimak');
+		expect(html).toContain('belum ditinjau ustadz');
+	});
+});
+
+for (const width of [320, 1280]) {
+	test.describe(`KB-09 companions without JavaScript at ${width}px`, () => {
+		test.use({ javaScriptEnabled: false, viewport: { width, height: 900 } });
+
+		test('each level shows its companion links, and L8 shows the gap note', async ({ page }) => {
+			await page.goto('/belajar/');
+			await expect(page.locator('a[data-companion]')).toHaveCount(20);
+			const l3 = page.locator('[data-jenjang-card="L3"]');
+			await l3.getByText('Pendamping eksternal (tautan saja)', { exact: true }).click();
+			const link = l3.locator('a[data-companion="l3-takallam-1"]');
+			await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+			await expect(link).toHaveAttribute(
+				'href',
+				/youtube\.com\/playlist\?list=PLmW55tj4-ikBMr9piSPnZOvbUEFA2Kb3g$/
+			);
+			await expect(link).toContainText('diperiksa 10 Desember 2026');
+			await expect(link).toContainText('membuka YouTube');
+			await expect(link).toContainText('belum ditinjau ustadz');
+			const l8 = page.locator('[data-jenjang-card="L8"]');
+			await l8.getByText('Pendamping eksternal (tautan saja)', { exact: true }).click();
+			await expect(l8.locator('[data-companion-note="L8"]')).toContainText(
+				'Belum ada pendamping terverifikasi'
+			);
+			await expect(l8.locator('a[data-companion]')).toHaveCount(0);
+			await noOverflow(page);
+		});
+
+		test('the listening gap links to two Arabic companions', async ({ page }) => {
+			await page.goto('/belajar/#celah-menyimak');
+			const gap = page.locator('[data-listening-gap]');
+			await expect(gap.locator('a[data-companion]')).toHaveCount(2);
+			await expect(gap).toContainText('belum ada yang berbahasa Indonesia atau ditinjau');
+			await expect(gap.locator('a').first()).toHaveAttribute('rel', 'noopener noreferrer');
+			await noOverflow(page);
+		});
+	});
+}

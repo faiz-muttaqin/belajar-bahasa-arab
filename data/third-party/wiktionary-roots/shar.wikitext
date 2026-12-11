@@ -1,0 +1,14 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|Related to [[knowledge]], [[awareness]], or [[hair]]}}
+
+====Derived terms====
+;Verbs and verbal derivatives
+{{ar-verb forms|ش|ع|ر|a|I=+|IV=+|VI=+|X=+}}
+
+;Nouns and adjectives
+* {{l|ar|شِعَار|pos=noun}}

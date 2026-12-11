@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Generate src/lib/content/lessons/modus-fiil-questions.ts from the recorded Wiktionary cells.
 
-Usage: python3 scripts/build-modus-questions.py .   (argument: repository root)
+Usage: python3 scripts/build-modus-questions.py . && npx prettier --write src/lib/content/lessons/modus-fiil-questions.ts
+(argument: repository root). The raw output is not formatted: run prettier afterwards so the
+file matches the committed one.
 
 Every verb form in a generated item is read from data/wiktionary/verb-paradigms.json. Hand-written
 items (meaning and masdar) are listed below and checked against the same table by the unit test.

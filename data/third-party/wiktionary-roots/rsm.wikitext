@@ -1,0 +1,22 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# related to drawing or writing
+
+====Descendants====
+; Verbs
+{{ar-verb forms|I=to draw, trace; to paint; to describe|I-vn-head=رَسْم|II=+|V=+|VIII=+}}
+; Adjectives
+* {{l|ar|رَسْمِيّ}}
+; Nouns
+* {{l|ar|رَسَّام}}
+* {{l|ar|رَسْم}}
+* {{l|ar|رَسْمَة}}
+* {{l|ar|مَرْسَم}}
+* {{l|ar|مَراسِم|t=ceremonies; etiquette, protocol; customs}}
+
+===References===
+* {{R:ar:Wehr-3}}

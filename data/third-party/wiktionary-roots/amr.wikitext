@@ -1,0 +1,47 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+Cognate with {{cog|he|א־מ־ר|tr=ʾ-m-r}}.
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|related to [[command]]ing or [[instruct]]ing}}
+
+====Derived terms====
+; Verbs and verb derivatives
+{{ar-verb forms
+|I=+|I-vn-head=أَمْر
+|I2=+|I2-pv=a|I2-vn-head=أَمْر،إِمَارَة،إِمْرَة
+|I3=+|I3-pv=u|I3-vn-head=أَمَارَة
+|I4=+|I4-pv=i|I4-vn-head=أَمْر،أَمَرة،إمَارَة
+|II=+
+|III=+
+|IV=+
+|VI=+
+|V=+
+|VIII=+
+|X=+
+}}
+
+; Nouns
+* {{l|ar|أَمِير}}
+** {{l|ar|أَمِيرَة}}
+** {{l|ar|أَمِيرِيّ}}
+* {{l|ar|إمْرَة|t=command, power}}
+* {{l|ar|إِمَارَة|t=the state of someone being a commander ({{l|ar|أَمِير}})}}
+* {{l|ar|أَمَّار|t=always demanding, wont to command}}
+* {{l|ar|تَأْمُور|t=soul; pericardium}}
+* {{l|ar|إِمْر|t=afflictive}}
+* {{l|ar|مِئْمَر|t=counsel, advice}}
+* {{l|ar|أَمَر|t=stones}}
+* {{l|ar|أَمَار|}} and {{l|ar|أَمَارَة|t=a mark to show the way; sign}}
+* {{l|ar|تُؤْمُور|t=a sign of piled stones to show the way in the desert}}
+
+===References===
+* {{R:ar:Freytag|volume=1|pages=58a–59b}}
+* {{R:ar:Kazimirski|volume=1|pages=53a–55b}}
+* {{R:ar:Lane|pages=95b–99a}}
+* {{R:ar:Steingass|pages=76b–77a}}
+* {{R:ar:Wehr-4|امر|pages=33a–34b}}

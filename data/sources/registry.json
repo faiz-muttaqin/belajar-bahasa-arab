@@ -224,7 +224,7 @@
 			"license": "CC BY-SA 4.0",
 			"usage": "verbatim",
 			"path": "data/third-party/wiktionary-roots",
-			"caveat": "Raw wikitext of 99 root appendix pages (12 pilot, 30 KA-05 wave 1, 20 wave 2, 26 wave 3, 11 DZ-03) and of 50 Wiktionary entries of single words (lemmas/, for thirteen roots without an appendix page and for words of four roots that have one) at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
+			"caveat": "Raw wikitext of 129 root appendix pages (12 pilot, 30 KA-05 wave 1, 20 wave 2, 26 wave 3, 11 DZ-03, 30 wave 4) and of 50 Wiktionary entries of single words (lemmas/, for thirteen roots without an appendix page and for words of four roots that have one) at the revisions in manifest.json. Wiktionary's English glosses are shown only with the label belum diterjemahkan until translated."
 		},
 		{
 			"id": "maqayis",
@@ -281,6 +281,166 @@
 			"license": "CC BY-SA 4.0",
 			"usage": "reference-only",
 			"caveat": "The original medieval text is in the public domain; the Wikisource copy is published under CC BY-SA 4.0. Cited by chapter for G-05 (bab al-mawṣūl); no passage is copied into the site."
+		},
+		{
+			"id": "kursus-yt-l0-imla-alittihad",
+			"title": "Belajar Imla (Alittihad Global Movement), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PL_hA9XP6XajX248MhA0iprRuPBye8lMpU",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L0. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l0-arabic-101-vokal",
+			"title": "Arabic 101, Understanding Arabic Vowels (Arabic 101), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PL6TlMIZ5ylgqxKgGdSFB2yKfjk6Sep6tn",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L0. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l1-pasca-iqro",
+			"title": "Pasca Iqro: Durusul Lughah++ Jilid 1 (Pasca Iqro), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PL8gC7LBaclGS6AGcjcEjNch8n3TKslWWY",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L1. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l1-hafis-muzakir",
+			"title": "Hafis Muzakir, Ringkasan Durusul Lughah Jilid 1 (Hafis Muzakir), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLTq48gzL5PXhVXLzNrMhz9u4_EYFYwPSX",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L1. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l2-rifqan-durusul",
+			"title": "Rifqan TV, Durusul Lughah Jilid 1 (Rifqan TV, Ust. Muhammad Hafidz Anshari), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PL1_S-0JRa7AWJ9kQYkUn34EitrSNPpGJm",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L2. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l2-madina-explained",
+			"title": "Madina Book 1 Explained and Expounded (LearnQuranicArabic), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLIY5DwaQvSihdVAm2np06z0HcVCsCvW1D",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L2. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l3-santri-nabawi-aby",
+			"title": "Santri Nabawi, ABY Jilid 1 Buku 1 dan 2 (Santri Nabawi), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLDdg5h3IPwvGDRBSI2-TpoL4mrxLTuMeZ",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L3. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l3-takallam-1",
+			"title": "Takallam al-‘Arabiyyah Jilid 1 (Arab Podcasts), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLmW55tj4-ikBMr9piSPnZOvbUEFA2Kb3g",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L3. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l4-kuba-nahwu-1",
+			"title": "KUBA, Nahwu Wadhih Jilid 1 (KUBA), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLifcgYJ1m_yG1ufULppF9Il8ROiHGTqAr",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L4. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l4-bisa-sharaf-pemula",
+			"title": "Yayasan BISA, Ilmu Sharaf untuk Pemula (Yayasan BISA), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLOeMiyFZeGMcxFXC0rOhDLr_XdFX6f3i3",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L4. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l5-kuba-nahwu-2",
+			"title": "KUBA, Nahwu Wadhih Jilid 2 (KUBA), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLifcgYJ1m_yECsqNJ_l2-wQBlEPJO_QnC",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L5. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l5-santri-mengaji-jurumiyyah",
+			"title": "Santri Mengaji, Ngaji Kitab Jurumiyyah Lengkap (Santri Mengaji), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLm-l_rlO-iC2Km_Gh3LJvsFJAdmqhILsa",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L5. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l6-rumaysho-amtsilah",
+			"title": "Al-Amtsilah At-Tashrifiyyah (Rumaysho TV, Ust. Muhammad Abduh Tuasikal), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLUYZIGi0rAXAM9U4_7WtkgDndcBWTm2A3",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L6. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l6-yufid-shorof",
+			"title": "Belajar Shorof Bahasa Arab (Yufid EDU), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLQ9FlBQFe_MnxJBf4AxaS464MWqTXGc9t",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L6. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l7-rumaysho-irab",
+			"title": "Kitab Al-I‘rab fii Qawa‘id Al-Lughah Al-‘Arabiyyah (Rumaysho TV, Ust. Muhammad Anshar bin Musa), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLUYZIGi0rAXA7p8PA_4UYpW2UmbA_CBTm",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L7. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l7-fiqhgram-imrithi",
+			"title": "Ngaji Nahwu, Nadzom Imrithi (Fiqhgram), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLrNHrAHlqUT3XaDJykd4MkRl8FKACcYKy",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L7. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l9-rba-silsilah-alfiyah",
+			"title": "Silsilah Nahwu #6, Syarah Alfiyah Ibnu Malik (Rumah Bahasa Arab), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLQfj_77jQ-b0qM5m7FweL8AJ8k8iqcdA4",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L9. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-l9-ali-baalawy-ibnu-aqil",
+			"title": "Syarh Alfiyyah Ibnu Aqil (Ali Ba‘alawy), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLYVpnbJ6M38Ufw9yhqnnw-HCO0n8y25NT",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk jenjang L9. Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-menyimak-arabic-for-the-world",
+			"title": "Arabic for the World (dewasa) (King Salman Global Academy), YouTube",
+			"url": "https://www.youtube.com/channel/UC4S95anttDcxI5v8gedHb8A/playlists",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk celah menyimak (KB-10). Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
+		},
+		{
+			"id": "kursus-yt-menyimak-easy-arabic-news-a2",
+			"title": "Easy Arabic News, audio article A2 (Easy Arabic News), YouTube",
+			"url": "https://www.youtube.com/playlist?list=PLSkDdopeuDuL7Yw41JZdPHmc0FKdGAcb7",
+			"copyrightStatus": "copyrighted",
+			"usage": "reference-only",
+			"caveat": "Tautan pendamping KB-09 untuk celah menyimak (KB-10). Hanya tautan; tidak ada video, transkrip atau materi yang disalin. Diperiksa 10 Desember 2026."
 		}
 	],
 	"pages": [
@@ -496,7 +656,7 @@
 			"license": "CC BY-SA 4.0",
 			"checkedOn": "2026-12-08",
 			"useType": "bukti-leksikal",
-			"usedBy": ["/belajar/bacaan-dokumen/"],
+			"usedBy": ["/belajar/bacaan-dokumen/", "/kaidah/frasa/"],
 			"note": "Pemeriksaan lema dan arti pada bacaan dokumen formal (OER-03). Entri memberi arti: fifth. Tidak ada definisi atau contoh yang disalin."
 		},
 		{
@@ -1324,8 +1484,92 @@
 			"license": "CC BY 4.0",
 			"checkedOn": "2026-12-11",
 			"useType": "rujukan-konsep",
-			"usedBy": ["/belajar/"],
+			"usedBy": ["/belajar/", "/kaidah/frasa/"],
 			"note": "Konsep bilangan tertib dan ungkapan jam. Pelajaran angka-waktu menulis contoh dan latihan sendiri; tidak ada teks halaman yang disalin. Pernyataan lisensi (license:ccby, versi 4.0) dibaca pada halaman. Metadata halaman juga memuat nama Joshua Halpern; perannya belum dipastikan, jadi tidak dicantumkan sebagai penulis. Pelajaran ini tampil di /belajar/angka-jam-hari-dan-bulan/ (rute dinamis /belajar/[slug]/); usedBy memakai /belajar/ karena pemeriksa hanya menerima rute statis."
+		},
+		{
+			"id": "wk-kataba",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/كتب",
+			"title": "Wiktionary: كتب",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-fataha",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/فتح",
+			"title": "Wiktionary: فتح",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-bana",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/بنى",
+			"title": "Wiktionary: بنى",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-baa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/باع",
+			"title": "Wiktionary: باع",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-jalasa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/جلس",
+			"title": "Wiktionary: جلس",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wk-qaraa",
+			"sourceId": "wiktionary",
+			"url": "https://en.wiktionary.org/wiki/قرأ",
+			"title": "Wiktionary: قرأ",
+			"author": "Kontributor Wiktionary (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "bukti-leksikal",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Tabel konjugasi: bentuk muḍāri‘ manṣūb, majzūm dan amr dibaca sebagai sel tabel (data/wiktionary/verb-paradigms.json); tidak ada definisi atau contoh yang disalin."
+		},
+		{
+			"id": "wp-ar-masdar-muawwal",
+			"sourceId": "wikipedia-ar",
+			"url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%AF%D8%B1_%D9%85%D8%A4%D9%88%D9%84",
+			"title": "مصدر مؤول",
+			"author": "Kontributor Wikipedia Arab (riwayat halaman)",
+			"license": "CC BY-SA 4.0",
+			"checkedOn": "2026-12-11",
+			"useType": "rujukan-konsep",
+			"usedBy": ["/kaidah/kalimat/"],
+			"note": "Huruf maṣdar أَنْ, أَنْ + muḍāri‘ ditafsirkan sebagai maṣdar, dan أَنْ tersembunyi setelah lām at-ta‘līl (KB-05a); tidak ada kalimat yang disalin."
 		}
 	]
 }

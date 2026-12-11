@@ -166,6 +166,45 @@ export const orderTasks: readonly OrderTask[] = [
 			'Susun kalimat dengan maṣdar mu’awwal: khabar yang mendahului, lalu أَنْ, muḍāri‘ manṣūb dan objeknya.',
 		reason:
 			'مِنَ الْمُهِمِّ adalah khabar yang mendahului. أَنْ تَكْتُبَ الدَّرْسَ berfungsi sebagai mubtada’ yang diakhirkan dan dibaca seperti maṣdar.'
+	},
+	{
+		id: 'kaidah-compose-frasa-bilangan-urutan',
+		level: 'frasa',
+		kaidahId: 'g03.ordinal-numbers',
+		source: { ruleId: 'ordinal-numbers', exampleId: 'on-feminine' },
+		instruction:
+			'Susun frasa: man‘ūt mu’annath lebih dulu, lalu bilangan urutan mu’annath sebagai na‘t.',
+		reason:
+			'Bilangan urutan adalah na‘t: ia mengikuti man‘ūt dalam jenis, ma‘rifah dan kasus. Karena السَّنَةُ mu’annath, bilangan urutannya berakhiran ـَة.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-munada',
+		level: 'kalimat',
+		kaidahId: 'g04.munada',
+		source: { ruleId: 'munada', exampleId: 'mn-mudhaf' },
+		instruction:
+			'Susun seruan: يَا, munādā muḍāf, muḍāf ilaih, lalu kalimat nominal (mubtada’ dan khabar).',
+		reason:
+			'Ḥarf nidā’ membuka seruan. Munādā muḍāf manṣūb dan muḍāf ilaih-nya majrūr; kalimat sesudahnya berdiri sendiri sebagai mubtada’ dan khabar.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-taajjub',
+		level: 'kalimat',
+		kaidahId: 'g04.taajjub',
+		source: { ruleId: 'taajjub', exampleId: 'tj-train' },
+		instruction: 'Susun ungkapan takjub: مَا, lalu fi‘il berpola أَفْعَلَ, lalu isim yang dikagumi.',
+		reason:
+			'Pola مَا أَفْعَلَ diikuti isim manṣūb: مَا mubtada’, fi‘il māḍī dengan fā‘il ḍamīr yang kembali ke مَا, dan isim sesudahnya maf‘ūl bih.'
+	},
+	{
+		id: 'kaidah-compose-kalimat-tafdil',
+		level: 'kalimat',
+		kaidahId: 'g04.ism-tafdil',
+		source: { ruleId: 'ism-tafdil', exampleId: 'tf-min-big' },
+		instruction:
+			'Susun perbandingan: mubtada’, isim tafḍīl sebagai khabar, مِنَ, lalu yang dibandingkan.',
+		reason:
+			'Isim tafḍīl tanpa الْ dan tanpa muḍāf ilaih diikuti مِنْ; isim sesudahnya majrūr. Bentuknya tetap tunggal mudzakkar.'
 	}
 ];
 

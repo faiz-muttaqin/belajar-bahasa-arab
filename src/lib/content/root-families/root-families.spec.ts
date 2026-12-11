@@ -36,12 +36,15 @@ const laneEntry = (root: string, locator: string) =>
 	laneData.roots[root]?.flatMap((article) => article.entries).find((e) => e.locator === locator);
 const verbIds = new Set([...formI.verbs, ...mazid.verbs].map((verb) => verb.id));
 
+/** A synthetic root (three identical letters, no Arabic word has it): never curated, so these tests do not break when a wave adds a real root. */
+const SYNTHETIC_ROOT = 'ظظظ';
+
 describe('curated root families', () => {
 	it('pass the validator', () => {
 		expect(validateRootFamilies(rootFamilies, sourceIds)).toEqual([]);
 	});
 
-	it('cover each listed root once (pilot, KA-05 waves 1 to 3, DZ-03), with the slug of the list', () => {
+	it('cover each listed root once (pilot, KA-05 waves 1 to 4, DZ-03), with the slug of the list', () => {
 		for (const { root, slug } of ALL_ROOTS) {
 			const family = rootFamilies.find((item) => item.root === root);
 			expect(family?.slug, root).toBe(slug);
@@ -87,10 +90,31 @@ describe('curated root families', () => {
 		}
 	});
 
+	it('labels no gloss as a modern sense and keeps a modern-register branch to its sources', () => {
+		for (const family of rootFamilies) {
+			for (const branch of family.branches) {
+				expect(branch.glossId ?? '', branch.id).not.toMatch(/arti modern|modern sense/iu);
+				if (branch.register === 'msa' && branch.confidence === 'high') {
+					const families = new Set(
+						branch.sources.map((source) =>
+							source.sourceId === 'wiktionary' || source.sourceId === 'wiktionary-roots'
+								? 'wiktionary'
+								: source.sourceId
+						)
+					);
+					expect(
+						families.size,
+						`${branch.id}: high confidence needs two source families`
+					).toBeGreaterThan(1);
+				}
+			}
+		}
+	});
+
 	it('finds a family by letters with or without spaces', () => {
 		expect(rootFamilyByRoot('غ ف ر')?.slug).toBe('ghfr');
 		expect(rootFamilyByRoot('غفر')?.slug).toBe('ghfr');
-		expect(rootFamilyByRoot('ضرب')).toBeUndefined();
+		expect(rootFamilyByRoot(SYNTHETIC_ROOT)).toBeUndefined();
 	});
 
 	describe('every cited locator exists in the stored data', () => {

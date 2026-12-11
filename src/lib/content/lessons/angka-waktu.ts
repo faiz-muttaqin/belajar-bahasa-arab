@@ -539,6 +539,7 @@ export const angkaWaktuLesson: Lesson = {
 	],
 	meaningPractice: angkaWaktuMeaningQuestions,
 	related: [
+		{ label: 'Kaidah bilangan urutan', path: 'kaidah/frasa/#ordinal-numbers' },
 		{ label: 'Kaidah tamyiz bilangan', path: 'kaidah/klausa/#tamyiz-numbers' },
 		{ label: 'Rujukan kata tanya (كَمْ)', path: 'rujukan/kata-tanya/#kata-tanya' }
 	]

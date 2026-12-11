@@ -7,7 +7,7 @@ import {
 } from './phrase-rules.js';
 
 describe('G-03: sourced phrase and i‘rab lessons', () => {
-	it('has twelve topics, stable anchors and original vocalized examples', () => {
+	it('has thirteen topics, stable anchors and original vocalized examples', () => {
 		expect(phraseRules.map((rule) => rule.id)).toEqual([
 			'marifah-nakirah',
 			'naat-agreement',
@@ -20,10 +20,11 @@ describe('G-03: sourced phrase and i‘rab lessons', () => {
 			'jamak-taksir-mamnu',
 			'maqshur-manqush',
 			'kata-mabni',
-			'idafah-nasb-marifah'
+			'idafah-nasb-marifah',
+			'ordinal-numbers'
 		]);
 		expect(phraseRules.map((rule) => rule.examples.length)).toEqual([
-			4, 4, 3, 3, 4, 5, 6, 4, 5, 5, 5, 5
+			4, 4, 3, 3, 4, 5, 6, 4, 5, 5, 5, 5, 4
 		]);
 		expect(phraseRules.every((rule) => rule.reviewStatus === 'draft')).toBe(true);
 		expect(validatePhraseRules(phraseRules)).toEqual([]);
@@ -108,7 +109,10 @@ describe('G-03: sourced phrase and i‘rab lessons', () => {
 		const hosts = new Set(
 			phraseRules.flatMap((rule) => rule.sources.map((s) => new URL(s.url).host))
 		);
-		expect(hosts).toEqual(new Set(['ar.wikisource.org', 'madinaharabic.com']));
+		// human.libretexts.org: the CC BY 4.0 ordinal-number table used by KB-05b (registry libretexts-intro-arabic-ii).
+		expect(hosts).toEqual(
+			new Set(['ar.wikisource.org', 'madinaharabic.com', 'human.libretexts.org'])
+		);
 	});
 
 	it('shows the kasrah-in-naṣb, wāw/alif/yā’ and fatḥa-in-jarr edge cases on stated forms', () => {

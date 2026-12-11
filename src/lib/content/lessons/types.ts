@@ -11,6 +11,7 @@ type RelatedPage =
 	| 'rujukan/bacaan-shalat/'
 	| 'kaidah/klausa/'
 	| 'kaidah/kalimat/'
+	| 'kaidah/frasa/'
 	| 'rujukan/'
 	| 'sharaf/'
 	| 'kosakata/'

@@ -1,0 +1,19 @@
+==Arabic==
+
+===Etymology===
+{{ety|ar|id=root}}
+A Central Semitic innovation; see the etymology at {{m|ar|عَبْد}} for more. Cognate to {{cog|he|ע־ב־ד|tr=ʿ-b-d||related to working, serving}} and {{cog|syc|ܥ-ܒ-ܕ|tr=ʿ-b-d||related to working, serving}}.
+
+===Root===
+{{ar-root-head}}
+
+# related to [[working]], [[serving]]
+# related to [[worshiping]]
+# related to [[obedience]], [[dependence]]
+
+====Derived terms====
+{{ar-verb forms|ع|ب|د|a|I=+|II=+|V=+|X=+}}
+* {{l|ar|عَبْد}}
+* {{l|ar|عَابِد}}
+* {{l|ar|مَعْبُود}}
+* {{l|ar|عُبَيْد}}

@@ -17,7 +17,9 @@ export type SentenceRole =
 	// Added for the issue #17 groups; the original 18 cards do not use them.
 	| 'object2'
 	| 'question'
-	| 'adjunct';
+	| 'adjunct'
+	// Added for KB-05b (munādā); the earlier cards do not use it.
+	| 'vocative';
 
 export const SENTENCE_ROLE_LABELS: Record<SentenceRole, string> = {
 	topic: 'Topik / ism',
@@ -29,7 +31,8 @@ export const SENTENCE_ROLE_LABELS: Record<SentenceRole, string> = {
 	particle: 'Kata tugas',
 	object2: 'Maf‘ūl bih kedua',
 	question: 'Isim tanya',
-	adjunct: 'Keterangan'
+	adjunct: 'Keterangan',
+	vocative: 'Munādā / yang dipanggil'
 };
 
 export type VerbMood = 'indicative' | 'jussive' | 'subjunctive';
@@ -84,7 +87,11 @@ export type SentenceRuleId =
 	| 'lam-majzum'
 	| 'lan-mansub'
 	| 'af-al-khamsah'
-	| 'masdar-sarih';
+	| 'masdar-sarih'
+	// KB-05b groups, see sentence-rules-kb05b.ts.
+	| 'munada'
+	| 'taajjub'
+	| 'ism-tafdil';
 
 export type SentenceRule = {
 	id: SentenceRuleId;

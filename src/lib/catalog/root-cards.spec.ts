@@ -10,6 +10,9 @@ import {
 } from '#lib/domain/roots/card-data.js';
 import { createRootCardLoader } from './root-cards.js';
 
+/** A synthetic root (three identical letters, no Arabic word has it): never curated, so these tests do not break when a wave adds a real root. */
+const SYNTHETIC_ROOT = 'ظظظ';
+
 function host(overrides: Record<string, () => unknown> = {}) {
 	const requests: string[] = [];
 	const files: Record<string, unknown> = {
@@ -41,7 +44,7 @@ describe('root card loader', () => {
 	it('requests nothing for a root that is not curated, so there is no 404', async () => {
 		const { read, requests } = host();
 		const loader = createRootCardLoader(read);
-		expect(await loader.cardFor('ضرب')).toBeUndefined();
+		expect(await loader.cardFor(SYNTHETIC_ROOT)).toBeUndefined();
 		expect(await loader.cardFor('')).toBeUndefined();
 		expect(await loader.cardFor(undefined)).toBeUndefined();
 		expect(requests).toEqual([ROOT_MAP_PATH]);
@@ -51,7 +54,7 @@ describe('root card loader', () => {
 		const { read, requests } = host();
 		const loader = createRootCardLoader(read);
 		expect(await loader.isCurated('غ ف ر')).toBe(true);
-		expect(await loader.isCurated('ضرب')).toBe(false);
+		expect(await loader.isCurated(SYNTHETIC_ROOT)).toBe(false);
 		expect(await loader.isCurated(undefined)).toBe(false);
 		expect(requests).toEqual([ROOT_MAP_PATH]);
 	});

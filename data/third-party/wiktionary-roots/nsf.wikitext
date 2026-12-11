@@ -1,0 +1,21 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{n-g|Forms terms related to dividing equally}}
+# {{n-g|Forms terms related to dividing fairly or treating justly}}
+
+====Descendants====
+; Verbs
+{{ar-verb forms|I=+|I-vn-head=نَصْف|II=+|III=+|IV=+|V=+|VIII=+|X=+}}
+; Nouns
+* {{l|ar|إِنْصَاف}}
+* {{l|ar|نِصْف}}
+* {{l|ar|نَصَف}}
+; Adjectives
+* {{l|ar|نِصْفِيّ}}
+
+===References===
+* {{R:ar:Wehr-3}}

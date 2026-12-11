@@ -1,0 +1,39 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# Related to [[understanding]]
+
+====Derived terms====
+
+=====Verbs=====
+{{ar-verb forms
+|i|I=to [[understand]]
+|I-vn-head=فَهْم
+|I-ap=+
+|I-pp=+
+|II=to [[cause]] to [[understand]]
+|II-vn=+
+|II-ap=+
+|II-pp=+
+|IV=to [[cause]] to [[understand]]
+|V=+
+|VI=+
+|X=+
+}}
+
+=====Nouns=====
+* {{l|ar|اِسْتِفْهَامِيّ|t=[[interrogative]]}}
+* {{l|ar|عَلَامَةُ ٱسْتِفْهَام|t=[[question mark]]}}
+* {{l|ar|فَهْم|t=[[understanding]]}} {{abbr|pl.|plural}} {{l|ar|فُهُوم}} or {{l|ar|أَفْهَام}}
+* {{l|ar|مَفْهُوم|t=[[concept]]}}
+
+=====Adjectives=====
+* {{l|ar|فَهِم}}
+* {{l|ar|فَهَّامَة}}
+* {{l|ar|فَهِيم}}
+
+====Descendants====
+* {{desc|mt|f-h-m}}

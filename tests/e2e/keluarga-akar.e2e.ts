@@ -23,7 +23,7 @@ test.describe('index and navigation', () => {
 	test('lists every curated root and opens one', async ({ page }) => {
 		await page.goto('/akar/');
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Keluarga akar');
-		await expect(page.locator('[data-root-index] > li')).toHaveCount(120);
+		await expect(page.locator('[data-root-index] > li')).toHaveCount(150);
 		await page.locator('[data-root-index] a', { hasText: 'غ ف ر' }).click();
 		await expect(page).toHaveURL(/\/akar\/ghfr\/$/);
 		const heading = page.getByRole('heading', { level: 1 });
@@ -138,7 +138,7 @@ test.describe('without JavaScript', () => {
 
 	test('the index and a root page are complete static HTML', async ({ page }) => {
 		await page.goto('/akar/');
-		await expect(page.locator('[data-root-index] > li')).toHaveCount(120);
+		await expect(page.locator('[data-root-index] > li')).toHaveCount(150);
 		await page.goto('/akar/ghfr/');
 		await expect(page.locator('#ghfr-ghaffar')).toBeAttached();
 		await expect(page.locator('#jenis-isim-ala')).toContainText('مِغْفَر');
@@ -189,7 +189,7 @@ test.describe('Keluarga kata in the word detail cards', () => {
 
 	test('a root that is not curated gets no Keluarga kata section', async ({ page }) => {
 		await page.goto('/rujukan/fiil/kata-kerja/2/');
-		await page.getByRole('button', { name: /ضَرَبَ/ }).first().click();
+		await page.getByRole('button', { name: /جَذَبَ/ }).first().click();
 		await expect(page.getByRole('dialog')).toBeVisible();
 		await expect(page.locator('[data-root-family-card]')).toHaveCount(0);
 	});

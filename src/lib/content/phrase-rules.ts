@@ -6,6 +6,7 @@
 
 import { aj, madinah, qatr } from './annotation-builders.js';
 import { edgePhraseRules } from './phrase-rules-edge.js';
+import { ordinalPhraseRules } from './phrase-rules-kb05b.js';
 import type { AnnotationSource } from '#lib/domain/grammar/annotation.js';
 
 export type IrabCase = 'raf' | 'nasb' | 'jarr';
@@ -52,7 +53,9 @@ export type PhraseRuleId =
 	| 'jamak-taksir-mamnu'
 	| 'maqshur-manqush'
 	| 'kata-mabni'
-	| 'idafah-nasb-marifah';
+	| 'idafah-nasb-marifah'
+	// KB-05b, see phrase-rules-kb05b.ts.
+	| 'ordinal-numbers';
 
 export type PhraseRule = {
 	id: PhraseRuleId;
@@ -441,7 +444,11 @@ const basicPhraseRules: readonly PhraseRule[] = [
 	}
 ];
 
-export const phraseRules: readonly PhraseRule[] = [...basicPhraseRules, ...edgePhraseRules];
+export const phraseRules: readonly PhraseRule[] = [
+	...basicPhraseRules,
+	...edgePhraseRules,
+	...ordinalPhraseRules
+];
 
 export function validatePhraseRules(rules: readonly PhraseRule[]): string[] {
 	const errors: string[] = [];

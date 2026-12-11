@@ -1,0 +1,21 @@
+==Arabic==
+{{ety|ar|id=root}}
+
+===Root===
+{{ar-root-head}}
+
+# {{non-gloss|Related to [[go out|going out]], [[exit]]ing}}
+
+====Derived terms====
+{{ar-verb forms|خ|ر|ج|a|I=+
+|I-vn-head=خُرُوج
+|I-ap=+
+|I-pp=+
+|IV=+
+|IV-vn=+
+|IV-ap=+
+|IV-pp=+
+|V=+
+|VI=+
+|X=+}}
+* {{l|ar|خارِج}}
