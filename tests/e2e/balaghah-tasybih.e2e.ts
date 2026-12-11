@@ -52,7 +52,7 @@ test.describe('KB-08 tasybīh without JavaScript at 375 px', () => {
 		await expect(
 			page.getByRole('heading', { name: /Contoh Al-Qur’an · menunggu tinjauan ustadz/ })
 		).toBeVisible();
-		await expect(page.locator('[data-quran-notice]')).toContainText('tanzil.net');
+		await expect(page.locator('[data-quran-notice] a[href="https://tanzil.net"]')).toBeVisible();
 		await expect(page.locator('[data-quran-notice]')).toContainText(
 			'Tanzil Quran Text © 2007–2021 Tanzil Project'
 		);
